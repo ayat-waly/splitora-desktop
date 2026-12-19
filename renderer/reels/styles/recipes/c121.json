@@ -1,0 +1,38 @@
+{
+"id": "c121",
+"source": "cpp-3d-styles #121",
+"style": "Transmitted venation",
+"example": "A striped caterpillar arches over a chewed leaf beside a green insect shaped like another leaf.",
+"look": "Related ribs and cell walls pass the same light through a leaf and its living double.",
+"mechanism": "Drive the ridges of a leaf and two folding wing covers from the same branching field. Thicken each medium at the ribs and transmit the dappled light through the intervening cells.",
+"form": "Measure distance to the midrib and nine curved side branches in local coordinates. Set their peak relief to 0.044 and 0.019 respectively.",
+"surface": "Fit smaller cross veins between the branches. Repeat that field on each wing cover, decoupling the brown stains and serrations.",
+"optics_and_light": "Read the shadow map toward the backlight and subtract 0.29 from transmission along the smallest ridges.",
+"timing": "Deepen the bite twice by frame 36. Stagger leg extension by six frames per pair, then alternate planted tripods.",
+"quality_check": "Look for a luminous spine on each wing and the bitten leaf. If the pattern disappears in shadow, preserve a small transmitted floor.",
+"cheaper_fallback": "Flat wings and leaf",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Transmitted",
+"palette": [
+"#588f5f",
+"#779a3f",
+"#2e5944",
+"#8bbb35",
+"#6f5021"
+],
+"tags": [
+"leaf insect",
+"phyllium",
+"caterpillar",
+"veins",
+"botanical",
+"mimicry",
+"translucency",
+"backlight",
+"leaf litter",
+"camouflage"
+]
+}

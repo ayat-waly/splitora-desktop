@@ -1,0 +1,38 @@
+{
+"id": "c480",
+"source": "cpp-3d-styles #480",
+"style": "Persian miniature painting",
+"example": "A figure in turquoise reaches for an orange between the tiled arches of a bakery.",
+"look": "Contrary views of patterned tile floors stack around one dark opening where the falling fruit stays easy to follow.",
+"mechanism": "Fold six oblique room views around one open courtyard. Pin the plans to the front sill, carry a single fruit trajectory through the gap and rule the arches with lapis and gold.",
+"form": "Build each room in 3D and mark its vertex range. Hinge all six projections on the same sill at depth 1.15.",
+"surface": "Lock eightfold rosettes to the vaults, add a hairline at occluding edges and sweep a moving glint across the gold mouldings.",
+"optics_and_light": "Retain camera depth for occlusions. Lift receding floors by 0.297, 0.412 and 0.336 units per unit of depth on successive tiers.",
+"timing": "Roll the orange free at 15%, strike it at 48% and receive it at 89%. Solve both arcs against the moving contact points.",
+"quality_check": "The fruit should miss the hand by a sliver while paving remains visible on three levels. Compare the upper floor strips in ordinary perspective.",
+"cheaper_fallback": "One perspective for every room",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Track",
+"movement": "Flight",
+"light": "Daylight",
+"palette": [
+"#6d5252",
+"#c7a076",
+"#3c6560",
+"#232b59",
+"#9bbdb1"
+],
+"tags": [
+"Persian manuscript painting",
+"Iranian miniature",
+"oblique projection",
+"illuminated manuscript",
+"lapis",
+"gilding",
+"courtyard",
+"bakery",
+"orange",
+"cat"
+]
+}

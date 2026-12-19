@@ -1,0 +1,38 @@
+{
+"id": "c200",
+"source": "cpp-3d-styles #200",
+"style": "Burnished graphite",
+"example": "In this black and white view from above, a window cleaner balances on a platform outside a glass tower.",
+"look": "A dark drawing flashes silver as the eye crosses the direction of the rubbed lead.",
+"mechanism": "Assign each rubbed graphite plane its own stroke tangent and pressure. Reflect the key in a narrow lobe along that tangent, then let the cradle and moving camera carry it across the façade.",
+"form": "Build the façade from recessed panes with separate mullions. Give each panel its own tangent and subdivide reflective faces into five strips per axis.",
+"surface": "Use the stroke tangent for both the pencil tooth and the glint. Vary pressure with three overlapping fields across the grain.",
+"optics_and_light": "Project the light and view half vector onto both tangent axes. Give the narrow term a coefficient of 5.2 plus 2.1 times pressure.",
+"timing": "Swing out by 1.804 units over frames 47 to 104. Let a loose counterweight tip later to show how suddenly the load moved.",
+"quality_check": "The dark glass should flash behind the braced worker. Check that the same strokes survive in the unlit comparison and adjust the panel grain.",
+"cheaper_fallback": "Directional sheen removed",
+"mood": "Tense",
+"scale": "Street",
+"camera": "Orbit",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#5c5c5b",
+"#757470",
+"#3d3d40",
+"#9e9c95",
+"#d6d3c4"
+],
+"tags": [
+"graphite",
+"lead pencil",
+"burnishing",
+"silver",
+"anisotropy",
+"high rise",
+"window cleaner",
+"cradle",
+"skyscraper",
+"reflection"
+]
+}

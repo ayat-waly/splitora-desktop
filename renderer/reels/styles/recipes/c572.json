@@ -1,0 +1,38 @@
+{
+"id": "c572",
+"source": "cpp-3d-styles #572",
+"style": "Reflected infrared photography",
+"example": "A black sloop comes through white reeds, swings its boom across and slips behind the other bank.",
+"look": "Sunlit leaves and reed blades glow almost white against a black sky. Dark fabric and bark retain their texture, even when they share the same sunlight.",
+"mechanism": "Sunlit leaves and reed blades glow almost white against a black sky. Dark fabric and bark retain their texture, even when they share the same sunlight.",
+"form": "Scatter irregular leaf clusters along a folded shoreline. Sway the reed blades independently, then hinge and belly two sails around their changing sheets.",
+"surface": "Assign near-infrared reflectance by material. Add transmitted sunlight to the backs of leaves, keep bark and sailcloth dark and retain cast shadows through the brightest bank.",
+"optics_and_light": "Track low beside the moving boat. Mirror the camera and its axes under the water, then break the reflected image with wind ripples and a spreading bow wave.",
+"timing": "Let the hull emerge from one bank before swinging the boom across. Stagger the filling of the two sails, heel to the opposite side and slide behind the next stand of reeds.",
+"quality_check": "Compare sunlit reeds with the dark cattail heads on the same stems. If both are white, the reflectance assignment has lost its material distinction.",
+"cheaper_fallback": "Ordinary panchromatic daylight on the lake",
+"mood": "Dreamlike",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Turn",
+"light": "Daylight",
+"palette": [
+"#111111",
+"#949494",
+"#cacaca",
+"#666666",
+"#343434"
+],
+"tags": [
+"infrared",
+"near infrared",
+"sailing",
+"white leaves",
+"black sky",
+"reeds",
+"lake",
+"reflections",
+"monochrome",
+"daylight"
+]
+}

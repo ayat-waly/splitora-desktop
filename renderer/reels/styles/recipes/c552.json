@@ -1,0 +1,38 @@
+{
+"id": "c552",
+"source": "cpp-3d-styles #552",
+"style": "Synthwave",
+"example": "A violet coupé banks across a broken causeway, cuts across a striped sunset and lands in a spray of hot pink sparks.",
+"look": "A giant striped sun holds the horizon as violet triangles stream past, their colours flashing on the bevels of a low wedge.",
+"mechanism": "A giant striped sun holds the horizon as violet triangles stream past, their colours flashing on the bevels of a low wedge.",
+"form": "Give the vehicle a rising belt line and a separate rear wing. Loft a gridded mountain range either side of a road with two short parabolic ramps.",
+"surface": "Keep most panels a deep plum. Put cyan on tyre rims and the sill, hot pink inside the tail lamps and thin reflections across the deck.",
+"optics_and_light": "Use a low chase lens. Cut horizontal gaps into the lower half of the distant sun and fade the far triangles towards the same rose haze.",
+"timing": "Match each ramp slope to the ballistic arc, roll slightly over the gap and let the camera crest the far lip just after the suspension compresses.",
+"quality_check": "Step through takeoff and landing. The far edge needs enough height to hide the road below it, while the camera must keep both groups of tail lamps in view.",
+"cheaper_fallback": "A plain road at dusk without neon or grids",
+"mood": "Kinetic",
+"scale": "Landscape",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Sunset",
+"palette": [
+"#3d0c42",
+"#10061e",
+"#be1f51",
+"#fcf15f",
+"#f59159"
+],
+"tags": [
+"synthwave",
+"retrowave",
+"neon grid",
+"sunset",
+"1980s",
+"sports car",
+"wireframe mountains",
+"neon pink",
+"car jump",
+"outrun"
+]
+}

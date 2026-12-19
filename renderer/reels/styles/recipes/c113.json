@@ -1,0 +1,39 @@
+{
+"id": "c113",
+"source": "cpp-3d-styles #113",
+"style": "Bauhaus",
+"example": "A masked dancer balances on one toe in front of a red folding fan inside a gold hoop.",
+"look": "The dancer folds against the radius of a yellow wheel while a red semicircle opens and weights her shadow.",
+"mechanism": "Couple an open tubular wheel to the pelvis. Drive the pleats from a crank under the gloved hand and echo the whole apparatus in a hard profile light.",
+"form": "Build a wearable compass around the hips. Pair a 0.819 m tube radius with 42 radial silk facets and a crank at 0.824 m.",
+"surface": "Alternate the fold depths according to the unused arc length. Set bright vermilion lacquer against light-absorbing black tights and a smooth ivory mask.",
+"optics_and_light": "Throw the shadow onto a pale flat with a profile light from camera left. Arc from 25 degrees to six degrees past centre.",
+"timing": "Plant the toe on frame 37 and sink for six frames. Let the free leg peak on 73 and begin lowering before the fan opens fully on 79.",
+"quality_check": "Look for three gaps between the balancing hand, high foot and stair. If the limb disappears against silk, move the fan’s fixed end.",
+"cheaper_fallback": "Plain flared silk skirt",
+"mood": "Elegant",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Balance",
+"light": "Studio",
+"palette": [
+"#404143",
+"#e3daba",
+"#1840a5",
+"#86491f",
+"#e4321e"
+],
+"tags": [
+"Bauhaus",
+"Bauhaus theatre",
+"geometric costume",
+"ballet",
+"primary colours",
+"stage lighting",
+"tubular steel",
+"pleated silk",
+"mask",
+"dancer",
+"hoop"
+]
+}

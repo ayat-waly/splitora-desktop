@@ -1,0 +1,39 @@
+{
+"id": "c451",
+"source": "cpp-3d-styles #451",
+"style": "An auditorium of muscle",
+"example": "A magician in a top hat raises his hands on a buckled stage between red velvet curtains.",
+"look": "A rising ridge of chairs carries into the boards under the performer as the footlights and valance purse like lips.",
+"mechanism": "Pass a wave from hinged cushions into the floorboards and pinch two opposing decorated arcs around the performer. Carry the planted pose on the moving deck until release.",
+"form": "Mount the seat backs and cushions on separate rotations. Displace the front of the apron with the same lateral profile as the boards.",
+"surface": "Run gilt piping and footlights along the moving arcs. Keep the nap in velvet coordinates so the highlights slide across the folds.",
+"optics_and_light": "Start tight on the bow. Pull up and back by frame 51 to reveal the approaching bank of seats, then find the hat in the spotlight.",
+"timing": "Delay the wave by 10.25 frames per unit towards the stage. Sample the planted foot at frame 81 for a 27 frame airborne turn.",
+"quality_check": "The performer should balance on the ridge with the hat clear of the arch. Relax the upper arc before the boards reach full height.",
+"cheaper_fallback": "Rigid seats, apron and stage",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Pull back",
+"movement": "Release",
+"light": "Chiaroscuro",
+"palette": [
+"#330c0c",
+"#642319",
+"#a8251f",
+"#ca8547",
+"#4c666e"
+],
+"tags": [
+"theatre",
+"seats",
+"tongue",
+"magician",
+"top hat",
+"curtain",
+"velvet",
+"travelling wave",
+"proscenium",
+"stage",
+"slapstick"
+]
+}

@@ -1,0 +1,37 @@
+{
+"id": "c180",
+"source": "cpp-3d-styles #180",
+"style": "Bass bell street",
+"example": "The polished bell of a brass horn reflects a red-coated drummer and a curved row of shop windows.",
+"look": "A drummer marches down one unbroken strip of brass before stepping into view beside the horn.",
+"mechanism": "Trace triangle intersections from the varying normals of a bell with a rolled lip and an exponential throat. Reuse the marching figures and the shopfronts in direct and reflected views.",
+"form": "Turn a 47 cm rim down into an 8 cm throat. Use a 1.67 cm exponential decay length to keep steep curvature concentrated inside.",
+"surface": "Trace the shopfronts and musicians from each visible normal. Warm the return, soften the steepest bends and keep the awnings quieter than the uniform.",
+"optics_and_light": "Lower the bell 6.2 cm to fit both boots. Offset the approach to one side of the throat and reflect through a triangle hierarchy.",
+"timing": "Pin each shoe for half a 16.5 frame stride. Pull back from frame 54 to 104 as the reflection rounds the rim.",
+"quality_check": "Follow the white plume down to the raised shoe on the right. A missing drum means the path has strayed towards the throat.",
+"cheaper_fallback": "Straight cone",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#57442b",
+"#2c3e41",
+"#a59566",
+"#bd6b31",
+"#ddaa48"
+],
+"tags": [
+"brass",
+"horn",
+"parade",
+"drummer",
+"marching band",
+"reflection",
+"music",
+"tuba",
+"curved metal"
+]
+}

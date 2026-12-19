@@ -1,0 +1,39 @@
+{
+"id": "c141",
+"source": "cpp-3d-styles #141",
+"style": "Flexographic air pillows",
+"example": "A yellow face on a striped packet pokes out a ridged crisp between two rows of rollers.",
+"look": "A halftone grin becomes a working seam, pulling the printed teeth apart as pressure builds.",
+"mechanism": "Lay the ink on the unrolled film before sealing and swelling the sleeve. Separate both panels along the same curved cut and pull the crimped cheek highlights toward the rollers.",
+"form": "Wrap a four-unit web around a pillow. As the rollers narrow the half width by 0.301, add 0.531 to the unvented depth.",
+"surface": "Paint eyes, cheeks, stripes and teeth in web coordinates. Pin the seam to the same quadratic as the smile and apply wrinkles afterwards.",
+"optics_and_light": "Use paired strip lights in the reflected direction to expose small crimps. Swing the lens across the nose to reveal the crisp’s length.",
+"timing": "Split the smile from frames 65 to 80. Spread the cheek displacement over 0.222 of the web height so the film can stretch.",
+"quality_check": "Both rows of teeth should trace the opening and the ridges should cast separate shadows. Widen the falloff if the printed face doubles back.",
+"cheaper_fallback": "Rigid face label",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Rupture",
+"light": "Studio",
+"palette": [
+"#2a7363",
+"#63ceae",
+"#24312e",
+"#e3c239",
+"#bc8c6b"
+],
+"tags": [
+"packet",
+"snack",
+"flexography",
+"printed foil",
+"crisp",
+"packaging",
+"inflation",
+"teeth",
+"smile",
+"rollers",
+"food"
+]
+}

@@ -1,0 +1,39 @@
+{
+"id": "c584",
+"source": "cpp-3d-styles #584",
+"style": "Rear-curtain flash",
+"example": "A single roller skate takes a bend, dragging two amber bands that catch up as it slows.",
+"look": "Two glowing wheels draw amber trails through blue shadow. At the leading edge a white flash picks out the eyelets and crossed laces.",
+"mechanism": "Two glowing wheels draw amber trails through blue shadow. At the leading edge a white flash picks out the eyelets and crossed laces.",
+"form": "Use a single moving object with bright landmarks at different heights. Follow a shallow arc with a low camera so the rear wheels separate from the front pair.",
+"surface": "Give the boot a softly coloured rim in the continuous light and a detailed leather finish under the flash. Mirror the sharp pose in a dark, slightly rough floor.",
+"optics_and_light": "Accumulate 46 poses under the continuous lights, spreading each over its share of the travel. Add a single sharp exposure under a short white light at shutter close.",
+"timing": "Let the skate gather speed through the middle of the shot and ease away at the far side. The previous 1.68 seconds supply the trail in each frame.",
+"quality_check": "Follow a bright wheel hub through the bend. The continuous light should extend behind its sharp outline in a smooth band and shrink as it slows.",
+"cheaper_fallback": "Fire the flash when the shutter opens",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Turn",
+"light": "Studio",
+"palette": [
+"#191f33",
+"#90515a",
+"#d4cabe",
+"#d08657",
+"#c34130"
+],
+"tags": [
+"flash",
+"long exposure",
+"rear curtain",
+"slow sync",
+"motion blur",
+"light trails",
+"roller skate",
+"wheels",
+"laces",
+"rink",
+"sports photography"
+]
+}

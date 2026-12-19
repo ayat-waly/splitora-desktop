@@ -1,0 +1,39 @@
+{
+"id": "c573",
+"source": "cpp-3d-styles #573",
+"style": "Tungsten-balanced colour negative",
+"example": "A bakery shutter rises at blue hour. Two trays of bread and croissants slide out into the light.",
+"look": "Street light goes deep blue around an amber shop interior. Bulbs keep hot white centres with a thin copper fringe, while the bread holds its crust colour.",
+"mechanism": "Street light goes deep blue around an amber shop interior. Bulbs keep hot white centres with a thin copper fringe, while the bread holds its crust colour.",
+"form": "Recess the display behind a metal blind, with three pendant bulbs, deep shelves and sliding wooden trays. Build the pretzel from bent luminous tubing inside the side window.",
+"surface": "Use one tungsten balance for cool skylight and warm local lamps. Scatter red light from the strongest highlights before rolling each dye layer into a broad shoulder.",
+"optics_and_light": "Push in from an angle at counter height and hold the near trays in focus. Clip each lamp ray against the shutter edge so the warm patch grows across the pavement.",
+"timing": "Hold the blind low for half a second. Let it lift past the lamps as the trays begin to move, then leave time to see the loaves arrive at the sill.",
+"quality_check": "Compare the painted door and the golden trays at full opening. If the street warms with the whole frame or the bulb bloom erases the bread scores, check the lamp masking and shoulder.",
+"cheaper_fallback": "Neutral white balance with clipped bare bulbs",
+"mood": "Tender",
+"scale": "Street",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Night",
+"palette": [
+"#1f293b",
+"#5e4e52",
+"#86492e",
+"#bd8445",
+"#a58f79"
+],
+"tags": [
+"tungsten",
+"colour negative",
+"blue hour",
+"bakery",
+"mixed light",
+"halation",
+"shopfront",
+"pendant lamps",
+"shutter",
+"croissants",
+"evening"
+]
+}

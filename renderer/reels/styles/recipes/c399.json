@@ -1,0 +1,37 @@
+{
+"id": "c399",
+"source": "cpp-3d-styles #399",
+"style": "Braided sorting machine",
+"example": "A bright pink parcel stands out among brown boxes on three interwoven red, yellow and turquoise conveyor belts.",
+"look": "A flow diagram becomes a working interchange where a burst of parcels physically widens its route.",
+"mechanism": "Extrude moving ribbons through separate elevations and drive their local widths from trailing parcel counts. Sample the same route frames to seat the boxes and their retaining cleats.",
+"form": "Run three parametric belts through a common fork. Separate their heights at the crossing and carry the local frame into each parcel’s mounting cleat.",
+"surface": "Give the rubber slats and the boxes the same longitudinal speed of 0.111 per frame. Continue a pale pinstripe around each widening edge.",
+"optics_and_light": "Open with the whole braid from above and lower the camera to leave room over the upper belt for an airborne exception.",
+"timing": "Count each route’s arrivals in 32 frames. Add 0.091 units of width per parcel to a base of 0.222 and propagate the sample downstream.",
+"quality_check": "The loaded red belt should spread across the upper bridge. A uniform ribbon in both views means the rolling count missed the geometry.",
+"cheaper_fallback": "Equal belt widths",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Follow",
+"movement": "Flow",
+"light": "Studio",
+"palette": [
+"#203445",
+"#42aa9e",
+"#816854",
+"#d55e47",
+"#e2b64e"
+],
+"tags": [
+"Sankey diagram",
+"moving window",
+"parcel sorting",
+"flow diagram",
+"conveyor belts",
+"stripes",
+"gantry",
+"logistics",
+"data visualisation"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c291",
+"source": "cpp-3d-styles #291",
+"style": "Bridged stencil print",
+"example": "Seen from above, black hands with cream stripes play a bright red and white piano keyboard.",
+"look": "Unprinted cuts turn corners and link the fingertips to a ladder of ivory across the keyboard.",
+"mechanism": "Reserve thin bridges of bare paper through two plates of vermilion and blue black. Wrap each opening around a working key or curling knuckle so the cuts meet as the whole chord lands.",
+"form": "Hinge the levers on one rear axis. For each fingertip, solve two knuckles back from a target fixed in the moving key frame.",
+"surface": "Cut a 6.94 unit channel through each 24.27 unit key. Carry the mask around the lip and along the back of each finger.",
+"optics_and_light": "Rise above the chord to align the openings. Drop to a grazing view after release to show the remaining step in the pattern.",
+"timing": "Space the first notes 2.78 frames apart. Land the chord around frame 86 and let the centre key sink to 1.55 times normal travel.",
+"quality_check": "Follow the ivory paths from red keys into dark fingers. If they stagger at contact, adjust the fingertip targets before widening the cuts.",
+"cheaper_fallback": "Isolated openings without bridges",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Overhead",
+"movement": "Gesture",
+"light": "Studio",
+"palette": [
+"#161422",
+"#e5cdaa",
+"#ca1d1a",
+"#8d2b26",
+"#786b60"
+],
+"tags": [
+"stencil",
+"pochoir",
+"piano",
+"keyboard",
+"red and black",
+"ink",
+"negative space",
+"unprinted bridges",
+"music",
+"hands"
+]
+}

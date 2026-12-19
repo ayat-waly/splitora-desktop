@@ -1,0 +1,38 @@
+{
+"id": "c122",
+"source": "cpp-3d-styles #122",
+"style": "Mixed frame rate action",
+"example": "A courier in a yellow helmet crouches over an orange bicycle beneath the pedal of a much larger bike.",
+"look": "Held shoulders break against smooth running gear until both bodies spring into full motion at the tightest clearance.",
+"mechanism": "Hold the giant on threes and the courier on twos while the wheels, cranks and lens run on singles. Release both holds at the duck and solve the limbs to the moving contact points.",
+"form": "Give rigid drive parts their own clock. Anchor hands and shoes first and solve knees and elbows from the held shoulder and hip poses.",
+"surface": "Tie a striped streamer to each held shoulder. Wrap the smaller rider’s bars in turquoise and set a yellow reflector on the turning rim.",
+"optics_and_light": "Track on every exposure, tightening from 19.1 metres to 4.01 under the pedal. Integrate a sprint after frame 89 to pull the hub clear of the glance.",
+"timing": "Sample the giant every three frames and courier every two except on frames 63 to 94. Drop the near shoulder over ten frames at 108 before holding the look back.",
+"quality_check": "On frames 118 and 119 the yellow helmet and scarf hold against the turning wheel. In the bypass the chin and scarf keep moving. Compare the giant’s longer hold at 9 to 11.",
+"cheaper_fallback": "All motion on singles",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Follow",
+"movement": "Pursuit",
+"light": "Daylight",
+"palette": [
+"#292f41",
+"#a2b4b8",
+"#e9efe6",
+"#ae662f",
+"#64bab7"
+],
+"tags": [
+"mixed frame rates",
+"animation on twos",
+"stepped animation",
+"variable exposure animation",
+"courier",
+"cycling",
+"bicycle",
+"pedal",
+"tunnel",
+"speed"
+]
+}

@@ -1,0 +1,35 @@
+{
+"id": "c19",
+"source": "cpp-3d-styles #19",
+"style": "Folded brass automata",
+"example": "A clockwork magpie with exposed brass cogs holds a red pincushion by a pin in its beak.",
+"look": "Bent metal feathers split a broad workshop reflection into moving slivers.",
+"mechanism": "Fold the flight feathers over raised quills, bolt a contracting brass iris into the cheek and tarnish the hammered sheet in local coordinates. Reflect the workshop lights across each moving facet.",
+"form": "Fold the feathers around raised quills. Share the grip point between the pin and the beak until frame 105, then separate their paths.",
+"surface": "Anchor tarnish to each plate and recess slotted bolt heads inside contrasting rings.",
+"optics_and_light": "Reflect warm windows and cool strips across the chest to expose the turn of each facet.",
+"timing": "Lift over frames 68–81. Let the spring give at 101, release into free fall at 106 and squash against the bench at 116.",
+"quality_check": "Check that neighbouring feather faces alternate bright and dark. Restore directional reflections if the fan reads as one sheet.",
+"cheaper_fallback": "Constant reflection without tarnish",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Locked",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#252a2b",
+"#533424",
+"#843523",
+"#956a39",
+"#4b6c87"
+],
+"tags": [
+"brass",
+"clockwork",
+"automaton",
+"magpie",
+"pincushion",
+"metal",
+"gears"
+]
+}

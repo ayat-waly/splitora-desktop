@@ -1,0 +1,38 @@
+{
+"id": "c363",
+"source": "cpp-3d-styles #363",
+"style": "Play-Doh stop motion",
+"example": "A smiling green snail has a shell made of red, turquoise and orange coils of modelling clay.",
+"look": "A shallow dent survives a squash, turns the corner and becomes a little pocket of shadow in the new shape.",
+"mechanism": "Wind separately dented ropes along a spiral, increasing each width as its height falls beneath the roller. Hold both the lens and the thumb ridges for two exposures.",
+"form": "Sweep three overlapping soft ropes along one centreline. Compress their stack from 1.46 to 0.785 units while multiplying the width by the inverse ratio.",
+"surface": "Press each free lip independently. Put fingerprint whorls and dents in the original rope coordinates so the marks wind into the shell.",
+"optics_and_light": "Use a broad high key to catch the rims of each groove. Keep the front overlaps sharp while distant tubs fall out of focus.",
+"timing": "Wind on twos from frames 38 to 82. Turn the free end another 0.53 radians into a raised socket, widening the compressed underside by up to 8.4 percent.",
+"quality_check": "Look for three rounded highlights and a wide contact shadow. If the coil balances on a point, roll the tip farther under the next curve.",
+"cheaper_fallback": "Smooth mould with painted stripes",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Track",
+"movement": "Transformation",
+"light": "Daylight",
+"palette": [
+"#f6f7df",
+"#d1c933",
+"#3a889d",
+"#a27530",
+"#cd2f48"
+],
+"tags": [
+"laminated dough forming",
+"play dough",
+"playdough animation",
+"modelling dough",
+"doughmation",
+"stop motion",
+"thumbprints",
+"rolling pin",
+"snail",
+"rainbow"
+]
+}

@@ -1,0 +1,41 @@
+{
+"id": "c241",
+"source": "cpp-3d-styles #241",
+"style": "Miniature diorama animation",
+"example": "A brown bear in a top hat lifts a tiny uprooted pine with one foot between blue turrets.",
+"look": "Focus runs from a chipped battlement to the sewn bear and stops at an exposed wire root.",
+"mechanism": "Stack individual foam courses and plant flocked branches in exposed sockets. Follow the spotlight with a narrow pupil focus pull from the nearest tower to the eyes and finally the roots.",
+"form": "Stagger two towers along the sightline. Bind irregular foliage to bent wire branches and let the lowest twig snag on a moving foot.",
+"surface": "Scatter narrow tufts from a dyed underfelt. Perturb masonry at two scales and recess the planting hole inside a visible cork collar.",
+"optics_and_light": "Hold a 0.182-unit sharp interval around the subject. Gather through a 16 or 32 sample pupil outside it, excluding sharper foreground surfaces.",
+"timing": "Rack from the first tower over frames 13 to 41. Transfer focus to the roots over frames 83 to 103 as the foot rises.",
+"quality_check": "Look for a stitched edge and the wire root lifting out of its socket. When focus goes deep in the control, masonry courses appear in the soft patches of window light.",
+"cheaper_fallback": "Deep focus across the model",
+"mood": "Mischievous",
+"scale": "Macro",
+"camera": "Change focus",
+"movement": "Release",
+"light": "Night",
+"palette": [
+"#203257",
+"#465856",
+"#cc6a30",
+"#875136",
+"#eac467"
+],
+"tags": [
+"flocked puppet stage",
+"miniature sets",
+"model animation",
+"miniature effects",
+"scale models",
+"diorama",
+"bear",
+"fortress",
+"tilt shift",
+"searchlight",
+"pine tree",
+"wire",
+"flocking"
+]
+}

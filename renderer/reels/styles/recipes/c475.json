@@ -1,0 +1,40 @@
+{
+"id": "c475",
+"source": "cpp-3d-styles #475",
+"style": "Hand-inked cel animation",
+"example": "A top hat hangs above a startled wedding guest as the bride holds up a red bouquet.",
+"look": "A dark line swells under the sleeping face, chases an elastic jaw and thins again along the lit crown.",
+"mechanism": "Rebuild the jowls on held poses with one elongated smear. Ink visible contours under varying pressure and put rust and mulberry accents over opaque cel colours.",
+"form": "Push the lower half of a sculpted head sideways with a bell curve centred at local height −0.418. Carry the mouth and moustache on that surface.",
+"surface": "Trace occlusions at twice output resolution. Weight the pen towards downward normals and give the underside of the jaw up to 5.79 extra pixels.",
+"optics_and_light": "Use a sharp directional shadow and one opaque shadow colour per paint. Sample visible neighbours around grazing edges to keep the pen direction steady.",
+"timing": "Hold the first bows on twos. Change to ones for the launch and pull the cheek 0.728 units sideways for frame 75 alone.",
+"quality_check": "Follow the dark sweep under the stretched cheek. If the line breaks into beads, orient pressure from the contour neighbourhood before drawing each stroke.",
+"cheaper_fallback": "Uniform fine outlines",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Push in",
+"movement": "Gesture",
+"light": "Daylight",
+"palette": [
+"#67787c",
+"#382846",
+"#c2c7b2",
+"#e1c788",
+"#b35649"
+],
+"tags": [
+"traditional cel animation",
+"ink and paint",
+"theatrical cartoons",
+"hand drawn animation",
+"smear frame",
+"held poses",
+"facial smears",
+"wedding",
+"top hats",
+"flowers",
+"bouquet",
+"line weight"
+]
+}

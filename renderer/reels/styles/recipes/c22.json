@@ -1,0 +1,36 @@
+{
+"id": "c22",
+"source": "cpp-3d-styles #22",
+"style": "Silk on china",
+"example": "Gold thread laces two halves of a blue and white china plate painted with a swallow.",
+"look": "A continuous stitch reunites a fractured embroidered picture.",
+"mechanism": "Lay thin bundles of satin stitch along a dished surface and break the threads at the edge of each shard. Thread a three-ply cord through the needle eye, then lower the slack loops in succession as the shards close.",
+"form": "Cut a shallow dish in two. Raise brass lips around paired bores and leave a circle of unpainted glaze around the larger end pairs.",
+"surface": "Lay fine bundles onto the curved glaze and terminate each satin stitch at the fracture so the design travels with its shard.",
+"optics_and_light": "Crane from grazing incidence towards overhead as the cord descends to expose the restored image.",
+"timing": "Take up the working thread at 61.8%. Close the newly stitched rim from 68.2% to 85.2% and let the far rim follow from 72.8% to 92.1%.",
+"quality_check": "Compare the blue feathers on both halves. If they bridge open air, clip the thread paths at the crack.",
+"cheaper_fallback": "Glaze without raised embroidery",
+"mood": "Elegant",
+"scale": "Macro",
+"camera": "Overhead",
+"movement": "Assembly",
+"light": "Studio",
+"palette": [
+"#391826",
+"#365369",
+"#865a33",
+"#dfd1be",
+"#7e878c"
+],
+"tags": [
+"porcelain",
+"plate",
+"repair",
+"satin stitch",
+"gold thread",
+"needle",
+"embroidery",
+"swallow"
+]
+}

@@ -1,0 +1,39 @@
+{
+"id": "c207",
+"source": "cpp-3d-styles #207",
+"style": "Silverpoint on rose ground",
+"example": "A dressmaker peers through a round lens at a fine red thread curled through a needle’s eye.",
+"look": "Silver lines deepen into shadow by circling a form again and again on a pale pink ground.",
+"mechanism": "Wind hairline metal marks around each fingertip, spool, lens and rim. Deepen their shadows with repeated passes and feed a cable through the hollow needle.",
+"form": "Build a hollow torus around an ellipse. Keep the wire passing through it thinner than the rim, here 0.013 against 0.027 in radius.",
+"surface": "Wrap 117 sections around each finger pad, shifting repeat passes by about two line radii. Reserve vivid pigment for the moving thread.",
+"optics_and_light": "Use a 35° vertical lens. Ease forward by 0.216 units and let the approaching cable swell in perspective.",
+"timing": "Aim high at frame 23 and low at 57. Hold the opening steady as the tip enters on frame 98.",
+"quality_check": "Compare the iris and spool against the control. If the lines melt into flat tone, increase spacing or reduce the stroke radius.",
+"cheaper_fallback": "First contours only",
+"mood": "Tender",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Gesture",
+"light": "Studio",
+"palette": [
+"#d4b4a5",
+"#c8958b",
+"#bc9f97",
+"#958287",
+"#745d6b"
+],
+"tags": [
+"silverpoint",
+"metalpoint",
+"drawing",
+"rose paper",
+"hatching",
+"needle",
+"thread",
+"sewing",
+"eye",
+"spectacles",
+"fingers"
+]
+}

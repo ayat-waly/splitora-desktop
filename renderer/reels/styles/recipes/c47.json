@@ -1,0 +1,35 @@
+{
+"id": "c47",
+"source": "cpp-3d-styles #47",
+"style": "Wicker and embers",
+"example": "Flames fill the eyes and open mouth of a wicker ram with large curled horns.",
+"look": "A woven face glows through its sockets before the mouth tears open.",
+"mechanism": "Weave the mask from crossing hoops and vertical reeds, with braided rings binding the apertures. Integrate fire and smoke along each sightline only as far as the first strand.",
+"form": "Cross 116 meridians with 68 hoops, leave the sockets open and bind three woven courses below the jaw.",
+"surface": "Alternate strand displacement at each crossing and vary reed colour with the raised weave.",
+"optics_and_light": "March up to 62 fire samples at 0.151 spacing, stopping at the first opaque reed to preserve silhouettes.",
+"timing": "Rotate the released jaw by 0.56 radians and carry it forward 0.128 units. Let the scorched reed split and tumble into the fire.",
+"quality_check": "Check the cheek beside the bright mouth. If flames wash over intact reeds, clamp integration to their depth.",
+"cheaper_fallback": "Uniform reeds without interlacing",
+"mood": "Eerie",
+"scale": "Monumental",
+"camera": "Orbit",
+"movement": "Rupture",
+"light": "Firelight",
+"palette": [
+"#1f272b",
+"#546a66",
+"#804020",
+"#c55418",
+"#efaf30"
+],
+"tags": [
+"wicker",
+"straw",
+"effigy",
+"bonfire",
+"mask",
+"horns",
+"embers"
+]
+}

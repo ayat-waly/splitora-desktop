@@ -1,0 +1,38 @@
+{
+"id": "c154",
+"source": "cpp-3d-styles #154",
+"style": "Spectral baggage radiography",
+"example": "An orange X-ray of a suitcase reveals mechanical jaws opening beside two blue keys.",
+"look": "Blue hardware stays visible through layers of translucent orange fabric, even while the case and its contents slide apart.",
+"mechanism": "Sum signed entry and exit distances on divergent rays through closed solids in two absorption bands. Separate their attenuation into amber soft material and cobalt hardware.",
+"form": "Close every shape and orient its faces consistently. At each crossing, add or subtract the camera distance according to winding.",
+"surface": "Use absorption pairs of 0.54 and 0.258 for cotton, 15.6 and 2.36 for steel. Integrate both before separating the materials.",
+"optics_and_light": "Quantise projected edges to 1/64 pixel before the shared edge test. Average four divergent rays after applying exponential transmission.",
+"timing": "Open the hinge between frames 26 and 59. Bring the ring into the bite by frame 72, four frames before the jaws close.",
+"quality_check": "The ring and gears should read blue through amber folds. If a shirt turns into metal, check its face winding and coefficient ratio.",
+"cheaper_fallback": "Single absorption band",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Collision",
+"light": "Transmitted",
+"palette": [
+"#f2e2c3",
+"#e2a057",
+"#81a3b8",
+"#414639",
+"#376ab6"
+],
+"tags": [
+"radiograph",
+"x-ray",
+"luggage",
+"dual energy",
+"suitcase",
+"attenuation",
+"chattering teeth",
+"key ring",
+"clockwork",
+"security scan"
+]
+}

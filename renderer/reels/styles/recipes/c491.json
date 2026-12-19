@@ -1,0 +1,38 @@
+{
+"id": "c491",
+"source": "cpp-3d-styles #491",
+"style": "Concert scrim architecture",
+"example": "A lone triangle player in green stands before tiered rows of drummers in red uniforms.",
+"look": "A solid striped wall turns transparent in stages and opens into four ranks of red and gold.",
+"mechanism": "Hang separate woven surfaces between raised ranks. Exchange front light for backlight before lifting each hem and compare its depth with every musician.",
+"form": "Interleave four independent gauzes with tiers 748 mm high and 1530 mm deep. Lower the nearest cloth in front of the soloist.",
+"surface": "Attach each stripe and its narrow gold selvedges to the folds. Feather each edge by one projected pixel and vary thread density along the warp.",
+"optics_and_light": "Composite the cloth from back to front against a shared depth buffer. Trade incident light for stronger rim light on the rank behind.",
+"timing": "Begin the front light change at frame 13 and the first lift at 27. Delay subsequent lifts by 14 frames per rank.",
+"quality_check": "Look for exposed red uniforms left of the hem and dim ones through the stripes on the right. Check the depth comparison before changing opacity.",
+"cheaper_fallback": "Uniformly translucent cloth",
+"mood": "Mischievous",
+"scale": "Monumental",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Backlit",
+"palette": [
+"#66321f",
+"#2e1b14",
+"#a53a22",
+"#985c33",
+"#d3793d"
+],
+"tags": [
+"concert",
+"theatre",
+"scrim",
+"gauze",
+"curtains",
+"marching band",
+"conductor",
+"triangle",
+"stage lighting",
+"backlight"
+]
+}

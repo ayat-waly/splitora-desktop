@@ -1,0 +1,35 @@
+{
+"id": "c73",
+"source": "cpp-3d-styles #73",
+"style": "Rain lenses",
+"example": "A large raindrop shows an upside-down cathedral with a glowing rose window against a blue evening sky.",
+"look": "Inverted architecture joins inside sliding rain before the upright building comes into focus.",
+"mechanism": "Let a liquid bridge grow between two deformed water caps on a pane. Bend the camera rays through their changing normals into a modelled square, then move focus from the glass to the lanterns and stonework.",
+"form": "Join two deforming caps on a pane with a bridge growing from 0.002 to 0.188 units. Smooth its curvature into each cap to keep the repeated window continuous through the saddle.",
+"surface": "Refract the modelled façade through changing cap normals, with the height field extending beyond the frame so the image never folds at the bottom edge. Retain a bright reflection near the rim.",
+"optics_and_light": "Keep warm street lights far out of focus behind the sharp water and centre the distinctive window in both views.",
+"timing": "Stretch the lower lip from 50.2% while the top stays pinned. Start the slide at 61.2% and move focus from 69.6% to 87.7% as the bead clears.",
+"quality_check": "Find the repeated window bending through the neck. Recompute the local normal if the image cuts straight across it.",
+"cheaper_fallback": "Distant view without drop lenses",
+"mood": "Dreamlike",
+"scale": "Macro",
+"camera": "Change focus",
+"movement": "Flow",
+"light": "Night",
+"palette": [
+"#3c618f",
+"#3f303c",
+"#7d5248",
+"#6e6988",
+"#b67d50"
+],
+"tags": [
+"rain",
+"water",
+"droplets",
+"refraction",
+"cathedral",
+"bokeh",
+"focus pull"
+]
+}

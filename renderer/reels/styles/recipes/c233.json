@@ -1,0 +1,37 @@
+{
+"id": "c233",
+"source": "cpp-3d-styles #233",
+"style": "Piano of shadows",
+"example": "Narrow leaves cast striped shadows across a yellow and green grasshopper with bright blue wings.",
+"look": "Paired blades fold towards a tiny figure until their dark stripes meet across its face.",
+"mechanism": "Curve paired leaflets about the flexing midrib with a delay set by distance to the landing. Cast their shadows across the insect and onto the next leaf below.",
+"form": "Bend each blade progressively over its first 29 percent. Allow less rotation in the occupied section of the row.",
+"surface": "Attach vein lines to local width and length. Give the wing cover a fine lattice and the eye two separate reflected highlights.",
+"optics_and_light": "Aim the light almost along the leaves with a rise of 0.258 per 1.24 depth units. Keep shadow softness near 0.013.",
+"timing": "Delay the response by 10.3 frames per unit from contact. Fold over 22 frames and start the near rank 15 frames later.",
+"quality_check": "Look for an alternating pattern across the cheek and shoulder. If the near edge covers it, reduce that rank’s local bend by a third.",
+"cheaper_fallback": "Folds without leaflet shadows",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Daylight",
+"palette": [
+"#55857b",
+"#51a03a",
+"#408044",
+"#80d037",
+"#aa5a63"
+],
+"tags": [
+"grasshopper",
+"mimosa",
+"sensitive plant",
+"leaflets",
+"shadow map",
+"insect",
+"striped light",
+"blinds",
+"time lapse"
+]
+}

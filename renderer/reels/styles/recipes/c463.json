@@ -1,0 +1,38 @@
+{
+"id": "c463",
+"source": "cpp-3d-styles #463",
+"style": "Op Art",
+"example": "Two movers in orange pull a striped sofa through a doorway surrounded by curved black and white stripes.",
+"look": "The foam actually squeezes while the rigid striped wall only appears to swell.",
+"mechanism": "Compress the cushions with their bands registered to the resting foam. A second field of projecting fins beats against a wider pitch on the wall as the camera trucks past.",
+"form": "Warp the mesh at the doorway after assigning its 128 mm upholstery repeat. Let the middle contract to 31 percent width.",
+"surface": "Project 91 mm rows of bent fins in front of a 98 mm stripe field. The two pitches make broad travelling bands.",
+"optics_and_light": "Keep the fins near 230 mm from the wall and mix grazing stripes towards half coverage. Give the workers a single warm colour.",
+"timing": "Move sideways 1.34 metres over frames 52 to 131. Let the interference outlast the release of the cushions by a full second.",
+"quality_check": "Compare the pinched backrest against the control. Step forward and watch the dark bulge pass behind the right cap while the plaster stays fixed.",
+"cheaper_fallback": "Plain foam and walls",
+"mood": "Kinetic",
+"scale": "Room",
+"camera": "Track",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#706f6f",
+"#1e1c23",
+"#b8b6af",
+"#6b2a17",
+"#b63c18"
+],
+"tags": [
+"op art",
+"optical illusion",
+"interference",
+"moiré",
+"black and white",
+"stripe",
+"sofa",
+"furniture",
+"movers",
+"parallax"
+]
+}

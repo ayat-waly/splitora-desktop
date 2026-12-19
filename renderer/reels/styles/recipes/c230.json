@@ -1,0 +1,37 @@
+{
+"id": "c230",
+"source": "cpp-3d-styles #230",
+"style": "Sgraffito in the round",
+"example": "A tiny motorcyclist in red follows three golden rake teeth along pale grooves in dark clay.",
+"look": "A bright cut runs between two ragged banks of the darker skin it has displaced.",
+"mechanism": "Cut through the dark skin of a rolling clay surface with three unequal tools. Raise irregular burrs along both banks and run the wheels on the floor of the broadest trench.",
+"form": "Sample across three paths at half widths of 0.166, 0.237 and 0.115 units. Lower the middle floor by 0.151 units.",
+"surface": "Expose cream clay in the cuts. Raise the black skin 0.038 units outside each edge and anchor curled shavings by distance along the cut.",
+"optics_and_light": "Graze the hills with warm sunlight from the left. Keep the nearest tool and the distant peaks progressively softer than the rider.",
+"timing": "Sweep the tool 0.102 units per frame. Sample the floor beneath both axles to carry its slope into the pitch of the bike.",
+"quality_check": "Check both banks beside the rear wheel. The control has the same pale stripe but loses its shadows and raised silhouette.",
+"cheaper_fallback": "Flush reserves without burrs",
+"mood": "Kinetic",
+"scale": "Macro",
+"camera": "Follow",
+"movement": "Pursuit",
+"light": "Sunset",
+"palette": [
+"#261c20",
+"#4d362f",
+"#865939",
+"#d9b775",
+"#b22420"
+],
+"tags": [
+"sgraffito",
+"pottery",
+"incised slip",
+"motorbike",
+"rake",
+"clay",
+"motorcycle",
+"engraving",
+"carved roads"
+]
+}

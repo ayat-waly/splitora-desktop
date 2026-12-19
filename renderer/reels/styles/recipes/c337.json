@@ -1,0 +1,39 @@
+{
+"id": "c337",
+"source": "cpp-3d-styles #337",
+"style": "Gothic",
+"example": "A large bronze bell hangs at an angle in front of a circular stained glass window.",
+"look": "A single vertical pull ties fluted stone, the lobes of a rose and a pendulum of bronze together.",
+"mechanism": "Carry bundles of shafts into pointed ribs and nest lancets under the arches. Cut a rose into the head wall and project its petals across the moving bronze.",
+"form": "Bundle twelve shafts about each pier. Bring two 60 degree circular arcs to a point and branch paired lancets below them.",
+"surface": "Turn the hollow bronze profile with a thick lip and raise tiny leaf ribs around it. Keep the twelve radial lights in building coordinates.",
+"optics_and_light": "Project the glass from the nave side as well as showing the far rose. Modulate the coloured patches by surface incidence.",
+"timing": "Drive the rope from the wheel radius of 2.17 times the axle angle. Accelerate the camera after the ringer leaves the floor.",
+"quality_check": "The leftward bell should carry blue and gold light across its relief. Keep the arch edges dark against the bright glass.",
+"cheaper_fallback": "Plain openings and lintels",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Fly through",
+"movement": "Reveal",
+"light": "Transmitted",
+"palette": [
+"#4a3d3d",
+"#c6ae88",
+"#5b9cb2",
+"#d97f4a",
+"#64448b"
+],
+"tags": [
+"Gothic tracery and projected colour",
+"Gothic",
+"cathedral",
+"rose window",
+"rib vault",
+"stained glass",
+"bell",
+"ringer",
+"pointed arch",
+"tracery",
+"lancet"
+]
+}

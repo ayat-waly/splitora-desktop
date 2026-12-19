@@ -1,0 +1,36 @@
+{
+"id": "c64",
+"source": "cpp-3d-styles #64",
+"style": "Faceted gouache",
+"example": "A blue mackerel and a bright yellow lemon hang in mid-air above a pair of harbourside scales.",
+"look": "Broken indigo contours hold bright painted planes together through a leap.",
+"mechanism": "Bend short planes of saturated colour around the spine and fins, breaking their edges with a dry brush anchored to the mesh. Print the shadows in ultramarine and the glancing contours in broken indigo.",
+"form": "Bend the fish around the spine. Solve the support height from the tail, flanks and both moving pectoral fins on the curved tray.",
+"surface": "Attach scuffed pigment patches to the moving facets and pick out glancing edges in broken indigo.",
+"optics_and_light": "Keep daylight shadows ultramarine and leave room above the pans for two separate arcs.",
+"timing": "Give the fish 1.742 units of lift. Roll the belly into view, sweep the fins clear for contact and let a damped pointer follow the beam.",
+"quality_check": "Check for separate blue facets on the flank beside the orange tail. Restore face normals if they blend together.",
+"cheaper_fallback": "Smooth shading without painted edges",
+"mood": "Mischievous",
+"scale": "Street",
+"camera": "Track",
+"movement": "Balance",
+"light": "Daylight",
+"palette": [
+"#6bb4b3",
+"#d7b88b",
+"#71596a",
+"#df653b",
+"#38376a"
+],
+"tags": [
+"market",
+"mackerel",
+"fish",
+"lemon",
+"scale",
+"balance",
+"gouache",
+"dry brush"
+]
+}

@@ -1,0 +1,39 @@
+{
+"id": "c423",
+"source": "cpp-3d-styles #423",
+"style": "Wrinkle transfer",
+"example": "Beyond a hand on a blue checked tablecloth, a surfer balances on a steep wave between seaside towns.",
+"look": "The wrinkle and the breaker share a travelling edge while the cloth checks and the foam move quite differently.",
+"mechanism": "Sample the same pressure front on two displaced grids. Scale the second ridge up, give it a curling lip and let old spray keep travelling after contact ends.",
+"form": "Match the ridge in rest coordinates on both grids. Map 0.293 units of cloth height to 2.49 offshore and curl the crest towards the lens.",
+"surface": "Run checks along the original weave. Use moving noise to break the water normals and cast spray from earlier crest positions.",
+"optics_and_light": "Keep both layers legible with a small aperture. Tilt down only as the rider starts to fall.",
+"timing": "Send the pressure to sea three frames late. Break the rider’s height constraint at frame 54 and delay the fall until frame 86.",
+"quality_check": "A narrow peak should still line up with the last wrinkle, clear of the board. Check the pressure offset if the gap never opens.",
+"cheaper_fallback": "Offshore pressure disconnected",
+"mood": "Playful",
+"scale": "Landscape",
+"camera": "Tilt",
+"movement": "Release",
+"light": "Daylight",
+"palette": [
+"#e8e8d5",
+"#4393a6",
+"#9fc7c7",
+"#145b86",
+"#b17150"
+],
+"tags": [
+"wrinkles",
+"fabric",
+"matching surfaces",
+"gingham",
+"water",
+"sea",
+"hand",
+"surfing",
+"wave",
+"whitecaps",
+"coast"
+]
+}

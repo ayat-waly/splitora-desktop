@@ -1,0 +1,38 @@
+{
+"id": "c506",
+"source": "cpp-3d-styles #506",
+"style": "White seamless packshot",
+"example": "A pleated porcelain teapot pours a thread of amber tea, leaves one last bead in the air and settles beside the cup.",
+"look": "Broad reflections break into fine scallops over white glaze while soft shadows pin the feet to an almost white floor.",
+"mechanism": "Broad reflections break into fine scallops over white glaze while soft shadows pin the feet to an almost white floor.",
+"form": "Revolve a continuous section with narrow rounds at the foot and rim. Let the ribs die away before either joint and sweep the handles along a separate curved spine.",
+"surface": "Repeat 52 fine lobes on the pot and 42 on the cup. Keep the glaze cool in shade and warm on the key side, reserving strong colour for the liquid and metal rims.",
+"optics_and_light": "Reflect a broad left panel and a narrow strip at the right. Lower the diffuse value below that of the seamless set and deepen each contact using the height of the solid above the floor.",
+"timing": "Raise the camera with the pot and tip it a little later. Carry earlier spout positions down the stream over seven frames and let the last bead disturb the surface at frame 112.",
+"quality_check": "Watch the high shoulder and the top of the handle through the lift. If either disappears into the white set, lower the diffuse key before narrowing the highlight.",
+"cheaper_fallback": "Even grey light without panels or contact shadows",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Gesture",
+"light": "Studio",
+"palette": [
+"#fdfdfd",
+"#e0e0e1",
+"#bec0c2",
+"#a6a19c",
+"#a45f31"
+],
+"tags": [
+"white on white",
+"packshot",
+"product photography",
+"high key",
+"porcelain",
+"fluted ceramic",
+"tea service",
+"seamless white background",
+"softbox",
+"liquid pour"
+]
+}

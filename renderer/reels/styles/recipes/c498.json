@@ -1,0 +1,38 @@
+{
+"id": "c498",
+"source": "cpp-3d-styles #498",
+"style": "Inflatable finish architecture",
+"example": "A cyclist in a striped jersey rides a penny-farthing past a chequered finish arch beside the sea.",
+"look": "A bright pennant bends back under a chequered arch. The checks crease around the tip and turn into diamonds on release.",
+"mechanism": "Follow the gold tip along the underside of the tube. Keep the dent pressed around it as the pole bows, then twist the span back between its fixed shoulders.",
+"form": "Sweep a tube of radius 451 mm. Centre a squared parabola on the point of contact and taper its slope to zero at each support.",
+"surface": "Anchor the checks at 338 mm intervals along the undeformed skin. Pinch the rings inward by 224 mm and wrinkle the rim of the dent.",
+"optics_and_light": "Cut inside the arch at frame 68. Track the pole against open sky, then return wide once daylight separates its tip from the fabric.",
+"timing": "Hold the deepest dent from frames 91 to 106 while the shaft bends. Unwind the middle through 2.78 radians over the next 18 frames.",
+"quality_check": "The gold tip should sit inside a folded check with clear sky before the rider. If the two touch, move the camera alongside the pole.",
+"cheaper_fallback": "Rigid straight crossbar",
+"mood": "Mischievous",
+"scale": "Street",
+"camera": "Track",
+"movement": "Collision",
+"light": "Daylight",
+"palette": [
+"#77bcc9",
+"#cdd7c8",
+"#cea783",
+"#c23223",
+"#4b4f4e"
+],
+"tags": [
+"inflatable",
+"pneumatic",
+"arch",
+"finish line",
+"bicycle",
+"penny-farthing",
+"racing",
+"vinyl",
+"chequered flag",
+"seaside"
+]
+}

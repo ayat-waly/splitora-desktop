@@ -1,0 +1,37 @@
+{
+"id": "c295",
+"source": "cpp-3d-styles #295",
+"style": "Electrophoretic luggage tags",
+"example": "Black dots fade into checks on the label of an orange suitcase between two others on metal rollers.",
+"look": "A slow granular inversion creeps over a fold while a faster mechanical decision becomes irreversible.",
+"mechanism": "Wrap a gridded substrate over the suitcase corners. Invert, clear and rewrite clusters of pigment on different local clocks while the parallel cranks drive the pusher.",
+"form": "Bend a 76 interval grid over both edges and recover its material coordinates from each visible triangle. Preserve pitch along the bend.",
+"surface": "Use fixed noise at 21, 67 and 227 cells per unit to stagger pigment clusters. Leave a faint ghost of the outgoing dots.",
+"optics_and_light": "Start close enough to see the old and new motifs at once. Rise over the receiving belts to show the consequence.",
+"timing": "Start the write after the pusher has moved. Delay the far edge by 21 frames and allow 14.6 frames per patch for inversion, reset and settling.",
+"quality_check": "Find checks, granular white and original dots on one moving label. Increase the crossing time if the three zones merge.",
+"cheaper_fallback": "Instant satin print",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Transformation",
+"light": "Daylight",
+"palette": [
+"#4a5a53",
+"#c0c6bd",
+"#232d34",
+"#ce3c1a",
+"#c0a134"
+],
+"tags": [
+"e-ink",
+"electrophoretic display",
+"electronic paper",
+"luggage tag",
+"polka dots",
+"checkerboard",
+"suitcase",
+"microcapsules",
+"conveyor"
+]
+}

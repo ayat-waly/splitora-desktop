@@ -1,0 +1,39 @@
+{
+"id": "c218",
+"source": "cpp-3d-styles #218",
+"style": "Monoline punctuation rigging",
+"example": "An orange dock crane forms a question mark with a round black safe hanging beneath it as the dot.",
+"look": "A constant steel section traces the curve of the question mark and a real load supplies its dot.",
+"mechanism": "Bend a square steel section around a single stroke. Fit a short lifting block to the stem and damp the load about the same axis.",
+"form": "Sample the stroke in 227 sections. Offset each flange by 0.832 units perpendicular to the tangent, keeping both in the drawing plane.",
+"surface": "Lay the recessed web between raised orange flanges. Space plate seams by arc length every 1.06 units so they follow the bend.",
+"optics_and_light": "Separate the pale hook and brass handle against a defocused harbour, then pull back from frame 67 for a near-frontal silhouette against the sunset.",
+"timing": "Slide the open tip through on frames 48–58. Share a pivot from frame 64 and damp the swing exponentially at 0.038 per frame from 72.",
+"quality_check": "The safe should read as a dot beneath the short stem. Compare the straight gantry and centre both cable runs if the dot drifts.",
+"cheaper_fallback": "Right-angled gantry",
+"mood": "Playful",
+"scale": "Monumental",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Sunset",
+"palette": [
+"#ebd6ab",
+"#31464a",
+"#998c79",
+"#dd5415",
+"#7f2c16"
+],
+"tags": [
+"question mark",
+"typography",
+"punctuation",
+"monoline",
+"dock crane",
+"harbour",
+"safe",
+"orange",
+"steel",
+"hook",
+"industrial design"
+]
+}

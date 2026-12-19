@@ -1,0 +1,38 @@
+{
+"id": "c273",
+"source": "cpp-3d-styles #273",
+"style": "Laminated failure",
+"example": "A rope pulls the lower layer of a wooden springboard down, exposing pale splinters between the layers.",
+"look": "Dark varnish parts to expose a pale advancing wedge of grain, hanging strands and torn veneer.",
+"mechanism": "Integrate two clamped beams with a retreating line of bonds. Draw interlocking wedges along the grain and part their bridging fibres at individual openings.",
+"form": "Couple two 55-node cantilevers with separable springs. Retain compression contact after peeling so the two leaves can collide again.",
+"surface": "Cut 14 paired wedges with matching ragged edges. Vary their widths from 0.087 to 0.254 units and taper each to 8.4% of its base.",
+"optics_and_light": "Follow the chalky grain against a defocused dark wall. Keep the grain fixed to the rest coordinates as the board flexes.",
+"timing": "Integrate four times per frame. Accelerate the fracture towards the clamp, unload at frames 87–89 and let the leaves collide around frame 95.",
+"quality_check": "Look for three scales of debris in silhouette. Leave dark gaps between wide splinters and group the surviving bridges into two narrow bunches.",
+"cheaper_fallback": "Smooth unlined split",
+"mood": "Tense",
+"scale": "Macro",
+"camera": "Pull back",
+"movement": "Rupture",
+"light": "Chiaroscuro",
+"palette": [
+"#212f37",
+"#59331e",
+"#9f4b22",
+"#c6aa7e",
+"#5d5649"
+],
+"tags": [
+"delamination",
+"wood",
+"fibres",
+"splinters",
+"rupture",
+"springboard",
+"rope",
+"mechanics",
+"fracture",
+"beam"
+]
+}

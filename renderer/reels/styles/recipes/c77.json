@@ -1,0 +1,35 @@
+{
+"id": "c77",
+"source": "cpp-3d-styles #77",
+"style": "Haunted parquet",
+"example": "A woman’s upside-down reflection appears on the polished wooden floor of an otherwise empty corridor.",
+"look": "A polished floor reveals an occupant missing from the room above.",
+"mechanism": "Build the corridor twice across the plane of the floor and put the moving figure only in the lower room. Warp the reflected rays with the grain of each board and let grazing light carry the silhouette past the reflected doorway.",
+"form": "Mirror a corridor of repeating 3.49-unit bays across the floor and place a figure exclusively below it.",
+"surface": "Perturb the reflected view along individual wood boards so the silhouette shares the grain of reflected lamps.",
+"optics_and_light": "Contrast amber sconces with a cold opening at the far end and lower the framing as the figure advances.",
+"timing": "Open the doors over 13.5–42.1% of the shot. Let the reflected figure emerge after 21% and turn her wrist across the cold light as she approaches.",
+"quality_check": "Compare the doorway above and below the threshold. Restrict the figure to the reflected pass if both rooms contain her.",
+"cheaper_fallback": "Empty reflected corridor",
+"mood": "Eerie",
+"scale": "Room",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#221e1e",
+"#3d312c",
+"#465f6d",
+"#bddce3",
+"#927658"
+],
+"tags": [
+"ghost",
+"mirror",
+"parquet",
+"hallway",
+"reflection",
+"haunting",
+"doors"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c395",
+"source": "cpp-3d-styles #395",
+"style": "Nested removals",
+"example": "Two penguins in red hats wheel a blue townhouse through the doorway of an identical larger house.",
+"look": "A wheeled house passes through its own front door. As the camera swings into line the next crew comes into view.",
+"mechanism": "Put a 47.3% copy of the building on each red trolley. Turn the spoked wheels by distance travelled and lay brass threshold strips in the stationary floor.",
+"form": "Fit a 2.95 unit trolley to a 3.6 unit opening. Repeat the house on its deck at 0.473 scale.",
+"surface": "Outline the red bed in brass. Put an ivory spoke on each wheel and a dark inlaid border across each stationary threshold.",
+"optics_and_light": "Hold a 70 degree side view as the leading wheel crosses the sill. Arc to the doorway axis and push into the moving hall.",
+"timing": "Divide travel by 0.177 to roll each wheel in radians. Delay each shove by 37 frames and fix the feet at successive stations.",
+"quality_check": "The near trailing wheel should straddle the patterned sill. If the opening reads as a fixed tunnel, hold the side view longer.",
+"cheaper_fallback": "Empty hall on the first trolley",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Orbit",
+"movement": "Assembly",
+"light": "Daylight",
+"palette": [
+"#4c6d93",
+"#decfba",
+"#898080",
+"#e2b26f",
+"#a4583d"
+],
+"tags": [
+"recursive architecture",
+"miniature",
+"nested houses",
+"dollhouse",
+"penguins",
+"removals",
+"clock",
+"trolley",
+"wheels",
+"porters"
+]
+}

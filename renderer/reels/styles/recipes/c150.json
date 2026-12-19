@@ -1,0 +1,37 @@
+{
+"id": "c150",
+"source": "cpp-3d-styles #150",
+"style": "Reversed suspension",
+"example": "Two diners with red chopsticks share a curving yellow noodle, one upside down opposite the other.",
+"look": "A single strand sags towards two different floors before it pulls the diners into a kiss.",
+"mechanism": "Hang a flexible strand between the two animated mouths and reverse its acceleration smoothly across the gap. Reel in the slack before leaning the diners together.",
+"form": "Bind the ends of a 44-link chain to mouth coordinates. Start a shallow S in the slack and warm the solver for 108 half-frames.",
+"surface": "Sweep a 14-sided tube along a cubic spline through the chain. Keep small sauce drops on the strand as it shortens.",
+"optics_and_light": "Frame the bright noodle inside a dark circular opening. Put the tableware above and below the two lobes of the curve.",
+"timing": "Reverse vertical acceleration over 76 units at the centre. Remove the last slack by frame 84 and meet at frame 95.",
+"quality_check": "The two bends should curve in opposite directions without a kink. Widen the force transition if the midpoint snaps.",
+"cheaper_fallback": "One direction of gravity",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Gesture",
+"light": "Chiaroscuro",
+"palette": [
+"#20131f",
+"#d2673e",
+"#733e2d",
+"#25443b",
+"#e5b259"
+],
+"tags": [
+"noodle",
+"kiss",
+"upside down",
+"restaurant",
+"gravity",
+"inversion",
+"pasta",
+"earrings",
+"chain"
+]
+}

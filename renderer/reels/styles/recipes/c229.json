@@ -1,0 +1,37 @@
+{
+"id": "c229",
+"source": "cpp-3d-styles #229",
+"style": "Rolling copper",
+"example": "Bright reflections run across the ripples in a copper sheet emerging from polished steel rollers.",
+"look": "One straight strip light folds into several travelling pleats as a rough slab stretches into a thin ribbon.",
+"mechanism": "Integrate the local strip cross section through the nip to transport surface marks. Increase residual strain towards both edges, then reflect one long side light in the buckled sheet.",
+"form": "Set opposed 41.5 cm rollers 3.16 cm apart. Limit the slab thickness to the available gap and widen it from 96 to 128 cm.",
+"surface": "Transport scratches by the integrated cross section. Launch a compression wave just past the nip and amplify it quadratically towards each edge.",
+"optics_and_light": "Dip to the nip at entry. View the ribbon from 32 cm above it, with a single 37.5 cm high strip light in reflection.",
+"timing": "Feed the slab 2.37 cm per frame. Integrate area in 512 steps through the transition so the thinner strip accelerates automatically.",
+"quality_check": "Trace three successive bright bends across the copper. The control should show a single straight reflection with the same moving scratches.",
+"cheaper_fallback": "Uniform transverse strain",
+"mood": "Kinetic",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Flow",
+"light": "Reflected",
+"palette": [
+"#1e262d",
+"#5e7986",
+"#df8061",
+"#7e3322",
+"#cdd5d5"
+],
+"tags": [
+"copper",
+"rolling mill",
+"metal",
+"steel rollers",
+"industrial",
+"reflection",
+"sheet metal",
+"strain",
+"ribbon"
+]
+}

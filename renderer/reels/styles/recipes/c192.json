@@ -1,0 +1,39 @@
+{
+"id": "c192",
+"source": "cpp-3d-styles #192",
+"style": "Threshold miniatures",
+"example": "A tiny shepherd holds a crook beneath the chin of a shaggy black and white sheepdog.",
+"look": "An entire hillside slides beneath a door, small enough for a shepherd to use his crook as a chin scratcher.",
+"mechanism": "Draw the moving pasture in the door’s frame and shrink each clump, tree and traveller on approach to the sill. Solve the crook backwards from a sliding point on the jaw.",
+"form": "Move terrain through a gap 0.911 units high. Ease its scale from 3.34 outdoors to 1 at the sill, carrying every foot with it.",
+"surface": "Give each lock a raised ridge and tapered tip. Seed 13,203 locks on the head and shorten those above the eyes.",
+"optics_and_light": "Start at floor level with light spilling across the boards. Narrow the view from 6.694 to 2.984 units for the meeting.",
+"timing": "Bend seed heads against the nose at frame 56. Swing the staff under the jaw and follow its changing pitch from frame 94.",
+"quality_check": "The hook should just touch the chin. If it floats, locate the hook on the moving jaw first, then solve the tangent through both hands.",
+"cheaper_fallback": "Pasture held outside the door",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Gesture",
+"light": "Daylight",
+"palette": [
+"#1f2935",
+"#5d291d",
+"#937f7f",
+"#596a30",
+"#bf6030"
+],
+"tags": [
+"threshold",
+"miniature landscape",
+"forced perspective",
+"scale change",
+"door",
+"sheepdog",
+"fur",
+"shepherd",
+"crook",
+"sheep",
+"pasture"
+]
+}

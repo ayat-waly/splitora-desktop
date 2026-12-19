@@ -1,0 +1,37 @@
+{
+"id": "c429",
+"source": "cpp-3d-styles #429",
+"style": "Running on holes",
+"example": "A bright green basilisk lizard runs across turquoise water, one hind foot inside a pocket of air.",
+"look": "A glossy air pocket makes the invisible support under each stride visible.",
+"mechanism": "Trace a split waterline through the swell. From each footfall grow a fluted pocket with a constricting neck and give its spray, rings and bubbles separate lifetimes.",
+"form": "Link both feet and fluid to one step index. Solve knees from ankle and hip, then splay five toes as they land.",
+"surface": "Loft a 61 sided pocket to 0.907 step units deep. Constrict the neck 29 percent down and shed rising bubbles.",
+"optics_and_light": "Aim across the stream just above the moving surface. Trace the highest intervening ripple and refract the foot through the nearer wall.",
+"timing": "Hold each planted foot at the impact coordinate. Pinch the pocket from 0.81 to 1.19 steps, just as the next foot lands.",
+"quality_check": "The bent foot sits inside a bright hollow. If the toes pierce the edge, widen the mouth before increasing depth.",
+"cheaper_fallback": "Ripples and spray alone",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Impact",
+"light": "Underwater",
+"palette": [
+"#3b6a42",
+"#105e67",
+"#7eb265",
+"#3eb0aa",
+"#e7efad"
+],
+"tags": [
+"basilisk",
+"running lizard",
+"split dome",
+"waterline",
+"splash",
+"air cavity",
+"pinch off",
+"slow motion",
+"bubbles"
+]
+}

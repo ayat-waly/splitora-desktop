@@ -1,0 +1,35 @@
+{
+"id": "c1",
+"source": "cpp-3d-styles #1",
+"style": "Chased brass marquetry",
+"example": "A red express train with a bright round headlamp emerges from a dark green arch trimmed in gold.",
+"look": "Gold bands travel from a streamlined engine into the ribs of a station.",
+"mechanism": "Loft the prow in narrow horizontal bands and carry those gold profiles through the arched hall. Bend a striped reflection field around each metal bevel over a fine vein of dark wood.",
+"form": "Stack curved horizontal sections into a prow and repeat its trim radius in the tunnel rings.",
+"surface": "Combine stretched noise at 12 and 64 cycles per texture unit with a thin sinusoidal vein.",
+"optics_and_light": "Sweep reflection stripes across metal normals while widening the horizontal view from 60 to 74 degrees.",
+"timing": "Start the lateral retreat at 8% and lower the aim after 66% to expose a second route.",
+"quality_check": "Trace the cab trim across the curve. If it merges into the rails, narrow the reflected stripe.",
+"cheaper_fallback": "Cast shadows without veneer or stripes",
+"mood": "Elegant",
+"scale": "Room",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#2d3c34",
+"#6f5736",
+"#bf904c",
+"#b7aa73",
+"#da5938"
+],
+"tags": [
+"marquetry",
+"brass",
+"train",
+"railway",
+"clock",
+"art deco",
+"veneer"
+]
+}

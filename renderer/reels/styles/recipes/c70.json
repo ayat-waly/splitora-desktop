@@ -1,0 +1,36 @@
+{
+"id": "c70",
+"source": "cpp-3d-styles #70",
+"style": "Airborne resist dye",
+"example": "A red carp windsock with gold scales floats above washing lines hung with blue patterned cloth.",
+"look": "A flat printed fish becomes a hollow sleeve in a gust.",
+"mechanism": "Roll successive rows of the dyed cloth around a bending spine, leading from the bound mouth to the gathered fork of the tail. Keep the scales fixed to the weave and let backlight through a single thickness of cotton.",
+"form": "Bend cloth rows around a moving spine and keep a stiff bound opening at the leading end.",
+"surface": "Draw scales in cloth UV coordinates so their spacing contracts in projection as the fabric rolls.",
+"optics_and_light": "Tilt up from the drying rack into bright sky and transmit light through the thin belly.",
+"timing": "Begin bending the mouth at 9.3% and the tail at 33.4% to propagate inflation down the length.",
+"quality_check": "Check the elliptical mouth against the still broad tail. If both curl together, restore the row delay along the spine.",
+"cheaper_fallback": "Straight cloth rows during lift",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Tilt",
+"movement": "Transformation",
+"light": "Transmitted",
+"palette": [
+"#dfe5d1",
+"#72bcc8",
+"#566369",
+"#a97a4b",
+"#be4c2f"
+],
+"tags": [
+"koinobori",
+"carp",
+"windsock",
+"laundry",
+"cotton",
+"fish",
+"dye",
+"indigo"
+]
+}

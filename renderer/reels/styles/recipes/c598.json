@@ -1,0 +1,37 @@
+{
+"id": "c598",
+"source": "cpp-3d-styles #598",
+"style": "Memphis Milano",
+"example": "At noon the pink doors of a clock cabinet open. A yellow cuckoo rides out on a blue shelf and calls twice.",
+"look": "A clock balances on splayed red legs and a ball foot. Crooked black marks follow the printed laminate while larger black and white stripes turn through the arch.",
+"mechanism": "A clock balances on splayed red legs and a ball foot. Crooked black marks follow the printed laminate while larger black and white stripes turn through the arch.",
+"form": "Set the large dial off centre. Let its circular edge cut into a triangle and use a striped arch over a pair of working doors to give the opposite end equal weight.",
+"surface": "Apply opaque enamel and coloured laminate to solid timber shapes. Keep the tight repeat on one broad panel so the plain primary colours stay distinct.",
+"optics_and_light": "Move across the cabinet with one large source above camera left. The knobs, clock hands and little platform should all cast separate shadows.",
+"timing": "Bring all three hands to noon. Swing the doors wide enough to clear the sliding shelf, then let the bird lean forward for two calls.",
+"quality_check": "Shrink the view until the bird disappears. The asymmetric supports, graphic laminate, arch and wedge should still identify the style.",
+"cheaper_fallback": "An ordinary symmetrical cuckoo clock",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#efa880",
+"#a1b6a2",
+"#1b1520",
+"#d4a112",
+"#363aa2"
+],
+"tags": [
+"Memphis Milano",
+"Italian postmodernism",
+"1980s design",
+"patterned laminate",
+"furniture design",
+"graphic furniture",
+"cuckoo clock",
+"primary colours",
+"geometric forms"
+]
+}

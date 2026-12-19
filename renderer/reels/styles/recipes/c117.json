@@ -1,0 +1,38 @@
+{
+"id": "c117",
+"source": "cpp-3d-styles #117",
+"style": "Barefoot varnish",
+"example": "Wet bare footprints cross a polished wooden floor beside a pair of empty red shoes with bows.",
+"look": "A moving stripe of skylight disappears into a footprint and catches on the uneven meniscus.",
+"mechanism": "Sweep pressure along the heel, outside arch, ball and five toe pads on the boards. Vary the skylight reflection around the wet rim while a reversed camera supplies the columns and shoes.",
+"form": "Join a heel and ball with a narrow outside arch. Place the five pads independently and reverse the transverse coordinate for alternate feet.",
+"surface": "Interrupt the advancing contact field with board grain and small detached beads. Keep the film in floor coordinates as the camera travels.",
+"optics_and_light": "Reflect the camera through the boards for nearby objects. Project the roof 215 cm above the floor and perturb the ray near wet edges.",
+"timing": "Advance the contact over nine frames. Pause 25 frames at the shoes, then raise the heel threshold to print toes alone.",
+"quality_check": "The step beyond the shoes should lack a heel. If the wet area reads as ink, let the roof bars cross the pad.",
+"cheaper_fallback": "Dry boards",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Track",
+"movement": "Pursuit",
+"light": "Reflected",
+"palette": [
+"#614129",
+"#9a6d46",
+"#272e2a",
+"#575950",
+"#a44331"
+],
+"tags": [
+"footsteps",
+"footprints",
+"wet floor",
+"shoe",
+"varnish",
+"wood",
+"skylight",
+"water",
+"phantom",
+"hotel"
+]
+}

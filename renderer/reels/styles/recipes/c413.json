@@ -1,0 +1,39 @@
+{
+"id": "c413",
+"source": "cpp-3d-styles #413",
+"style": "Sightline auditorium",
+"example": "A yellow canary stands at a silver microphone behind a black top hat, facing red and cream theatre seats.",
+"look": "From the back row, watch red velvet give way to pearl seat by seat as a lowering brim uncovers the singer.",
+"mechanism": "Trace 25 rays from each eye position to the singer’s face. Turn four-sided upholstered backs through a quarter revolution times the clear fraction, then hold the view from a blocked seat through the reveal.",
+"form": "Test a 5 × 5 fan of rays against the curved brim, tapered crown, head and jointed wings. Aim at the moving face.",
+"surface": "Wrap each backrest around a horizontal axle. Give opposite faces matching upholstery so both camera angles see red for blocked and pearl for clear.",
+"optics_and_light": "Pull back in front, then cut to the blocked spectator in row 13. Lock the camera there over frames 66–127. Keep three rows below the action so each newly clear view registers in pearl.",
+"timing": "Average eight samples with a delay of 0.61 frames per row. Rotate each back by 90 degrees times the clear fraction, preserving intermediate angles.",
+"quality_check": "Set SIGHT=1. Row 13 should report zero clear rays here and 25 in the bypass. By frame 104 the fifth row has turned about 50 degrees.",
+"cheaper_fallback": "Seat calculations ignore the hat",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Locked",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#212c43",
+"#821f25",
+"#4f312b",
+"#cfc1a2",
+"#dbae49"
+],
+"tags": [
+"theatre",
+"penguin",
+"canary",
+"top hat",
+"velvet",
+"sightlines",
+"occlusion",
+"seating plan",
+"puppets",
+"data visualisation",
+"point of view"
+]
+}

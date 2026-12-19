@@ -1,0 +1,38 @@
+{
+"id": "c208",
+"source": "cpp-3d-styles #208",
+"style": "Torch calligraphy",
+"example": "A ground marshal crosses two glowing red batons beneath the nose of an airliner on wet tarmac.",
+"look": "Each glowing tube writes a broad orange stroke whose fine parallel lines follow the angling wrist.",
+"mechanism": "Integrate the two moving tubes over a trailing shutter. Depth test each sample against the marshal and repeat the exposure in the wet apron reflection.",
+"form": "Solve the elbows from the two wrists. Offset each lamp from the grip along a second angle that lags the arm by three frames.",
+"surface": "Carry five bright bands on the shaft. Project each capsule with perspective depth, then repeat below the plane and disturb its reflection in world coordinates.",
+"optics_and_light": "Leave the scene crisp and accumulate a trailing 26 frames of emission. Taper the oldest samples and compress energy where the tips slow.",
+"timing": "Stagger the early strokes by three frames. Synchronise both arms above the head and compress the forward strut by 28 centimetres around frame 117.",
+"quality_check": "Two vaults should meet at a bright X, with separate hands below. If the crossing resembles a V, increase the wrist separation.",
+"cheaper_fallback": "One sample per lamp",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Push in",
+"movement": "Gesture",
+"light": "Emissive",
+"palette": [
+"#111f2a",
+"#7ea2b4",
+"#a14448",
+"#d14134",
+"#674433"
+],
+"tags": [
+"light painting",
+"long exposure",
+"calligraphy",
+"airport",
+"wands",
+"night",
+"reflections",
+"airliner",
+"runway",
+"stop signal"
+]
+}

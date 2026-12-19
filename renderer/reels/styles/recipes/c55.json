@@ -1,0 +1,35 @@
+{
+"id": "c55",
+"source": "cpp-3d-styles #55",
+"style": "Wind-cut salt relief",
+"example": "A grey fortress with red flags stands on jointed metal legs against an enormous red sun.",
+"look": "A carved palace steps over the lens and leaves powder suspended behind each sole.",
+"mechanism": "Score the stone in local coordinates and catch light on the high lip of each carved contour. Lock each sole to the ground through stance and release a windblown volume of powder at touchdown.",
+"form": "Solve hip and knee against a rolling pad and bind carved vertices to each articulated segment.",
+"surface": "Warp directional grooves with low frequency veins in segment space and darken a narrow cut beside each ridge.",
+"optics_and_light": "Open the view from 57 to 69 degrees beneath the chassis and keep the distant sun visible through the joints.",
+"timing": "Hold ground contact for 62.2% of a 2.73 second stride and lift the pad on a squared sine arc.",
+"quality_check": "Compare the nearest sole to a salt crack across three frames. Correct drift by cancelling body travel during stance.",
+"cheaper_fallback": "Walk without grooves, cracks or dust",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Fly through",
+"movement": "Pursuit",
+"light": "Sunset",
+"palette": [
+"#cbbba0",
+"#ead7b3",
+"#978977",
+"#6a5f56",
+"#e9623e"
+],
+"tags": [
+"salt",
+"relief",
+"walking city",
+"stone",
+"mechanical legs",
+"dust",
+"engraving"
+]
+}

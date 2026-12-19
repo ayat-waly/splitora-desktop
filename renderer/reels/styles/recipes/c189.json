@@ -1,0 +1,38 @@
+{
+"id": "c189",
+"source": "cpp-3d-styles #189",
+"style": "Contact print under suction",
+"example": "A red roller presses a transparent sheet over a bronze lion’s face framed by rows of bolts.",
+"look": "Milky pockets move independently of a gilded relief, leaving crisp chased lines wherever the film touches.",
+"mechanism": "Relax a wrinkled membrane against a carved height field and trace open gaps back to perimeter vents. Charge isolated pockets with milky scattering and let the roller chase the largest one to the seal.",
+"form": "Carve grooves into a height field. Relax a second sheet in 22 passes, projecting it back above the mould after every update.",
+"surface": "Flood gaps greater than 0.019 from vent slots. Use stronger milky scatter in the remaining sealed cells and retain a free surface highlight.",
+"optics_and_light": "Read the metal normal from the die and the reflected lamp from the membrane. Orbit past the nose to separate their highlights.",
+"timing": "Draw the sheet tight over 54 frames. Move the large remaining pocket just ahead of a segmented roller and collapse it by frame 114.",
+"quality_check": "The roller should approach a pale cheek while the opposite whiskers are sharp. Check vent connectivity if the whole relief stays opaque.",
+"cheaper_fallback": "Clear membrane without air scatter",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#133b39",
+"#5a5f50",
+"#715031",
+"#bc925c",
+"#b7bbad"
+],
+"tags": [
+"vacuum forming",
+"relief",
+"lion",
+"bronze",
+"membrane",
+"air pockets",
+"roller",
+"scattering",
+"mould",
+"thermoforming"
+]
+}

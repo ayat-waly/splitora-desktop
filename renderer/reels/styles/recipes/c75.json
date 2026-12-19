@@ -1,0 +1,35 @@
+{
+"id": "c75",
+"source": "cpp-3d-styles #75",
+"style": "Corona discharge",
+"example": "A violet spark jumps between two startled people whose purple and gold hair stands on end.",
+"look": "A tiny spark between noses lifts two entire heads of hair.",
+"mechanism": "Anchor charged filaments to two skulls and bend each free end away from its resting direction as the faces approach. Connect the nose tips with a branching arc and send a surge through the hair and curved channels in the skin.",
+"form": "Assign permanent scalp roots and varied rest directions, then steer free tips outward under charge.",
+"surface": "Light selected strands along their length and carry the surge through curved channels across each face.",
+"optics_and_light": "Taper the arc to 46% width at the narrowest gap. Widen both paths to 1.12 and 0.46 units on recoil and throw 35 sparks.",
+"timing": "Build the arc over frames 58–63 and delay the alarmed expressions until 65–72 so the cause reads first.",
+"quality_check": "Trace the bolt to both retreating profiles. If one end detaches, recompute endpoints from the posed noses before branching.",
+"cheaper_fallback": "No luminous strands or discharge",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Collision",
+"light": "Emissive",
+"palette": [
+"#451844",
+"#230e2a",
+"#572e2b",
+"#7f2f6e",
+"#a65f45"
+],
+"tags": [
+"electricity",
+"static",
+"hair",
+"spark",
+"kiss",
+"neon",
+"filaments"
+]
+}

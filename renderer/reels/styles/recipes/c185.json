@@ -1,0 +1,39 @@
+{
+"id": "c185",
+"source": "cpp-3d-styles #185",
+"style": "Weather through a pocket",
+"example": "A cyclist looks back at a windmill on her yellow raincoat as a dark cloud trails behind her.",
+"look": "A storm shrinks to the width of a stitch and swells back out above a windmill inside the coat.",
+"mechanism": "Project a second sky through the stitched opening. Join a tapered funnel to its miniature continuation at the same point on the welt and trap the last fork under the flap.",
+"form": "Attach the flap and gloved fingertips to one hinge. Use a rounded opening with half extents of 0.174 and 0.099 units.",
+"surface": "Wrap 168 lobes around a narrowing curved path. Start the smaller cloud and the branching discharge at the same point in the stitched border.",
+"optics_and_light": "Project the opening in 84 segments. Replace only samples behind its plane, preserving the glove and flap as real foreground occluders.",
+"timing": "Lift the flap from frames 37 to 56. Bring the funnel to the seam by 61 and close on the last branch from 106 to 117.",
+"quality_check": "Follow the bolt through the left seam to the houses. If the second sky covers the glove, compare depths against the moving opening plane.",
+"cheaper_fallback": "Ordinary pocket lining",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Flow",
+"light": "Overcast",
+"palette": [
+"#8093a1",
+"#aba87b",
+"#6b80be",
+"#383950",
+"#ccab36"
+],
+"tags": [
+"pocket",
+"storm",
+"portal",
+"miniature sky",
+"windmill",
+"raincoat",
+"bicycle",
+"cycling",
+"lightning",
+"rain",
+"funnel"
+]
+}

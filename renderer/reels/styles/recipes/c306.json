@@ -1,0 +1,38 @@
+{
+"id": "c306",
+"source": "cpp-3d-styles #306",
+"style": "Sliding clay",
+"example": "A blue and white tennis shoe kicks up red clay beside a yellow ball near the tramline.",
+"look": "The amber spray leaves two narrow ridges and light rakes a herringbone hollow as the heel comes up.",
+"mechanism": "Shear a loose granular height field under the sole. Push two berms to the edges, give grit ballistic arcs and use the actual tread function for the pressure cut.",
+"form": "Sample a rocker profile at 17 stations. Cut a 13.5 mm repeating herringbone into the sole and press the same function into a ground mesh.",
+"surface": "Thin the loose layer by 2.3 mm under a sweep. Mask the white with displaced material, then freeze each grain after its second ballistic arc.",
+"optics_and_light": "Keep the lens 86 mm above the tracking target during the slide. Rise 463 mm on departure to expose the full tread under sidelight.",
+"timing": "Slow the sole quadratically to frame 83. Start lifting around a fixed toe at frame 94, then peel the whole shoe away.",
+"quality_check": "The print should be sharp beneath the lifted toe and taper towards the heel. If it swims, retain the last planted transform when lifting.",
+"cheaper_fallback": "Loose grit over an unchanged court",
+"mood": "Kinetic",
+"scale": "Macro",
+"camera": "Follow",
+"movement": "Impact",
+"light": "Daylight",
+"palette": [
+"#b74f21",
+"#385543",
+"#c1a885",
+"#6f4c31",
+"#111e3f"
+],
+"tags": [
+"tennis",
+"red clay",
+"herringbone",
+"footprint",
+"granular material",
+"track",
+"athletics",
+"slow motion",
+"grit",
+"sports photography"
+]
+}

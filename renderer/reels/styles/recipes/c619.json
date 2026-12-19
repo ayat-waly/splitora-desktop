@@ -1,0 +1,38 @@
+{
+"id": "c619",
+"source": "cpp-3d-styles #619",
+"style": "Schematic transit map",
+"example": "A barrier closes across the red line. A yellow marble changes to blue, rolls over the bridge and reaches the lighthouse.",
+"look": "A yellow passenger changes lines at one white ring. At the next crossing, a raised blue track carries it right over the red.",
+"mechanism": "A yellow passenger changes lines at one white ring. At the next crossing, a raised blue track carries it right over the red.",
+"form": "Lay two routes in straight lengths and 45-degree bends. Sweep a rounded section down each one, sink a turntable into the interchange and lift the second crossing over a pair of supports.",
+"surface": "Use saturated enamel on the tracks, white station centres, a dark border at the transfer and one polished gold sphere.",
+"optics_and_light": "Bring the lens towards the vertical during the transfer. Tilt back down along the coast to show the height of the bridge.",
+"timing": "Shut the red branch before frame 43. Turn the interchange between frames 51 and 69, then ease into the terminal at frame 130.",
+"quality_check": "At the white ring the marble must depart on the other colour. At the bridge it should keep rolling on blue without pausing.",
+"cheaper_fallback": "Use level crossings and remove the interchange",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Overhead",
+"movement": "Pursuit",
+"light": "Studio",
+"palette": [
+"#f7f4e2",
+"#7dcbd4",
+"#2e84ce",
+"#9a8e84",
+"#ed5a3f"
+],
+"tags": [
+"metro map",
+"route diagram",
+"wayfinding",
+"subway",
+"train",
+"transit",
+"railway",
+"marble",
+"lighthouse",
+"transport network"
+]
+}

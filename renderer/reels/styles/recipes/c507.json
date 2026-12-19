@@ -1,0 +1,38 @@
+{
+"id": "c507",
+"source": "cpp-3d-styles #507",
+"style": "Black-on-black rim lighting",
+"example": "Two headphone cups swivel in turn as the band opens, drawing a silver line around the cushions.",
+"look": "A thin cool reflection sweeps over piano black shells. A softer broken edge picks out the padded leather against the same black field.",
+"mechanism": "A thin cool reflection sweeps over piano black shells. A softer broken edge picks out the padded leather against the same black field.",
+"form": "Sweep a sprung arch over two telescoping pivots. Turn the nested oval shells and pleated cushions around their respective stems.",
+"surface": "Keep the dark diffuse base consistent. Sharpen the reflection on rolled metal, spread it over leather and damp the grille perforations as the plate turns away.",
+"optics_and_light": "Use two narrow vertical strip lights and a high cross strip. Move one reflection through the near flank and keep the background almost black right to the edge of the model.",
+"timing": "Give the second pivot a 23-frame delay. Let both stems extend during the second turn and continue around to see the speaker inside the far cushion.",
+"quality_check": "At the front view, check that both ear pads stay distinct from the void. Pull the strip wider if a cushion disappears, and compress its peak if the hinge goes white.",
+"cheaper_fallback": "Uniform fill instead of grazing strip lights",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Unfold",
+"light": "Studio",
+"palette": [
+"#010202",
+"#151617",
+"#2d3033",
+"#4b4f53",
+"#8a9096"
+],
+"tags": [
+"black on black",
+"low key",
+"strip lighting",
+"rim light",
+"headphones",
+"consumer electronics",
+"product reveal",
+"dark studio",
+"black leather",
+"polished metal"
+]
+}

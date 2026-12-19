@@ -1,0 +1,39 @@
+{
+"id": "c319",
+"source": "cpp-3d-styles #319",
+"style": "Egyptian sunken relief",
+"example": "A woman with a jewelled headband and dark blue hair holds a finger to her lips.",
+"look": "A sliver of warm stone catches the light above a deep shadow inside each turning profile.",
+"mechanism": "Cut moving profiles into curved limestone, leaving the centre below the wall. Trace light from the door and an amber side light across a worn lip, a steep drop and a long return.",
+"form": "Keep shoulders frontal as a separate skull turns 175 degrees. Measure distance to the silhouette and to internal boundaries separately on every pose.",
+"surface": "Carve a 2.3 mm lip, then drop into a 23.4 mm channel. Ease back over 21.3 mm, keeping the centre below the wall.",
+"optics_and_light": "Trace both grazing lights across the cut. Sample the surrounding heights in four directions out to 41 mm to shade the deepest pockets.",
+"timing": "Stagger the first row by 0.156 seconds. Widen the fingertip on its outer edge to keep first contact with the lips at frame 125.",
+"quality_check": "Look for amber stone beside a dark recess at the nose and finger. If the shadow crosses untouched stone, check the sign of the height field.",
+"cheaper_fallback": "Raised relief on the same wall",
+"mood": "Mischievous",
+"scale": "Monumental",
+"camera": "Push in",
+"movement": "Gesture",
+"light": "Chiaroscuro",
+"palette": [
+"#b78855",
+"#252827",
+"#8f6034",
+"#5d3b22",
+"#3f4c3c"
+],
+"tags": [
+"Egyptian sunken relief",
+"sunk relief",
+"incised relief",
+"ancient Egyptian carving",
+"limestone",
+"kohl",
+"faience",
+"cinema",
+"audience",
+"popcorn",
+"shushing"
+]
+}

@@ -1,0 +1,37 @@
+{
+"id": "c84",
+"source": "cpp-3d-styles #84",
+"style": "Knife-edge schlieren",
+"example": "A shimmering ring hangs between a metal cylinder and a red chess king surrounded by black pawns.",
+"look": "An invisible puff draws its own bright and dark edges as it crosses a luminous plate.",
+"mechanism": "Roll a temperature gradient around the core of a torus and integrate its axial derivative along the lens rays. Clip opposite signs to ivory and ink on a backlit plate.",
+"form": "Roll the shear layer of a cylindrical warm jet in a meridian plane. Cache its axial derivative in a 672 by 244 grid.",
+"surface": "Sample the revolving field by radius and axial position. Vary the radius along depth so the near and far curls part in projection.",
+"optics_and_light": "Integrate up to 103 samples per ray, stopping at opaque depth. Map positive and negative deflections to opposite sides of the blade.",
+"timing": "Kick the diaphragm over eight frames, let the front travel 0.069 units per frame, then accelerate the fall around the bevel.",
+"quality_check": "The ring should have a bright left rim and dark right rim. If the interior breaks into dots, reduce the wind of the spiral.",
+"cheaper_fallback": "Blade withdrawn",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Impact",
+"light": "Transmitted",
+"palette": [
+"#cec9ae",
+"#45575b",
+"#152125",
+"#81b0ab",
+"#4e3323"
+],
+"tags": [
+"schlieren",
+"vortex ring",
+"warm air",
+"density gradient",
+"fluid optics",
+"chess",
+"king",
+"diaphragm",
+"knife edge"
+]
+}

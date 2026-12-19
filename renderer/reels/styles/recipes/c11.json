@@ -1,0 +1,35 @@
+{
+"id": "c11",
+"source": "cpp-3d-styles #11",
+"style": "Slipstream basalt",
+"example": "A pilot in an orange and black wingsuit banks through a rocky arch above pale blue water.",
+"look": "Ribbed orange cloth stays sharp while the canyon streaks past.",
+"mechanism": "Inflated fabric cells stretch between the pilot’s wrists and ankles. Reproject the gorge through the moving lens for a depth-dependent shutter streak, then build long bands of blue haze between the receding ridges.",
+"form": "Span the limbs with inflated cells and vary camber along the unsupported trailing edge.",
+"surface": "Preserve the contrasting seam bands on the wing mesh and exclude the suit from terrain reprojection.",
+"optics_and_light": "Reproject the rock by depth, ease the chase camera across the pilot at the arch and layer warped ridges behind the water.",
+"timing": "Roll the camera by 39% of the bank sampled 11 path units behind the pilot to delay the turn.",
+"quality_check": "Compare the sharp orange ribs with the blurred wall. If both smear, mask the pilot before shutter accumulation.",
+"cheaper_fallback": "Terrain without haze or shutter blur",
+"mood": "Tense",
+"scale": "Landscape",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Backlit",
+"palette": [
+"#39566f",
+"#253948",
+"#8aacaf",
+"#6c7e87",
+"#c15416"
+],
+"tags": [
+"wingsuit",
+"chase",
+"shutter blur",
+"flight",
+"gorge",
+"fabric",
+"arch"
+]
+}

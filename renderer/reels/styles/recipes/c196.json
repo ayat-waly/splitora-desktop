@@ -1,0 +1,38 @@
+{
+"id": "c196",
+"source": "cpp-3d-styles #196",
+"style": "Catchment casting",
+"example": "A footbridge joins two red-roofed villages where blue water reaches into a terraced sandy basin.",
+"look": "Blue water traces each laminated hillside before finding the single pass into a dry valley.",
+"mechanism": "Clip terrain triangles into horizontal laminations and propagate the earliest arrival of water from one source. Keep the far pool connected to the descending stream at every frame.",
+"form": "Cut triangles at 0.104 unit elevation intervals. Bridge each pair of cut points with a darker vertical face and place buildings on the tread.",
+"surface": "Propagate arrival through a 175 by 133 grid, taking the later of local overtopping time and travel time. Recheck the wet component from the inlet.",
+"optics_and_light": "Look across the saddle with a high oblique lens. Blend the water from cobalt in deep cells to sea green at the banks.",
+"timing": "Raise the source 0.01195 units per frame. Let the stream travel first, then fill the downstream pool between frames 100 and 136.",
+"quality_check": "The right basin should still show bare laminate. If the control also stays dry, check that it bypasses the final connectivity test.",
+"cheaper_fallback": "Every low cell fills at once",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Flow",
+"light": "Daylight",
+"palette": [
+"#b4bf74",
+"#606c43",
+"#0865ab",
+"#b34f2e",
+"#2eb6bf"
+],
+"tags": [
+"catchment",
+"reservoir",
+"flood",
+"topography",
+"terrain",
+"contour model",
+"hill town",
+"village",
+"terraces",
+"water"
+]
+}

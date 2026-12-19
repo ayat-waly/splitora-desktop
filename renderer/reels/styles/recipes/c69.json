@@ -1,0 +1,35 @@
+{
+"id": "c69",
+"source": "cpp-3d-styles #69",
+"style": "Palladium micrograph",
+"example": "A silvery seed pod curls open against a black background, scattering seeds with honeycomb patterns.",
+"look": "Silver ridges roll back to release grains with dark cellular pits.",
+"mechanism": "Bend each valve at fixed arc length behind a travelling tear. Simulate electron escape by brightening exposed ridges across two depth scales and suppressing the return from deep pits in the seed coat.",
+"form": "Bend five valves at constant arc length behind a moving tear and curl only the freed length.",
+"surface": "Model each grain with recessed cells and suppress the return from their deepest regions.",
+"optics_and_light": "Sample depth contrast at 0.28 and 0.97 percent of image height for fine ridges and broader lips.",
+"timing": "Move focus between 71.7 and 92.3 percent so one approaching grain takes over from the spent capsule.",
+"quality_check": "Look for white lips around dark cells on the nearest grain. Uniform grey calls for both depth comparisons.",
+"cheaper_fallback": "Diffuse shading only",
+"mood": "Awe",
+"scale": "Microscopic",
+"camera": "Change focus",
+"movement": "Release",
+"light": "Chiaroscuro",
+"palette": [
+"#05090a",
+"#191e20",
+"#7a7e7e",
+"#575b5c",
+"#a4a6a4"
+],
+"tags": [
+"electron microscopy",
+"SEM",
+"seed",
+"pod",
+"pollen",
+"honeycomb",
+"monochrome"
+]
+}

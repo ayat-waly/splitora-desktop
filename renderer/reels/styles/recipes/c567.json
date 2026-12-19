@@ -1,0 +1,38 @@
+{
+"id": "c567",
+"source": "cpp-3d-styles #567",
+"style": "Epic moonlit silhouette",
+"example": "A stag as tall as a hill lifts its antlers out of the firs, scattering birds as its breath catches the moonlight.",
+"look": "A single dark contour turns against a vast pale disc. Tiny windows and a startled flock put a familiar scale beneath the silhouette.",
+"mechanism": "A single dark contour turns against a vast pale disc. Tiny windows and a startled flock put a familiar scale beneath the silhouette.",
+"form": "Sweep the neck up from the shoulders and pivot the jaw and branching crown around the skull. Keep the tree lines at several real depths between the subject and the lens.",
+"surface": "Allow only a few glints on the brow and resolve individual guard hairs in the silver edge. Animate a thin plume from the moving muzzle.",
+"optics_and_light": "Frame a cool mottled moon on a long lens and let banks of mist veil the lower body. Keep the light in the windows small and warm.",
+"timing": "Start with an ambiguous fork above the trees. Prick the ears before the shoulder rises, open the jaw at the crest and leave the vapour drifting as the head comes down.",
+"quality_check": "Cover the windows and flock, then bring them back. If the stag looks ordinary in both views, separate the scales and lower the tree line.",
+"cheaper_fallback": "Front fill restores modelling inside the outline",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Backlit",
+"palette": [
+"#131c2b",
+"#2f4963",
+"#476d93",
+"#a3c0d4",
+"#c5e0e9"
+],
+"tags": [
+"moonlight",
+"silhouette",
+"antlers",
+"fir forest",
+"backlight",
+"giant creature",
+"fog",
+"breath",
+"long lens",
+"scale cues"
+]
+}

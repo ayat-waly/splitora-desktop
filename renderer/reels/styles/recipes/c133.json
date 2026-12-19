@@ -1,0 +1,37 @@
+{
+"id": "c133",
+"source": "cpp-3d-styles #133",
+"style": "Strip camera sculpture",
+"example": "Curved coloured wires cross a gridded panel beside a large spoked wheel with a red brake lever.",
+"look": "The slit draws a solid record of speed that keeps moving after the wheel stops.",
+"mechanism": "Intersect every rotating spoke with a fixed vertical slit. Extrude the intersection down a ruled bed by its age and use the same integrated angular velocity for the tyre, gate and moving traces.",
+"form": "Solve the radius where each spoke crosses a slit 0.759 units from its centre. Clip those intersections to the rim before sweeping wire between samples.",
+"surface": "Carry each spoke's enamel colour down its strand. Add a thin metal highlight and leave room for a separate shadow on the ruled bed.",
+"optics_and_light": "Start nearly square to the slit. Move round the mechanism during braking to expose the depth between wire and paper.",
+"timing": "Integrate angular speed to a stop between frames 75 and 98. Give the bed 53 frames of travel to preserve the final bend.",
+"quality_check": "Parallel bars by the brake should turn into fans at the far end. If the whole bed straightens at once, sample by age again.",
+"cheaper_fallback": "Every slice from the same instant",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Flow",
+"light": "Studio",
+"palette": [
+"#263b2c",
+"#5d5539",
+"#a89a6e",
+"#926c3d",
+"#cba151"
+],
+"tags": [
+"slit scan",
+"strip camera",
+"bicycle wheel",
+"spokes",
+"motion trace",
+"brake",
+"chronophotography",
+"metalwork",
+"time"
+]
+}

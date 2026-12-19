@@ -1,0 +1,37 @@
+{
+"id": "c157",
+"source": "cpp-3d-styles #157",
+"style": "Gravity around corners",
+"example": "A black grand piano tilts steeply where a tiled street curves up into a wall.",
+"look": "A runaway piano stays planted on both wheelsets as the entire pavement curves skyward.",
+"mechanism": "Find a fixed chord along a circular transition and use both endpoints as wheel contacts. The keyboard, hanging tassels and lid respond in this moving frame while the camera stays level.",
+"form": "Join a slope of −0.309 radians to a vertical wall with a radius of 276. Bisect arc distance until the wheel chord measures 208.",
+"surface": "Set the façade upright, turn the pavers with the arc and rotate the keyboard, lid prop and tassels with the wheel frame.",
+"optics_and_light": "Track past the inside of the bend with a level horizon. Keep the paving visible through the legs for a continuous contact reference.",
+"timing": "Break the rope at frame 18, accelerate for 50 frames and coast for 30 before braking. Swing the tassels ahead on arrival.",
+"quality_check": "Both wheels should touch the curved paving. A floating axle means the chassis follows a tangent or the chord is too short.",
+"cheaper_fallback": "Upright cargo through the turn",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Track",
+"movement": "Turn",
+"light": "Daylight",
+"palette": [
+"#2a2726",
+"#795339",
+"#d3945d",
+"#c1ae8d",
+"#635d4f"
+],
+"tags": [
+"piano",
+"gravity",
+"curved street",
+"architecture",
+"rope",
+"casters",
+"grand piano",
+"city",
+"porters"
+]
+}

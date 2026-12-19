@@ -1,0 +1,37 @@
+{
+"id": "c443",
+"source": "cpp-3d-styles #443",
+"style": "Cliff chalk",
+"example": "An ibex with long curved horns stands on a red cliff with white streaks behind its hooves.",
+"look": "Only the sliding contacts carve bright parallel scars into the rock.",
+"mechanism": "Seat each half of the hoof on a fractured shelf. Widen the two exposed mineral bands with slip distance and throw chips from the moving contact.",
+"form": "Solve the planted limbs from four separate landings. Seat each toe independently using the same height field that shapes the slope.",
+"surface": "Centre a separate cutting edge 0.035 units either side of each contact. Increase its width from 0.015 to 0.053 with sliding distance.",
+"optics_and_light": "Raise the tracking lens during the skid to separate the two tracks. Keep the whole horn arc against the cold distant peaks.",
+"timing": "Start the two skids at 52.9 and 55.4 percent. Arrest the first before the second and allow loose chips to fall freely.",
+"quality_check": "Both scars should finish against the hind hooves. If a white tongue projects beyond one, clip the scar with its instantaneous travel.",
+"cheaper_fallback": "Clean rock during the skid",
+"mood": "Tense",
+"scale": "Landscape",
+"camera": "Follow",
+"movement": "Balance",
+"light": "Daylight",
+"palette": [
+"#636d76",
+"#563221",
+"#818990",
+"#b66233",
+"#a58065"
+],
+"tags": [
+"ibex",
+"mountain goat",
+"cloven hoof",
+"limestone",
+"abrasion",
+"chalk",
+"hoof prints",
+"skid",
+"cliff"
+]
+}

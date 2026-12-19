@@ -1,0 +1,37 @@
+{
+"id": "c259",
+"source": "cpp-3d-styles #259",
+"style": "Granular force chains",
+"example": "Glowing orange lines link dark pebbles wedged across the narrow opening of a metal hopper.",
+"look": "Hot struts grow between the neighbouring grains that actually carry the load, then die as those contacts part.",
+"mechanism": "Project frictional contacts between eccentric stones in a shallow cell. Thicken the incandescent struts with the filtered normal impulse and seat their ends on the stones.",
+"form": "Confine convex grains to a shallow plane. Give each an angular support radius and resolve the sliding and spin of each touching pair.",
+"surface": "Seat a waisted red strut just above each front face. Let radius rise with the square root of the filtered contact strength.",
+"optics_and_light": "Use darker stone around hot contacts. Carry the red cores through two box blurs of radius 1.8% of frame width.",
+"timing": "Project eight times per quarter frame, then mix 27.3% new impulse into each pair. Let one stone escape before the pile stalls.",
+"quality_check": "A bright path should span the outlet. If disconnected links hang in the air, reject pairs beyond 1.168 times their summed radii.",
+"cheaper_fallback": "Unlit stone contacts",
+"mood": "Tense",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Release",
+"light": "False colour",
+"palette": [
+"#231f1f",
+"#685641",
+"#633321",
+"#c34a21",
+"#c29150"
+],
+"tags": [
+"granular flow",
+"force chains",
+"hopper",
+"friction",
+"jamming",
+"avalanche",
+"crushed stone",
+"contact forces",
+"glass jar"
+]
+}

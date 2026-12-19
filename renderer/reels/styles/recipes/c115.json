@@ -1,0 +1,40 @@
+{
+"id": "c115",
+"source": "cpp-3d-styles #115",
+"style": "Watercolour storybook animation",
+"example": "A young goat in a red scarf stands on a snowy ledge beside an enormous brass bell.",
+"look": "Pigment catches on the tooth of the paper and pools on the dark bank of each spreading wash.",
+"mechanism": "Glaze moving forms with two scales of local pigment and drag a broken stroke along the fur. Darken each wet edge in proportion to the pigment it loses to adjacent paper.",
+"form": "Sculpt a compact silhouette with swept ridges and a few tapering locks. Break the smooth saddle with 36 separate ochre strokes.",
+"surface": "Layer local pigment noise at 4.63 and 10.72 cycles per unit. Mix in bare paper where a coarser grain interrupts the stroke.",
+"optics_and_light": "Compare original colour to four neighbours at one pixel and again at two to four pixels. Deposit the lost density inside each darker contour.",
+"timing": "Build the wet front from the clapper position. Let the subject follow 32 frames later so a fresh indigo seam survives ahead.",
+"quality_check": "The bell lip and scarf should have feathery cut edges. If the snow reads as grey grain, reserve more white in the brightest wash.",
+"cheaper_fallback": "Even dry fills",
+"mood": "Tender",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Flight",
+"light": "Daylight",
+"palette": [
+"#e1e2d9",
+"#6e8396",
+"#f2b65d",
+"#b18868",
+"#ce4840"
+],
+"tags": [
+"watercolour",
+"watercolor animation",
+"picture book illustration",
+"storybook watercolour",
+"granulation",
+"dry brush",
+"wash",
+"goat",
+"bell",
+"ice",
+"snow",
+"scarf"
+]
+}

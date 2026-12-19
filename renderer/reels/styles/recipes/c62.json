@@ -1,0 +1,38 @@
+{
+"id": "c62",
+"source": "cpp-3d-styles #62",
+"style": "Refracted blue",
+"example": "A freediver holding a red tag reaches towards the sunlit surface, a broad fin trailing below.",
+"look": "One pattern of light reaches the descending swimmer and the marker below, even as they move apart.",
+"mechanism": "Refract a dense grid of rays through a moving wave surface and collect the concentrations of light on the suit, seabed and mask. Sample the same light along the camera rays to build shafts in the water.",
+"form": "Loft the suit through cross sections and solve the arm to a grip target using lengths 0.301 and 0.374.",
+"surface": "Accumulate refracted rays from the moving surface on a 400 wide grid and sample it across mask, suit and seabed.",
+"optics_and_light": "Integrate the same light field along viewing rays for shafts and tilt toward the surface on ascent.",
+"timing": "Reach the marker at frame 48, close the thumb by 53, test the loop over 55–60 and carry it clear by 71.",
+"quality_check": "Trace one band of light from the moving suit to the stone. The pale thumb should close across the finger pads and lift the loop with the wrist.",
+"cheaper_fallback": "Uniform underwater light without shafts",
+"mood": "Tense",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Gesture",
+"light": "Underwater",
+"palette": [
+"#0f5272",
+"#072b42",
+"#1e82ab",
+"#2eb9e6",
+"#53f6fb"
+],
+"tags": [
+"shared surface caustics",
+"diver",
+"caustics",
+"freediving",
+"ribbon",
+"water",
+"light shafts",
+"fins",
+"surface light",
+"deep water"
+]
+}

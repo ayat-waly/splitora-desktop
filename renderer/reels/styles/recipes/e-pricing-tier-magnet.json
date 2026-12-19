@@ -1,0 +1,25 @@
+{
+"id": "e-pricing-tier-magnet",
+"source": "explainer-video/pricing-tier-magnet",
+"style": "SaaS Pricing & Pro-Tier Spotlight",
+"tagline": "Three glass plans orbit a billing switch before the Pro cohort resolves into monthly revenue.",
+"best_for": [
+"SaaS pricing launches",
+"Billing cycle walkthroughs",
+"Subscription revenue stories"
+],
+"palette": [
+"#FBF9F5",
+"#EAE5DC",
+"#2563EB",
+"#D4AF37",
+"#14161C"
+],
+"techniques": [
+"Fluted architectural plinths",
+"Gilded magnetic collector",
+"Curved silver bead trajectories",
+"Daylight contact shadows"
+],
+"art_direction": "# SaaS Pricing & Pro-Tier Spotlight\n\n高转化定价页聚光灯演示 · The annual switch / 切换到年付\n\nThe three plans fan out as projected glass slabs. Field lines pull the center tier toward the lens. A physical billing switch moves to annual, followed by a receipt, seat counter and modeled MRR lift.\n\n## Shot list\n\n| Time | Picture | On-screen context |\n| --- | --- | --- |\n| 0.00–3.34 s | Three ways in. | Starter, Pro and Enterprise |\n| 3.34–6.67 s | Gravity favors Pro. | Most popular · Pro workspace |\n| 6.67–10.00 s | Switch to annual. | Save 20% on the Pro seat price. |\n| 10.00–13.34 s | The price per seat. | Annual invoice · monthly equivalent |\n| 13.34–16.67 s | Count the new seats. | Monthly recurring revenue · model |\n| 16.67–20.00 s | More seats. More MRR. | Annual cohort · monthly equivalent |\n\n## Adapting the film\n\n`BILLING` sets the Pro monthly rate, annual discount, and starting and ending seat counts. Keep the spoken example in sync after editing these values. Annual billings are normalized to one month for the MRR comparison.\n\nThe Pro close-up, invoice and revenue total reverse the composition. In portrait the spotlight lands above the headline on those cuts. The six shots share `CUTS`. The four `CAPTIONS` cues supply the narration and sit in a dedicated lower band in both formats.\n\n**Music** · `bento_warm`  \n**Palette** · `#0B1421` `#B4EADA` `#FFC279` `#485B7B` `#F3F8EF`"
+}

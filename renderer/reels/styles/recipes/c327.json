@@ -1,0 +1,38 @@
+{
+"id": "c327",
+"source": "cpp-3d-styles #327",
+"style": "Woven rebound",
+"example": "Seen from below, two bare feet stretch the black mesh of a trampoline into deep hollows.",
+"look": "The ceiling stays fixed as black threads rush towards the lens in two hollows beneath the landing.",
+"mechanism": "Advance a tension mesh with two elliptical contact patches. Filter each projected thread by local spacing, alternating the upper yarn at crossings and dimpling the pads between strands.",
+"form": "Pin a 96 by 60 tension mesh at its edges. Enforce two 54 by 131 mm half axes and pull neighbouring knots towards each loaded sole.",
+"surface": "Alternate warp and weft at crossings and narrow each stretched yarn by the square root of its local extension. Dimple skin into the holes.",
+"optics_and_light": "Place the lens 1198 mm below the bed. Use neighbouring projected coordinates to filter each yarn and soften the roof as contact approaches.",
+"timing": "Apply the load from frame 44 to 105. Bow the fabric 654 mm at the deepest point and let the unloaded network rebound on its own.",
+"quality_check": "The holes under both arches should open while the centre pinches. If the weave crawls, widen the filter with the projected coordinate gradient.",
+"cheaper_fallback": "Unloaded thread spacing",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Locked",
+"movement": "Release",
+"light": "Backlit",
+"palette": [
+"#839898",
+"#486063",
+"#1a262d",
+"#c5c9b7",
+"#a26647"
+],
+"tags": [
+"trampoline",
+"gymnast",
+"elastic fabric",
+"tension mesh",
+"weave",
+"warp and weft",
+"low angle",
+"spring",
+"athletics",
+"pressure"
+]
+}

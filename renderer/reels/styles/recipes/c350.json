@@ -1,0 +1,38 @@
+{
+"id": "c350",
+"source": "cpp-3d-styles #350",
+"style": "Dye lamellae",
+"example": "Two paddles twist red, white and blue stripes into adjoining spirals in a round tray.",
+"look": "Broad ribbons separate into fine translucent sheets and draw back into lines when the motion reverses.",
+"mechanism": "Backtrace rays through three reversible radial twists with depth-dependent falloff. Subdivide at strong folds and integrate the concentration profiles before applying spectral absorption.",
+"form": "Offset two rotation centres by 1.102 units. Backtrace the three turns in reverse order with a smooth radial decay that varies through the liquid.",
+"surface": "Tabulate the integral of one stripe period at 2048 samples. Subtract endpoint values to retain thin streaks between samples.",
+"optics_and_light": "Trace six depth intervals per refracted ray. Split the widest folds again and exponentiate their combined absorption against a pale base.",
+"timing": "Use the smaller of frame and 143 minus frame to reverse the drive. Attach one filament to a hook across frames 116–123.",
+"quality_check": "The inner spirals should mix into deep violet. Hard red and blue boundaries indicate the ray stopped at its first pigment.",
+"cheaper_fallback": "Front dye only",
+"mood": "Elegant",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Flow",
+"light": "Transmitted",
+"palette": [
+"#d1c7b1",
+"#434a9b",
+"#757590",
+"#c26470",
+"#d12e3b"
+],
+"tags": [
+"dye",
+"laminar flow",
+"reversibility",
+"chaotic advection",
+"scarlet",
+"indigo",
+"absorption",
+"swirl",
+"pigment",
+"stirring"
+]
+}

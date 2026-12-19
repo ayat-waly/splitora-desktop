@@ -1,0 +1,38 @@
+{
+"id": "c371",
+"source": "cpp-3d-styles #371",
+"style": "String envelopes",
+"example": "Blue and copper strings blur into broad bands on either side of a red lever in a wooden frame.",
+"look": "A bright hairline widens into a translucent spindle whose brightest edges mark the turning points.",
+"mechanism": "Sum 13 damped harmonics on each fixed string. Slow the clock through both contacts, then integrate the reflected light over a separate shutter interval for each wire.",
+"form": "Expand a triangular bend in 13 sine modes. Use a velocity impulse for the second wire when the rocker reaches it.",
+"surface": "Project the diameters of the moving wires at 246 times per exposure. Accumulate squared colour by coverage and reject samples behind the mechanism.",
+"optics_and_light": "Hold a close view across both impacts. Increase the exposure of each wire separately to 1.004 periods over frames 47–59 and 70–83.",
+"timing": "Integrate the rocker 32 times per simulation frame. Stretch the 4.53-frame transfer over 19 screen frames so the two contacts register.",
+"quality_check": "The upper wire fills a translucent spindle. The lower wire should touch the brass pad and only then start to bend.",
+"cheaper_fallback": "One instant per exposure",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Release",
+"light": "Emissive",
+"palette": [
+"#622917",
+"#8f4f2e",
+"#211212",
+"#bd5a2f",
+"#456a7b"
+],
+"tags": [
+"string",
+"stretched wire",
+"harmonics",
+"long exposure",
+"vibration",
+"plectrum",
+"resonance",
+"music",
+"instrument",
+"motion blur"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c238",
+"source": "cpp-3d-styles #238",
+"style": "Ghost casing and solid air",
+"example": "A red striped sock floats above blue bellows in a glass tube among tall organ pipes.",
+"look": "The mechanism is nearly transparent while its invisible working fluid has a pleated silhouette.",
+"mechanism": "Resolve the ceramic shell in a separate depth buffer and sweep a pleated parcel through the narrowing flue. Once the cuff slips over the brass lip, send a fold along the sock to its trailing toe.",
+"form": "Give contents and casing separate depth buffers. Route both along one centreline, including a quarter bend of radius 0.44.",
+"surface": "Keep collars and pins opaque. Blend the ceramic face at 9% base opacity, increasing it sharply towards grazing incidence.",
+"optics_and_light": "Look through the folds as they close, then tilt past the reed. Separate the moving cyan volume from the amber pipes.",
+"timing": "Launch on contact at frame 76. Catch the cuff at 117, then delay the downward fold by six more frames towards the toe.",
+"quality_check": "The cyan cap should touch the stocking inside the bore. Tie its height to the lowest point on the knitted mesh.",
+"cheaper_fallback": "Opaque bellows and flue",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Tilt",
+"movement": "Release",
+"light": "Transmitted",
+"palette": [
+"#37231a",
+"#7a4429",
+"#7e7e61",
+"#74e6e6",
+"#de433c"
+],
+"tags": [
+"organ",
+"bellows",
+"pressure",
+"air flow",
+"sock",
+"x-ray",
+"ghost drawing",
+"pneumatics",
+"transparent",
+"cutaway"
+]
+}

@@ -1,0 +1,37 @@
+{
+"id": "c408",
+"source": "cpp-3d-styles #408",
+"style": "Baleen waterfalls",
+"example": "Water streams through the fine fringes of a dark whale's open mouth above waves lit by the sunset.",
+"look": "A dark wall lifts out of the swell, then the water breaking into hundreds of pours reveals its fine internal structure.",
+"mechanism": "Flute thin plates beneath an arched rostrum and attach short fibres to the free edges. Feed individual ballistic sheets through the gaps as the throat contracts.",
+"form": "Set 144 scalloped plates around the arch. Curve each across its width and leave five fine fibres under each trailing edge.",
+"surface": "Vary plate length from 71 to 91 percent of the gap. Stretch keratin grain along the drop and interrupt wet highlights on the outer skin.",
+"optics_and_light": "Keep the lens just above the wave crests. Move sideways to discover the eye behind the curtain and catch gold on the swell.",
+"timing": "Tie discharge to jaw contraction. Use a quadratic vertical drop for each sheet and give neighbouring gaps separate shutdown times.",
+"quality_check": "Dark spaces should remain visible between white jets near the arch. If the source merges into a curtain, narrow the starting widths.",
+"cheaper_fallback": "One unmasked pour",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Track",
+"movement": "Flow",
+"light": "Sunset",
+"palette": [
+"#333e45",
+"#83786d",
+"#d0a387",
+"#efd2a6",
+"#adbcbc"
+],
+"tags": [
+"whale",
+"baleen",
+"filter feeding",
+"waterfall",
+"comb",
+"spray",
+"swell",
+"ocean",
+"sunset"
+]
+}

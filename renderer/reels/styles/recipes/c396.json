@@ -1,0 +1,38 @@
+{
+"id": "c396",
+"source": "cpp-3d-styles #396",
+"style": "Dutch Golden Age still life",
+"example": "A ribbon of lemon peel curls around a silver spoon beside grapes and a goblet trimmed with gold.",
+"look": "Broad reflected shapes hold still while a little stroke of white passes from one moving surface to another.",
+"mechanism": "Balance the spoon on a salver and clear a dark wedge behind its raised handle. Glaze the reflections in amber and sweep a broken stroke of white from the chasing to the point of impact.",
+"form": "Balance the handle on a raised rim and let the bowl overhang the table. Keep dark fruit clear of the rising diagonal.",
+"surface": "Glaze warm darks with amber and pale silver. Sweep broken white along the shaft towards the ferrule, catching its reflection on the cup.",
+"optics_and_light": "Look slightly down the table from 173 units high. Return the same divided side window in every curved surface.",
+"timing": "Meet the raised band at frames 62–63. Rock the cup on alternate edges, damping the 0.48 radian per frame oscillation by 7.4% per frame after 65.",
+"quality_check": "The white accents meet at the gold band. Watch the window reflection travel over the falling wine. If it reads as fruit, let the rim transmit a little light before the drop spreads on linen.",
+"cheaper_fallback": "Continuous reflections",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Locked",
+"movement": "Balance",
+"light": "Reflected",
+"palette": [
+"#1f1a10",
+"#554c38",
+"#af9c7c",
+"#6d5928",
+"#b18d29"
+],
+"tags": [
+"Dutch breakfast piece",
+"ontbijtje",
+"Dutch still life",
+"chased silver",
+"lemon peel",
+"wine",
+"impasto",
+"linen",
+"spoon",
+"goblet"
+]
+}

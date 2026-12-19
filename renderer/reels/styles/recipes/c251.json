@@ -1,0 +1,37 @@
+{
+"id": "c251",
+"source": "cpp-3d-styles #251",
+"style": "Bobbin lace ballroom",
+"example": "A dancer in navy leans back in her partner’s arms against a large circle of white floral lace.",
+"look": "Two ivory threads repeatedly trade highlights while the air between them opens into a floral window.",
+"mechanism": "Hold one edge at a brass finial and the other at the waist. Carry paired threads through a billowing cloth surface as the diamond ground comes taut.",
+"form": "Start with 12 petals and a ring of 24 diamonds, then lift every route through the same sagging surface between two fixed selvedge points.",
+"surface": "Wind two five-sided thread sections about the route at 1.17 thread radii. Change the overpass height where the diagonal pairs cross.",
+"optics_and_light": "Keep the openwork sharp against dark distant arches. Aim a cool edge light at the twisted cords and a warmer key across the figures.",
+"timing": "Let the dip lead the opening by 11 frames. Stretch the transverse scale from 0.322 to 0.907 and give the edge one settling ripple.",
+"quality_check": "Check the outer diamonds and tiny picots. Each should catch alternating highlights, with air between the cords where the flat ribbon control reads solid.",
+"cheaper_fallback": "Flat untwisted ribbons",
+"mood": "Elegant",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Unfold",
+"light": "Studio",
+"palette": [
+"#1b3546",
+"#576c76",
+"#b3b1a5",
+"#a38060",
+"#883138"
+],
+"tags": [
+"bobbin lace",
+"lace train",
+"picots",
+"scalloped edge",
+"twisted thread",
+"ballroom",
+"dance",
+"rose window",
+"diamond ground"
+]
+}

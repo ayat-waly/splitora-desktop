@@ -1,0 +1,38 @@
+{
+"id": "c367",
+"source": "cpp-3d-styles #367",
+"style": "Hollow antlers",
+"example": "A red stag walks beneath a second set of antlers glowing blue in the ice overhead.",
+"look": "The branching hollow left by a stag’s antlers runs ahead of him through a shelf of ice.",
+"mechanism": "Rebuild the moving haunches and chest as one smooth surface. Cut the rack into the shelf from below and carry its light through fissures to the hanging ice.",
+"form": "Lay the branching rack flat beneath a slab and merge tapered cuts by taking the deepest sample. Use surface nets to blend the animal’s moving muscles.",
+"surface": "Displace the fine centre of a 322 by 274 mesh. Anchor the icicle fringe and the fracture pattern to the original lower surface.",
+"optics_and_light": "Rake light across the cut at a shallow angle. Darken the lip at depth 0.066 and brighten the thinner ice towards 0.169.",
+"timing": "Lag the recess by 12.53 frames. Add 5.124 units of travel between frames 42 and 94 to carry it past the animal.",
+"quality_check": "Look for the entire turquoise rack ahead of the eye. Let nearby fissures and icicles pick up its light to establish contact.",
+"cheaper_fallback": "Unbroken ice",
+"mood": "Kinetic",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Pursuit",
+"light": "Transmitted",
+"palette": [
+"#236193",
+"#818ca4",
+"#bd655e",
+"#4fb7d7",
+"#eecfa7"
+],
+"tags": [
+"ice",
+"carving",
+"antlers",
+"stag",
+"deer",
+"snow",
+"subtraction",
+"negative space",
+"gallop",
+"forest"
+]
+}

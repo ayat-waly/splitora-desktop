@@ -1,0 +1,36 @@
+{
+"id": "c557",
+"source": "cpp-3d-styles #557",
+"style": "Editorial duotone",
+"example": "A chameleon turns one eye towards a fly, flicks out its tongue and swallows.",
+"look": "Violet shadows and acid yellow light describe the entire photograph. The middle values carry fine relief right through the striped skin.",
+"mechanism": "Violet shadows and acid yellow light describe the entire photograph. The middle values carry fine relief right through the striped skin.",
+"form": "Give the animal a clear profile, one dark perch and empty space for the strike. Let the curl of the tail balance the length of the tongue.",
+"surface": "Set the exposure in monochrome. Use fine, uneven scales on the body and a much smoother reflective highlight on the eye before mapping every value between the two inks.",
+"optics_and_light": "Light from high camera left and keep the cast shadows on the body. Orbit just far enough to separate the paired feet and show the eye turning.",
+"timing": "Track the insect with the eye first. Send the tongue along the open mouth, hold for the catch and draw it back before the throat swells.",
+"quality_check": "Look at the stripes in the half-light. The scales should still turn away in relief and the darkest shadows should contain only the violet ink.",
+"cheaper_fallback": "Full-colour wildlife photograph",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Orbit",
+"movement": "Pursuit",
+"light": "Studio",
+"palette": [
+"#f3f045",
+"#847c4c",
+"#261a51",
+"#52474f",
+"#b8b349"
+],
+"tags": [
+"duotone",
+"two inks",
+"continuous tone",
+"editorial illustration",
+"colour separation",
+"chameleon",
+"wildlife portrait",
+"macro photography"
+]
+}

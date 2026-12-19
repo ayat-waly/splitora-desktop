@@ -1,0 +1,38 @@
+{
+"id": "c156",
+"source": "cpp-3d-styles #156",
+"style": "Lightning inside the shelf",
+"example": "Dark storm clouds hang over a farm windmill and a barn with glowing windows against an orange horizon.",
+"look": "A dark lip of cloud rolls in front of a succession of electric blue chambers.",
+"mechanism": "Nine samples along the path from each chamber to its buried discharge determine how much lightning reaches the wet cloud. A second integration brings it to the lens.",
+"form": "Place a curling roll of dense material ahead of softer lobes. Bury three branching light sources at different depths.",
+"surface": "Warp the density in three dimensions and sample 106 travelling slices with stronger lateral shear at altitude.",
+"optics_and_light": "Cache nine density samples per source path. Apply exponential extinction with coefficient 8.63 before integrating scattered light toward the camera.",
+"timing": "Peak adjacent sources at frames 60, 65 and 69. Keep a secondary pulse running behind the leading flash.",
+"quality_check": "At frame 69 the dark hook arches over the wind pump. If it washes white, check extinction from each branch to the droplets.",
+"cheaper_fallback": "Unattenuated internal light",
+"mood": "Tense",
+"scale": "Landscape",
+"camera": "Locked",
+"movement": "Reveal",
+"light": "Emissive",
+"palette": [
+"#262a41",
+"#47312c",
+"#696f97",
+"#b06c63",
+"#ccd4e8"
+],
+"tags": [
+"shelf cloud",
+"prairie",
+"storm",
+"lightning",
+"volumetric light",
+"windmill",
+"rain",
+"twilight",
+"arcus",
+"weather"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c433",
+"source": "cpp-3d-styles #433",
+"style": "1930s rubber hose animation",
+"example": "A black and white cartoon kangaroo in a little hat leaps with its tail caught in a branch.",
+"look": "Unbroken black curves reverse direction on the beat while the gloves and shoes hang a fraction behind.",
+"mechanism": "Loft an unbroken dark sleeve around each reversing cubic curve. Plant the tail in the branch, bend the glove cuffs into the tangent and sculpt a wedge out of each pupil.",
+"form": "Loft sleeves along 29 segments with a transported frame. Aim two independent handles in opposite directions and pin both ends to the acting pose.",
+"surface": "Take a wedge out of the black eyes. Use pale cuffs as stops between a glossy black sleeve and a many-fingered glove.",
+"optics_and_light": "Expose a silver orchard behind the performer, darken the nearby silhouettes and add a little warm printable grain.",
+"timing": "Play on twos with a 24-frame pulse. Keep the tail caught through the reversal at frame 73 and then let it curl.",
+"quality_check": "Check both wrists against the sky and trace each S bend. More handle travel should eliminate the hinged elbows visible in the control.",
+"cheaper_fallback": "Jointed sleeves and shins",
+"mood": "Mischievous",
+"scale": "Landscape",
+"camera": "Follow",
+"movement": "Release",
+"light": "Daylight",
+"palette": [
+"#7b7a72",
+"#a8a59b",
+"#cfccc0",
+"#4b4a45",
+"#1f1f1c"
+],
+"tags": [
+"rubber hose",
+"rubberhose cartoons",
+"early sound cartoons",
+"pie eyes",
+"white gloves",
+"black and white",
+"kangaroo",
+"apples",
+"orchard",
+"bowler hat"
+]
+}

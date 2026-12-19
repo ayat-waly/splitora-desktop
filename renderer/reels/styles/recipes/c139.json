@@ -1,0 +1,37 @@
+{
+"id": "c139",
+"source": "cpp-3d-styles #139",
+"style": "Sand roller casting",
+"example": "A sand-coloured rider gallops along the beach behind a wooden drum carved with the shape of a horse.",
+"look": "One profile sweeps into the wood and out of the sand as a fully rounded figure.",
+"mechanism": "Wrap the depth of a mounted figure into three cavities around a drum and use the same mesh to release packed sand behind its tangent. Let the horse gather its legs and roll upright while the crest catches in the final recess.",
+"form": "Unwrap three copies of a relief around a drum of circumference 813. Derive the angle from displacement divided by radius to keep tangency.",
+"surface": "Cut 68% of the forward depth into the wood. Bind the grain to arc length and scatter a few loose grains at release.",
+"optics_and_light": "View the trailing edge from an oblique angle and use shallow side light to separate the cavity walls from the raised casting.",
+"timing": "Hold the relief flat for 154 units past tangency. Rotate the volume upright by 257 units, moving extremities on a delayed rebound.",
+"quality_check": "The feather and front leg should still read inside the roller. If the silhouette smears, increase the arc resolution before deepening the cut.",
+"cheaper_fallback": "Flat drum with no cavities",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Release",
+"light": "Sunset",
+"palette": [
+"#c07e44",
+"#7c512f",
+"#dac694",
+"#3f2616",
+"#4e7f8b"
+],
+"tags": [
+"sand sculpture",
+"horse",
+"cavalry",
+"carved roller",
+"relief",
+"mould",
+"beach",
+"wet sand",
+"wood grain"
+]
+}

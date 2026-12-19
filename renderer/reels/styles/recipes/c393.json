@@ -1,0 +1,38 @@
+{
+"id": "c393",
+"source": "cpp-3d-styles #393",
+"style": "Translucent candy electronics",
+"example": "A finger with a red nail presses a violet key beside a rainbow cassette in a tiny tape player.",
+"look": "A clear violet case turns the release mechanism into the most colourful part of the toy.",
+"mechanism": "A red rocker trips a yellow latch below a tinted shell. Two torsion arms impart spin and a spring kick carries the tape into curled fingers.",
+"form": "Cover a working lever with rounded housings and two clear pivot windows. Blend the receiving hand’s tapered bones and soft pads into a single skin.",
+"surface": "Render the mechanism separately. Sample it through the shell with a normal offset of 1.6 pixels plus 4.21 times the grazing factor.",
+"optics_and_light": "Keep window tint at 6.1% and let the outer shell reach 35.9% near the silhouette. Catch a hard strip on each radius.",
+"timing": "Clear the latch over frames 49–57. Wind up for 11 frames, fly for 31 and stagger the closing fingers across the landing.",
+"quality_check": "Both silver pins should bracket the red rocker. Reduce glare over the centre until you can trace its path to the yellow catch.",
+"cheaper_fallback": "Opaque tinted case",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Flight",
+"light": "Transmitted",
+"palette": [
+"#e8bf54",
+"#d57d55",
+"#52578a",
+"#a1b9ba",
+"#9768d1"
+],
+"tags": [
+"candy colours",
+"transparent plastic",
+"injection moulding",
+"polycarbonate",
+"refraction",
+"cassette",
+"rocker",
+"thumb",
+"spring",
+"retro electronics"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c492",
+"source": "cpp-3d-styles #492",
+"style": "A migrating river",
+"example": "Seen from above, a pale winding river skirts a dark oxbow lake in dense green forest.",
+"look": "Pale scrolls on the inside of a moving bend reveal the path the river took to cut itself off.",
+"mechanism": "Move 385 centreline samples along their curvature normals. Keep a record of the inside banks as raised ridges, divert the channel at contact and settle silt only in the old loop.",
+"form": "Offset the channel opposite the local curvature vector. Smooth the velocities over 21 neighbours and test the gap against two half-widths of 0.498 units.",
+"surface": "Archive the bank every third migration step. Raise the old edges by up to 0.048 units and thin trees across the deposited sand.",
+"optics_and_light": "Tilt a high camera just enough to disclose canopy height. Let low sun pick out each scroll and carry the glare across the current.",
+"timing": "The neck meets near frame 84. Open a shortcut through the throat before narrowing the old ends and settling silt in the loop.",
+"quality_check": "A dark crescent should sit above a pale river. If forest fills the crescent’s mouth, restore the abandoned bank heights and suppress new growth there.",
+"cheaper_fallback": "No sandbars on the inside bends",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Overhead",
+"movement": "Transformation",
+"light": "Daylight",
+"palette": [
+"#1c392d",
+"#375d37",
+"#a3c4b7",
+"#daad6a",
+"#8d7d56"
+],
+"tags": [
+"river",
+"forest",
+"oxbow",
+"meander",
+"erosion",
+"sediment",
+"floodplain",
+"point bars",
+"time lapse",
+"aerial"
+]
+}

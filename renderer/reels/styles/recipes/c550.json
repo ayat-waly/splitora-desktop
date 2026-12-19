@@ -1,0 +1,39 @@
+{
+"id": "c550",
+"source": "cpp-3d-styles #550",
+"style": "Painterly dramatic animation",
+"example": "An actor draws a grinning sun mask away from his face. He looks into its empty eyes and bows his head as a tear runs down his cheek.",
+"look": "Set one fixed expression against a fragile, changing one. Drag broad bands of pigment across both faces and let the spotlight catch a few sharp edges of silver, wet skin and gold.",
+"mechanism": "Set one fixed expression against a fragile, changing one. Drag broad bands of pigment across both faces and let the spotlight catch a few sharp edges of silver, wet skin and gold.",
+"form": "Chase a permanent grin into a convex shell with open eye sockets. Give the living face a mobile jaw, a furrowed brow and a sharp tuft of silver at the chin.",
+"surface": "Anchor coarse bristle marks to the cheek planes and folded gold. Carry finer strokes through the temples, the brows and the creases under the eyes.",
+"optics_and_light": "Split the stage into warm and cool shadow. Let the empty sockets take on the dark red of the curtain while the lens pushes closer to the exposed expression.",
+"timing": "Give the blink a head start on the mask. Pull it clear in depth before swinging it aside, then let the gaze settle on the grin before the lower lip trembles.",
+"quality_check": "Follow one eye through the opening as the two faces separate. The skin should give way to the curtain smoothly, and the paint should turn with the brow through the bow.",
+"cheaper_fallback": "Smooth shading and painted shut eye holes",
+"mood": "Tense",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Chiaroscuro",
+"palette": [
+"#252039",
+"#c16c3b",
+"#7d2c39",
+"#93739c",
+"#f3ca62"
+],
+"tags": [
+"painted animation",
+"dramatic acting",
+"dry brush",
+"theatre",
+"mask",
+"tragedy",
+"actor",
+"tear",
+"facial performance",
+"portrait",
+"stage lighting"
+]
+}

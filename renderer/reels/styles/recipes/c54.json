@@ -1,0 +1,35 @@
+{
+"id": "c54",
+"source": "cpp-3d-styles #54",
+"style": "Sequential trichrome",
+"example": "Forked lightning strikes a tall metal wind pump beside a red barn under dark storm clouds.",
+"look": "Fast edges split into three colours while stationary edges stay aligned.",
+"mechanism": "Register the camera while the storm advances between red, green and blue exposures. Synchronise the plates briefly as the vane breaks loose, let its spinning edges split into colour against the sky and align the plates again as it passes the lens.",
+"form": "Use the rotor angle and axis at release to launch the vane. Integrate its gravity and drag through a 1.48-second pass so it grows against the darkest sky.",
+"surface": "Combine separate scene samples by colour so the steel carries fringes proportional to projected movement.",
+"optics_and_light": "Use a dark storm field behind the rim and retain the bright strike down the tower.",
+"timing": "Begin with colour plates 1.24 frames apart. Close the interval from frame 78 to 83 and hold the plates together through 93 for a clear break. Spread them again by 102 against dark sky, align them at 115 with up to 60 shutter samples per channel and restore the interval after 120.",
+"quality_check": "Compare the loose blade with the registered barn at 102. The bright blue and red rims should converge by the edge-on turn at 116.",
+"cheaper_fallback": "Simultaneous colour exposures",
+"mood": "Tense",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Impact",
+"light": "Overcast",
+"palette": [
+"#506f92",
+"#524c49",
+"#a07650",
+"#a5cbe0",
+"#91372c"
+],
+"tags": [
+"trichrome",
+"lightning",
+"windmill",
+"storm",
+"rain",
+"colour separation",
+"steel"
+]
+}

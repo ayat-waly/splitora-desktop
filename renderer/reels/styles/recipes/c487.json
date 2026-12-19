@@ -1,0 +1,38 @@
+{
+"id": "c487",
+"source": "cpp-3d-styles #487",
+"style": "Kalighat painting",
+"example": "A brass button hangs in mid-air between a tailor in a tight red coat and his apprentice.",
+"look": "Sweeping black curves gain weight around a rounding belly while a narrow wash settles inside each stroke.",
+"mechanism": "Fit loaded black brush sweeps to the changing silhouettes of cheeks, wrists and belly. Draw a warm wash inward on one side and let the pupils slide towards the new coat.",
+"form": "Loft the coat through ten changing sections. Sample each ring in 126 steps and find its two projected extremes after posing the body.",
+"surface": "Swell the loaded edge with squared sine pressure. Fade brown wash inward over 0.032 units plus 4.1 times the local stroke width.",
+"optics_and_light": "Recompute contour distances from the moving camera. Frame almond eyes against an empty ochre alcove so a sideways glance remains readable.",
+"timing": "Release the middle button at 42.5%. Lead the head turn with the eyes as the raised hand clears the incoming coat.",
+"quality_check": "The button should be airborne above the torn thread. Compare the tapered black cheek and warm belly edge with the uniformly modelled control.",
+"cheaper_fallback": "Even contour and directional shading",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Release",
+"light": "Daylight",
+"palette": [
+"#f1e0b0",
+"#d14a2f",
+"#d69850",
+"#2f7b7b",
+"#563d32"
+],
+"tags": [
+"Kalighat pat",
+"Bengali painting",
+"patachitra",
+"caricature",
+"watercolour",
+"brush taper",
+"tailor",
+"button",
+"coat",
+"sideways glance"
+]
+}

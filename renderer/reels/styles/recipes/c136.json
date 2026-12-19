@@ -1,0 +1,43 @@
+{
+"id": "c136",
+"source": "cpp-3d-styles #136",
+"style": "Cel shading",
+"example": "A swordsman in blue armour leaves three translucent copies between himself and his red opponent.",
+"look": "Moving window light cuts the rigid visor into three tones while a white glint travels along the wrist guard.",
+"mechanism": "Track a curved visor through a window shadow. Cut the combined light into three values, ink depth edges and stagger the reflections across the four turning guards.",
+"form": "Cut the slit and cheek vents in the visor’s own coordinates. Curve the crown and shoulder so a straight window shadow bends over both.",
+"surface": "Multiply diffuse light by visibility before cutting at 0.184 and 0.689. Give polished highlights their own cutoff at 0.588.",
+"optics_and_light": "Project window bars 1.49 units apart along the light. Open 1.867 units wide, ink the near side of depth edges and pull back for the line.",
+"timing": "Cross the shadow before the first echo appears at frame 17. Stagger the parries at 67, 78, 89 and 100, solving each flash from both blades.",
+"quality_check": "The same shadow splits the helmet and shoulder. Compare frames 6 and 12. If the edge stays fixed on the metal, anchor the bars in world space.",
+"cheaper_fallback": "Continuous diffuse and specular light",
+"mood": "Kinetic",
+"scale": "Room",
+"camera": "Pull back",
+"movement": "Collision",
+"light": "Chiaroscuro",
+"palette": [
+"#322b5b",
+"#5b567a",
+"#e69268",
+"#8f5d5d",
+"#942441"
+],
+"tags": [
+"cel pose echoes",
+"cel shading",
+"stepped illumination",
+"three-value window light",
+"toon shading",
+"cell shading",
+"toon rendering",
+"cel shaded 3D",
+"anime",
+"foil",
+"fencing",
+"animation",
+"armour",
+"duel",
+"knights"
+]
+}

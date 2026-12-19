@@ -1,0 +1,38 @@
+{
+"id": "c476",
+"source": "cpp-3d-styles #476",
+"style": "Structured-light repair",
+"example": "Blue lines bend across the dented cheek of a silver theatre mask beside three mechanical fingers.",
+"look": "The same bright band takes a jagged path over a crushed cheek and a long smooth curve over the restored smile.",
+"mechanism": "Triangulate phase samples along a projected grating against a second aperture. Use the largest measured departure from the undamaged surface to place the servo and constrain each fingertip against the changing shell.",
+"form": "Fold a thin shell in material coordinates. Tie painted marks, openings and raised trim to the same coordinates through the deformation.",
+"surface": "Project bands at pitch 0.156, emphasise every fourth and give odd bands a satellite. Test visibility from the projector to leave real shadows.",
+"optics_and_light": "Separate parallel apertures by 2.06 at a distance of 5.2. Quantise stripe phase to sixteenths and triangulate the deepest visible crease.",
+"timing": "Turn towards profile as the fingers find the dent. Press from frames 62 to 93 and swing back early enough to see the surface unfold.",
+"quality_check": "Compare both cheeks. If both sides show parallel bands, compute phase after deforming the mesh and divide by depth from the projector.",
+"cheaper_fallback": "Projected grating off",
+"mood": "Eerie",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Transformation",
+"light": "Emissive",
+"palette": [
+"#1b0a0f",
+"#363f47",
+"#757877",
+"#3f7b96",
+"#98bac0"
+],
+"tags": [
+"structured light",
+"fringe projection",
+"machine vision",
+"triangulation",
+"stripes",
+"porcelain",
+"theatre mask",
+"robot repair",
+"gold leaf",
+"masquerade"
+]
+}

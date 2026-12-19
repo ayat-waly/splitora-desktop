@@ -1,0 +1,38 @@
+{
+"id": "c123",
+"source": "cpp-3d-styles #123",
+"style": "Clocked colour proofs",
+"example": "Blue silhouettes trail a woman in red past a yellow suitcase on the wet pavement outside a revolving door.",
+"look": "Six cobalt impressions stack into dense ink when the scarlet traveller pauses.",
+"mechanism": "Repose the full figure at six-frame intervals and overprint each visible relief in cobalt through the rotating panes. Reflect the lobby in a second camera below the wet pavement.",
+"form": "Anchor each planted shoe to the midpoint of its seven-frame stance. Resample the resulting performance in the current camera for every plate.",
+"surface": "Multiply the light left by each ink layer. Tint lit folds and metal separately, reserving the live silhouette for scarlet.",
+"optics_and_light": "Test depth against the brass rails. Intersect the sightline with both revolving panes before adding their angled stripes of reflected light.",
+"timing": "Print at ages 6, 12, 18, 24, 30 and 36 frames. Even spacing in time makes the plates bunch during the stop.",
+"quality_check": "Blue hats should emerge in sequence between the door posts. A blue face on the live walker means her depth mask needs restoring.",
+"cheaper_fallback": "Single colour impression",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Track",
+"movement": "Turn",
+"light": "Transmitted",
+"palette": [
+"#85a6a4",
+"#414856",
+"#c9b17f",
+"#26448e",
+"#bf2a32"
+],
+"tags": [
+"overprint",
+"multiple exposure",
+"clocked proofs",
+"revolving door",
+"rain",
+"art deco",
+"cobalt",
+"suitcase",
+"wet pavement",
+"travel"
+]
+}

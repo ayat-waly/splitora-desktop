@@ -1,0 +1,39 @@
+{
+"id": "c380",
+"source": "cpp-3d-styles #380",
+"style": "The green well",
+"example": "Water streams from the tip of a huge green leaf into a sunlit hollow fringed with mushrooms.",
+"look": "Patches of colour deepen and change hue where the sun sees more than one translucent layer.",
+"mechanism": "Rasterise each translucent blade into a separate light map. Multiply the transmissions in front of each receiver and repeat the test through the damp air.",
+"form": "Shape four cupped blades with raised veins and curling edges. Cut the tears by dropping triangles from both camera and light views.",
+"surface": "Vary optical thickness across each blade and increase it by 0.58 on ribs. Exponentiate the negative pigment density separately for each colour.",
+"optics_and_light": "Use one 592 square light map per layer. Sample seven neighbouring rays on surfaces and 18 points along the camera ray through mist.",
+"timing": "Delay two lower bends by 8 and 16 frames. Emit the stream from frames 79 to 108 using the tip position at each release.",
+"quality_check": "Check around the splash for a patchwork of olive and amber. A uniform coral patch means the ray stopped at the lowest leaf.",
+"cheaper_fallback": "Nearest leaf only",
+"mood": "Quiet",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Release",
+"light": "Transmitted",
+"palette": [
+"#1d2b1e",
+"#437648",
+"#97d567",
+"#ce993b",
+"#abb389"
+],
+"tags": [
+"leaf",
+"elephant ear",
+"rain",
+"dew",
+"waterfall",
+"absorption",
+"green",
+"translucency",
+"forest",
+"botany",
+"light shaft"
+]
+}

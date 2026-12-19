@@ -1,0 +1,43 @@
+{
+"id": "c107",
+"source": "cpp-3d-styles #107",
+"style": "Cathedral surf",
+"example": "A curling turquoise wave frames a red and white lighthouse on dark rocks beyond the spray.",
+"look": "A headland reappears in folds of luminous water as the falling crest closes around the lens.",
+"mechanism": "Sweep a breaking cross-section along a reef and delay its impact by distance. Refract at entry, advance through a variable wall thickness and use a second disturbed normal to bend the view of the cape.",
+"form": "Sweep a shrinking circular section from trough to overhang. Sample the falling edge separately and round it with a 0.021 unit lip.",
+"surface": "Carry foam along angular and axial coordinates. Seed each spray droplet by index so its ballistic arc survives changes elsewhere in the wave.",
+"optics_and_light": "Refract into the wall at 0.7502. Advance through a slope-adjusted thickness and refract out at 1.333 using a second perturbed normal.",
+"timing": "Advance impact by 0.1194 of the shot per unit of depth. Fire short spray arcs from that line as it overtakes the camera.",
+"quality_check": "The far cliff breaks into dark folds on the right while the tower holds steady. If the horizon stays straight, check the exit normal.",
+"cheaper_fallback": "Straight transmission through the curl",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Fly through",
+"movement": "Impact",
+"light": "Transmitted",
+"palette": [
+"#308e95",
+"#4fc2bb",
+"#c2d2cc",
+"#7ea09e",
+"#34515b"
+],
+"tags": [
+"wave",
+"surf",
+"breaker",
+"barrel",
+"water",
+"refraction",
+"lighthouse",
+"sea",
+"foam",
+"spray",
+"breaking wave",
+"giant wave",
+"transmission",
+"sunlight",
+"sea spray"
+]
+}

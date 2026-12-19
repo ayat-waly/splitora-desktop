@@ -1,0 +1,37 @@
+{
+"id": "c289",
+"source": "cpp-3d-styles #289",
+"style": "Travertine spillways",
+"example": "Small waterfalls spill over white mineral terraces into pools of deep blue and turquoise water.",
+"look": "A shelf grows into the old spillway and a chain of white basins turns blue downhill.",
+"mechanism": "Integrate head and discharge in a chain of basins. Add precipitate to the sill after each step and colour the water by its local depth over the rippled floor.",
+"form": "Warp the upstream and downstream edges of a mesh strip independently. Lift the bed towards both rims over roughly one tenth of the strip.",
+"surface": "Colour wet points by depth over the same bed. Stretch the wall texture vertically and vary its sun exposure across short grooves.",
+"optics_and_light": "An oblique key grazes the rims from behind. Follow the water diagonally, rising enough to keep the next empty pool in view.",
+"timing": "Use 640 steps for the shot. Raise the first sill by 0.64 times discharged volume and feed only the second outlet downstream.",
+"quality_check": "A blue staircase should reach the partly filled pool near the bottom. If the bypass still floods it, check which outlet feeds the next basin.",
+"cheaper_fallback": "Fixed mineral sills",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Flow",
+"light": "Daylight",
+"palette": [
+"#7d898f",
+"#d1d1c5",
+"#4293a0",
+"#61bbb7",
+"#2a7198"
+],
+"tags": [
+"travertine",
+"limestone",
+"spring",
+"turquoise",
+"waterfalls",
+"terraces",
+"precipitation",
+"cascades",
+"thermal pools"
+]
+}

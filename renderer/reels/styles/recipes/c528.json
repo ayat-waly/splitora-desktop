@@ -1,0 +1,40 @@
+{
+"id": "c528",
+"source": "cpp-3d-styles #528",
+"style": "Functionalist industrial design",
+"example": "An orange switch clicks across a portable radio, the carry handle rises and the tuning dial sweeps past a station before easing back.",
+"look": "A field of precise holes and a single graduated circle sit on one warm grey shell. Safety orange marks the switch and returns as a pinprick when power reaches the lamp.",
+"mechanism": "A field of precise holes and a single graduated circle sit on one warm grey shell. Safety orange marks the switch and returns as a pinprick when power reaches the lamp.",
+"form": "Sweep rounded sections through the mould seam. Place a perforated disc beside a raised fluted dial and centre the short ribbed switch below it.",
+"surface": "Use a low sheen on the casing and a stronger reflection on the telescopic rails. Trace rays through each grille bore so its shadowed wall changes width as the view turns.",
+"optics_and_light": "Use a broad high key to pick out the lip of the dial and soften its shadow. Ease from a view of the right seam towards the front, keeping both feet visible.",
+"timing": "Slide the switch in the first second and light the pilot as it seats. Lift both handle rails together, allow one small rebound and sweep the dial beyond its final setting before correcting it.",
+"quality_check": "Watch the grille during the camera arc. The felt behind each hole should remain dark as the lip catches the light, and the handle corners should rise together without a seam opening.",
+"cheaper_fallback": "Flat shell with painted dots and flush controls",
+"mood": "Quiet",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Turn",
+"light": "Studio",
+"palette": [
+"#e0e0df",
+"#d4d1c8",
+"#f0efee",
+"#9f9e97",
+"#695347"
+],
+"tags": [
+"functionalist",
+"industrial design",
+"product photography",
+"radio",
+"perforations",
+"warm grey",
+"moulded plastic",
+"tuning dial",
+"orange switch",
+"softbox",
+"minimalism",
+"handle"
+]
+}

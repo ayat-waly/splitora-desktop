@@ -1,0 +1,37 @@
+{
+"id": "c224",
+"source": "cpp-3d-styles #224",
+"style": "Following cutaway",
+"example": "Two tokens stamped with gold stars sit above exposed gears beside a red packet of crisps.",
+"look": "A striped cut edge follows the obstruction through every rib of a moving machine.",
+"mechanism": "Subtract a moving cylinder from each section of the ribbed cover. Close the exposed faces with black hatching measured in arc length and thickness as the camera tracks the arrest and release.",
+"form": "Slice each box at 133 ordinates along a circular cutter. Insert exact corner crossings and cap each new edge between front and back.",
+"surface": "Wrap diagonal hatching around the inner wall by combining arc length with 1.14 times depth. Use a dark lip against light section faces.",
+"optics_and_light": "Start off axis to expose wall thickness. Follow the jam, then widen enough to include the driven helix and its load.",
+"timing": "Let the tokens meet at frame 52. Trip the pawl over 15 frames and turn the helix once between frames 61 and 104.",
+"quality_check": "Both stars and the red pawl should share a clear opening. Split the housing at cutter tangencies if slivers flicker along the rim.",
+"cheaper_fallback": "Cabinet stays intact",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#cd4624",
+"#1b3938",
+"#6d311c",
+"#9b9f7f",
+"#cc9f4a"
+],
+"tags": [
+"technical illustration",
+"cutaway",
+"section hatching",
+"vending machine",
+"crisps",
+"coins",
+"gears",
+"pawl",
+"cylinder"
+]
+}

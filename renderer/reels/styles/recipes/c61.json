@@ -1,0 +1,35 @@
+{
+"id": "c61",
+"source": "cpp-3d-styles #61",
+"style": "Lapis filigree",
+"example": "Two wooden boats with red and ivory sails meet over a gold compass rose on a deep blue chart.",
+"look": "Two silk sails draw their near miss in gold wire across polished lapis.",
+"mechanism": "Set the silk panels to fill on the opposite side as the helm goes over. Use the changing heading to lay gold wire along the turn, keeping the curls attached to the engraved lapis plate.",
+"form": "Build hulls in a moving local basis and allow the billowed sail panels to cross independently of heel.",
+"surface": "Trace past headings on the dial with paired wires of 0.0116 and 0.0069 nominal width, adding curls behind.",
+"optics_and_light": "Use an oblique overhead view and cast the sails onto mottled blue stone to separate the models from engraved lines.",
+"timing": "Reverse the red sail’s billow between 34.4 and 41.3 percent. Start filling it back at 48.7 percent as the helm brings the boat around.",
+"quality_check": "Follow both wakes back beyond the compass. If curls swivel with the boats, resample historical headings in plate coordinates.",
+"cheaper_fallback": "Engraved dial without wire wakes",
+"mood": "Tense",
+"scale": "Macro",
+"camera": "Overhead",
+"movement": "Turn",
+"light": "Reflected",
+"palette": [
+"#123f68",
+"#333536",
+"#9a6d35",
+"#a69a7a",
+"#ba331d"
+],
+"tags": [
+"lapis lazuli",
+"filigree",
+"sailboats",
+"compass",
+"gold",
+"wire",
+"regatta"
+]
+}

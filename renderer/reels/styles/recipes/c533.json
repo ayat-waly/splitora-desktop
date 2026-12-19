@@ -1,0 +1,38 @@
+{
+"id": "c533",
+"source": "cpp-3d-styles #533",
+"style": "Colour ASCII art",
+"example": "A tabby swivels an ear, turns to meet your gaze, then gives you a slow blink and a questioning tilt.",
+"look": "Lines of amber type follow the curvature of a face. Dense capitals catch the light, punctuation holds the half tones and two emerald eyes break the colour rule.",
+"mechanism": "Lines of amber type follow the curvature of a face. Dense capitals catch the light, punctuation holds the half tones and two emerald eyes break the colour rule.",
+"form": "Displace closed latitude rings for brow, eye, nose and muzzle, then space the characters by arc length. Print each whisker as a tapering chain of dashes rooted in the cheek.",
+"surface": "Rank hand-punched five by seven letter matrices by ink coverage. Choose from this ramp using the normal and a fixed per-cell deviation, then add a small phosphor halo.",
+"optics_and_light": "Keep a long lens at eye height and use depth-tested letter cells. The letters narrow around the far cheek and disappear behind the nose as the head turns.",
+"timing": "Move one ear and shift the pupils before yawing the skull. Let the gaze settle for half a second before the slow blink, then tilt once on reopening.",
+"quality_check": "Freeze the turn halfway through. The letters must follow the bridge of the nose, and the far whiskers must emerge from behind the cheek without a gap.",
+"cheaper_fallback": "A smoothly shaded amber tabby",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Locked",
+"movement": "Turn",
+"light": "Emissive",
+"palette": [
+"#030a0c",
+"#342f28",
+"#889f88",
+"#6d5c43",
+"#9f8657"
+],
+"tags": [
+"ASCII",
+"typography",
+"cat",
+"tabby",
+"terminal",
+"glyphs",
+"phosphor",
+"blink",
+"monospace",
+"whiskers"
+]
+}

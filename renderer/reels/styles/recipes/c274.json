@@ -1,0 +1,38 @@
+{
+"id": "c274",
+"source": "cpp-3d-styles #274",
+"style": "Drafting tape coachwork",
+"example": "A black stripe runs through a thick shaving curling off the orange clay body of a motorcycle.",
+"look": "The line that defined the silhouette becomes a black spiral inside the discarded clay.",
+"mechanism": "Run the blade along a sculpted shoulder and integrate the original arc length into a narrowing spiral. Preserve the tape on the inner wall and the cutter grooves on both cut faces.",
+"form": "Sample 282 steps back along the original shoulder. Use each step length to advance the coil angle, then sweep the blade profile across it.",
+"surface": "Keep the 0.07-wide stripe in material coordinates on the inner wall. Use the same transverse grooves on the outer face and the exposed channel.",
+"optics_and_light": "Lift the lens along the curl axis as the first turn closes. Let the handles lead the eye towards the opening.",
+"timing": "Advance between frames 12 and 122, then withdraw on the local normal. Leave the first 0.126 units straight for blade clearance.",
+"quality_check": "Follow the tape around the inside turn and look for bare scored stock behind the edge. A double line means the source mask survived.",
+"cheaper_fallback": "Guide left on the stock",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#e1864c",
+"#be9769",
+"#262525",
+"#645f56",
+"#865230"
+],
+"tags": [
+"industrial design",
+"styling clay",
+"motorcycle",
+"fairing",
+"drawknife",
+"shaving",
+"profiling",
+"tape",
+"spiral",
+"clay model"
+]
+}

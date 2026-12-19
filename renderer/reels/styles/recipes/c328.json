@@ -1,0 +1,38 @@
+{
+"id": "c328",
+"source": "cpp-3d-styles #328",
+"style": "Terrazzo fault line",
+"example": "Tins with colourful labels roll from a red trolley down a sloping pavement towards an open cellar.",
+"look": "A bright chip at the edge of a polished slab turns the corner and shows a second cut through the same stone.",
+"mechanism": "Intersect small convex stones with the top and cut edges of each slab. Resolve rolling and slipping at the trolley gate, the two moving inclines and the cellar floor.",
+"form": "Intersect each casting plane with eleven half spaces per irregular stone. Repeat at spacings of 0.319, 0.164 and 0.084 units.",
+"surface": "Generate each chip once in slab coordinates. Carry its colour and mineral grain across every section before rotating the entire slab about its brass edge.",
+"optics_and_light": "Frame the wheels and the first seam together. Climb above the chute to follow the cargo while narrow reflections travel along the brass.",
+"timing": "Pitch the slabs by 0.253 and 0.367 radians. Solve the rolling contacts six times per frame using each moving surface’s velocity.",
+"quality_check": "Look under the leading tins for chips continuing onto the vertical edge. If the cut becomes plain pink, intersect the same solids with the front plane.",
+"cheaper_fallback": "Plain cement on the broken edges",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Follow",
+"movement": "Rupture",
+"light": "Daylight",
+"palette": [
+"#4f2a1c",
+"#b29a84",
+"#a15234",
+"#154038",
+"#bda95c"
+],
+"tags": [
+"terrazzo",
+"marble chips",
+"aggregate",
+"cement",
+"brass divider",
+"trolley",
+"grocery",
+"tins",
+"rolling",
+"cellar"
+]
+}

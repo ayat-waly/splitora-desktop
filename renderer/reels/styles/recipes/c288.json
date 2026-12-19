@@ -1,0 +1,39 @@
+{
+"id": "c288",
+"source": "cpp-3d-styles #288",
+"style": "Vacuum fluorescent dashboard",
+"example": "A creased parking ticket covers narrow vents beside a fan glowing turquoise behind a grille.",
+"look": "Fixed segments glow in sequence under a moving reflection while the paper outside catches the last gust.",
+"mechanism": "Sequence curved phosphor islands in three concentric banks under a wire grid. Recover the grille spacing in the folds of the slip and roll a strip of reflected light over the smoked glass.",
+"form": "Divide a sweeping blade into three radial banks and 32 angular addresses. Put a separate wire grid between anodes and cover.",
+"surface": "Sum six pulses with exponential decay of 0.659 per frame. Let a dim turquoise trace linger in each unpowered cell.",
+"optics_and_light": "Intersect the eye ray with a spherical cover and a deeper wire plane. Pull back while the broad reflection crosses the emitters.",
+"timing": "Catch the lower corner first. Sweep the folds up the sheet over 20.2 frames at the 0.132 unit slat pitch, then brake the rotor over 32 frames.",
+"quality_check": "The barcode should fold into the slots while the upper corner flaps. Check that the etched mesh stays still as the luminous cells chase each other.",
+"cheaper_fallback": "Solid rotating fan",
+"mood": "Tense",
+"scale": "Macro",
+"camera": "Pull back",
+"movement": "Flow",
+"light": "Emissive",
+"palette": [
+"#241b32",
+"#d6c2aa",
+"#355b5f",
+"#5e4a81",
+"#4cd4ce"
+],
+"tags": [
+"vacuum fluorescent",
+"VFD",
+"phosphor",
+"mint green",
+"dashboard",
+"afterglow",
+"fan",
+"vent",
+"receipt",
+"grid",
+"smoked glass"
+]
+}

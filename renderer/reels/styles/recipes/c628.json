@@ -1,0 +1,37 @@
+{
+"id": "c628",
+"source": "cpp-3d-styles #628",
+"style": "Long-shadow graphics",
+"example": "As the light drops, a red chess pawn casts a long blue shadow. Five points open into a queen’s crown.",
+"look": "Tie a small, bright object to an oversized diagonal shadow. Reserve the strongest detail for the far end of that shadow, where an unexpected second image comes into focus.",
+"mechanism": "Tie a small, bright object to an oversized diagonal shadow. Reserve the strongest detail for the far end of that shadow, where an unexpected second image comes into focus.",
+"form": "Intersect two silhouettes along different viewing directions. Run five tapered shafts from a narrow crossbar in the foot, ending each at the centre of its own bead.",
+"surface": "Use a faint rolled highlight on the red object. Keep its cast shadow a single uninterrupted navy against pale aqua.",
+"optics_and_light": "Look straight down and pull back as the sun lowers. Let the composition tilt until the crown clears the top edge with room to spare.",
+"timing": "Show the pawn alone with a short shadow. As the light lowers, fan the five shafts out between frames 68 and 88 and hold the complete crown for a second.",
+"quality_check": "Cover the red object at the last frame and count five distinct finials. Check that the dark shape remains joined to the foot as the angle of the light changes.",
+"cheaper_fallback": "Ordinary pawn with a short contact shadow",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#cbebea",
+"#143761",
+"#ec3140",
+"#7695a9",
+"#b85f70"
+],
+"tags": [
+"hard shadow",
+"chess",
+"graphic design",
+"anamorphic sculpture",
+"promotion",
+"silhouette",
+"queen",
+"pawn",
+"negative space"
+]
+}

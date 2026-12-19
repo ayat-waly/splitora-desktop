@@ -1,0 +1,43 @@
+{
+"id": "c503",
+"source": "cpp-3d-styles #503",
+"style": "Wet streets at night",
+"example": "A red tram sweeps its headlamp across a flooded crossing, then the signal turns green.",
+"look": "A headlamp pulls a broken column of gold through long streaks of red and turquoise on rain-blackened asphalt.",
+"mechanism": "A headlamp pulls a broken column of gold through long streaks of red and turquoise on rain-blackened asphalt.",
+"form": "Build a deep street with shop windows set back from the kerb and small signs projecting out above the road. Carry the vehicle on a pair of wheel assemblies following the same curve as the rails.",
+"surface": "Keep aggregate, worn paint and polished steel fixed in world space. Vary the thickness of standing water over the aggregate and disturb the puddles with expanding rings.",
+"optics_and_light": "Pair a lens 63 cm above the road with a virtual lens equally far below it. Filter the lower view through the local water slope and spread each reflection vertically in proportion to roughness.",
+"timing": "Let the headlight approach almost head-on for two seconds before its reflection swings left. Clear the crossing by five seconds, then change the signal and its reflection together.",
+"quality_check": "Follow the headlamp over the stripes. The glow should break over the paint and lengthen again in water, with the wheels still planted on the rails.",
+"cheaper_fallback": "Dry tarmac under the same lights",
+"mood": "Dreamlike",
+"scale": "Street",
+"camera": "Locked",
+"movement": "Turn",
+"light": "Night",
+"palette": [
+"#1f2425",
+"#2f545d",
+"#533a31",
+"#7a6d58",
+"#c2b088"
+],
+"tags": [
+"night photography",
+"rain",
+"reflection",
+"wet pavement",
+"neon",
+"tram",
+"railway",
+"traffic lights",
+"headlight",
+"asphalt",
+"street photography",
+"urban",
+"puddles",
+"city lights",
+"realism"
+]
+}

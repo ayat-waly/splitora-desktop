@@ -1,0 +1,43 @@
+{
+"id": "c278",
+"source": "cpp-3d-styles #278",
+"style": "Chiaroscuro cinematography",
+"example": "A red-nosed clown touches a tear at the corner of his painted smile, half his face in shadow.",
+"look": "The nose splits a bright mask from a dark cheek while a fingertip casts the first sign of its arrival.",
+"mechanism": "Sweep a shielded amber key across a relief model of the face. Make the cheek dent and the painted corner travel with the fingertip as the shadow climbs into the light.",
+"form": "Loft the skull through 21 stations. Use one cheek function for the skin, the wet track and the fingertip target.",
+"surface": "Break the rouge edge with two scales of noise in cheek coordinates. Cut a pale channel behind the moving bead.",
+"optics_and_light": "Aim a 51.2 mm lens past the shadow cheek. Let a side light pick out the nose, with cool bounce near two per cent.",
+"timing": "The tear takes 47 frames to cut the paint. Hold the eyelids shut for nine frames as the pad pushes the cheek up.",
+"quality_check": "Look for a separate finger shadow under the tear. If the opposite cheek reads as brightly as the nose, cut frontal fill.",
+"cheaper_fallback": "Fill raised to the key",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Gesture",
+"light": "Chiaroscuro",
+"palette": [
+"#190806",
+"#dfbc88",
+"#532e19",
+"#b85329",
+"#8f724f"
+],
+"tags": [
+"moving cast-shadow portraiture",
+"chiaroscuro",
+"tenebrism",
+"low-key portraiture",
+"footlight",
+"clown",
+"theatre",
+"tear",
+"makeup",
+"knuckles",
+"velvet",
+"face",
+"side lighting",
+"portrait",
+"lit face"
+]
+}

@@ -1,0 +1,39 @@
+{
+"id": "c225",
+"source": "cpp-3d-styles #225",
+"style": "Arts and Crafts",
+"example": "Carved wooden thrushes perch among red strawberries and white flowers on the back of a bench.",
+"look": "A repeating oak ornament breaks rank. Sunlight slips through the hole that its carved bird leaves behind.",
+"mechanism": "Pierce the rails with a repeat of lobed leaves and fruit. Carve the wings in overlapping scallops and carry the oak grain on each joint through raking light.",
+"form": "Set out 1.48-unit bays between pegged posts. Interlace tapering branches, scalloped leaves and feather relief so the moving subject completes one arch.",
+"surface": "Cut veins down the ridges. Rotate growth rings and pores with each working joint, exposing warm oak through the worn red and green stains.",
+"optics_and_light": "Rake the relief from high camera left. Open at 56.5 degrees across three bays and slip through the centre as the focus moves behind it.",
+"timing": "Stretch the stem until frame 38, then release its damped recoil over four frames. Give the second beak the fruit from 115.",
+"quality_check": "Look for a single bird emerging from a pair of mirrored arches. If the leaded panes compete with the carving, widen the aperture.",
+"cheaper_fallback": "Plain spindles and a fruiting twig",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Fly through",
+"movement": "Flight",
+"light": "Daylight",
+"palette": [
+"#683f21",
+"#af6f37",
+"#87824e",
+"#ecde9c",
+"#444c2c"
+],
+"tags": [
+"Arts and Crafts",
+"British Arts and Crafts",
+"wood carving",
+"pierced oak",
+"botanical repeat",
+"stained wood",
+"thrush",
+"strawberry",
+"openwork",
+"furniture",
+"nest"
+]
+}

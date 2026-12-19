@@ -1,0 +1,38 @@
+{
+"id": "c235",
+"source": "cpp-3d-styles #235",
+"style": "Open bite etching",
+"example": "A tiny blue hippo yawns beside a brass plughole, showing curved white tusks and a pink tongue.",
+"look": "A pale wipe opens the centre of each acid bite and leaves broken banks of blue ink round its edges.",
+"mechanism": "Expose broad areas of the plate from lit relief and broken ground. Measure inwards from the edge of each bite, letting the wipe clear the middle and leave a ragged ink reservoir along the perimeter.",
+"form": "Keep the upper and lower jaws on a common pivot. Stretch a soft palate between them so the widest opening still has depth.",
+"surface": "Break a relief field with two scales of grain. Threshold at 0.31 and 0.71, then sweep in both directions to measure distance from each boundary.",
+"optics_and_light": "Use high left light to expose broad shapes. Taper the ink across roughly five supersamples at each bitten edge and leave the enamel pale.",
+"timing": "Lower the water 62.7 units over frames 5–101. Start the yawn at 73 as the last ring of water pulls away.",
+"quality_check": "Compare the pale tongue and flank with their dark, ragged rims. If either looks uniformly dark, increase the wipe inside each bite.",
+"cheaper_fallback": "Uniformly filled bites",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#ece9c4",
+"#94a595",
+"#5c6d69",
+"#223844",
+"#a57f57"
+],
+"tags": [
+"etching",
+"open bite",
+"intaglio",
+"plate tone",
+"aquatint",
+"hippo",
+"bath",
+"drain",
+"water",
+"yawn"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c191",
+"source": "cpp-3d-styles #191",
+"style": "Low tide semaphore",
+"example": "A fiddler crab raises one huge pale claw above a crowd of orange crabs on wet sand.",
+"look": "A field of slim coral edges opens into ivory fans and repeats in the channels between mud banks.",
+"mechanism": "Turn a flattened, toothed pincer edge-on between arm lifts. Reflect the entire colony with a camera mirrored across the waterline and show the reflection through the low spots in a mud mesh.",
+"form": "Give the palm a flattened section and sweep two separate curved pincers with opposing teeth. Build the arm and wrist as separate joints.",
+"surface": "Graduate the palm from coral to ivory. Warm the thinner ends by transmitting the low sun through their edges.",
+"optics_and_light": "Mirror the camera about the water plane and distort that view slightly along the ripples. Hide it where mud breaks the surface.",
+"timing": "Twist the wrist through 1.42 radians between beats. Let the smaller dancer take 19 steps and delay its lift until frame 105.",
+"quality_check": "The leading claw and its neighbours should look like narrow leaves. Lock the wrist to expose the broad white palm throughout the beat.",
+"cheaper_fallback": "Palms fixed broadside",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Gesture",
+"light": "Sunset",
+"palette": [
+"#c49583",
+"#7d626e",
+"#f5d5a2",
+"#8c483e",
+"#cc6e3d"
+],
+"tags": [
+"fiddler crab",
+"claw",
+"courtship",
+"mudflat",
+"semaphore",
+"reflection",
+"water",
+"sunset",
+"crustaceans",
+"crowd"
+]
+}

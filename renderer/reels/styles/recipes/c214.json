@@ -1,0 +1,39 @@
+{
+"id": "c214",
+"source": "cpp-3d-styles #214",
+"style": "Chisel charcoal",
+"example": "A black excavator digs into pale chalk with the white sun behind its jointed arm.",
+"look": "A compressed square edge and a powdery tail give each dark plane the weight of a dragged charcoal stick.",
+"mechanism": "Drag two sizes of square charcoal stamp along each face. Break the bank into shared wedges and carry the loosened stones in the curling bucket.",
+"form": "Join neighbouring facets along shared vertices. At contact, release wedges from that mesh and transfer them to the moving tool.",
+"surface": "Compress the first 11% of each drag, then skip over the grain in the final third. Cross it with marks about 3.8 times shorter.",
+"optics_and_light": "Correct each face’s stroke coordinates for perspective. Start low with a 44° vertical field and tilt into the backlight as the load rises.",
+"timing": "Strike at frame 48. Delay each successive fracture by about 3.7 frames and begin lifting at 87, after the last row has loosened.",
+"quality_check": "Look for broad strokes across the sky and short strokes on the teeth. If the marks swim, anchor their axes to each moving face.",
+"cheaper_fallback": "Smooth face values",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Tilt",
+"movement": "Rupture",
+"light": "Backlit",
+"palette": [
+"#dad5c5",
+"#908a80",
+"#b5b0a2",
+"#292729",
+"#5c5754"
+],
+"tags": [
+"charcoal",
+"chisel",
+"drawing",
+"chalk",
+"mining",
+"quarry",
+"excavator",
+"shovel",
+"earth",
+"dust",
+"monochrome"
+]
+}

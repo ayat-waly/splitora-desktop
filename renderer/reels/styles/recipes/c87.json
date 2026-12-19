@@ -1,0 +1,38 @@
+{
+"id": "c87",
+"source": "cpp-3d-styles #87",
+"style": "Basalt shadow relief",
+"example": "A red glove holds a tiny gold key beside a giant black key on a golden disc.",
+"look": "An ordinary shadow rears up in black columns and throws a second shadow of its own.",
+"mechanism": "Project the bow, shaft and teeth from a point lamp onto a brass lock. Raise individual jointed prisms along the projection and sink them as the paired doors part.",
+"form": "Project the moving silhouette through a point source at 4.3 times life size. Test hexagon centres against its signed distance in rotating coordinates.",
+"surface": "Stagger rows 16.5 units apart with a horizontal pitch of 11√3. Trim the nominal 11-unit radius to 10.703 and bevel each top to 76 percent.",
+"optics_and_light": "Light the dark extrusion from high left across a warm receiver. Reserve a second, near-axis light for the original silhouette.",
+"timing": "Let the relief rise in a wave from the handle while the hand steadies, then rotate both from frames 58 to 82.",
+"quality_check": "Look under the shaft for a separate long shadow. If the bow fills in, reduce cell radius before widening the cut.",
+"cheaper_fallback": "Cast shadow alone",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Push in",
+"movement": "Turn",
+"light": "Chiaroscuro",
+"palette": [
+"#242a34",
+"#4c4035",
+"#815137",
+"#ba894a",
+"#f3d769"
+],
+"tags": [
+"shadow",
+"basalt",
+"relief",
+"castle",
+"key",
+"prisms",
+"gates",
+"brass",
+"stone",
+"sunrise"
+]
+}

@@ -1,0 +1,37 @@
+{
+"id": "c102",
+"source": "cpp-3d-styles #102",
+"style": "Continuous vermilion contour",
+"example": "A pole vaulter drawn in red lines hangs head down over a striped crossbar before a pale grey crowd.",
+"look": "A single line travels round the joints and tightens to hairline pressure as it changes direction.",
+"mechanism": "Carry one red path from shoulder to wrist, around the fingers and back along the inside edge, continuing around the torso and legs. Fit both grips to a circular arc of fixed length through the plant.",
+"form": "Solve the skeleton first. Carry one path down the outer muscle, around the extremity and back up the inside of the limb.",
+"surface": "Use the cross product of bone and sight line for the visible edge. Give a leading spiral the first 36% of the limb.",
+"optics_and_light": "Keep the moving line saturated against a pale stadium. Rise above the action at the clearance so the near upright moves aside.",
+"timing": "Bend a 4.63 unit circular arc through 2.1 radians and back over 53 frames. Release the low hand first.",
+"quality_check": "Follow the stroke from hip to shoe where the foot grazes the bar. Disconnected hoops mean the turn ended before the long edge.",
+"cheaper_fallback": "Separate cross sections",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Daylight",
+"palette": [
+"#e2e0cb",
+"#d6a995",
+"#4e7976",
+"#c9715f",
+"#cf4431"
+],
+"tags": [
+"one line",
+"continuous line",
+"red ink",
+"contour",
+"gesture drawing",
+"pole vault",
+"athlete",
+"stadium",
+"athletics"
+]
+}

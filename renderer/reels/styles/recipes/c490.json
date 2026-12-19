@@ -1,0 +1,39 @@
+{
+"id": "c490",
+"source": "cpp-3d-styles #490",
+"style": "Blind cane terrain",
+"example": "A six-legged metal robot extends a dangling probe beyond the last glowing green step.",
+"look": "The staircase exists in luminous fragments exactly as far as the machine has touched.",
+"mechanism": "Record the first contact in each coarse height cell and build the visible surface from those cells alone. Search the sampled strip for two stable front footholds and solve each knee from its planted toe.",
+"form": "Space spring contacts 0.17 units apart. Give every struck cell two triangles and drop a tapered skirt along each unsampled boundary.",
+"surface": "Store the first touch frame with the height. Fade the turquoise flash exponentially over 12.5 frames and warm the cells under each foot.",
+"optics_and_light": "Shoot the fully extended coil in profile. Rise and move around the front to expose the lateral reach and the open space beneath it.",
+"timing": "Let the central probe fall 1.403 units. Before the next stride, search only contacted cells for two footholds separated by at least 0.65.",
+"quality_check": "The red tip should hang in open air. Compare the full stair and check that even the intact far ledge stays hidden until first contact.",
+"cheaper_fallback": "Complete staircase in continuous light",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Balance",
+"light": "Emissive",
+"palette": [
+"#091518",
+"#337a6d",
+"#5e553f",
+"#d1a35a",
+"#9b3e2c"
+],
+"tags": [
+"tactile map",
+"robot",
+"hexapod",
+"inverse kinematics",
+"blind cane",
+"spring",
+"staircase",
+"terrain scanning",
+"height field",
+"brass",
+"foot placement"
+]
+}

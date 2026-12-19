@@ -1,0 +1,38 @@
+{
+"id": "c445",
+"source": "cpp-3d-styles #445",
+"style": "Expressionism",
+"example": "A wide-eyed man opens his mouth in alarm as a small orange crab clings to his ear.",
+"look": "The grimace travels through the room, bending doorposts and biting black strokes into acidic colour.",
+"mechanism": "Chisel exaggerated planes into the head, then drive a shared shear of the cheekbones, cabinet and bands of acid light from the opening eyes. Vary the black edge pressure with diagonal brush grain.",
+"form": "Give the face sharp malar planes, asymmetrical brows and an independent jaw. Anchor a moving prop in the local frame of the ear.",
+"surface": "Drag two scales of oblique brush grain through the pigment. Widen the broken black contour where the local bristles clump.",
+"optics_and_light": "Apply the same shear to the face and the set before projection. Amplify it beyond 92 mm from the central axis.",
+"timing": "Open the eyes at 53%, then drop the jaw at 64%. Let the painted architecture register the shock before the mouth opens.",
+"quality_check": "Check the steep bottle shelf against the level control. If the actor seems to rotate alone, increase the displacement with depth.",
+"cheaper_fallback": "Steady room and even edges",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Chiaroscuro",
+"palette": [
+"#1c1824",
+"#3d684b",
+"#d4b06d",
+"#b4452a",
+"#bfc23f"
+],
+"tags": [
+"German Expressionism",
+"expressionist painting",
+"acid colour",
+"black contours",
+"barber",
+"crab",
+"mirror",
+"scream",
+"distortion",
+"impasto"
+]
+}

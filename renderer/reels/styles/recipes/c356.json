@@ -1,0 +1,37 @@
+{
+"id": "c356",
+"source": "cpp-3d-styles #356",
+"style": "Filipino capiz shell windows",
+"example": "A girl in blue grips a window handle as a chick’s enormous shadow fills the glowing panes.",
+"look": "Each square of capiz carries its own fine oyster rings and cloudy pearl sheen. A moving shadow stays legible across the shifting lattice.",
+"mechanism": "Bend each capiz square around a different growth axis. Vary the spacing of fine oyster ridges, scatter cool light through cloudy nacre and attenuate lamplight again where two timber grids overlap.",
+"form": "Fit a 16 by 16 mesh inside each 0.571 unit square. Bend it slightly around its own shell axis and mount the panels on separate rails.",
+"surface": "Vary the age, rotation and growth origin per valve. Modulate 10 to 31 ridges per pane width with cloudy crescents, fine rays and patches of nacre.",
+"optics_and_light": "Set the rails at depths 0.602 and 0.771. Scatter cool skylight over warm transmitted lamplight, attenuating it again at the overlap.",
+"timing": "Let the shadow travel before sliding the front window over frames 53 to 94. Move the subject towards the sill as the gap opens.",
+"quality_check": "Look for fine, irregular arcs crossing the silhouette and deeper amber at the overlap. Reduce radial streaks if they read as woven fibres.",
+"cheaper_fallback": "Uniform frosted panes",
+"mood": "Tender",
+"scale": "Room",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Transmitted",
+"palette": [
+"#2a1c18",
+"#46494f",
+"#be936f",
+"#844e2f",
+"#e0cd9d"
+],
+"tags": [
+"Filipino capiz",
+"capiz shell",
+"Philippine windows",
+"oyster shell",
+"nacre",
+"sliding window",
+"chick",
+"shadow",
+"lantern"
+]
+}

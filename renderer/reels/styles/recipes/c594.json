@@ -1,0 +1,38 @@
+{
+"id": "c594",
+"source": "cpp-3d-styles #594",
+"style": "Newspaper comic strip",
+"example": "A hound blows a pink bubble in the first panel, nearly disappears behind it in the second and wears it in the third.",
+"look": "Keep the setup, escalation and punch line visible together. Let the earlier characters glance towards the last panel when its action overtakes theirs.",
+"mechanism": "Keep the setup, escalation and punch line visible together. Let the earlier characters glance towards the last panel when its action overtakes theirs.",
+"form": "Give three identical sculpts separate poses behind solid gutter rails. Inflate a closed shell from the muzzle and replace it at impact with a draped surface whose lower edge stretches into drops.",
+"surface": "Use the paper for highlights and reserve near-black for broad contours. Lay a stationary angled dot screen into the shadow tones of all three sets.",
+"optics_and_light": "Use a long lens across three equally spaced stages, each clipped at its own black rails. Leave a cream border around the strip.",
+"timing": "Start the bubbles at 9, 34 and 61. Let the last one outgrow the middle one before frame 83, then snap the ears up and drag the sticky hem down.",
+"quality_check": "Watch each gutter as the third bubble peaks. No pink should leak into the middle frame and all three stages of the joke should still read in the final image.",
+"cheaper_fallback": "One close-up with a continuous action",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Locked",
+"movement": "Rupture",
+"light": "Studio",
+"palette": [
+"#e4a457",
+"#efe8ce",
+"#7a5748",
+"#70bcaf",
+"#de6086"
+],
+"tags": [
+"comic strip",
+"newspaper",
+"gutter",
+"panels",
+"halftone",
+"newsprint",
+"bubble gum",
+"puppy",
+"visual joke",
+"spot colour"
+]
+}

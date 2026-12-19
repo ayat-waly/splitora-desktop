@@ -1,0 +1,35 @@
+{
+"id": "c2",
+"source": "cpp-3d-styles #2",
+"style": "Pulled amber",
+"example": "Glossy strands of caramel stretch between the broken halves of a chocolate bar flecked with gold and salt.",
+"look": "Glossy webs break down into fine threads between rough solids.",
+"mechanism": "Attach a sagging translucent sheet and individual threads to matching fracture faces. Gather thickness and reflections around each opening as it grows, then retract the torn edges and shed drops at the necks.",
+"form": "Join matching rough fracture faces with a perforated membrane and retracting threads. Pool torn film in a bead along the receding edge.",
+"surface": "Run bright reflections around the openings and leave granular crumbs on both banks to contrast with smooth toffee.",
+"optics_and_light": "Use a dark warm field behind the strand highlights so even a single hairline survives.",
+"timing": "Start thinning each neck 12% of the shot before its own failure and stagger the breaks.",
+"quality_check": "Look for dark windows inside the amber sheet. Enlarge the openings before reducing thread thickness if they merge.",
+"cheaper_fallback": "Caramel without wet reflections or transmission",
+"mood": "Kinetic",
+"scale": "Macro",
+"camera": "Track",
+"movement": "Rupture",
+"light": "Studio",
+"palette": [
+"#230a04",
+"#461c0e",
+"#844e32",
+"#b65f1d",
+"#d29149"
+],
+"tags": [
+"caramel",
+"chocolate",
+"viscosity",
+"stretch",
+"sugar",
+"fracture",
+"gold leaf"
+]
+}

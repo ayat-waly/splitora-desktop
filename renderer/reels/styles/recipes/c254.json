@@ -1,0 +1,38 @@
+{
+"id": "c254",
+"source": "cpp-3d-styles #254",
+"style": "A lake on one eyelid",
+"example": "An alligator’s golden eye peers over the waterline, its narrow black pupil reflected in the ripples.",
+"look": "The trees remain outside the eye while a milky membrane overtakes the pupil from within.",
+"mechanism": "Refract the recessed iris through a convex cornea and move the curved scattering edge across it. Reflect a cypress stand at the wet interfaces and fold the visible eye into the creek at grazing incidence.",
+"form": "Set a recessed moving dish at depth 0.505 inside a convex cap of radius 0.954. Shape the surrounding relief around an asymmetric aperture.",
+"surface": "Vary the opacity of the crossing membrane with stretched noise. Anchor the radial fibres on the dish so a glance leaves the highlights in place.",
+"optics_and_light": "Use a refraction ratio of 0.749 and sample one cylindrical panorama separately with the film normal and the bowed membrane normal.",
+"timing": "Send the first sweep across in 11 frames, allow a last saccade, then repeat the sweep just ahead of the flood.",
+"quality_check": "The advancing edge divides the pupil from its gold fringe. If the trees slip with the iris, rotate only the refracted ray into gaze space.",
+"cheaper_fallback": "Clear inner membrane",
+"mood": "Tense",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#141f19",
+"#364732",
+"#667951",
+"#908d50",
+"#e0c460"
+],
+"tags": [
+"alligator",
+"eye",
+"nictitating membrane",
+"water",
+"tree reflection",
+"iris",
+"wet scales",
+"refraction",
+"blackwater",
+"cypress"
+]
+}

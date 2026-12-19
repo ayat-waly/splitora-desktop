@@ -1,0 +1,38 @@
+{
+"id": "c345",
+"source": "cpp-3d-styles #345",
+"style": "A cave hung with fishing lines",
+"example": "A golden moth spreads four spotted wings beneath hanging strands of glowing blue droplets.",
+"look": "Each bead carries a diminishing copy of the light hanging above its strand.",
+"mechanism": "Span an elastic web between fixed ends and attach threads to its displaced knots. Sum nearby emissions at each drop and place a small reflected and inverted highlight inside the curved rim.",
+"form": "Anchor an elastic span at both ends. Attach each vertical line to a displaced point and keep a fixed bead count through the deflection.",
+"surface": "Use elliptical beads 1.24 times taller than wide. Add a bright upper glint, a softer inverted one and a narrow rim.",
+"optics_and_light": "Sum source contributions inside a squared radius of 2.83 with inverse squared distance falloff. Keep a separate direct term for the parent strand.",
+"timing": "Match the approaching subject to the last knot at frame 54. Dampen horizontal recoil separately from the downward sag.",
+"quality_check": "The central chain should stay legible all the way to the insect. If the lights alone stand out, strengthen the parent source term.",
+"cheaper_fallback": "Unlit beads and silk",
+"mood": "Dreamlike",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Collision",
+"light": "Emissive",
+"palette": [
+"#132634",
+"#255d73",
+"#41acbf",
+"#dda83e",
+"#8e7854"
+],
+"tags": [
+"glowworm",
+"cave",
+"moth",
+"bioluminescence",
+"silk",
+"insect",
+"droplets",
+"sticky thread",
+"caustic",
+"glint"
+]
+}

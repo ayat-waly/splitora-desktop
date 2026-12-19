@@ -1,0 +1,37 @@
+{
+"id": "c330",
+"source": "cpp-3d-styles #330",
+"style": "Waterline fragrance",
+"example": "Water splashes in a crown around the stopper of an amber flask with a red seal.",
+"look": "A straight boundary cuts the seal in two and the same optics scatter its colour through the rising wave.",
+"mechanism": "Trace through the front wall of water or the deformed top interface into a rounded glass box. Refract again to the recessed seal and drive the annular crown from impact.",
+"form": "Start with a rounded glass box and a seal recessed 0.185 units inside the face. Sculpt an annular water mesh at impact.",
+"surface": "Compute the embossed rosette where the transmitted ray reaches the seal. Keep the gold border and red wax together in that plane.",
+"optics_and_light": "Use indices 1.333 and 1.55 for water and glass. Test for a second interface where a ray leaves the thin splash.",
+"timing": "Accelerate the bottle into the plinth around frame 81. Crest the wave twelve frames later and send smaller drops along staggered arcs.",
+"quality_check": "Compare the two halves of the red seal across the black edge. If they align, check the index and the angle through the front wall.",
+"cheaper_fallback": "Air index through the water",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Impact",
+"light": "Transmitted",
+"palette": [
+"#122e39",
+"#2f6a7b",
+"#cf9543",
+"#a0cccb",
+"#b24f43"
+],
+"tags": [
+"perfume",
+"refraction",
+"glass bottle",
+"waterline",
+"underwater",
+"crown splash",
+"seal",
+"product photography",
+"liquid"
+]
+}

@@ -1,0 +1,37 @@
+{
+"id": "c255",
+"source": "cpp-3d-styles #255",
+"style": "Box-shaped pressure waves",
+"example": "Rippling bands of blue light frame a painted drum between two market stalls lined with yellow fruit.",
+"look": "A tunnel of warped sunlight sends the canopies flying one bay at a time.",
+"mechanism": "Intersect the camera rays with six expanding rounded squares in the street. Bend the sampled masonry along each steep rim and send the same arrival time through the canvas, brass hinges and airborne fruit.",
+"form": "Launch six rounded sections at 6.68 frame intervals. Open the first half-width from 0.59 to 2.2 over 21 frames.",
+"surface": "Evaluate signed distance to each crest in its tilted local plane. Separate the red and blue sampling offsets by factors of 1.16 and 0.88.",
+"optics_and_light": "Reject intersections behind foreground geometry and scale the bend by focal length over depth. Keep a clean view straight through the centre.",
+"timing": "Advance the front 0.144 units per frame after frame 19. Stagger each fruit by distance and hold one hero until the shutters meet at frame 115.",
+"quality_check": "At frame 58 the paving should refract under the lowest crest while the nearer fruit remains sharp. Check depth rejection at stall edges.",
+"cheaper_fallback": "Impacts in clear air",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Track",
+"movement": "Impact",
+"light": "Daylight",
+"palette": [
+"#1f3338",
+"#b29c7e",
+"#76422c",
+"#78b4b8",
+"#bc8c26"
+],
+"tags": [
+"refraction",
+"sound waves",
+"pressure",
+"shockwave",
+"market",
+"bass drum",
+"striped awnings",
+"watermelon",
+"marching band"
+]
+}

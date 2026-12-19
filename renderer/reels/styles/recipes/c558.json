@@ -1,0 +1,37 @@
+{
+"id": "c558",
+"source": "cpp-3d-styles #558",
+"style": "Split-screen match cut",
+"example": "A ping-pong ball bounces off a bat, springs off a boxing glove and lands sunny-side up.",
+"look": "Three sets share the same horizon. A single yellow ball crosses both joins and changes its meaning when it lands.",
+"mechanism": "Three sets share the same horizon. A single yellow ball crosses both joins and changes its meaning when it lands.",
+"form": "Give each vertical strip one prop with a clear silhouette and room overhead for the pass. Place the striker, spring and receiver along one continuous trajectory.",
+"surface": "Contrast stippled rubber, glossy leather and a dark pan against three pastel walls. Keep yellow for the travelling prop and its final double.",
+"optics_and_light": "Match the three long lenses and keep the light at camera left. Render both halves of the passing ball from one clock.",
+"timing": "Start with two practice bounces. The glove winds down under load before returning the ball, then the pan tips up to show the egg.",
+"quality_check": "Step through both joins and the glove compression. The moving circle must stay whole and sit against the glove at the lowest point.",
+"cheaper_fallback": "Three separate tabletop demonstrations",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Locked",
+"movement": "Impact",
+"light": "Studio",
+"palette": [
+"#a798e6",
+"#5dd9ca",
+"#f58c7b",
+"#30374c",
+"#fc2429"
+],
+"tags": [
+"split screen",
+"triptych",
+"match on action",
+"visual pun",
+"colour blocking",
+"table tennis",
+"boxing glove",
+"fried egg",
+"comedy"
+]
+}

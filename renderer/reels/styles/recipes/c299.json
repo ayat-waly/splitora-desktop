@@ -1,0 +1,38 @@
+{
+"id": "c299",
+"source": "cpp-3d-styles #299",
+"style": "Split-level underwater photography",
+"example": "A swimmer in a yellow cap grins through pink goggles, one eye magnified beneath the waterline.",
+"look": "A moving waterline reveals two sizes of the same face, with the dry eye briefly smaller than its submerged twin.",
+"mechanism": "Trace air and water rays on opposite sides of a travelling meniscus. Refract the submerged field through a flat port and the eye through a second curved shield.",
+"form": "Build both sides of the boundary in one perspective. Give the eyecup an independent transform and constrain the fingers to its rim.",
+"surface": "Recover the glass image from a second depth pass. Sweep intersecting bands of caustic light over the underwater image.",
+"optics_and_light": "Refract through a flat port using index 1.333. Bend the reflection across a narrow moving crest. If the camera tilts, centre vertical refraction on the projected horizon and preserve opaque colour and depth for the submerged rays.",
+"timing": "Peel the eyecup over 27 frames. Bring the crest to one brow as the stream breaks into separate drops.",
+"quality_check": "The waterline should divide the two eyes. Compare the submerged rim diameter against the straight-ray control while the dry rim stays fixed.",
+"cheaper_fallback": "Straight rays below the surface",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Locked",
+"movement": "Reveal",
+"light": "Underwater",
+"palette": [
+"#8cd6e1",
+"#718189",
+"#dcca97",
+"#a76d5f",
+"#edcd4e"
+],
+"tags": [
+"over-under photography",
+"split shot",
+"half underwater",
+"flat port",
+"refraction",
+"swimmer",
+"goggles",
+"pool",
+"meniscus",
+"caustics"
+]
+}

@@ -1,0 +1,37 @@
+{
+"id": "c159",
+"source": "cpp-3d-styles #159",
+"style": "Awnings after rain",
+"example": "Water pours from a blue and white striped awning onto a yellow hat beside a fruit stall.",
+"look": "A patch of reflected sky slips across striped canvas, curls off the edge and crushes the brim of a straw hat.",
+"mechanism": "Solve a free water level on the buckled canopy, then debit the flow over its wet lip. Follow each strip down to a hat brim that deforms under the arriving sheet.",
+"form": "Sample the supporting surface in 58 by 46 cells. Find the free level by bisecting against the stored volume, starting here with 166 litres.",
+"surface": "Intersect the rippled free surface with the moving cloth. Mix refracted colour with sky, windows and a rising grazing reflection.",
+"optics_and_light": "Track sideways and lower the eye from 5.36 to 3.73 metres, trading a clear view of the basin for the waterfall profile.",
+"timing": "Subtract the integrated lip flow every frame. Backtrack each strip by up to 0.478 seconds to recover its launch position and speed.",
+"quality_check": "Look for the shrinking basin, a connected jet and a buckled brim. Drive the impact from discharge about ten frames earlier.",
+"cheaper_fallback": "Canopy fixed at its initial sag",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Track",
+"movement": "Flow",
+"light": "Reflected",
+"palette": [
+"#695749",
+"#363936",
+"#9a5a3c",
+"#cecbb0",
+"#528a94"
+],
+"tags": [
+"rain",
+"spill",
+"water",
+"market",
+"awning",
+"canvas",
+"hats",
+"hydrostatics",
+"fluid"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c385",
+"source": "cpp-3d-styles #385",
+"style": "Stroboscopic whirl",
+"example": "A red and white striped shaft bends upwards through a metal hoop between two green machines.",
+"look": "A gauge needle climbs as crisp stripes appear to turn slowly on a shaft that bows through resonance.",
+"mechanism": "Drive the first bending mode with rotating eccentricity. Follow a phase crossing with a narrow shutter, accumulating chalk from contact pressure on the moving shaft.",
+"form": "Represent both transverse deflections with a half cosine between fixed bearings. Use a radial contact spring when displacement exceeds 1.171 units inside the collar.",
+"surface": "Wrap a diagonal helix in material angle. Integrate powder against contact load and roughen its edges with noise fixed to the rotating shaft.",
+"optics_and_light": "Solve for the nearest phase crossing with three Newton steps. Expose seven samples across 0.096 radians and test each against the stationary machinery.",
+"timing": "Advance the phase mark by 0.141 radians per simulation frame. Use 128 steps per frame to resolve contact as speed passes 8.617 radians per frame.",
+"quality_check": "The red helix should stay crisp where it brushes the top of the chalk. A full-frame exposure turns the same bend into a translucent spindle.",
+"cheaper_fallback": "Continuous shaft exposure",
+"mood": "Kinetic",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Turn",
+"light": "Daylight",
+"palette": [
+"#1d2f2c",
+"#80a292",
+"#47645a",
+"#c8b994",
+"#98512d"
+],
+"tags": [
+"strobe",
+"whirl",
+"critical speed",
+"bending",
+"resonance",
+"shaft",
+"chalk",
+"striped",
+"bearing",
+"slow motion"
+]
+}

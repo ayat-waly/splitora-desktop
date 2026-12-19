@@ -1,0 +1,37 @@
+{
+"id": "c269",
+"source": "cpp-3d-styles #269",
+"style": "Standing-wave parquet",
+"example": "A blue swan and a white swan face each other across waves in a polished wooden ballroom floor.",
+"look": "A gilt border buckles into mountains and still reads as one continuous band of inlay.",
+"mechanism": "Add two fixed cavity modes to a single parquet mesh. Read the same function at each runner, ease the breast towards the local normal and close both neck curves against one moving target.",
+"form": "Raise a 156 by 133 grid with two standing modes. Sample its height under both runners and tilt the body 73 percent towards the normal.",
+"surface": "Cut a diamond band into the undeformed board coordinates at radius 4.41. Cross the grain at each change of plank direction.",
+"optics_and_light": "Let reflections of the organ move up the slopes. Shade the troughs with violet fill so the darkest veneers stay distinct.",
+"timing": "Drive alternating pipes at 0.142 and 0.168 radians per frame. Settle both modes before bringing the dancers to one shared contact point.",
+"quality_check": "At frame 42 the band climbs the rear crest and turns under the nearer bird. Sliding diamonds suggest projected texture coordinates.",
+"cheaper_fallback": "Rigid parquet under the dancers",
+"mood": "Tender",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Flow",
+"light": "Chiaroscuro",
+"palette": [
+"#603323",
+"#9e5630",
+"#372531",
+"#ebc74f",
+"#d0b6a7"
+],
+"tags": [
+"parquet",
+"wood inlay",
+"organ",
+"standing waves",
+"swans",
+"ballroom",
+"music box",
+"waltz",
+"skating"
+]
+}

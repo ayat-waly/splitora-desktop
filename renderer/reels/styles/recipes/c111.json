@@ -1,0 +1,37 @@
+{
+"id": "c111",
+"source": "cpp-3d-styles #111",
+"style": "Sheared velvet downhill",
+"example": "A tiny skier in a knitted red jumper leaves twin pale tracks across a blue velvet cushion.",
+"look": "Clipped velvet turns silver where the moving edge combs against the nap.",
+"mechanism": "Plant clipped tufts in cloth coordinates and bend the nap along two swept ski edges. Aim a narrow lobe along those fibres so each turn leaves a silver memory.",
+"form": "Scatter tufts on a fixed 0.023 grid. Lower the substrate inside each stroke and raise the outside fibres at the moving pressure front.",
+"surface": "Recompute the nap at each root from the path and current ski position. Divide lateral error by the path tangent length to recover stroke width.",
+"optics_and_light": "Square the half vector’s projection onto the fibre, subtract from one and raise to the eighth power. A grazing view separates the ridges.",
+"timing": "Leave the centre combed and concentrate the standing wave 0.68 units behind the contact. Stop stamping when the load lifts.",
+"quality_check": "Both silver trails should turn smoothly beneath the tails. In the fixed nap control the same edges should pass without a wake.",
+"cheaper_fallback": "Fixed nap and reflection",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Studio",
+"palette": [
+"#31598b",
+"#907767",
+"#e4be66",
+"#99c4e2",
+"#c94128"
+],
+"tags": [
+"velvet",
+"pile",
+"nap",
+"fibres",
+"tracks",
+"skiing",
+"upholstery",
+"anisotropic reflection",
+"miniature"
+]
+}

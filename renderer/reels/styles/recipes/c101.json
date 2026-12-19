@@ -1,0 +1,38 @@
+{
+"id": "c101",
+"source": "cpp-3d-styles #101",
+"style": "Two-colour shadow volumes",
+"example": "A kneeling railway guard holds red and blue discs beside a shaggy dog lit in pink and violet.",
+"look": "A smoky animal takes shape where two differently coloured lamps lose sight of the same point.",
+"mechanism": "Trace each light through its own turning disc at the floor and along a separate fur shell. Tint the smoke at grazing angles and lower its density where either lamp reaches it.",
+"form": "Rig the silhouette and extremities on a rolling frame. Keep the head separately steerable and plant all four paws before the roll.",
+"surface": "Comb tapered fibres along the coat, then blend their normals towards the underlying shape. Vary shell opacity around 0.88 with drifting noise.",
+"optics_and_light": "Intersect both lamp rays with their discs, soften each edge from 94 to 108 units and multiply the occlusions before compositing.",
+"timing": "Delay the second paddle by eight frames and roll the torso through 2.94 radians from frames 66 to 108.",
+"quality_check": "Look for four paws inside one dark pool. If the muzzle disappears, bring the paddles closer to their lamps and recalculate the overlap.",
+"cheaper_fallback": "Two floor shadows alone",
+"mood": "Tender",
+"scale": "Street",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Night",
+"palette": [
+"#1e182d",
+"#73374a",
+"#4f4f8a",
+"#a78269",
+"#b07ac4"
+],
+"tags": [
+"shadow",
+"dog",
+"fur",
+"mist",
+"signal",
+"station",
+"red",
+"blue",
+"coloured lights",
+"silhouette"
+]
+}

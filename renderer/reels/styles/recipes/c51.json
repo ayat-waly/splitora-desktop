@@ -1,0 +1,38 @@
+{
+"id": "c51",
+"source": "cpp-3d-styles #51",
+"style": "Venetian latticino",
+"example": "A red-haired woman smiles at a curly white dog wearing a pink sunhat with a blue ribbon.",
+"look": "Coloured glass threads wind around a hat and reappear as the curls of its new owner.",
+"mechanism": "Wind clear glass canes around curls, sleeves and a flexible brim with a twisted colour thread inside each one. Refract the solid forms behind the rods and project coloured light from their sunlit facets onto nearby surfaces.",
+"form": "Sweep circular sections along curl paths and carry the previous transverse axis into each new section.",
+"surface": "Accumulate distance along each rod to guide the twisted core through bends and wrap separate rods around the brim.",
+"optics_and_light": "Refract the backing forms through clear rods and let sunlit strands cast coloured highlights onto nearby surfaces.",
+"timing": "Lift the hat over frames 23–50, compress the curls and flex the brim by 99, then let the dog peek out over 108–125.",
+"quality_check": "Follow a bright loop around the brim. If its core flips, carry the section frame forward and reset near parallel tangents.",
+"cheaper_fallback": "Base forms without glass canes",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Daylight",
+"palette": [
+"#91d4ca",
+"#d0c5a9",
+"#4b8288",
+"#c66e5f",
+"#765453"
+],
+"tags": [
+"latticino",
+"glass",
+"cane",
+"poodle",
+"hat",
+"wind",
+"seaside",
+"filigree",
+"glass cane",
+"filigree glass"
+]
+}

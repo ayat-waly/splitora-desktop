@@ -1,0 +1,39 @@
+{
+"id": "c444",
+"source": "cpp-3d-styles #444",
+"style": "Paired armour",
+"example": "A green tortoise stands beside a round hilltop fort whose domed roof matches its gold-edged shell.",
+"look": "An animal and a building share the same defensive gesture, right down to the order in which the rim descends.",
+"mechanism": "Tile two curved shells by matching polar coordinates. Send the tortoise’s closing wave to stone shutters, turret drums and the steps seven frames later.",
+"form": "Divide each dome into four latitudes of 1, 7, 13 and 20 panels. Draw offset hexagons by normalising radial samples against six edges.",
+"surface": "Put narrow gold bands at a local radius of 0.753. Modulate green horn and blue copper independently, keeping the growth rings on each plate.",
+"optics_and_light": "Track a short distance across the nearer shell. Leave enough separation for the sunlit door to appear behind the withdrawing head.",
+"timing": "Pass the shell overlap to the fort seven frames late. Echo the returning head with a small false start of the flag on frames 101–117.",
+"quality_check": "Only the armoured roof should meet the volley. Check each wall’s vertical travel and lower its turret drum if stone pokes through a tile.",
+"cheaper_fallback": "Fort stays open",
+"mood": "Tender",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Transformation",
+"light": "Sunset",
+"palette": [
+"#a09773",
+"#60837b",
+"#dacda5",
+"#584f2d",
+"#a68b3e"
+],
+"tags": [
+"tortoise",
+"shell",
+"scutes",
+"armour",
+"fortress",
+"architecture",
+"arrows",
+"flag",
+"hexagons",
+"patina",
+"miniature"
+]
+}

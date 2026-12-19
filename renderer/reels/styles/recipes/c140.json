@@ -1,0 +1,38 @@
+{
+"id": "c140",
+"source": "cpp-3d-styles #140",
+"style": "Side-scan acoustic shadows",
+"example": "A small tricycle with a front basket casts a long dark shadow across a grainy amber playground.",
+"look": "Gold echoes skim a black seabed and a second scan dismantles the long shadow of a tiny object.",
+"mechanism": "Project each shallow fan along its travel direction and compare the return to the nearest mesh intersection. Colour the exposed returns by grazing angle and range.",
+"form": "Model spokes, treads and open basket weaves as solids. Set each tyre against a separate height sample of the rippled bed.",
+"surface": "Use two 2392 pixel depth maps in acoustic space. Tie the echo grain to object coordinates and the scan lines to head travel.",
+"optics_and_light": "Start with a 0.281 rise per unit of lateral range. Turn the second head almost perpendicular to recover the hidden surfaces.",
+"timing": "Begin the second pass at frame 46 and move the listening line 0.11 units per frame. Lower the camera as it crosses the subject.",
+"quality_check": "The exposed front wheel should stand clear of a detached black wedge. If both disappear, test the two depth maps separately.",
+"cheaper_fallback": "All occluded returns admitted",
+"mood": "Eerie",
+"scale": "Street",
+"camera": "Orbit",
+"movement": "Reveal",
+"light": "False colour",
+"palette": [
+"#543c28",
+"#724e2e",
+"#382d24",
+"#0d161f",
+"#b3814d"
+],
+"tags": [
+"side scan sonar",
+"seabed",
+"sonar",
+"acoustic shadow",
+"underwater",
+"tricycle",
+"playground",
+"echo",
+"silt",
+"bathymetry"
+]
+}

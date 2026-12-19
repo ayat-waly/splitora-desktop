@@ -1,0 +1,38 @@
+{
+"id": "c204",
+"source": "cpp-3d-styles #204",
+"style": "Ribbon ligatures",
+"example": "A black ribbon forms a large ampersand between two gift boxes, one red and one cream.",
+"look": "A strip of satin writes its thick strokes face on and its hairlines edge on.",
+"mechanism": "Sweep one flat woven band through the loops, reserving depth for the crossovers. Solve the slack in the tails against a fixed length and turn the returning stroke edge on.",
+"form": "Draw both shapes with 34 matching knots. Route the main diagonal in front of the lower loop and carry the return behind it.",
+"surface": "Sweep a gently cupped band 0.332 units across. Turn the return by 1.246 radians and add a thin contrasting selvedge.",
+"optics_and_light": "Ease to an almost frontal view 8.535 units back. Rake the satin with a left strip and keep the shadow off the letter’s counters.",
+"timing": "Let the cartons recoil at 71 and finish the letter at 78. Solve four depth undulations by bisection to hold 19.887 units within 0.006.",
+"quality_check": "The downstroke should remain broad across both crossings. Compare the round cord and use KNOT_AUDIT=1 to inspect the length through the pull.",
+"cheaper_fallback": "Round cord",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Transformation",
+"light": "Studio",
+"palette": [
+"#d8a29d",
+"#a77e79",
+"#2a242f",
+"#db4f49",
+"#e4c495"
+],
+"tags": [
+"ampersand",
+"typography",
+"ligature",
+"satin",
+"ribbon",
+"gift wrap",
+"bow",
+"calligraphy",
+"black",
+"silk"
+]
+}

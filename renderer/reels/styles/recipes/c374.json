@@ -1,0 +1,39 @@
+{
+"id": "c374",
+"source": "cpp-3d-styles #374",
+"style": "Emptiness under pressure",
+"example": "A fruit seller stands beside his bicycle as a golden fish fountain sprays water across the paving stones.",
+"look": "A paving pattern stretches over a growing pocket of air and curls into a stone flower.",
+"mechanism": "Raise a tiled membrane above a circular pit, compress its inner wall and refract the arcade through the thin crown. Curl each sector back at the rim as the fountain rises.",
+"form": "Split a 1.808-unit circular cap into 16 sectors. Build top skins and undersides, then bridge the cut edges as each gap opens.",
+"surface": "Anchor the tessellation to the undeformed radial coordinates. Narrow the crown from 0.083 to 0.021 units before splitting it.",
+"optics_and_light": "Render the lit arcade first. Sample it through the dome with a normal offset of 1.8 percent of frame width at peak pressure.",
+"timing": "Let three strokes add 21, 32.6 and 46.4 percent of the lift. Open the nearest seams first to clear the reveal.",
+"quality_check": "The gold fish and arches should show through the paving. If they disappear, check that the thin crown transmits about 80 percent.",
+"cheaper_fallback": "Closed opaque pavement",
+"mood": "Mischievous",
+"scale": "Street",
+"camera": "Pull back",
+"movement": "Rupture",
+"light": "Daylight",
+"palette": [
+"#cfa77e",
+"#3e524d",
+"#826f50",
+"#4d9c97",
+"#b85933"
+],
+"tags": [
+"pavement",
+"pressure",
+"bubble",
+"bicycle",
+"pump",
+"fountain",
+"fish",
+"tiles",
+"arcade",
+"water",
+"street vendor"
+]
+}

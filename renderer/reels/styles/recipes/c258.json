@@ -1,0 +1,38 @@
+{
+"id": "c258",
+"source": "cpp-3d-styles #258",
+"style": "Knotted rope architecture",
+"example": "A bearded trader in a knitted green cap pulls a cart of oranges past a sagging rope net.",
+"look": "A loaded canopy buckles row by row, with heavy knots marking where one hanging span gives way to the next.",
+"mechanism": "Wind opposite half knots round pairs of standing ends, then redistribute the drop across the catenaries as the trader turns the cart.",
+"form": "Bind two standing ends with opposed half knots. Offset alternate rows by half a bay so each working pair can travel to a neighbouring knot.",
+"surface": "Sweep a six-sided cord on either side of the crossing and keep short dark bands in the rope’s own length coordinates.",
+"optics_and_light": "Open near the release hitch. Widen the shot as the hand falls away, using raking sun to show separation between the bundled cords.",
+"timing": "Pull the hitch down 0.885 units over frames 8 to 35. Delay each canopy span by 7.6 frames per unit of depth.",
+"quality_check": "Find the bundled standing ends above the moving hand. If the knot resembles a disc, move the crossing cords to opposite sides of the core.",
+"cheaper_fallback": "Bare crossing cords",
+"mood": "Tense",
+"scale": "Street",
+"camera": "Track",
+"movement": "Release",
+"light": "Sunset",
+"palette": [
+"#df9f5e",
+"#935438",
+"#d66b36",
+"#3f8678",
+"#2e3535"
+],
+"tags": [
+"knotted rope",
+"macramé",
+"hemp",
+"square knot",
+"catenary",
+"market",
+"orange cart",
+"release hitch",
+"canopy",
+"awning"
+]
+}

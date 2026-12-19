@@ -1,0 +1,38 @@
+{
+"id": "c482",
+"source": "cpp-3d-styles #482",
+"style": "Feature CGI with squash and stretch",
+"example": "A cook in a red spotted apron holds a plate beneath a tall stack of airborne pancakes.",
+"look": "The cook stretches into the reach and broadens under the landing as a second squeeze travels up the stack.",
+"mechanism": "Compress the cook along the torso and head axes while expanding both cross axes to preserve volume. Stagger a second distortion through the cakes as they land.",
+"form": "Scale the local vertical by k and both cross axes by one over the square root of k. Correct the normals with inverse scale.",
+"surface": "Use reference disc coordinates for the toasted crust and two bands of noise for pores. Fit woven apron vertices over the bent legs.",
+"optics_and_light": "Track the toss into warm side light. Bring both feet into the frame for impact and keep the background beyond a 1.34 unit focus band.",
+"timing": "Start the catch at frame 75 and delay compression by 1.267 frames per layer. Rebuild stack height from the compressed thicknesses before the rebound.",
+"quality_check": "The middle cakes should spread while the face widens above bent knees. A rigid tower means each layer needs its own impact clock.",
+"cheaper_fallback": "Fixed scale and flat cakes",
+"mood": "Kinetic",
+"scale": "Room",
+"camera": "Follow",
+"movement": "Impact",
+"light": "Daylight",
+"palette": [
+"#814427",
+"#535f4b",
+"#908f6d",
+"#d26c3b",
+"#f2e5a5"
+],
+"tags": [
+"3D character animation",
+"computer animation",
+"squash and stretch",
+"animated feature",
+"cook",
+"pancakes",
+"kitchen",
+"volume preservation",
+"apron",
+"character acting"
+]
+}

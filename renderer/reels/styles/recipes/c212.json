@@ -1,0 +1,38 @@
+{
+"id": "c212",
+"source": "cpp-3d-styles #212",
+"style": "A glacier turns turtle",
+"example": "Spray rises around a mound of bright blue ice in dark waves beneath a pink sky.",
+"look": "A chalky spire dives beneath the waves and a luminous keel rises in its place, shedding water from each hollow.",
+"mechanism": "Integrate the submerged volume and its moment about the centre of mass to drive heave and roll. Trace the air content through the turning mesh relative to its original waterline.",
+"form": "Estimate mass and rotational inertia from tetrahedra inside an asymmetric hull. Displace 84.3% of its volume to find the resting waterline.",
+"surface": "Cut staggered hollows into the original submerged surface. Keep air concentration and dust in local coordinates throughout the roll.",
+"optics_and_light": "Rasterise near and far intersections. Sample nine points along each chord to mix milky scattering with blue light transmitted through clear ice.",
+"timing": "Integrate buoyancy and torque six times per frame. Launch spray on entry and delay drainage from emerging hollows by up to ten frames.",
+"quality_check": "At frame 103 the exposed keel should stay clear between the white rims. A uniformly chalky body indicates too much air below the original line.",
+"cheaper_fallback": "Uniform bubble concentration",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Follow",
+"movement": "Turn",
+"light": "Transmitted",
+"palette": [
+"#223751",
+"#7a7184",
+"#4684b0",
+"#b07b7c",
+"#d59468"
+],
+"tags": [
+"iceberg",
+"capsize",
+"glacial ice",
+"buoyancy",
+"waterline",
+"scallops",
+"spray",
+"blue ice",
+"sunset",
+"translucency"
+]
+}

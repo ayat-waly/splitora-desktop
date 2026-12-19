@@ -1,0 +1,37 @@
+{
+"id": "c132",
+"source": "cpp-3d-styles #132",
+"style": "Laddered silk stockings",
+"example": "A tiny white ermine tugs a red thread from a striped circus stocking above a spotted shoe.",
+"look": "The knit opens one row at a time, leaving wavering threads stretched across a striped lining.",
+"mechanism": "Interlock shiny loops on a moving tapered leg. Pull a band of stitches into thin rungs, letting the adjacent columns recoil as the striped lining appears.",
+"form": "Work 62 rows around a tapered leg. Bend each stitch above and below the course and offset its depth to pass through neighbouring loops.",
+"surface": "Extend the middle twelve loops into a single rung. Reduce the yarn radius from 0.023 to 0.012 while stretching it.",
+"optics_and_light": "Light the strands from above and left. Keep the high contrast lining 0.052 units below the surface so each thread casts a shadow.",
+"timing": "Send the release front upward over frames 23–114. Dampen each row’s recoil behind it so the lower ladder settles before the upper edge.",
+"quality_check": "The loose rungs should catch light over several dark stripes. Check the slit control to distinguish individual threads from lines printed on the lining.",
+"cheaper_fallback": "Open slit without loose yarn",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Tilt",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#cc9f60",
+"#ac2230",
+"#3d1e30",
+"#e7dec8",
+"#276b7c"
+],
+"tags": [
+"knitting",
+"ladder",
+"stocking",
+"silk",
+"unravelling",
+"yarn",
+"ermine",
+"circus",
+"striped lining"
+]
+}

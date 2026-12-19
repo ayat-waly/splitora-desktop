@@ -1,0 +1,38 @@
+{
+"id": "c272",
+"source": "cpp-3d-styles #272",
+"style": "Bugle bead rain",
+"example": "Blue glass beads fall into an open purple case beside a musician bowing a double bass.",
+"look": "Changing the angle of a hollow bead turns a bright blue dash into a ring with a dark centre.",
+"mechanism": "Sample each hanging line at equal arclength, then release the hollow tubes from the stopper upwards. Reflect a strip light across eight facets and shade the bore separately.",
+"form": "Extrude an eight-sided tube with a bore 42 percent of its outer radius. Walk the curved cord every 0.177 units to seat the next bead.",
+"surface": "Cut the end bevel at 92 percent of the half-length and reduce light inside the bore. Rotate each bead separately during the drop.",
+"optics_and_light": "Sweep a vertical strip reflection across the facets. Let adjacent projected colour influence the lit glass and reserve clear highlights for the ends.",
+"timing": "Release one bead every 1.257 frames from each broken strand. Compute the fall duration from its current height and let it bounce for 8.4 frames.",
+"quality_check": "Read several dark bores inside the falling stream. If every end is a solid dot, widen the inner wall and darken its reflection.",
+"cheaper_fallback": "Opaque rods without bores",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Track",
+"movement": "Release",
+"light": "Reflected",
+"palette": [
+"#39223e",
+"#3f587b",
+"#81323b",
+"#c0a77b",
+"#b56433"
+],
+"tags": [
+"bugle beads",
+"glass beads",
+"beaded curtain",
+"double bass",
+"jazz",
+"cobalt",
+"hollow glass",
+"string",
+"cascade",
+"reflections"
+]
+}

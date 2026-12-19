@@ -1,0 +1,37 @@
+{
+"id": "c440",
+"source": "cpp-3d-styles #440",
+"style": "Sand animation",
+"example": "A small fishing boat rests on the back of a grainy black whale above ripples of golden sand.",
+"look": "Black grains pile into a solid contour while the narrow furrows between them let the amber table shine through.",
+"mechanism": "Shape the back and flukes out of dense grains above a lit table. Raise displaced sand at the edges of each stroke, then let granules spill back into the comb marks.",
+"form": "Loft a tapering body and split the tail into two twisted fins. Push adjacent channels into banks along the moving front.",
+"surface": "Anchor three granular frequencies to local coordinates. Vary transmission with thickness and place separate clumps where loose sand spills off the moving silhouette.",
+"optics_and_light": "Descend from 7.75 to 2.23 units above the aim point. Side light the thick banks and keep thin glass warm.",
+"timing": "Hold poses for two frames. After frame 89 send a clearing front across the bed at 4.15 frames per unit and let the furrows refill.",
+"quality_check": "The back should stay dark but break into individual flecks below the raised tail. Filter the finest grains as the camera recedes.",
+"cheaper_fallback": "Continuous translucent resin",
+"mood": "Dreamlike",
+"scale": "Landscape",
+"camera": "Tilt",
+"movement": "Flow",
+"light": "Transmitted",
+"palette": [
+"#e4c57f",
+"#311d1c",
+"#daa44d",
+"#a18357",
+"#5e4131"
+],
+"tags": [
+"sand art",
+"sand on glass",
+"sand stop motion",
+"light table",
+"grain",
+"finger marks",
+"whale",
+"fishing boat",
+"amber"
+]
+}

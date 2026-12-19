@@ -1,0 +1,36 @@
+{
+"id": "c181",
+"source": "cpp-3d-styles #181",
+"style": "Handsewn glove grotesques",
+"example": "A green ogre puppet opens its tusked mouth towards the gold fringe of a red curtain.",
+"look": "A cloth mouth concertinas into its own cheeks and pulls the cuff taut behind it.",
+"mechanism": "Stretch pleated cheek panels between opposing padded jaws. Drive the bite point from the curtain hem and reduce the folds along the cuff as the wrist follows.",
+"form": "Swing opposing pads about the same knuckle. Fit the folded cheek with 3.5 waves and open the two jaws by 0.45 radians each.",
+"surface": "Tuck six winding darts into the sleeve. Sample stitches on the displaced surface and raise them out of the troughs.",
+"optics_and_light": "Use broad front light for the nap. Pull back from 4.22 units to nearly six when the operator rises into the shot.",
+"timing": "Close over frames 40–46. Hold long enough for a tug before lifting from 67, then let the operator follow 15 frames later.",
+"quality_check": "Magnify the cheek behind the tusk. Watch the open jaw at frame 40 close by frame 51. Keep the stitches while the gusset goes flat in the comparison.",
+"cheaper_fallback": "Smooth cheek panels and cuff",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#1d2e45",
+"#d7b357",
+"#c82637",
+"#5e664a",
+"#81aa2e"
+],
+"tags": [
+"glove puppet",
+"ogre",
+"puppeteer",
+"sewing",
+"gusset",
+"embroidered seams",
+"curtain",
+"jaw"
+]
+}

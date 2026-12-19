@@ -1,0 +1,36 @@
+{
+"id": "c76",
+"source": "cpp-3d-styles #76",
+"style": "Canopy gouache",
+"example": "Roots grip both halves of a split stone face, framing a temple against a low golden sun.",
+"look": "A painted stone portrait splits to frame a distant sunlit sanctuary.",
+"mechanism": "Cut a second fault through one eyebrow and let the relief hinge out as the roots part the stone. Bind dry brush grain to each carved fragment and wash distant layers with warm mist.",
+"form": "Displace the stone face in relief and cut the slabs along a shared fracture. Split triangles at a second fault over one brow and keep matching surfaces on the loose fragment and its socket.",
+"surface": "Anchor dry bristles to each moving surface and break the canopy shadows into broad paint values.",
+"optics_and_light": "Wash the distant spires with warm haze and hold dark green foliage against the lit opening.",
+"timing": "Pry the carved brow out from 30.3 percent and release it at 42.4 percent. Separate the slabs unevenly and advance down the sunlit path from 61 percent.",
+"quality_check": "Check the cheeks for interrupted gold strokes. Smooth cheeks require restoring the surface grain before atmospheric fading.",
+"cheaper_fallback": "Smooth near surfaces",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Push in",
+"movement": "Rupture",
+"light": "Sunset",
+"palette": [
+"#273534",
+"#295537",
+"#8d5f3d",
+"#e0973e",
+"#f3f1a5"
+],
+"tags": [
+"jungle",
+"temple",
+"sandstone",
+"ruins",
+"roots",
+"relief",
+"painting",
+"fracture"
+]
+}

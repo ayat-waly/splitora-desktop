@@ -1,0 +1,37 @@
+{
+"id": "c265",
+"source": "cpp-3d-styles #265",
+"style": "Weighted round braid",
+"example": "A dancer in red balances on a braided rope where coloured threads spread out to dangling bobbins.",
+"look": "Opposing spindles trade places at a tiny brass ring and leave a strand thick enough to take a dancer’s weight.",
+"mechanism": "Wind six opposing pairs around a common axis. Exchange the inner and outer radii at each crossing, then flatten the laid cords directly below a planted sole.",
+"form": "Space twelve strands equally around a 0.139 radius. Counter-rotate alternate families and offset each by 0.043 at their crossings.",
+"surface": "Keep colour and angular phase continuous through the guide. Use turned wood for the weights, with a thread winding between two broader lips.",
+"optics_and_light": "Begin at shoe height, pull back to reveal the whole balance and finish looking across the join. Keep the distant peaks in blue haze.",
+"timing": "Advance the guide 0.854 units ahead of the hips. Compress the rope vertically by 22.6 percent and let it widen 18.1 percent under each shoe.",
+"quality_check": "Look for short overpasses immediately behind the guide. Continuous diagonal stripes mean both families are winding the same way or their radii never exchange.",
+"cheaper_fallback": "Parallel helical wraps",
+"mood": "Tense",
+"scale": "Landscape",
+"camera": "Follow",
+"movement": "Assembly",
+"light": "Sunset",
+"palette": [
+"#6e8d98",
+"#d1ba95",
+"#2b4b58",
+"#ab7057",
+"#c5373a"
+],
+"tags": [
+"round braid",
+"kumihimo",
+"weighted bobbins",
+"interlacing",
+"tightrope",
+"aerialist",
+"scarlet",
+"rope bridge",
+"spools"
+]
+}

@@ -1,0 +1,39 @@
+{
+"id": "c453",
+"source": "cpp-3d-styles #453",
+"style": "Peeling picture house",
+"example": "A hand peels back a torn cinema poster showing two faces almost touching in red and blue.",
+"look": "Curling strips of paste and wet fibres expose successive pairs of lovers until their shadows take over the wall.",
+"mechanism": "Light three original casts and map their printed portraits onto glued sheets. Drive each peeling front from the local water content, curl the backing towards the lens and project a final pair of silhouettes onto the bare masonry.",
+"form": "Fit three printed portraits to separate 209 by 118 meshes. Roll each freed length around a half-circle before letting the tail hang.",
+"surface": "Use the water field to weaken glue and raise the paper. Draw wet highlights on the ink and shade the reverse as raw fibres.",
+"optics_and_light": "Give each printed cast its own lighting and colour separations. Project the last pose from a moving point light onto the masonry.",
+"timing": "Start the first pull at frame 6. Separate subsequent releases by 39 frames and stagger each front across the width.",
+"quality_check": "Look for round glasses above the torn edge and a dark coat below it. If brick fills the frame, separate the bond thresholds.",
+"cheaper_fallback": "All sheets release together",
+"mood": "Tender",
+"scale": "Street",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Night",
+"palette": [
+"#35202b",
+"#c8b29a",
+"#922c30",
+"#936139",
+"#537a86"
+],
+"tags": [
+"movie posters",
+"cinema",
+"wheatpaste",
+"bill posting",
+"peeling paper",
+"wet paper",
+"screen print",
+"marquee",
+"rain",
+"shadow play",
+"lovers"
+]
+}

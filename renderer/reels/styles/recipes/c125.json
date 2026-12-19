@@ -1,0 +1,37 @@
+{
+"id": "c125",
+"source": "cpp-3d-styles #125",
+"style": "Stuffed trapunto theatre",
+"example": "A toy dog in boxing shorts faces a huge red glove sticking out of a quilted turquoise wall.",
+"look": "Puffs share a single cover, so a dent in one can erupt as the next pocket.",
+"mechanism": "Pinch a triangulated cover around concentric stitch lines and button wells. Shift the pressure front around the pocket, then extend the next one as a padded glove.",
+"form": "Cut an oval seam inside each rectangular bay. Pull the cover inward by 0.154 units at the seam and 0.15 around each button.",
+"surface": "Place each dash on the displaced mesh. Modulate the warp with the weft, and darken the fabric down each trough.",
+"optics_and_light": "A key high on the left casts the stuffed shape onto its backing. Hold the near stitches in focus through the whole punch.",
+"timing": "Let the pressure turn through 1.84π radians over frames 39–73. Hold the return shape small until the last eight frames before impact.",
+"quality_check": "Compare the glove and the adjacent panel. The narrow seam shadows and scalloped knuckles should disappear together in the smooth control.",
+"cheaper_fallback": "Smooth filling without stitches",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Track",
+"movement": "Impact",
+"light": "Studio",
+"palette": [
+"#22534e",
+"#439487",
+"#d4ac75",
+"#c7282c",
+"#56262c"
+],
+"tags": [
+"quilt",
+"trapunto",
+"stuffed fabric",
+"padded relief",
+"needlework",
+"boxing",
+"dog",
+"glove",
+"stitching"
+]
+}

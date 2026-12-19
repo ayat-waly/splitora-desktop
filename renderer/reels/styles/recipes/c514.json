@@ -1,0 +1,39 @@
+{
+"id": "c514",
+"source": "cpp-3d-styles #514",
+"style": "Pierced modernist sculpture",
+"example": "A pale stone loop turns past a bronze one until the setting sun shines through both openings.",
+"look": "The view through the hollow carries as much weight as the surrounding mass. Two changing rims finally enclose a single disk of light.",
+"mechanism": "The view through the hollow carries as much weight as the surrounding mass. Two changing rims finally enclose a single disk of light.",
+"form": "Pair an outer contour with an off-centre inner curve. Join corresponding points with unequal rounded sections and offset a second pierced volume behind the first.",
+"surface": "Carry long beds of lime and small pits through the stone in object coordinates. Sink blue-green patina into the bronze and let its thin edges catch the warm sky.",
+"optics_and_light": "Keep the horizon low and the distant sun almost still. Rake a broad warm source across the inner walls and soften the shadows along each tangent plane.",
+"timing": "Turn the whole plinth through about sixty degrees over six seconds. Uncover the sun from the left lip of the smaller opening and slow down as the rings nest.",
+"quality_check": "Hide the sun and look for separate strips of sky inside both bores. If they close together too early, increase the separation along the viewing axis.",
+"cheaper_fallback": "Fill both openings with solid material",
+"mood": "Quiet",
+"scale": "Monumental",
+"camera": "Push in",
+"movement": "Turn",
+"light": "Sunset",
+"palette": [
+"#4f6169",
+"#8f7265",
+"#2d3a43",
+"#bda086",
+"#d5936e"
+],
+"tags": [
+"pierced sculpture",
+"limestone",
+"negative space",
+"modernism",
+"sculpture garden",
+"bronze",
+"verdigris",
+"sunset",
+"abstract form",
+"sea",
+"aperture"
+]
+}

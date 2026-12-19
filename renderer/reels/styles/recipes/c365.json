@@ -1,0 +1,39 @@
+{
+"id": "c365",
+"source": "cpp-3d-styles #365",
+"style": "Cellular running soles",
+"example": "The heel of a purple trainer with a fluorescent yellow lattice sole rests on the edge of a kerb.",
+"look": "The road shows through open diamonds until the runner’s weight shuts the gaps.",
+"mechanism": "Pin the upper rail of two cellular walls to a knitted shoe. Relax the diagonal springs against both steps and bend each cut web by its compression.",
+"form": "Span 30 bays with four courses of diagonal springs. Pin the top rail and run 14 relaxation sweeps against the ground each frame.",
+"surface": "Sweep rounded rectangles along the buckling edges. Keep their outer lips acid yellow and darken the inner faces to show the thickness.",
+"optics_and_light": "Track the heel with a grazing lens. Shrink the field from 4.51 to 2.47 units so the orange kerb divides the frame.",
+"timing": "Load between frames 33 and 47, hold until 69, then recover over 16 frames. Pitch the toe down over the gap.",
+"quality_check": "The cells over solid ground should be nearly closed while the unsupported ones stay open. Check each node against its own ground height.",
+"cheaper_fallback": "Continuous foam wall",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Impact",
+"light": "Daylight",
+"palette": [
+"#3d2f35",
+"#984d3d",
+"#332c52",
+"#ccdf1f",
+"#7a8822"
+],
+"tags": [
+"shoes",
+"trainers",
+"sneakers",
+"running",
+"sportswear",
+"lattice",
+"compression",
+"springs",
+"fluorescent",
+"foam",
+"rubber"
+]
+}

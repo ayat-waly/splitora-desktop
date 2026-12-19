@@ -1,0 +1,38 @@
+{
+"id": "c477",
+"source": "cpp-3d-styles #477",
+"style": "Stadium seat choreography",
+"example": "Red stadium seats form a spiral around a lone spectator among rows of white seats.",
+"look": "A field of white shells flips to scarlet and leaves a spiral with one conspicuous gap.",
+"mechanism": "Project each chair from a curved bank into a common sightline. Fire a travelling wave through the hinges and hold the pans that fall on the spiral.",
+"form": "Curve successive banks around a 54.1 m radius, adding 776 mm in depth and 341 mm in height per row. Give every pan a rear hinge.",
+"surface": "Put the colour on the ribbed underside. Keep the top pale so the edge of each wave turns dark before it flashes red.",
+"optics_and_light": "Project the pan centres through the wide camera when designing the pattern. This compensates for steep terraces and foreshortening close to the lens.",
+"timing": "Turn each pan 81 degrees in eight frames. Hold the pattern through a camera dive and save one hinge for the close view.",
+"quality_check": "Look for the curved red edge under the hand. If the white top stays horizontal, check the hinge transform is applied to both skins.",
+"cheaper_fallback": "Illuminated fixed backrests",
+"mood": "Playful",
+"scale": "Monumental",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#dbd9d0",
+"#a1a3a3",
+"#3e4c5e",
+"#92434a",
+"#c12a2e"
+],
+"tags": [
+"stadium",
+"crowd",
+"choreography",
+"spiral",
+"seats",
+"red",
+"mosaic",
+"wave",
+"stadium design",
+"spectator"
+]
+}

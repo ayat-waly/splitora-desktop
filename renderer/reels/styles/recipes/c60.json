@@ -1,0 +1,35 @@
+{
+"id": "c60",
+"source": "cpp-3d-styles #60",
+"style": "Umber glazes",
+"example": "A singer in pearls holds a red rose between her lips in front of crimson stage curtains.",
+"look": "A moving shadow crosses a glazed portrait just before the model catches its source.",
+"mechanism": "Stretch small slanted strokes over the planes of a moving portrait. Lift the light through a warm ground in successive translucent bands, leaving the deepest folds cool beneath the glaze.",
+"form": "Rig the flower relative to the mouth at capture and work backwards into its airborne arc.",
+"surface": "Warp two tilted noise fields in local UV and perturb skin normals by 0.094 against 0.18 on other painted surfaces.",
+"optics_and_light": "Leave eyes and lashes clean and use soft cast shadows to show the distance from stem to cheek.",
+"timing": "Track the rose with the eyes from frames 51–55, catch it on the lower lip at 86 and close both lips over the stem by 90.",
+"quality_check": "Check the cheek under the stem shadow. If paint slides with the shadow, evaluate stroke coordinates on the underlying face.",
+"cheaper_fallback": "Physical light without painted finish",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Gesture",
+"light": "Chiaroscuro",
+"palette": [
+"#4b1313",
+"#221210",
+"#663725",
+"#d08656",
+"#c03935"
+],
+"tags": [
+"opera",
+"portrait",
+"rose",
+"oil paint",
+"glaze",
+"brushwork",
+"singer"
+]
+}

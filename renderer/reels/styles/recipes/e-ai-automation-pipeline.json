@@ -1,0 +1,25 @@
+{
+"id": "e-ai-automation-pipeline",
+"source": "explainer-video/ai-automation-pipeline",
+"style": "Autonomous Content & Lead Pipeline",
+"tagline": "Slate marbles pass through three brass gates and a glass prism. A stream of gold takes over the flywheel.",
+"best_for": [
+"Publishing automation",
+"Lead generation demos",
+"Agent workflow walkthroughs"
+],
+"palette": [
+"#F2EFE9",
+"#D4AF37",
+"#2563EB",
+"#18181B",
+"#DDD7CC"
+],
+"techniques": [
+"Three.js ACESFilmic tone mapping",
+"PCFSoftShadowMap soft shadows",
+"Physical World · sunlit-concrete",
+"Brushed brass and refractive glass"
+],
+"art_direction": "# Compound Motion\n\nA four-shot study of an automatic marble machine in raking sunlight. A graphite marble is large enough to follow through three indexed brass rings. The prism hides the change of scale. Smaller gold beads arrive in quick succession at the tangent of the flywheel.\n\n| Time | Camera and action |\n| --- | --- |\n| 0–5 s | A three-quarter view establishes the fall of the rails across the travertine table. “One input.” |\n| 5–10 s | Look down the feed. Blue sectors mark the rotation of the three sorting rings. “Sort.” |\n| 10–15 s | Hold on the prism, the denser gold stream, and the open casting of the wheel. |\n| 15–20 s | Pull out to the machine under load. “80×” sits above the line “Build the machine once. Let the loop compound.” |\n\nThe rail pitch determines its tangency with the rim. Gold bead positions and wheel rotation share one distance function. Adjust the speed there to keep the output and flywheel synchronized. The 80× label is illustrative launch copy.\n\nThe portrait shots look along the rail. Preserve the view through the first ring and leave the sky above the final shot clear for the lockup."
+}

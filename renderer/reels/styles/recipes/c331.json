@@ -1,0 +1,38 @@
+{
+"id": "c331",
+"source": "cpp-3d-styles #331",
+"style": "Rain writes in dust",
+"example": "Dark tree branches reflect in a puddle filling a three-toed rhinoceros footprint in sandy ground.",
+"look": "The shape of a vanished animal becomes legible in the branches of an upside down tree.",
+"mechanism": "Add ballistic grains and a diffusing wet halo to a displaced bed. Blend local craters into a common level solved by volume and project a mirrored tree through decaying waves.",
+"form": "Sink three toe depressions and a notched pad into a common bed. Add a raised annular lip around each impact and launch grains along parabolic paths.",
+"surface": "Expand wet halos with the square root of elapsed time. Use 12 bisections to solve the pooled level from stored volume as the hollows join.",
+"optics_and_light": "Render a mirrored three dimensional tree from the moving camera. Offset its reflection with ripple slopes and blur only where those slopes are steep.",
+"timing": "Strike once at frame 17, then introduce the shower from frame 31. Let each ripple decay over 26 frames before the final clear reflection.",
+"quality_check": "All three toe prints should hold the same canopy across their saddles. A scatter of isolated reflections indicates a missed level solve.",
+"cheaper_fallback": "Isolated crater pools",
+"mood": "Quiet",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#cb9a60",
+"#755535",
+"#483729",
+"#cdd3c6",
+"#787c77"
+],
+"tags": [
+"rhinoceros",
+"track",
+"footprint",
+"acacia",
+"puddle",
+"reflection",
+"splash crown",
+"ripples",
+"rain",
+"porous soil"
+]
+}

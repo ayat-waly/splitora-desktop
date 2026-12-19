@@ -1,0 +1,38 @@
+{
+"id": "c261",
+"source": "cpp-3d-styles #261",
+"style": "Two drums at dusk",
+"example": "A green frog sits in shallow water with two round, translucent orange sacs bulging from its cheeks.",
+"look": "Two membranes turn the sunset amber with branching red capillaries at the rims.",
+"mechanism": "Stretch branching capillaries on two wrinkled membranes and limit the right surface against the bending stem. Integrate the back wall before the front wall so the rushes survive at grazing light.",
+"form": "Inflate a 128 by 70 mesh and fade folded displacement as the volume grows. Round the collision with a smooth minimum of radius 0.076.",
+"surface": "Grow a recursive vessel map four generations deep. Carry it on the undeformed coordinates of each wall so the branches open under tension.",
+"optics_and_light": "Integrate the rear wall first with RGB extinction coefficients 0.62, 1.92 and 3.19. Give only the front wall a sharp reflected highlight.",
+"timing": "Rehearse with a smaller inflation, then release one side over eight frames. Couple the bend of the obstacle to the recoil.",
+"quality_check": "The reed should flatten the right contour. Compare the rushes inside both sacs with the bypass and reduce optical depth if their silhouettes vanish.",
+"cheaper_fallback": "Front membrane alone",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Collision",
+"light": "Transmitted",
+"palette": [
+"#253830",
+"#6a633f",
+"#e07f2f",
+"#e3d271",
+"#7d9b3f"
+],
+"tags": [
+"frog",
+"marsh",
+"vocal sac",
+"membrane",
+"backlight",
+"translucency",
+"veins",
+"capillary",
+"reeds",
+"sunset"
+]
+}

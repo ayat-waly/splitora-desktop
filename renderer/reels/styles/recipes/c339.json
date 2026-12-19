@@ -1,0 +1,38 @@
+{
+"id": "c339",
+"source": "cpp-3d-styles #339",
+"style": "Pleated city distance",
+"example": "A little red racing car flies above the three sharp folds of a seafront road lined with shops.",
+"look": "The whole streetscape contracts as its painted lines turn into straps and the car takes a shortcut over the roofs.",
+"mechanism": "Integrate a travelling tangent angle along the boulevard. Seat the shops, parked cars, lines and tape on local frames, and bridge the outer crests with a free trajectory.",
+"form": "Accumulate unit tangents along 24 metres in 0.05 metre steps. Parent rigid buildings to the local cross section and keep valleys clear.",
+"surface": "Sample lane paint and deck at identical stations. Give the roadside shops awnings and tiled ridges that clearly indicate their changing orientation.",
+"optics_and_light": "Track in tight, crane above the road as it rises and return to bonnet height before the tape breaks.",
+"timing": "Reach a tangent angle of 1.329 radians. Start the leap 41.5% into the shot and return to the descending road at 73.5%.",
+"quality_check": "All three crests should support recognisable shops, with air beneath the racer. If houses collide, shorten the fronts next to the troughs.",
+"cheaper_fallback": "Flat boulevard",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Daylight",
+"palette": [
+"#9bc0c7",
+"#4e575e",
+"#97826d",
+"#256e8a",
+"#be6147"
+],
+"tags": [
+"roadster",
+"race car",
+"accordion",
+"perspective",
+"folding street",
+"miniature",
+"Riviera",
+"seaside",
+"racing",
+"road"
+]
+}

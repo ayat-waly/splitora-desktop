@@ -1,0 +1,38 @@
+{
+"id": "c386",
+"source": "cpp-3d-styles #386",
+"style": "Banded pole graphics",
+"example": "A pole vaulter in silver shoes hangs from a curved black and yellow pole against the setting sun.",
+"look": "Black and yellow rings sweep from a deep bow into a straight line as the vaulter turns upside down.",
+"mechanism": "Measure a tapered circular arc from the planted tip and attach both grips at fixed stations. Broaden the yellow rings near the deepest bend and sample the moving rod, limbs and camera through the release.",
+"form": "Bend a 4.909 metre shaft at constant arc length. Anchor the hands at 4.221 and 4.79 metres and solve the elbows from those points.",
+"surface": "Phase the rings by distance along the rod with a nominal pitch of 0.221 metres. Widen the yellow paint through the middle.",
+"optics_and_light": "Follow the top grip into the sunset. Rebuild camera, joints and shadows up to nine times across a shutter lasting 0.289 frames.",
+"timing": "Plant at frame 22 and reach 2.419 radians of bend at 68. Let the lower hand peel away before the shaft straightens at 106.",
+"quality_check": "Look for broad yellow bands around the loaded span. If a ring slides past a grip, index it by distance along the rod.",
+"cheaper_fallback": "Fine stripes along the shaft",
+"mood": "Tense",
+"scale": "Street",
+"camera": "Follow",
+"movement": "Release",
+"light": "Sunset",
+"palette": [
+"#602f3c",
+"#f8e793",
+"#a35a45",
+"#faf9f2",
+"#392763"
+],
+"tags": [
+"pole vault",
+"athletics",
+"track and field",
+"stripes",
+"sports graphics",
+"fibreglass",
+"flexion",
+"arc length",
+"inverse kinematics",
+"motion blur"
+]
+}

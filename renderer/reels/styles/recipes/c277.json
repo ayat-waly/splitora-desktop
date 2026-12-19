@@ -1,0 +1,39 @@
+{
+"id": "c277",
+"source": "cpp-3d-styles #277",
+"style": "Monotype ghost pull",
+"example": "A blue elephant with ivory tusks faces a faded gold elephant on a red velvet curtain.",
+"look": "A pale second impression holds the closed eye while the living animal wakes and turns to look.",
+"mechanism": "Take a side impression of the head under pressure. Leave thin, broken colour in the hollows and carry the heavier deposits along with the pleats as they recover.",
+"form": "Project the contact side of the model onto a 784 × 784 grid. Store reach and colour with the ink density weighted by surface orientation.",
+"surface": "Load the broadest planes most heavily. Break the deposit with streaks and grain in fabric coordinates so the image bends with the folds.",
+"optics_and_light": "Move around the shoulder as the subject withdraws. Rake the pleats from high on the left so light crosses the transferred ink.",
+"timing": "Take the impression at frame 17. Let the fabric recover over frames 38–54 and carry a smaller travelling ripple until frame 101.",
+"quality_check": "One eye should be open and the other closed. If the printed eye also opens, freeze pigment at contact and animate only the receiving surface.",
+"cheaper_fallback": "No ink transfer",
+"mood": "Tender",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#8b1822",
+"#54141a",
+"#ba9360",
+"#213550",
+"#4d7585"
+],
+"tags": [
+"monotype",
+"ghost print",
+"ghost pull",
+"pressure",
+"ink transfer",
+"elephant",
+"circus",
+"curtain",
+"red",
+"pleats",
+"printmaking"
+]
+}

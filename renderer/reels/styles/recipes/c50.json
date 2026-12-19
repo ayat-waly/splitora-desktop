@@ -1,0 +1,35 @@
+{
+"id": "c50",
+"source": "cpp-3d-styles #50",
+"style": "Corrugated theatre",
+"example": "A green dragon pokes its forked tongue through a cardboard castle gate and looks up at a golden crown.",
+"look": "The same hollow packaging board makes masonry and a snapping jaw.",
+"mechanism": "Fold a rippled core between two kraft liners at each exposed cut, from the towers to the dragon’s jaw. Hinge the doors around split pins, spring the torn seal back and give the crown its own flight between contacts.",
+"form": "Hinge paired doors at their outer edges and assemble the muzzle from ten perimeter segments.",
+"surface": "Sandwich a rippled web between kraft liners, using 0.066 units of thickness on the upper jaw.",
+"optics_and_light": "Light from above and to one side so each flute holds a dark pocket under its lip.",
+"timing": "Toss the crown at 42.2 percent. Aim both pupils at its front stud and blink on impact at 66.2 percent, then rebound as the head springs up.",
+"quality_check": "Inspect the near edges of both doors. Solid stripes mean the folded core needs exposing between the skins.",
+"cheaper_fallback": "Solid kraft edges",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Push in",
+"movement": "Release",
+"light": "Daylight",
+"palette": [
+"#915d38",
+"#679fa1",
+"#55432e",
+"#cc8349",
+"#9ea266"
+],
+"tags": [
+"dragon",
+"cardboard",
+"castle",
+"crown",
+"corrugation",
+"kraft",
+"puppet"
+]
+}

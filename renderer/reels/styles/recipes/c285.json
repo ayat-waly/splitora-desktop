@@ -1,0 +1,38 @@
+{
+"id": "c285",
+"source": "cpp-3d-styles #285",
+"style": "Hyperreal macro photography",
+"example": "A close-up shows a deep pale groove across the ridges of a fingertip above a silver cello string.",
+"look": "A single contact reveals the scale of the materials when the wire springs away and skin remembers the pressure.",
+"mechanism": "Track the same contact point with a close lens. Wrap the core in helical wire and displace the pad along the moving line of pressure while preserving the print in resting skin coordinates.",
+"form": "Wrap a 0.104 mm radius strand around the core at 0.213 mm pitch. Fit the soft surface to the loaded cylinder.",
+"surface": "Lay the fingerprint over arc length on the resting pad. Carry the whorl through compression and lighten only the loaded tissue.",
+"optics_and_light": "Track at board height with a 53.8 mm lens. Roll about ten degrees so the wire sweeps through the shallow focal plane.",
+"timing": "Release the wire over frames 83–92 and damp its sideways wave. Delay the return of colour and pad volume until frames 99–143.",
+"quality_check": "The wire and pale hollow must both resolve with air between them. If the dent vanishes early, delay recovery separately from release.",
+"cheaper_fallback": "Rigid fingertip at the wire",
+"mood": "Quiet",
+"scale": "Macro",
+"camera": "Track",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#6b4028",
+"#d29f76",
+"#594c48",
+"#c6bbab",
+"#130f1b"
+],
+"tags": [
+"hyperreal macro",
+"extreme close-up",
+"cellist",
+"fingertip",
+"fingerprint",
+"wound string",
+"wire",
+"skin",
+"impression",
+"ebony"
+]
+}

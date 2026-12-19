@@ -1,0 +1,39 @@
+{
+"id": "c437",
+"source": "cpp-3d-styles #437",
+"style": "Sympathetic embroidery",
+"example": "A hand holds a needle over blue embroidery as two tiny acrobats tumble above a circus net.",
+"look": "As the little satin stitches bunch, the distant roof draws into a deep fluted rosette with its trim still attached.",
+"mechanism": "Let a rising needle shorten a stitched hem and gather its full-sized counterpart a few frames later. Move the hanging lamps and trapeze suspension points with the cloth.",
+"form": "Make a small stitched fan from 66 swept threads. Pair its draw length with a round canopy hem shrinking by 2.31 units.",
+"surface": "Run each panel’s stripe, diamonds and piping in cloth coordinates. Anchor the lights and trapezes to individual points on the moving rim.",
+"optics_and_light": "Start with the needle sharp, then rack focus from the hoop to the performers over frames 24–58, keeping the thread bright.",
+"timing": "Test a small tug before the main pull on frames 51–95. Delay the roof edge 3.51 frames and its peak another four.",
+"quality_check": "Look for a scalloped hem on both scales and separate falling poses. Keep the body attached to the bar until its first tilt.",
+"cheaper_fallback": "Full-sized rigging disconnected",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Change focus",
+"movement": "Transformation",
+"light": "Sunset",
+"palette": [
+"#be5d35",
+"#3d3e61",
+"#103836",
+"#997676",
+"#e0b882"
+],
+"tags": [
+"embroidery",
+"needle",
+"thread",
+"gathering",
+"sewing",
+"stitches",
+"circus",
+"trapeze",
+"tent",
+"acrobat",
+"cloth simulation"
+]
+}

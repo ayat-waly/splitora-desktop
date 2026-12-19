@@ -1,0 +1,39 @@
+{
+"id": "c509",
+"source": "cpp-3d-styles #509",
+"style": "Two-tone graphic silhouettes",
+"example": "A cyclist sprints across a diagonal finish, turns from black to white and raises a fist.",
+"look": "A single diagonal reverses the rider, the three rotating spokes and the road. Slim gaps keep the closest limbs legible where one solid crosses another.",
+"mechanism": "A single diagonal reverses the rider, the three rotating spokes and the road. Slim gaps keep the closest limbs legible where one solid crosses another.",
+"form": "Build the whole subject in depth and articulate it against the real points of contact. Drive the wheels and crank together through the sprint and solve both knees to the moving pedals.",
+"surface": "Use just two values per sample. Reveal a hairline of the background only at a depth jump where the near calf or lifting arm would merge with a more distant surface.",
+"optics_and_light": "Track close to broadside. Sample the boundary in the plane of the track on every camera ray and reverse the two values across it before resolving the antialiasing.",
+"timing": "Move the edge through the centre at frame 71. Release one hand after the wheels have crossed and open the framing for the raised fist.",
+"quality_check": "Check the hand crossing the helmet and the gaps between the spokes. If they disappear, separate the overlaps in depth or widen the openings before changing the palette.",
+"cheaper_fallback": "One fixed exposure with no figure-ground reversal",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Track",
+"movement": "Gesture",
+"light": "Backlit",
+"palette": [
+"#fefefe",
+"#010101",
+"#c3c3c3",
+"#7d7d7d",
+"#3e3e3e"
+],
+"tags": [
+"silhouette",
+"black and white",
+"high contrast",
+"two tone",
+"figure and ground",
+"negative space",
+"cycling",
+"sports graphics",
+"black on white",
+"colour inversion",
+"racing bicycle"
+]
+}

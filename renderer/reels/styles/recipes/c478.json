@@ -1,0 +1,38 @@
+{
+"id": "c478",
+"source": "cpp-3d-styles #478",
+"style": "Frozen plumes",
+"example": "A white waterfall plunges between columns of deep blue ice on a rocky cliff.",
+"look": "A white surge decelerates into a still pocket of air inside moving reflections.",
+"mechanism": "Accrete fluted surfaces over falling streams and store the air they carry in sparse depth strips at capture time. Refract through the ridges and resolve the larger bubbles as individual lenses.",
+"form": "Slide the freezing front across 123 streams. Raise fluted relief in place where spray reaches each surface coordinate.",
+"surface": "Allocate 23 depth samples only at occupied grid sites. Store capture time with air density and model larger bubbles with spherical refraction.",
+"optics_and_light": "Follow the curved water sheet with the grid. Trace into it through each flute and keep the nearest lenses distinct against the diffuse foam.",
+"timing": "Start the last plume 52.5% into the move. Accelerate it down the remaining channel until the interior freezes around 88%.",
+"quality_check": "Compare the suspended white puff to the clear control. If air slides with the highlights, trace to stored positions in the ice.",
+"cheaper_fallback": "Clear ice after capture",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Push in",
+"movement": "Transformation",
+"light": "Transmitted",
+"palette": [
+"#1a1c28",
+"#216c84",
+"#8ebfcb",
+"#deebdf",
+"#9c9a8e"
+],
+"tags": [
+"ice",
+"bubbles",
+"waterfall",
+"icicles",
+"freezing",
+"refraction",
+"crystal",
+"snow",
+"time lapse",
+"volume"
+]
+}

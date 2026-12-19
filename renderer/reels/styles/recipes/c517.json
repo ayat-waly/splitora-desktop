@@ -1,0 +1,39 @@
+{
+"id": "c517",
+"source": "cpp-3d-styles #517",
+"style": "Sachplakat object poster",
+"example": "A red safety pin draws two fraying hems together, dips once and springs shut beneath its enamel hood.",
+"look": "One oversized product and one short word share a bare field of colour. A single cast shadow makes the object stand clear of the ink.",
+"mechanism": "One oversized product and one short word share a bare field of colour. A single cast shadow makes the object stand clear of the ink.",
+"form": "Wind a round wire through one and a half turns, then extend the two tangents into a needle and a fixed arm. Fold a stamped guard over the receiving end and gather the two hems on the moving wire.",
+"surface": "Give enamel a deep red shadow, a vermilion face and a narrow cream glint. Keep the navy weave coarse enough to hold a single line of gold stitches.",
+"optics_and_light": "Press heavy lettering against the yellow ground. Light from above left and reduce the moving reflections to a handful of distinct ink values.",
+"timing": "Gather the cloth over three seconds. Check the point just below the hood, dip briefly and release it with a damped recoil in the last quarter.",
+"quality_check": "Follow the steel point as it rises. It should vanish behind the folded lip before the hems settle, while the word stays clear of both arms.",
+"cheaper_fallback": "Use continuous tones and a busy shop setting",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#fbd24f",
+"#243144",
+"#873d2d",
+"#e4482a",
+"#cd924e"
+],
+"tags": [
+"Sachplakat",
+"object poster",
+"Plakatstil",
+"advertising",
+"safety pin",
+"wool",
+"spring",
+"enamel",
+"primary colours",
+"lettering",
+"clasp"
+]
+}

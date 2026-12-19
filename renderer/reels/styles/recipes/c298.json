@@ -1,0 +1,38 @@
+{
+"id": "c298",
+"source": "cpp-3d-styles #298",
+"style": "Grease lithograph",
+"example": "A man in a flat cap braces a wooden barrel on a steep cobbled street in sepia tones.",
+"look": "Dark seams gather around pale pools in the wash and waxy black strokes bear down wherever the weight falls.",
+"mechanism": "Break a greasy tusche wash into branching seams on each curved surface. Grind in the dark crayon at the soles, seat, palms and lowest points of the iron hoops as the weight shifts.",
+"form": "Set a stocky figure against an inclined street. Crown the load between its ends and solve the height of each iron band against the paving.",
+"surface": "Warp the surface coordinates of the tusche wash. Deposit ink where the nearest two cell distances differ by less than 0.227 and lighten each centre.",
+"optics_and_light": "Light from high camera left and thin the wash over distant buildings. Preserve the black contour on the figure through the push in.",
+"timing": "Tip the load through 0.354 radians by frame 69. Use the changing contact normal to press crayon into each hoop as it takes weight.",
+"quality_check": "Find a net of dark seams in the waistcoat and a subtler wash on the cheek. If the face breaks up, halve the wash there.",
+"cheaper_fallback": "Crayon with a smooth wash",
+"mood": "Mischievous",
+"scale": "Street",
+"camera": "Push in",
+"movement": "Balance",
+"light": "Daylight",
+"palette": [
+"#e9d5a7",
+"#c9b48c",
+"#a38d6c",
+"#79634c",
+"#483b37"
+],
+"tags": [
+"lithography",
+"tusche",
+"crayon",
+"reticulation",
+"caricature",
+"barrel",
+"porter",
+"cobblestones",
+"sepia",
+"slapstick"
+]
+}

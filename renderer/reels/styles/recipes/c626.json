@@ -1,0 +1,37 @@
+{
+"id": "c626",
+"source": "cpp-3d-styles #626",
+"style": "Neumorphic controls",
+"example": "A satin slider presses in and glides from moon to sun. The crescent sinks into the panel as the sun rises out of it.",
+"look": "Make every part from the same pale material. The only sign of a change of state is a reversal of relief, followed by a shift in the temperature of the light.",
+"mechanism": "Make every part from the same pale material. The only sign of a change of state is a reversal of relief, followed by a shift in the temperature of the light.",
+"form": "Revolve a low disc with rounded shoulders. Carve a racetrack and two symbols into a shared height field so either symbol can pass through flush.",
+"surface": "Keep the channel satin and the top of the disc gently domed. Pair a soft dark pocket along the far wall with a white lip on the near one.",
+"optics_and_light": "Tilt a long lens enough to show the disc’s side. Let a broad upper-left key cool the crescent and warm the sun.",
+"timing": "Sink the disc before letting it travel. Flatten the moon on departure and raise the sun late, giving its rays a small spring as the disc seats.",
+"quality_check": "Watch the sun as its centre passes through flush. The surface should disappear for a beat, then light on the opposite edge with no change of paint.",
+"cheaper_fallback": "Two printed icons beside a flat switch",
+"mood": "Quiet",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Gesture",
+"light": "Studio",
+"palette": [
+"#f6f5ec",
+"#e9e3d1",
+"#d1cbb8",
+"#a9a496",
+"#77746a"
+],
+"tags": [
+"neumorphism",
+"soft UI",
+"satin panel",
+"day night switch",
+"slider",
+"interface animation",
+"relief",
+"emboss",
+"deboss"
+]
+}

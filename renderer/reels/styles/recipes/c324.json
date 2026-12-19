@@ -1,0 +1,38 @@
+{
+"id": "c324",
+"source": "cpp-3d-styles #324",
+"style": "Virga over the badlands",
+"example": "Purple streaks of rain curve over a winding riverbed between sunlit red cliffs.",
+"look": "The high curtain deepens to purple while its lowest fibres turn gold and vanish above the ridge.",
+"mechanism": "Trace through the low cloud deck and invert a curved wind path at successive depths to locate each bundle of falling water. Integrate extinction from its remaining cross section after evaporation.",
+"form": "Carve terraces into an adaptive terrain mesh. Above it, invert a quadratic wind displacement at each depth to recover a shared cloud source.",
+"surface": "Sample fine noise across the source and coarse noise along the fall. Multiply density by remaining drop area after the dry descent.",
+"optics_and_light": "Take 15 depth slices spaced 0.388 units apart and stop at terrain depth. Use exponential transmittance over a much warmer horizon.",
+"timing": "Build the falling front through frame 63. Raise the evaporation coefficient from 0.043 to 0.101 while increasing the wind beneath the shelf.",
+"quality_check": "The central ridgeline should reappear beneath a hooked fringe. If the whole shaft fades, accumulate the dry path from the top down.",
+"cheaper_fallback": "Evaporation disabled",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Flow",
+"light": "Sunset",
+"palette": [
+"#533655",
+"#68373b",
+"#a54b3e",
+"#e09c7a",
+"#f7edc2"
+],
+"tags": [
+"virga",
+"rain",
+"evaporation",
+"desert",
+"storm",
+"badlands",
+"mesas",
+"wind shear",
+"clouds",
+"volumetric light"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c508",
+"source": "cpp-3d-styles #508",
+"style": "Tone-on-tone studio colour",
+"example": "A pink flamingo bows over its reflection, then lifts its bill as rings spread across the pink pool.",
+"look": "The bird, pool and backdrop share one pink scale. The sharp cast shadow crosses a curved rim while the softer reflection breaks into rings.",
+"mechanism": "The bird, pool and backdrop share one pink scale. The sharp cast shadow crosses a curved rim while the softer reflection breaks into rings.",
+"form": "Model a bird as a soft lacquer sculpture with a slender curved neck. Blend the tangent angle and length of each segment between two poses so the curve does not collapse as the head lowers.",
+"surface": "Use one continuous colour ramp from deep berry to pale pink for every material. Set the darkest values aside for the eye, the end of the beak and the slim weight-bearing leg.",
+"optics_and_light": "Project the geometry from the key to draw the shadow. Mirror the camera through the water and deflect that view with a travelling ripple, leaving the cast shadow in place.",
+"timing": "Ease in as the bird stoops and let the first rings leave the bill around frame 57. Lift the head through a second wave and let the feathers settle in succession.",
+"quality_check": "Pause with the bill in the pool. It should meet its reflection exactly, and the wing should stay legible without needing a second hue.",
+"cheaper_fallback": "Independent colours for bird, water and set",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Push in",
+"movement": "Balance",
+"light": "Studio",
+"palette": [
+"#fd8dbd",
+"#feb0d1",
+"#febfd9",
+"#e02e71",
+"#f5649e"
+],
+"tags": [
+"tone on tone",
+"single colour",
+"pink studio",
+"colour drenching",
+"monochromatic",
+"flamingo",
+"lacquer sculpture",
+"reflection",
+"matching backdrop",
+"pink water"
+]
+}

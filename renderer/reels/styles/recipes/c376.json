@@ -1,0 +1,38 @@
+{
+"id": "c376",
+"source": "cpp-3d-styles #376",
+"style": "Runway shimmer",
+"example": "A baggage driver and colourful suitcases appear distorted in the shimmering air behind a jet engine.",
+"look": "The wheels split into boiling strips under a driver whose cap remains sharp above the hot air.",
+"mechanism": "March through a widening exhaust plume and differentiate the weighted integral of its refractive index. Bend rays to the carts and terminal separately while the turbine remains sharp.",
+"form": "Work in nozzle coordinates. Start with a 463 mm radius and widen it by 146 mm per metre downstream, with a cooler upper edge.",
+"surface": "Stretch moving cells along the exhaust. Layer fine vertical gradients over a rolling core and add a narrow hot band through the wheels.",
+"optics_and_light": "Accumulate index changes every 79 mm, weighted by inverse distance minus inverse receiver distance. Differentiate across the image for three separate receiver depths.",
+"timing": "Ramp the plume from frame 10 to 70. Hold through the driver’s sideways glance, then ease back as the last trolley comes in.",
+"quality_check": "Look for a doubled wheel and intact cap. If the turbine tears too, composite its nearer depth layer after bending the background rays.",
+"cheaper_fallback": "Zero ray deflection",
+"mood": "Mischievous",
+"scale": "Street",
+"camera": "Track",
+"movement": "Transformation",
+"light": "Sunset",
+"palette": [
+"#362f30",
+"#966851",
+"#e0c9ad",
+"#999190",
+"#3b6273"
+],
+"tags": [
+"heat haze",
+"mirage",
+"refraction",
+"jet exhaust",
+"suitcases",
+"airport",
+"baggage carts",
+"turbine",
+"runway",
+"turbulence"
+]
+}

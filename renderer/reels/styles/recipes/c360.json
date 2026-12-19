@@ -1,0 +1,38 @@
+{
+"id": "c360",
+"source": "cpp-3d-styles #360",
+"style": "Pinched horizon",
+"example": "A red quilt embroidered with a flower hangs between two lantern posts against an orange sunset.",
+"look": "The weight of a quilt changes the sky and a sunset comes to rest inside its stitched flower.",
+"mechanism": "Pin the washing line at two roof poles and carry its sag into the dunes and sky at their own depths. Pass a luminous sphere behind the cloth and let its heat gather in the woven centre.",
+"form": "Normalise lateral position by perspective scale before evaluating a pinned V. Multiply its displacement back by depth across all 12 dune crests.",
+"surface": "Fit folded fabric over the line and start the fringe directly on its hem. Work stepped borders and a flower into the textile coordinates.",
+"optics_and_light": "Bend the sky with the same angular displacement. Keep the light sphere behind the textile and concentrate transmission around its central motif.",
+"timing": "Let the hem follow the pinned edge by 4.7% of the shot. Begin the roll at 27.1% and the eclipse at 67.8%.",
+"quality_check": "The clouds should bend into the same hollow as the cord. A flat skyline means the depth compensation is missing.",
+"cheaper_fallback": "Only the washing line sags",
+"mood": "Dreamlike",
+"scale": "Landscape",
+"camera": "Push in",
+"movement": "Balance",
+"light": "Sunset",
+"palette": [
+"#934534",
+"#462525",
+"#df9351",
+"#dd572f",
+"#f0e788"
+],
+"tags": [
+"sunset",
+"quilt",
+"washing line",
+"dunes",
+"desert",
+"kilim",
+"fabric",
+"pinched horizon",
+"gravity",
+"embroidery"
+]
+}

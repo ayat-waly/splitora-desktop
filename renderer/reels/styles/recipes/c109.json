@@ -1,0 +1,38 @@
+{
+"id": "c109",
+"source": "cpp-3d-styles #109",
+"style": "Rubbed charcoal",
+"example": "A bright red glove approaches a boxer drawn in charcoal, his black gloves raised to guard his face.",
+"look": "A moving fist scrubs a face out of the paper a beat after the sitter ducks.",
+"mechanism": "Shade seven older poses in the present camera and erase their charcoal along the swept knuckles in world space. Press the current drawing into a rough diagonal paper tooth.",
+"form": "Rebuild the last seven selected poses as reduced meshes. Retain the visible grains and their world positions in the current camera.",
+"surface": "Layer dark masses at ages 2 through 27 frames, strongest at 21. Cross a coarse diagonal drag with finer paper fibres.",
+"optics_and_light": "Throw a hard shadow from above left. Keep the brightest colour for the object doing the erasing.",
+"timing": "Sample the eraser path every four frames. Feather removal between 62 and 90 mm around each segment, about one knuckle radius.",
+"quality_check": "A faded brow hangs above the crouching fighter. If it stays after the pass, trace the whole curved swing from each deposit time.",
+"cheaper_fallback": "Fresh charcoal only",
+"mood": "Tense",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Impact",
+"light": "Chiaroscuro",
+"palette": [
+"#dad6cd",
+"#262020",
+"#817f7a",
+"#494844",
+"#ad2e26"
+],
+"tags": [
+"charcoal",
+"eraser",
+"ghosting",
+"boxing",
+"portrait",
+"punch",
+"smudging",
+"paper",
+"motion trails",
+"red glove"
+]
+}

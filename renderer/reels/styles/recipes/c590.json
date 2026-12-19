@@ -1,0 +1,38 @@
+{
+"id": "c590",
+"source": "cpp-3d-styles #590",
+"style": "Split lighting with colour gels",
+"example": "A fluted scallop opens into opposing coral and blue lights, revealing a pearl that catches both reflections.",
+"look": "Two opposing strips of coloured light divide a neutral sculpture into warm and cool faces. The ridges break up the boundary and the glossy centre shows both sources.",
+"mechanism": "Two opposing strips of coloured light divide a neutral sculpture into warm and cool faces. The ridges break up the boundary and the glossy centre shows both sources.",
+"form": "Build each valve around the same broad hinge, cutting twenty-one radial flutes through both faces. Pair the rough growth lines with one smooth sphere.",
+"surface": "Keep the material neutral. Modulate the shell with fine concentric bands and make the pearl carry sharper strip reflections over a milky return.",
+"optics_and_light": "Use independent light-space depth maps for the coral and blue sources. Flag their overlap, keep a dark sweep behind the silhouette and let a pale overhead strip touch the pearl.",
+"timing": "Orbit from one side during the first glint. Ease the shell open between frames 12 and 89 and let the pearl catch the second strip as the viewpoint passes the centre.",
+"quality_check": "Freeze as the pearl first appears. It should carry one long catchlight before it catches both. Follow the colour change around a rib to confirm the split is coming from the lights.",
+"cheaper_fallback": "Light both sides with a single neutral softbox",
+"mood": "Elegant",
+"scale": "Macro",
+"camera": "Orbit",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#1f1230",
+"#100a1e",
+"#52679c",
+"#af3d57",
+"#924f71"
+],
+"tags": [
+"split lighting",
+"colour gels",
+"two lights",
+"editorial photography",
+"shell",
+"pearl",
+"scallop",
+"nacre",
+"fluting",
+"studio portrait"
+]
+}

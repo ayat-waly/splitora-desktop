@@ -1,0 +1,40 @@
+{
+"id": "c402",
+"source": "cpp-3d-styles #402",
+"style": "Landscapes inside jaws",
+"example": "A wolf's open jaws frame two smaller yawning wolves against snowy trees and an orange sunset.",
+"look": "A cold muzzle frames a sunset, then another muzzle frames another sky before the smallest animal sneezes.",
+"mechanism": "Rotate muzzle and mandible about the same hinge. Trace both lip curves into a depth stencil that admits a snowy valley with a second, yawning wolf.",
+"form": "Trace both lips with 118 samples each. Clip the smaller world to their changing outline and depth test its snow against the fangs.",
+"surface": "Anchor tapered guard hairs to cheek derivatives. Give each its own root shade and lift the fine ends in the gust.",
+"optics_and_light": "Use cool moonlight outside and a low orange sun behind the next head. Keep the snow shelf attached to the descending lip.",
+"timing": "Scale by 0.424 and start each yawn 22 frames later. Reverse the order for the sneeze, eight frames apart.",
+"quality_check": "A pink tongue should appear only inside the third wolf. If fur crosses a valley, stencil the host neck separately from the lips.",
+"cheaper_fallback": "Single mouth and tongue",
+"mood": "Eerie",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Backlit",
+"palette": [
+"#1b2436",
+"#586e96",
+"#6e5b61",
+"#d6d4dc",
+"#be5f35"
+],
+"tags": [
+"wolf",
+"recursion",
+"jaws",
+"mouth",
+"sneeze",
+"yawn",
+"winter",
+"fur",
+"sunset",
+"snow",
+"portal",
+"fangs"
+]
+}

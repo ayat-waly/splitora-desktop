@@ -1,0 +1,37 @@
+{
+"id": "c222",
+"source": "cpp-3d-styles #222",
+"style": "Scarifier sunrise",
+"example": "A yellow road machine grinds up a zebra crossing, sending black and white fragments up a conveyor belt.",
+"look": "A stripe vanishes under a toothed drum and climbs the conveyor as a stripe of individual broken faces.",
+"mechanism": "Step the contact phase through helical pick lanes. Use the displaced asphalt to determine which pieces carry a painted face over the rising belt.",
+"form": "Stagger six picks in each of 37 lanes. Sample the last pass of each lane when displacing the road height.",
+"surface": "Sample the 94 cm road repeat at each release. Keep paint on the broken top and upper rim, with dark stone exposed below.",
+"optics_and_light": "Raise the camera above the axle and keep the hub in the lower middle. Expose for painted faces and thin the dust around them.",
+"timing": "Advance the crossing 2.12 cm per frame and the conveyor 3.84 cm. Scatter the transfer delay by 2.9 frames around 13.7.",
+"quality_check": "Check for a whole bar approaching the drum, broken painted faces climbing clear of its cheek and unpainted furrows behind it.",
+"cheaper_fallback": "No cutting or material transfer",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Track",
+"movement": "Rupture",
+"light": "Sunset",
+"palette": [
+"#232324",
+"#554b3e",
+"#c8a36e",
+"#c19420",
+"#af571c"
+],
+"tags": [
+"asphalt",
+"roadworks",
+"zebra crossing",
+"milling",
+"scarifier",
+"road planer",
+"conveyor belt",
+"construction",
+"sunrise"
+]
+}

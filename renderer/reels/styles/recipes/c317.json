@@ -1,0 +1,38 @@
+{
+"id": "c317",
+"source": "cpp-3d-styles #317",
+"style": "A web made of suns",
+"example": "A single heavy drop hangs from the lowest strand of a spider’s web dotted with golden dew.",
+"look": "A single moving fan of golden reflections picks out the tension in nearly invisible silk.",
+"mechanism": "Settle a preloaded radial spring net, attach water collars to local tangents and spread finite solar highlights along them. Sample the shutter more densely where the release wave crosses the silk.",
+"form": "Settle 28 spokes and 19 turns as a spring lattice. Weight one outer junction and its immediate neighbours before animating the release.",
+"surface": "Attach each spindle to the tangent of a bowed segment. Make the axial ratio vary between 1.093 and 1.73 so the small beads read as collars.",
+"optics_and_light": "Project the half vector onto the collar, stretch the glint along the axis and scale its energy by projected radius below one pixel.",
+"timing": "Taper the stretched neck around frame 78.5. Increase the 0.293 frame shutter to 11 samples for the first recoil.",
+"quality_check": "The golden arc should lead to a clear neck above the pendant. Compare the bypass to check that the flare follows individual collars.",
+"cheaper_fallback": "Diffuse droplets",
+"mood": "Dreamlike",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Release",
+"light": "Backlit",
+"palette": [
+"#0a2024",
+"#1f3d3b",
+"#999f87",
+"#487c7d",
+"#c3a770"
+],
+"tags": [
+"spider web",
+"orb web",
+"dew",
+"elasticity",
+"silk",
+"drop",
+"sunrise",
+"shutter",
+"specular",
+"spring net"
+]
+}

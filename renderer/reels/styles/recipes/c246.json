@@ -1,0 +1,39 @@
+{
+"id": "c246",
+"source": "cpp-3d-styles #246",
+"style": "Memphis design",
+"example": "A tangerine rests beside a glowing bulb in the curved shade of a purple jointed lamp.",
+"look": "An improbable stack of lilac steel, stripes and printed laminate visibly regains its balance under the weight of a fruit.",
+"mechanism": "Fold offset steel bars between three mismatched hubs. Swing a striped cone from the elbow and run a black squiggle pattern around the counter edge, reversed on the foot.",
+"form": "Solve links 0.731 and 0.761 units long from foot to shade. Give both a 0.119 lateral step and extend a striped cone past the elbow.",
+"surface": "Turn small angular strokes inside staggered cells. Wrap their coordinates around the cylinder, reverse the colours across the counter and set terrazzo against stripes.",
+"optics_and_light": "Follow the rolling fruit, pull wide before the fold and move close as the opal bulb warms the rind. Keep the room legible at dusk.",
+"timing": "Leave the edge on frame 43 at 1.075 units per second. Solve the catch seven frames later under gravity and let the loaded stem dip.",
+"quality_check": "Read the crescent, two angular links and cone separately. If the counterweight disappears behind the stem, extend it beyond the elbow before colouring.",
+"cheaper_fallback": "Straight links and a plain bowl",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Track",
+"movement": "Balance",
+"light": "Studio",
+"palette": [
+"#a17389",
+"#5773ac",
+"#b1a6b6",
+"#ae9461",
+"#3e394c"
+],
+"tags": [
+"Memphis design",
+"Memphis Milano",
+"Italian postmodern design",
+"1980s",
+"laminate",
+"terrazzo",
+"zigzag",
+"squiggles",
+"counterweight",
+"floor lamp",
+"tangerine"
+]
+}

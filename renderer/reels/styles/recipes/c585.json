@@ -1,0 +1,39 @@
+{
+"id": "c585",
+"source": "cpp-3d-styles #585",
+"style": "Petzval portrait",
+"example": "A red fox pricks one ear, turns towards the lens and tilts its head inside a swirl of sunlit leaves.",
+"look": "The eyes stay sharp in a small central field. Round highlights just behind the head stretch into tangential crescents near the corners, making still trees seem to swirl.",
+"mechanism": "The eyes stay sharp in a small central field. Round highlights just behind the head stretch into tangential crescents near the corners, making still trees seem to swirl.",
+"form": "Build a tapering muzzle and pin the eyelids and ears to the turning skull. Place sunlit points in loose clusters on several planes far behind the subject.",
+"surface": "Comb short hairs away from the nose and longer guards into the ruff. Give the eyes a dark wet edge and one small patch of reflected sky.",
+"optics_and_light": "Curve the field of best focus and clip each projected aperture more strongly along its radial axis as it moves off centre. Extend the tangent and soften fine detail outside the central field.",
+"timing": "Slide the camera slowly through the shot. Let one ear turn before the muzzle, hold the gaze and finish with a small head tilt and a blink.",
+"quality_check": "Compare the central catchlights with a corner of the frame. The outer highlights should be narrow and tangential while the trunks behind them remain upright.",
+"cheaper_fallback": "Use a flat field and round blur discs throughout",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Turn",
+"light": "Backlit",
+"palette": [
+"#262a19",
+"#525b2f",
+"#a09d4e",
+"#a2987f",
+"#c4712d"
+],
+"tags": [
+"Petzval",
+"portrait lens",
+"optical vignetting",
+"cat eye bokeh",
+"swirl",
+"field curvature",
+"woodland",
+"red fox",
+"fur",
+"wildlife photography",
+"catchlights"
+]
+}

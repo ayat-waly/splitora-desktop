@@ -1,0 +1,35 @@
+{
+"id": "c29",
+"source": "cpp-3d-styles #29",
+"style": "Sourdough puppetry",
+"example": "Two mice made of crusty bread face each other, each with spiral ears and a shiny brown nose.",
+"look": "Flour islands break apart as a bread animal rises.",
+"mechanism": "Inflate a scored dough surface, pulling the lips of each cut apart as the crust browns. Break the flour into irregular islands and spring the spiral pastry ears open a few frames apart.",
+"form": "Inflate a tapered scored body and attach coiled ears with independent spring recovery.",
+"surface": "Layer displacement at 4, 12 and 33 times the base coordinates. Carry flour across the shallow side seams and keep the scored crown dark.",
+"optics_and_light": "Set a low amber rim against soft oven flames and keep the contact plane in focus.",
+"timing": "Start the two ears 14 frames apart. Begin the larger mouse’s first ear at 33 and the smaller one’s at 89. Save frames 115–131 for their shared lean.",
+"quality_check": "Check for pale islands separated by toasted seams. Restore fine pores if the surface looks like varnished clay.",
+"cheaper_fallback": "Smooth dough without flour or pores",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Growth",
+"light": "Firelight",
+"palette": [
+"#3d1709",
+"#965526",
+"#cc8140",
+"#622f12",
+"#c36222"
+],
+"tags": [
+"bread",
+"sourdough",
+"mouse",
+"cinnamon",
+"flour",
+"baking",
+"pastry"
+]
+}

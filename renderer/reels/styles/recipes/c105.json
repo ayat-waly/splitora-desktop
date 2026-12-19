@@ -1,0 +1,39 @@
+{
+"id": "c105",
+"source": "cpp-3d-styles #105",
+"style": "Seismic relief",
+"example": "Glowing blue and orange bands run through a cutaway of the ground beneath snow-capped mountains.",
+"look": "Amber creases and blue hollows buckle a geological section as an explosion crosses the ridge.",
+"mechanism": "Advance a scalar wave through two rock beds and loft the signed field out of the section. Light opposite folds in amber and cyan and trigger the fall from the far receiver.",
+"form": "Join a mountain mesh to a 363 by 167 section grid. Increase the wave coefficient from 0.132 to 0.404 below a curved bed.",
+"surface": "Loft pressure with a bounded hyperbolic tangent. Shade the two signs separately and let the facet slopes break up each crest.",
+"optics_and_light": "Start almost square to the cut, then move diagonally up and over the ledge so a block can fall past its own shadow.",
+"timing": "Run seven wave steps per frame. Release fragments three frames after the ledge receiver crosses 0.009, staggering their departures by another 6.7 frames.",
+"quality_check": "The lower arc should overtake the crest above the seam. Compare the flat control to check that the rock strata stay registered.",
+"cheaper_fallback": "Unraised section with hidden waves",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Rupture",
+"light": "False colour",
+"palette": [
+"#39354e",
+"#755a5e",
+"#c18e79",
+"#49699a",
+"#f5daa5"
+],
+"tags": [
+"seismic waves",
+"quake",
+"pressure",
+"cutaway",
+"geology",
+"mountains",
+"section",
+"avalanche",
+"rockfall",
+"blast",
+"refraction"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c316",
+"source": "cpp-3d-styles #316",
+"style": "Pressed powder architecture",
+"example": "A white fan brush sweeps a miniature city of pink, orange and gold powder in a compact.",
+"look": "A city of pressed colour disappears into the sweep and its avenues return in the lifted bristles.",
+"mechanism": "Press a stepped city into a pigment height field. Bend the tufts against its surviving contours and integrate the removed powder along each fibre path.",
+"form": "Cut an octagonal pan from a 292 by 280 height grid. Nest seven diminishing platforms around a central crossing.",
+"surface": "Share the pigment coordinates between the pan and 595 tufts. Weight twelve colour samples along each path by the available powder depth.",
+"optics_and_light": "Rake light across the step faces. Climb above the sweep to see the missing city, then drop level with the loaded fringe.",
+"timing": "Spread the fan under pressure from frame 21. Remove relief to a 0.102 base and lift across frames 98–133.",
+"quality_check": "Find distinct stair shadows on either side of the gold street. Lower the lamp if the city reads like the flat control.",
+"cheaper_fallback": "Level pan with the same colours",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Transformation",
+"light": "Studio",
+"palette": [
+"#190f1b",
+"#733c35",
+"#bb493e",
+"#cb8030",
+"#bda487"
+],
+"tags": [
+"pressed powder",
+"makeup",
+"fan brush",
+"cosmetics",
+"cityscape",
+"terraces",
+"miniature",
+"compact",
+"colour transfer",
+"pigment"
+]
+}

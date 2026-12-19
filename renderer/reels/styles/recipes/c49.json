@@ -1,0 +1,35 @@
+{
+"id": "c49",
+"source": "cpp-3d-styles #49",
+"style": "Pearl aerostats",
+"example": "A striped blue whale carries a brightly lit cabin beneath its belly against the dark sky of an eclipse.",
+"look": "An eclipse turns a pale airborne whale into a deep blue lantern.",
+"mechanism": "Sweep a fluted shell along a flexing spine and hang a rocking gondola from six pairs of cables. As the shadow crosses the cloudbanks, trace cyan light along the pleats and bring up warm lamps below.",
+"form": "Sweep a fluted envelope along a bending spine and suspend a cabin beneath it on paired cables.",
+"surface": "Carry luminous seams along hull coordinates and continue the stripes onto separately flexing fins.",
+"optics_and_light": "Dim the cloud field under the eclipse while keeping the corona bright and the cabin windows amber.",
+"timing": "Brighten the lead hull from 43% to 69% with a 23% delay along its length. Start the lower right escort’s cabin lights at 59.9% and carry them aft.",
+"quality_check": "Compare the cyan flank to the warm windows. If both darken with the clouds, isolate emitted light from daylight shading.",
+"cheaper_fallback": "Unlit hull ribs and cabin windows",
+"mood": "Dreamlike",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Transformation",
+"light": "Backlit",
+"palette": [
+"#3e5d6c",
+"#243646",
+"#698b99",
+"#735a38",
+"#b2cbd3"
+],
+"tags": [
+"whale",
+"airship",
+"eclipse",
+"gondola",
+"clouds",
+"bioluminescence",
+"steampunk"
+]
+}

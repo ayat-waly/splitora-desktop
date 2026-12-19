@@ -1,0 +1,37 @@
+{
+"id": "c597",
+"source": "cpp-3d-styles #597",
+"style": "Scandinavian interior design",
+"example": "A linen curtain billows beside a rocking chair. The wool fringe follows each swing as the chair settles.",
+"look": "A pale timber silhouette stands in a patch of window light. One dark woven accent connects the chair to the leaves across the room.",
+"mechanism": "A pale timber silhouette stands in a patch of window light. One dark woven accent connects the chair to the leaves across the room.",
+"form": "Use slender tapered spindles, a steam-bent back rail and two circular runners. Leave enough bare floor to read the point of contact on each curve.",
+"surface": "Run a fine grain along the wood, make the seat weave denser and give the throw a narrow pair of contrasting selvedges. Keep the painted wall low in contrast.",
+"optics_and_light": "Track just above the arm of the chair. Combine broad window light and soft overhead occlusion, making the contact shadow tighter beside each runner.",
+"timing": "Let a gust push the curtain away from the window. Roll the curved feet along the floor, delay the fringe slightly and reduce the rocking angle over two cycles.",
+"quality_check": "Follow the lower edge of each runner. The contact point should move along the boards without the foot slipping, hovering or passing through the floor.",
+"cheaper_fallback": "Furniture under uniform showroom light",
+"mood": "Quiet",
+"scale": "Room",
+"camera": "Track",
+"movement": "Balance",
+"light": "Daylight",
+"palette": [
+"#a5a49a",
+"#e5e6e0",
+"#d9bfa1",
+"#a28a6e",
+"#54655b"
+],
+"tags": [
+"Scandinavian interior",
+"Nordic design",
+"oak furniture",
+"pale wood",
+"natural light",
+"rocking chair",
+"linen",
+"soft shadows",
+"daylight interior"
+]
+}

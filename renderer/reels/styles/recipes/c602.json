@@ -1,0 +1,38 @@
+{
+"id": "c602",
+"source": "cpp-3d-styles #602",
+"style": "Early home-console 3D",
+"example": "A dock robot heaves a crate onto a floor switch, throws up its claws and watches the loading door open onto a blue bay.",
+"look": "Blocky polygons carry small, sharply sampled textures. As the camera swings, the corners step across a coarse grid and the tiled floor bends along the triangle diagonals.",
+"mechanism": "Blocky polygons carry small, sharply sampled textures. As the camera swings, the corners step across a coarse grid and the tiled floor bends along the triangle diagonals.",
+"form": "Build a cargo robot from hinged boxes and short octagonal axles. Keep its clamp positions tied to the crate until the throw and land the box on a sprung switch.",
+"surface": "Generate small repeating textures for wood, bolts, steel and hazard paint. Quantise each channel to five bits with a fixed four-by-four dither pattern.",
+"optics_and_light": "Clip before snapping the projected corners. Interpolate texture coordinates linearly in screen space across broad floor triangles, then enlarge the low-resolution frame with nearest sampling.",
+"timing": "Move round the robot as it marches, crouches and throws. Catch one turn of the crate in the air and make the switch sink before the door rises.",
+"quality_check": "Watch a single joint between floor tiles during the camera move. It should bend along the mesh diagonal while the robot holds the crate steadily, with no full-frame jumps in brightness.",
+"cheaper_fallback": "Smooth perspective textures on a high-resolution dock",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Track",
+"movement": "Impact",
+"light": "Daylight",
+"palette": [
+"#434d60",
+"#78311d",
+"#71563c",
+"#ce9a34",
+"#d74017"
+],
+"tags": [
+"early 3D games",
+"affine texture mapping",
+"texture wobble",
+"1990s console",
+"vertex snapping",
+"low poly",
+"dithering",
+"robot",
+"physics puzzle",
+"retro game graphics"
+]
+}

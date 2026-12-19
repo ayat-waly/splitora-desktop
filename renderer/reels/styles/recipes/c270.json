@@ -1,0 +1,38 @@
+{
+"id": "c270",
+"source": "cpp-3d-styles #270",
+"style": "Fauvism",
+"example": "A swimmer in a lime green swimsuit stretches both arms through the rippling red reflections of poolside pillars.",
+"look": "Vermilion and ultramarine clash at the wake, then the reflected arches turn into hooks cut apart by unpainted ground.",
+"mechanism": "Paint the body in warm and cool planes, cutting narrow strips of pale ground between them. Project the arcade through a mirrored lens and use the slope of the spreading wake to pull each red arch apart.",
+"form": "Subdivide the long pool wall into 44 strips so the near plane clips only its end. Reflect the arcade before introducing the swimmer.",
+"surface": "Break skin into five hue planes. At the turn, measure distance to the silhouette and replace red with blue within 21 pixels, tapering to 123.",
+"optics_and_light": "Rock the overhead view through the turn. Displace mirrored colour by 11 pixels on ordinary waves and 23 more on the kick at 1024 wide.",
+"timing": "Keep the ankles planted from 53% to 65% of the shot. Let submerged grout and pressure shadows show through the cool reflections during contact.",
+"quality_check": "Both feet should press against the submerged tiles. If a limb vanishes into vermilion, widen the band of blue measured from the silhouette.",
+"cheaper_fallback": "Continuous local colour and reflections",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Track",
+"movement": "Turn",
+"light": "Reflected",
+"palette": [
+"#2349a6",
+"#f3a832",
+"#4192a4",
+"#e55625",
+"#94ca1e"
+],
+"tags": [
+"Fauvism",
+"Fauve painting",
+"Les Fauves",
+"raw ground",
+"non-naturalistic colour",
+"vermilion",
+"pool",
+"swimming",
+"arcade",
+"reflections"
+]
+}

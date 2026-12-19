@@ -1,0 +1,38 @@
+{
+"id": "c446",
+"source": "cpp-3d-styles #446",
+"style": "Laminated impact",
+"example": "A turquoise eye stares through shattered glass, with cracks radiating from a bright white point to the left.",
+"look": "The impact splits a face into dozens of reflected angles while one clear island keeps an eye in focus.",
+"mechanism": "Bow the film at the point of impact and split two glass skins along staggered radial seams. Tilt each cell separately to displace the reflected driver and refract the falling debris.",
+"form": "Stagger 54 and 37 irregular radial divisions across two layers. Lift their edges and expose 1.64 mm of sidewall in the seams.",
+"surface": "Shade the new facets by their tilt and the orientation of each break. Thin the fractures around an off-centre elliptical refuge.",
+"optics_and_light": "Render the yard and face through separate lenses. Offset the reflection by 62 times the near tilt and 15 times the far tilt.",
+"timing": "Strike at frame 47. Drive the fracture out at roughly 8 mm per frame and bring the reflected eye back into focus by frame 88.",
+"quality_check": "The iris should stay whole while the broken brow jumps between facets. Compare the brow with both skins welded.",
+"cheaper_fallback": "Weld the glass cells",
+"mood": "Tense",
+"scale": "Intimate",
+"camera": "Change focus",
+"movement": "Impact",
+"light": "Reflected",
+"palette": [
+"#d4c9bb",
+"#8a7d78",
+"#e1916e",
+"#9e705a",
+"#403d40"
+],
+"tags": [
+"safety glass",
+"windscreen",
+"laminated glass",
+"fracture",
+"shattered reflection",
+"glass cracks",
+"eye",
+"demolition",
+"spiderweb cracks",
+"impact"
+]
+}

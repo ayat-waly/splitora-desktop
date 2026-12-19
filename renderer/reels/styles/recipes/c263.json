@@ -1,0 +1,38 @@
+{
+"id": "c263",
+"source": "cpp-3d-styles #263",
+"style": "Post-Impressionism",
+"example": "A floppy-eared hound bounds through golden wheat and red poppies beneath a sky of swirling blue brushstrokes.",
+"look": "Oil rises into spirals behind the horizon and shorter hooks that turn with the hound’s head.",
+"mechanism": "Build tapered oil ridges down the legs and across the hills. Turn the sky in long arcs around the sun, switch to tight curls around the muzzle and rake the grooves with the same light.",
+"form": "Build each stroke around a curve on the moving form. Cross its tangent with the local normal and arch the strip to 28% of its half-width.",
+"surface": "Cut two frequencies of bristle grooves along the strip and warm one edge. Fan the strokes around eyes and run them along muscles.",
+"optics_and_light": "Rake the ridges from upper left. Tilt down through the field first so the horizon expands into view as the subject springs.",
+"timing": "Centre the jump at 44% and delay the ear tips by 0.057 of the shot. Release grains in the local frame of each toss.",
+"quality_check": "The sky should turn around the sun while the chest pulls downward. If the marks follow the camera, resample the curves in local space.",
+"cheaper_fallback": "Smooth volumes without oil ridges",
+"mood": "Playful",
+"scale": "Landscape",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Daylight",
+"palette": [
+"#c99c3e",
+"#996337",
+"#49a1c3",
+"#266694",
+"#8f9367"
+],
+"tags": [
+"Post-Impressionism",
+"Van Gogh",
+"impasto",
+"raised oil",
+"expressive brushwork",
+"sun",
+"wheat",
+"hound",
+"dog",
+"chaff"
+]
+}

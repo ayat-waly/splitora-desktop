@@ -1,0 +1,39 @@
+{
+"id": "c595",
+"source": "cpp-3d-styles #595",
+"style": "Preschool playdough animation",
+"example": "A blue elephant tosses a red ball from its trunk and catches it on its head as a little beret.",
+"look": "Build a toy from thumbed balls, thick rolls and pinched discs. Let a single bright lump change jobs through a press that a small child could imitate.",
+"mechanism": "Build a toy from thumbed balls, thick rolls and pinched discs. Let a single bright lump change jobs through a press that a small child could imitate.",
+"form": "Flatten the ear centres and press smaller pink pads into them. Sweep one ridged trunk into a cup, carry the red ball on its lip and compress the same ball against the moving crown.",
+"surface": "Tuck shallow dents and a few short whorls into the material coordinates. Leave soft dark contact seams between adjacent pieces and a slight roughness in every turned edge.",
+"optics_and_light": "Isolate the blue toy and red ball on a yellow sweep. Ease the camera back just enough to see the entire toss and return for the smile.",
+"timing": "Expose each model twice. Dip through frame 27, flick the trunk at 41 and flatten the ball between 82 and 89. Delay the little stem and the closed-eye smile.",
+"quality_check": "Cover the beret button and watch the red shape alone. It should keep its colour across release and press visibly into the crown before the eyes close.",
+"cheaper_fallback": "Rigid toy with a polished bouncing ball",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Pull back",
+"movement": "Transformation",
+"light": "Studio",
+"palette": [
+"#f8d88d",
+"#30d9ec",
+"#12add1",
+"#25748e",
+"#d05e65"
+],
+"tags": [
+"playdough",
+"modelling dough",
+"preschool",
+"clay animation",
+"stop motion",
+"elephant",
+"toy",
+"beret",
+"ball",
+"hand formed",
+"primary colours"
+]
+}

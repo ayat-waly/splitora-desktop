@@ -1,0 +1,38 @@
+{
+"id": "c312",
+"source": "cpp-3d-styles #312",
+"style": "Javanese batik",
+"example": "A child in an orange rain cape splashes water into the face of a man on the steps.",
+"look": "Cream spirals with dotted spurs wind round the cloth, then open into long cream forks in the splash.",
+"mechanism": "Draw paired wax lines and dotted curls in the material grid, reserving cream first and warm soga brown before the indigo bath. Stretch the design over the breaking sheet of water.",
+"form": "Wrap four repeats around a fluted cape, preserving the chart through every fold. Carry a second chart up the deforming surface of a hollow jet.",
+"surface": "Build separate masks in a 768-square tile. Reserve undyed cloth with a double wax trail, protect the brown centres, then leak indigo through hairline breaks.",
+"optics_and_light": "Lower the camera with the descending feet. Light across the folds so each pale curl turns through several values.",
+"timing": "Land the boots at 48% of the shot. Let the jet rise under gravity for 0.47 seconds before its stems fold back.",
+"quality_check": "The child’s cape and splash should share a fine resist line. If the jet reads as a rigid wall, cut openings between its ridges.",
+"cheaper_fallback": "Both dye baths without wax",
+"mood": "Mischievous",
+"scale": "Street",
+"camera": "Follow",
+"movement": "Impact",
+"light": "Overcast",
+"palette": [
+"#7d6f61",
+"#494e57",
+"#e5d6ad",
+"#834b31",
+"#ca9150"
+],
+"tags": [
+"Javanese batik",
+"batik tulis",
+"Indonesian batik",
+"wax resist",
+"canting",
+"soga brown",
+"indigo",
+"raincoats",
+"splash",
+"stairs"
+]
+}

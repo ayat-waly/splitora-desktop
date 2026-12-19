@@ -1,0 +1,38 @@
+{
+"id": "c162",
+"source": "cpp-3d-styles #162",
+"style": "Confectionery in register",
+"example": "Red and white striped sweets tumble from a long black box onto a pink counter.",
+"look": "A printed diagonal and eight sticks of candy share a pattern until gravity sorts the paper from the sugar.",
+"mechanism": "Pair slanted die-cut windows with matching spiral sugar rods and one disguised print. Drive the support edge and release clock together, then swing each stick over its landed tip.",
+"form": "Open slanted windows of half width 0.136 over rods of radius 0.171. Tilt every axis by the same horizontal component of 0.319.",
+"surface": "Wind the stripe 2.282 turns along each stick. Reconstruct azimuth with an arcsine on the flat print and correct the phase for the slope.",
+"optics_and_light": "Begin nearly square to the package, then move high and right to reveal the fallen lengths and their broken reflections.",
+"timing": "Move the support by one 0.571 pitch every 9.31 frames. Drop each tip for 15.18 frames before rotating the shaft onto the counter.",
+"quality_check": "Empty slots should stay dark behind the falling stripes. If the first stripe gives away the game, match its phase to the visible half turn.",
+"cheaper_fallback": "Nine printed stripes",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#ec9daf",
+"#1a111b",
+"#ea314f",
+"#e9d2c5",
+"#945a58"
+],
+"tags": [
+"peppermint",
+"candy",
+"stripes",
+"sugar",
+"confectionery",
+"die cutting",
+"registration",
+"packaging",
+"optical illusion",
+"cascade"
+]
+}

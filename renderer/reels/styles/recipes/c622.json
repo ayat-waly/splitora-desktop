@@ -1,0 +1,40 @@
+{
+"id": "c622",
+"source": "cpp-3d-styles #622",
+"style": "Product colourway lineup",
+"example": "A midnight blue suitcase turns to reveal mint and coral versions. The three travel handles click up in sequence.",
+"look": "One product gives way to a shallow fan of identical forms in three finishes. Dark fittings, the width of the reflections and a common contact shadow tie them together.",
+"mechanism": "One product gives way to a shallow fan of identical forms in three finishes. Dark fittings, the width of the reflections and a common contact shadow tie them together.",
+"form": "Instance one rounded shell with seven moulded ribs and a zip following the corner radius. Seat two telescopic stages in a socket and fit a pair of tyres to each swivelling castor.",
+"surface": "Swap only the polymer pigment. Match the gloss and rolloff on every raised flute, keep the tyres nearly matte and let a thin strip of white reflect in the metal uprights.",
+"optics_and_light": "Start square to the front so the colours behind stay hidden. Pull back and raise the view as the two outer cases roll into position, leaving headroom for the handles.",
+"timing": "Turn the centre case first. Let each outer case clear the centre before it rolls forward. Lift the handles left to right with a small recoil at full extension.",
+"quality_check": "Compare the three handles and count the ribs at the end. All product dimensions must match, the wheels must touch the same sweep and no colour should leak through the lead shell at the start.",
+"cheaper_fallback": "One isolated packshot in a single finish",
+"mood": "Elegant",
+"scale": "Room",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#eceae3",
+"#84afa0",
+"#26384e",
+"#da6949",
+"#a2523b"
+],
+"tags": [
+"colourways",
+"product family",
+"packshot",
+"suitcase",
+"product animation",
+"fluting",
+"softbox",
+"catalogue",
+"luggage",
+"mint",
+"coral",
+"navy"
+]
+}

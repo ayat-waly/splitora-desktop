@@ -1,0 +1,37 @@
+{
+"id": "c112",
+"source": "cpp-3d-styles #112",
+"style": "Swept clearance solids",
+"example": "Two green straps suspend a carved wooden upright piano at an angle beside a grand staircase.",
+"look": "A stationary blue shell records the failed turn while the load finds another path through it.",
+"mechanism": "Build the turn envelope in horizontal bands, including a deeper one at keyboard height. Render the first proposed path through a second depth buffer and colour its overlap with the stone red.",
+"form": "Split a rigid prop at changes of cross section. For each band, hull its corners at 37 proposed poses and extrude between heights.",
+"surface": "Draw narrow luminous rims along the hull and vermilion where the sweep enters an obstacle. Keep historic marks in world coordinates.",
+"optics_and_light": "Compare the nearest shell and opaque depths at twice delivery resolution. Reduce shell opacity over live wood and fabric to 18% of normal.",
+"timing": "Stop the load short of the projected endpoint. Hold the full shell from frame 41 while the load banks 0.71 radians and climbs.",
+"quality_check": "The keyboard projects farther into red than the cabinet. If the blue hides the pedals, attenuate the shell over the live materials.",
+"cheaper_fallback": "No clearance shell or contact marks",
+"mood": "Tense",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Balance",
+"light": "Daylight",
+"palette": [
+"#2f2e27",
+"#936f46",
+"#e5ca79",
+"#5e8e84",
+"#792f1f"
+],
+"tags": [
+"swept volume",
+"clearance",
+"collision",
+"transparent",
+"piano",
+"stairs",
+"lifting",
+"engineering",
+"glass"
+]
+}

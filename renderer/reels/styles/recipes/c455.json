@@ -1,0 +1,38 @@
+{
+"id": "c455",
+"source": "cpp-3d-styles #455",
+"style": "Hydraulic jump relief",
+"example": "Water ripples outwards from a narrow jet and spills in a clear sheet over a copper tray.",
+"look": "A ring of white water separates a transparent disc from a deeper pool and reaches the lip just as the tray tips.",
+"mechanism": "Loft a steep corrugated jump between a shallow sheet and deeper water. Refract the tray through the moving surface and build the falling curtain from earlier samples of the head over the sill.",
+"form": "Span the tray with 282 by 184 quads. Change depth over 0.123 units and perturb the front with three angular frequencies.",
+"surface": "Refract the copper inlay through the local water normal. Tie small bubbles to the downstream side of the steepest slope.",
+"optics_and_light": "Lower the lens as the tray tips. Use long reflected windows to follow vertical folds into the basin below.",
+"timing": "Start the jump at frame 12 and tilt from frame 70. Sample up to 16.2 frames of previous overflow to shape the falling edge.",
+"quality_check": "The copper circles should break across one bright ledge. Compare a broad transition after weighting each vertex by its incident triangles to preserve volume.",
+"cheaper_fallback": "Smooth depth at equal volume",
+"mood": "Kinetic",
+"scale": "Macro",
+"camera": "Tilt",
+"movement": "Flow",
+"light": "Reflected",
+"palette": [
+"#204352",
+"#569eb9",
+"#a99b78",
+"#0c1010",
+"#695f4c"
+],
+"tags": [
+"hydraulic jump",
+"spillway",
+"waterfall",
+"jet",
+"copper",
+"water",
+"refraction",
+"flow",
+"tray",
+"caustics"
+]
+}

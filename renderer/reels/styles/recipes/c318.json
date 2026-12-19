@@ -1,0 +1,38 @@
+{
+"id": "c318",
+"source": "cpp-3d-styles #318",
+"style": "Dissenting convex mirrors",
+"example": "A porter in red holds three stacked glass cylinders with his moustached face peering from each one.",
+"look": "Three polished cylinders contain three increasingly disobedient versions of the same porter.",
+"mechanism": "Reflect camera rays at the polished cylinders and trace each bounce to a separate furnished lobby. Share the hats’ vertical coordinates across adjacent reflections and compress the receiving figure on impact.",
+"form": "Seat three silver cylinders on a common local basis. Start at radius 0.812 and decrease by 0.072 for each tier.",
+"surface": "Build the reflected costume and room in full. Intersect the analytic cylinder and take the outgoing ray to a wall 1.286 radii from its axis.",
+"optics_and_light": "Fade into vertical brass highlights near grazing incidence. Leave the central strip clear enough to see the gloved hands.",
+"timing": "Blink all four faces at frame 8. Share the hats’ height coordinate across rooms for passes on frames 25 to 45 and 71 to 96.",
+"quality_check": "At frame 79 the middle porter should hold two hats to one side. If the red one vanishes, lower the arc beneath the upper rim.",
+"cheaper_fallback": "One lobby shared by all mirrors",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Track",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#49242b",
+"#8b542f",
+"#d59942",
+"#c0a998",
+"#c92d2a"
+],
+"tags": [
+"convex mirror",
+"hatbox",
+"bellhop",
+"porter",
+"hotel",
+"reflections",
+"brass",
+"cylinder",
+"comedy",
+"hats"
+]
+}

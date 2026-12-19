@@ -1,0 +1,38 @@
+{
+"id": "c610",
+"source": "cpp-3d-styles #610",
+"style": "Byzantine icon painting",
+"example": "A seraph uncovers its face, lifts its gaze and spreads six red wings as light passes over the gilding.",
+"look": "A solemn three-quarter face rises through bands of warm tempera. Lines of gold divide the vermilion feathers against a luminous, tooled ground.",
+"mechanism": "A solemn three-quarter face rises through bands of warm tempera. Lines of gold divide the vermilion feathers against a luminous, tooled ground.",
+"form": "Sculpt the sockets, bridge and tapered jaw into a single surface. Fit almond eyes and curved lids to the sockets, then overlap the three pairs of wings in depth.",
+"surface": "Build the face up from dark umber through ochre to fine pale strokes. Lay square leaves of gold over a bole-coloured ground and punch a narrow ring into the halo.",
+"optics_and_light": "Run one broad reflection over the gilding. Keep the modelling in the paint nearly still so the reflected light belongs to the gold.",
+"timing": "Spread the nearest pair first. Raise the face through the opening and let the eyes settle as the outermost feathers slow.",
+"quality_check": "Track the highlight through a wing opening. It should cross the gold and disappear behind opaque paint without bleaching the eye.",
+"cheaper_fallback": "Smooth skin and one uniform yellow background",
+"mood": "Awe",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Unfold",
+"light": "Reflected",
+"palette": [
+"#ce923c",
+"#872c1d",
+"#b84129",
+"#b06d34",
+"#f4d77a"
+],
+"tags": [
+"Byzantine",
+"icon",
+"tempera",
+"gold leaf",
+"seraph",
+"angel",
+"halo",
+"gilding",
+"wings",
+"burnishing"
+]
+}

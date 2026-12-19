@@ -1,0 +1,38 @@
+{
+"id": "c613",
+"source": "cpp-3d-styles #613",
+"style": "Luxury watch photography",
+"example": "Light travels across a blue guilloché dial as the seconds hand advances and the exposed balance swings beneath it.",
+"look": "A narrow rake of light picks out minute repeated cuts in an enamel-blue surface. A second, cleaner reflection runs along the rounded precious metal edge.",
+"mechanism": "A narrow rake of light picks out minute repeated cuts in an enamel-blue surface. A second, cleaner reflection runs along the rounded precious metal edge.",
+"form": "Build concentric stepped bezels, raised hour markers, faceted hands and an aperture over the moving train. Cut the pinions as separate toothed rings.",
+"surface": "Disturb the dial normals in a repeated radial wave. Differentiate the polished bevels, brushed crown, steel spring and stitched leather by the width and colour of reflected light.",
+"optics_and_light": "Let one bright panel cross the dial as the camera eases toward the normal. Keep a restrained glancing reflection on the crystal and let the strap drift out of focus.",
+"timing": "Allow five small advances per second. Drive the balance and the spring from the same phase and pass the light over the aperture halfway through the move.",
+"quality_check": "Inspect the aperture for actual rotation beyond the glint. The hand shadow must follow the key without obscuring the repeated engraving.",
+"cheaper_fallback": "The dial flattens and the case loses its glints",
+"mood": "Elegant",
+"scale": "Macro",
+"camera": "Orbit",
+"movement": "Turn",
+"light": "Studio",
+"palette": [
+"#121c24",
+"#376178",
+"#7c6b5a",
+"#c7ac86",
+"#4f2a1f"
+],
+"tags": [
+"guilloché",
+"watchmaking",
+"macro",
+"dial",
+"brushed metal",
+"rose gold",
+"raking light",
+"escapement",
+"leather",
+"crystal"
+]
+}

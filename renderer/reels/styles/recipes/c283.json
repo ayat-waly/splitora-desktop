@@ -1,0 +1,38 @@
+{
+"id": "c283",
+"source": "cpp-3d-styles #283",
+"style": "Travelling seasons",
+"example": "A green steam train pulls a wagon of bright leaves through an orchard of bare trees in snow.",
+"look": "A sliver of summer travels with the carriage while winter stands still on either side.",
+"mechanism": "Measure each twig against a moving calendar fixed to the boiler. Fold and colour leaves on that clock, then let them acquire the speed of the wagon as they settle.",
+"form": "Plant branching trees from repeatable fork seeds. Give the nearest leaves a folded midrib and four extra notches on each side.",
+"surface": "Drive leaf area, hue and detachment from the distance behind the vehicle divided by 3.6. Let each seed perturb its own date.",
+"optics_and_light": "Use warm light from high behind the trees and blue fill on snow. Narrow the view from 9.14 to 4.21 metres away.",
+"timing": "Turn the wheels by travel divided by radius. Ease the final drift over a quarter of the shot and keep the leaf anchored after impact.",
+"quality_check": "Check for bare branches on both sides of the moving crown. If everything leafs at once, replace global time with signed distance.",
+"cheaper_fallback": "One date across the orchard",
+"mood": "Tender",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Transformation",
+"light": "Backlit",
+"palette": [
+"#3f3d49",
+"#8d94b0",
+"#8e6655",
+"#dd6e29",
+"#c4ac41"
+],
+"tags": [
+"season",
+"train",
+"steam",
+"orchard",
+"autumn",
+"maple",
+"time field",
+"snow",
+"winter",
+"foliage"
+]
+}

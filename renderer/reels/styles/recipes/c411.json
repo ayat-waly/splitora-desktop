@@ -1,0 +1,40 @@
+{
+"id": "c411",
+"source": "cpp-3d-styles #411",
+"style": "Kitchen thunder",
+"example": "Popcorn tumbles from a tilted red saucepan onto a white plate with a patterned blue rim.",
+"look": "A glossy shell splits to expose rough cream lobes with chestnut crevices, then the whole heap pours through the light.",
+"mechanism": "Curl four scored pieces of hull around expanding starch lobes. Shade the crevices with short visibility rays, then solve rolling contacts through the tipped pan and across the plate.",
+"form": "Give four shell valves a common foot. Bend their tips back as an irregular core pushes out four to six unequal wings.",
+"surface": "Displace each lobe along its radii. Send six short rays toward neighbouring lobes and warm the shadowed clefts with toasted colour.",
+"optics_and_light": "Drop to the rim with a 73 mm lens, then widen to 50 mm. A high side light casts separate landing shadows.",
+"timing": "Open the shell from frames 40 to 55. Release after 54, then resolve the 123 pieces against the moving pan in three substeps per frame.",
+"quality_check": "At 93 the control should hold the same cascade. If both versions read as beads, deepen the clefts and offset the wings vertically.",
+"cheaper_fallback": "Smooth ellipsoids of matched volume",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Pull back",
+"movement": "Rupture",
+"light": "Daylight",
+"palette": [
+"#396a6d",
+"#28322f",
+"#c0b7a1",
+"#88663d",
+"#89382b"
+],
+"tags": [
+"popcorn",
+"food",
+"kernel",
+"slow motion",
+"burst",
+"pop",
+"enamel pan",
+"collision",
+"granular flow",
+"ambient occlusion",
+"cavity shading",
+"porcelain"
+]
+}

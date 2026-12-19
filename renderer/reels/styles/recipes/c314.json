@@ -1,0 +1,39 @@
+{
+"id": "c314",
+"source": "cpp-3d-styles #314",
+"style": "Ribbed vault centring",
+"example": "A bearded mason raises a hammer atop a carved stone arch high above red rooftops.",
+"look": "The fan stays up where the timber has gone, with a dark rebate marking each block taking the load.",
+"mechanism": "Build a fan of individual tapered blocks with recessed beds and moulded ribs. Rotate the two timber frames off their springings and stagger the drop of each course towards the key.",
+"form": "Cut 19 radial wedges over a semicircle. Narrow the face by 0.013 radians per side, leaving broad shoulders behind the bevel.",
+"surface": "Stop reeds, chisel cuts and rosettes at each joint. Give adjacent wedges their own tool surfaces and alternate the warmth of the stone.",
+"optics_and_light": "Orbit over the crown to expose the fall. Reduce defocus at the high point until the courtyard tiles resolve well below the ribs.",
+"timing": "Release the centring from opposing pins, offset by six frames. Seat the blocks from the springings inward, dropping the key 0.217 units last.",
+"quality_check": "The open gap should reveal separate rib ends and dark radial seams. If the arch reads as one cast sweep, deepen the rebates.",
+"cheaper_fallback": "Continuous face without rebates",
+"mood": "Tense",
+"scale": "Monumental",
+"camera": "Orbit",
+"movement": "Balance",
+"light": "Daylight",
+"palette": [
+"#aa4b31",
+"#b88b68",
+"#e2bc84",
+"#6c442d",
+"#95beae"
+],
+"tags": [
+"arch",
+"masonry",
+"centring",
+"voussoirs",
+"keystone",
+"vault",
+"scaffolding",
+"timber",
+"miniature city",
+"stone carving",
+"mason"
+]
+}

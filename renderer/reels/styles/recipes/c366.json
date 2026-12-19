@@ -1,0 +1,36 @@
+{
+"id": "c366",
+"source": "cpp-3d-styles #366",
+"style": "A thousand little eclipses",
+"example": "A brown muntjac deer with glowing gold crescents on its coat touches its nose to a sapling.",
+"look": "One eclipse becomes hundreds of small suns, wider on the path than on the animal.",
+"mechanism": "Treat the canopy as a field of moving pinholes in light space. Project the overlapping solar and lunar discs onto each receiver at its own depth and mask the result with actual caster shadows.",
+"form": "Distribute the leaf gaps on a jittered light plane with 0.341 spacing and vary their depth around 5.75. Transform curved receivers into that basis.",
+"surface": "Use the aperture radius to soften both disc edges and a separate depth map to stop light behind the moving foreleg.",
+"optics_and_light": "Multiply the distance from hole to receiver by 0.0219 for the projected solar radius. Offset the occulting disc by 0.397 and 0.277 radii.",
+"timing": "Keep support feet stationary while moving the aperture cluster with the branch. Release the bend around frame 82 and damp the recoil.",
+"quality_check": "Follow the two bright arcs across the barrel. If they move with the coat, project from a common light basis shared with the ground.",
+"cheaper_fallback": "Point sun at equal power",
+"mood": "Awe",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#1e332a",
+"#486243",
+"#adaf4f",
+"#5f4525",
+"#ae6425"
+],
+"tags": [
+"solar eclipse",
+"pinhole",
+"crescent",
+"dappled light",
+"canopy",
+"muntjac",
+"deer",
+"shadow projection"
+]
+}

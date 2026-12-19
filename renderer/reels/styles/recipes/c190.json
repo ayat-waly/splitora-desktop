@@ -1,0 +1,38 @@
+{
+"id": "c190",
+"source": "cpp-3d-styles #190",
+"style": "Brutalism",
+"example": "A diver in a red swimsuit arches headfirst between grey concrete platforms with orange railings.",
+"look": "One red figure measures the full weight of the staggered slabs as the near soffit swallows the dive.",
+"mechanism": "Stack deep board-marked decks around an exposed stair. Offset one towards the camera so that its full depth crosses the body during the descent.",
+"form": "Cast four decks around a heavy stair spine. Move the 1.321 m thick intermediate deck 2.579 m towards the lens to occlude the descent.",
+"surface": "Change plank direction across pours. Space boards at 188 mm and darken the form-tie pits on a separate 0.86 by 0.75 m grid.",
+"optics_and_light": "Keep the lens below the lip and follow the fall down into reflected teal light. Let a hard shaft skim the pool behind the entry.",
+"timing": "Release on frame 30. Advance the ballistic fall at 0.732 of real time and let the fingertips reach the water near frame 87.",
+"quality_check": "The folded figure should separate from the upper deck as the foreground guardrail rises. Compare the thickness and surface scale with the steel control.",
+"cheaper_fallback": "Thin trays on open steel supports",
+"mood": "Tense",
+"scale": "Monumental",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Daylight",
+"palette": [
+"#edfafb",
+"#62665e",
+"#323a3a",
+"#b1a597",
+"#915440"
+],
+"tags": [
+"Brutalism",
+"béton brut",
+"board-formed concrete",
+"form ties",
+"cantilever",
+"municipal pool",
+"platform diving",
+"pike",
+"splash",
+"stairwell"
+]
+}

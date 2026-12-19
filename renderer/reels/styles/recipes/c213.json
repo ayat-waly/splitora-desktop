@@ -1,0 +1,38 @@
+{
+"id": "c213",
+"source": "cpp-3d-styles #213",
+"style": "Spun aerial perspective",
+"example": "Strands of blue mist stretch from a brass comb to a large reel beside a mountain town.",
+"look": "Blue distance gathers as thread on a foreground spool while a hidden city comes into focus behind the moving comb.",
+"mechanism": "Clip four depth intervals at a moving comb and integrate their extinction up to each visible surface. Wind the removed haze onto a turning cylinder with displaced translucent ribs.",
+"form": "Layer a terraced city between terrain meshes. Run a toothed comb between two cables and connect it to a foreground reel with three ribbons.",
+"surface": "Displace a turning cylinder with three frequencies of helical ribs. Increase squared radius from 441 by 12,544 times the collected fraction.",
+"optics_and_light": "Integrate four wedges of 1,127 depth units, cutting the final interval at the visible surface. Reduce extinction behind the teeth by 95.5 percent.",
+"timing": "Move the comb from frame 3 to 132. Stagger the clearing boundary slightly by depth so the ridges separate as the city emerges.",
+"quality_check": "The western towers should be clear while the eastern slopes stay blue. If the railing turns milky, stop integrating at its depth.",
+"cheaper_fallback": "Uncollected atmospheric depth",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Sunset",
+"palette": [
+"#7397af",
+"#7d615b",
+"#b16d4c",
+"#323d3c",
+"#e8ce95"
+],
+"tags": [
+"haze",
+"fog",
+"atmospheric perspective",
+"spool",
+"mountains",
+"city",
+"depth",
+"mist",
+"sunset",
+"thread"
+]
+}

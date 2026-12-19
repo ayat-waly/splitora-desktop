@@ -1,0 +1,37 @@
+{
+"id": "c206",
+"source": "cpp-3d-styles #206",
+"style": "Gravity-stripped pattern",
+"example": "A harlequin bows on a wooden stage as colourful diamond shapes tumble from the costume.",
+"look": "A tailored pattern suddenly gains thickness, falls away and leaves a plain ivory suit underneath.",
+"mechanism": "Fit alternating rows of lozenges to a continuous suit and record the pose as each seam gives way. Flatten the curved patches over four frames and send them tumbling over the apron.",
+"form": "Stagger seven rows of thirteen lozenges on a varying elliptical torso. Sample the underlying suit at each patch vertex before release.",
+"surface": "Keep the coloured faces curved while sewn. Give each lozenge a paler reverse and a 2.4-unit gold edge for the tumble.",
+"optics_and_light": "Light from above the audience so each falling tile casts a moving shadow across the footlights. Hold both actors in frame.",
+"timing": "Lead the seam failure from the shoulders, varying release by facing. Direct the nearest plates away from the face. Reserve the red plate from frame 81 for the catch at 113.",
+"quality_check": "The pattern should have spread beyond the suit while the jacket remains intact. If plates jump, sample the spine at their own release time.",
+"cheaper_fallback": "Lozenges stay sewn",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Tilt",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#6b2927",
+"#32111a",
+"#b55537",
+"#d89d4d",
+"#7a8986"
+],
+"tags": [
+"harlequin",
+"theatre",
+"conductor",
+"pattern",
+"diamonds",
+"motley",
+"fabric",
+"costume",
+"gravity"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c151",
+"source": "cpp-3d-styles #151",
+"style": "Reverse perspective supper",
+"example": "A child sits with arms folded as two huge hands cradle a blue soup bowl across the red table.",
+"look": "Red table edges open into the distance and a bowl grows large enough to feed a giant.",
+"mechanism": "Enlarge the table as it recedes while keeping every object on one depth datum. Anchor the bowl and its cast shadow to one scale so its rim stays round and the hands catch it.",
+"form": "Place every prop on one table plane. Give a complex form one scale about its centre to preserve round rims and recognisable faces.",
+"surface": "Reserve punched gold diamonds for the border and alternate thin gold rings with cobalt panels around the bowl.",
+"optics_and_light": "Scale by 1.288 minus 0.82 times depth plus 0.127 times depth squared. Use positive depth towards the viewer and keep conventional occlusion.",
+"timing": "Move 1.421 depth units over frames 23 to 96. Let the fingertips close before lifting both hands and vessel by 0.121 units.",
+"quality_check": "The waiting fingers should be larger than the child's forearm. A pointed rim indicates that scale was evaluated separately at each vertex.",
+"cheaper_fallback": "Diminishing perspective",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Locked",
+"movement": "Transformation",
+"light": "Studio",
+"palette": [
+"#bd8243",
+"#76222c",
+"#317067",
+"#bd342b",
+"#292d4c"
+],
+"tags": [
+"reverse perspective",
+"tempera",
+"gold leaf",
+"soup",
+"bowl",
+"hands",
+"child",
+"supper",
+"icon painting",
+"forced perspective"
+]
+}

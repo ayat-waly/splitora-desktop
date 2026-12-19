@@ -1,0 +1,26 @@
+{
+"id": "e-motorsport-crash-replay",
+"source": "explainer-video/motorsport-crash-replay",
+"style": "Motorsport Crash Replay",
+"tagline": "Follow the draft into a banked chicane and freeze the instant two wheels touch.",
+"best_for": [
+"Race incident analysis",
+"Slipstream explainers",
+"Slow-motion sports replays"
+],
+"palette": [
+"#E71024",
+"#1353C7",
+"#FFC328",
+"#58595D",
+"#0B1018",
+"#F7FAFF"
+],
+"techniques": [
+"Three.js swept bodywork, banked road mesh and procedural track textures",
+"Time-sampled Catmull–Rom racing lines and trailing vortex ribbons",
+"Wheel-relative impact vectors and projected dual-aspect replay cameras",
+"ExplainerStage telemetry, seeded sparks, skid marks and gravel spray"
+],
+"art_direction": "# Motorsport Crash Replay · 赛车事故三维复盘\n\n[Turn 4 Apex: 4.8G Slipstream Replay](demo/index.html) follows red car 27 as it leaves the wake of blue car 08 and clips its right rear. This fictional incident uses an illustrative 4.8 G peak. The model estimates approach speed from the racing spline. The contact pulse, slide loads and wake are authored for the replay.\n\n## Direction\n\n- Use the motorsport thumbnail from [@3dcrash](https://www.youtube.com/@3dcrash) as the visual reference. Set lacquered scarlet and cobalt bodywork against granular grey asphalt. Cool daylight picks out the exposed suspension, yellow tyre bands and blue fence posts.\n- Frame the action low enough to read the wheel overlap. Rise above the bank to separate the two paths. Keep the red and white kerb visible as a reference for the spin.\n- Set heavy italic white capitals over a dark lower edge. Separate the smaller line from the headline with a thin white rule. Reserve pale blue for airflow and gold for the impact vector.\n- In landscape the cars run across the frame with telemetry at lower right. In portrait the camera turns along the track and the instruments move above the action. Both layouts fit the car silhouettes before projecting the callouts.\n\n## Shot timing\n\n| Seconds | Camera and action |\n| --- | --- |\n| 0–3 | Open alongside both cars and show the contact in slow motion. |\n| 3–7.5 | Cut back 3.35 seconds in race time. Follow the shrinking gap through the twin wake ribbons. |\n| 7.5–11.5 | Crane over the chicane as 27 breaks right and takes the inside line. |\n| 11.5–14 | Cut to a low front view, then rise as the final 0.20 seconds play out. |\n| 14–18.2 | Hold the cars still. Orbit the touching sidewalls and project the approach and lateral impact arrows. |\n| 18.2–24 | Follow 27 over the kerb. Cut to the gravel bed at 21.4 seconds to see the nose swing round. |\n\nAt 30 fps the 24-second demo has 720 frames. The music cue is `cyber_grid`. When adapting the scene, keep `raceTime(t)` shared by the vehicles, instruments and debris. Check that the left front of 27 and right rear of 08 still meet at race time zero after changing either racing line."
+}

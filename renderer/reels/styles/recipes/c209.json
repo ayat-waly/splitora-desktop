@@ -1,0 +1,37 @@
+{
+"id": "c209",
+"source": "cpp-3d-styles #209",
+"style": "Greenwood ribbon carving",
+"example": "A shaving curls around a chisel between the pointed teeth of a wooden dragon with a green eye.",
+"look": "The same growth bands run through the cheek and its shaving as the curl unwinds into a taut strap and snaps back.",
+"mechanism": "Carry the cheek’s grain onto a ribbon coiling around the gouge. Unwind it under tension, let the head follow on its spring, then pull the tool back into closing teeth.",
+"form": "Lift a 62 mm strip from a parabolic cut 9.1 mm deep. Open the first turn under tension while the last grips the handle.",
+"surface": "Invert a 560-step arc length table for the shaving. Sample growth bands at 0.047 cycles per millimetre in the moving head’s local coordinates.",
+"optics_and_light": "Pull back to show the spring mount and lock the camera at frame 65. Silhouette the roll against the dark mouth.",
+"timing": "Delay the head seven frames. Hold the 305 mm pull through the squint, add 40 mm, then recover all 345 over frames 112–118.",
+"quality_check": "Trace the gold band behind the silver blade. If it disappears, deepen the mouth cavity so the back of the loop clears the cheek.",
+"cheaper_fallback": "Fine fibres without growth rings",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Transformation",
+"light": "Chiaroscuro",
+"palette": [
+"#202c2b",
+"#5e3419",
+"#b45a20",
+"#1b5259",
+"#dda653"
+],
+"tags": [
+"greenwood",
+"woodcarving",
+"shaving",
+"wood grain",
+"growth rings",
+"dragon",
+"figurehead",
+"gouge",
+"spiral"
+]
+}

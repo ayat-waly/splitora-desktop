@@ -1,0 +1,38 @@
+{
+"id": "c591",
+"source": "cpp-3d-styles #591",
+"style": "Mid-century limited animation",
+"example": "A jazz cat plucks four notes on an upright bass, leans into a fifth and knocks his shades down his nose.",
+"look": "Build a sharp silhouette from a triangular jacket, tiny ankles and two long diagonals. Hold most of it still while a hand, a tail or a single glance delivers the beat.",
+"mechanism": "Build a sharp silhouette from a triangular jacket, tiny ankles and two long diagonals. Hold most of it still while a hand, a tail or a single glance delivers the beat.",
+"form": "Cut the bass waist into a rounded wooden body and carry four live strings from its bridge to the pegs. Keep both shoes in place while the knee bends and the arms track the neck and the plucked string.",
+"surface": "Restrict the main shapes to coral, charcoal and tangerine with a few mint accents. Let a hard pool of light and the outsized shadows describe the depth of the stage.",
+"optics_and_light": "Keep the whole act in view. Tilt the projected light across a bare wall and reserve the starbursts for the two outside corners.",
+"timing": "Hold head and rib poses in groups of five frames. Pluck at 8, 24, 42 and 55, then spend the whole body on frame 90 and delay the glasses until 92.",
+"quality_check": "Cover the tail and glasses during the last note. The finger should still pull one pale string clear of the others and the bass should stay balanced on its endpin.",
+"cheaper_fallback": "Uniform motion on every joint",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Locked",
+"movement": "Gesture",
+"light": "Studio",
+"palette": [
+"#498c87",
+"#dfcc8f",
+"#37363f",
+"#d8923d",
+"#bd3839"
+],
+"tags": [
+"mid-century",
+"limited animation",
+"jazz",
+"double bass",
+"cat",
+"sunglasses",
+"starburst",
+"cartoon",
+"graphic shapes",
+"stepped timing"
+]
+}

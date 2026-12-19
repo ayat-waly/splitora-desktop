@@ -1,0 +1,38 @@
+{
+"id": "c548",
+"source": "cpp-3d-styles #548",
+"style": "Luminous elemental animation",
+"example": "A cloud misses a drooping flower with its first drop, squeezes out a shower and finds its own blush lit by the bloom.",
+"look": "A cloud folds into a squint as its cool core brightens. The flower below opens and warms the cloud from underneath.",
+"mechanism": "A cloud folds into a squint as its cool core brightens. The flower below opens and warms the cloud from underneath.",
+"form": "Combine moving ellipsoidal volumes with noise across four scales. Compress the high lobes and spread the base while keeping the eyes and mouth in the same moving frame.",
+"surface": "Integrate light through varying vapour density. Leave thinner pockets for the eyes and shade falling liquid with a distinct glassy edge.",
+"optics_and_light": "March the key through the volume from above and behind. Integrate towards the first solid surface on each camera ray, then bring in a warm secondary source below.",
+"timing": "Miss on the first drop. Slide across to aim, squeeze at frame 57 and delay the returning light until the petals start to spread.",
+"quality_check": "Trace the mouth through the squeeze and release. Check that individual drops leave the moving cloud before falling independently.",
+"cheaper_fallback": "Opaque white lobes with a single surface highlight",
+"mood": "Tender",
+"scale": "Room",
+"camera": "Push in",
+"movement": "Growth",
+"light": "Emissive",
+"palette": [
+"#434376",
+"#c08c9b",
+"#263442",
+"#b1c1d7",
+"#efc66a"
+],
+"tags": [
+"cloud",
+"luminous",
+"elemental character",
+"volumetric lighting",
+"water droplets",
+"flower",
+"cloud animation",
+"ray marching",
+"soft character",
+"rain"
+]
+}

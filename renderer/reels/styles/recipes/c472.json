@@ -1,0 +1,39 @@
+{
+"id": "c472",
+"source": "cpp-3d-styles #472",
+"style": "Shivering colonnades",
+"example": "Curved white columns support a turquoise dome with gold ribs above a pair of dark doors in the snow.",
+"look": "A ring of fluted legs bows out while their bases creep in and the ribbed roof nestles over them.",
+"mechanism": "Flex nested rings of stone drums under the descending cornice. Offset the tremors by shaft and release the dome into a six-frame recoil that sheds settled snow.",
+"form": "Build near shafts from 13 drums and distant ones from eight. Stagger tremors by 1.124 frames within each quintet, adding 0.52 frames per horizontal unit.",
+"surface": "Carry fluting per drum and extend each end by 0.019 units. Cover the moving junctions with wider marble and gilt collars.",
+"optics_and_light": "Pull back from frost growing across the doors. Set the pale fluted shafts against blue stone galleries to expose their staggered bends.",
+"timing": "Compress at frame 80 and recoil by 86. Rebound at 92, 102, 112 and 127 before settling 1.002 units lower at frame 143.",
+"quality_check": "Follow the six frames after compression. The outer shafts should spring outward at their feet in sequence while their capitals remain under the moving ring.",
+"cheaper_fallback": "Rigid shafts and dome",
+"mood": "Dreamlike",
+"scale": "Monumental",
+"camera": "Pull back",
+"movement": "Balance",
+"light": "Daylight",
+"palette": [
+"#44607f",
+"#8496a2",
+"#dcdfe5",
+"#c8ba99",
+"#675e4c"
+],
+"tags": [
+"marble",
+"snow",
+"columns",
+"dome",
+"palace",
+"winter",
+"shiver",
+"gilt",
+"architecture",
+"cold",
+"fluting"
+]
+}

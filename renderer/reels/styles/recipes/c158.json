@@ -1,0 +1,38 @@
+{
+"id": "c158",
+"source": "cpp-3d-styles #158",
+"style": "Shattered still life",
+"example": "A cork flies past a green bottle as red droplets spill from toppling glasses over a chequered table.",
+"look": "Six elevations fracture a single table while a tumbling cork carries the eye across each break.",
+"mechanism": "Clip the common mesh against five oblique cutting planes. Reproject the six volumes from different elevations, bridging every exposed seam with a darker strip of paint.",
+"form": "Clip triangles against oblique planes through the scene. Join both projections of every new cut edge with an opaque quadrilateral.",
+"surface": "Paint the bridges with 42% teal. Leave irregular open facets in the glass and trace the lip twice to keep it legible.",
+"optics_and_light": "Use elevations from −0.154 to 0.696 radians about the glass rim. Keep one horizontal coordinate in every view.",
+"timing": "Launch the cork on frame 27 and start each successive fall seven frames after the last. Release the liquid from the tipping rim.",
+"quality_check": "Find both the open bottle mouth and the tipping glass. Move a cut away from the neck if the mouth splits into unrelated shapes.",
+"cheaper_fallback": "Single elevation",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Pan",
+"movement": "Collision",
+"light": "Reflected",
+"palette": [
+"#31644e",
+"#8bb37c",
+"#232d2c",
+"#aa943f",
+"#9a3636"
+],
+"tags": [
+"cubism",
+"still life",
+"broken perspective",
+"painted glass",
+"champagne",
+"cork",
+"café",
+"fruit",
+"liquid",
+"dominoes"
+]
+}

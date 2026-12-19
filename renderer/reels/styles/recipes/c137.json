@@ -1,0 +1,37 @@
+{
+"id": "c137",
+"source": "cpp-3d-styles #137",
+"style": "Hinged profile portrait",
+"example": "A card player with an angular face holds the ace of hearts, with another beside his elbow.",
+"look": "A cool frontal gaze and a warm profile meet at one suspicious eye.",
+"mechanism": "Turn one side of a faceted skull about the far socket and close the opened seam with wedges of warm paint. Let the eyes spot the second card before the whole head turns.",
+"form": "Build chin, jaw, cheek and brow sections. Rotate the far side 1.137 radians about its socket, translating it by (0.269, 0.017, −0.061) as it turns. Taper the shift into the crown.",
+"surface": "Span the seam with paired triangles in ochre and orange. Keep the cool side darker and vary pigment across each plane.",
+"optics_and_light": "Use a 30.49 degree vertical field. Move the near eye surface forward until the nose stays clear of the pupil on the turn.",
+"timing": "Raise the duplicate over frames 69–94. Overshoot 4.6% at frame 95. Let the glance lead the answering movement by seven frames.",
+"quality_check": "Both eyes must stay visible while the nose already reads in profile. Check the far eyelid for intersections before adding paint.",
+"cheaper_fallback": "Unsplit head",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#13554d",
+"#17354e",
+"#c9bd9b",
+"#dc9535",
+"#bf4b32"
+],
+"tags": [
+"cubism",
+"painted portrait",
+"dual perspective",
+"angular face",
+"card player",
+"cheating",
+"casino",
+"ace of hearts",
+"geometric"
+]
+}

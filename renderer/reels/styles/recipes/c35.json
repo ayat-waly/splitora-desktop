@@ -1,0 +1,35 @@
+{
+"id": "c35",
+"source": "cpp-3d-styles #35",
+"style": "Cane and candlelight",
+"example": "Four orange fish lanterns hang over a dark canal, casting rippled reflections on the water.",
+"look": "Light runs under ribbed tissue from a kiss to the tail.",
+"mechanism": "Stretch patterned tissue over a flexing frame of cane hoops. A pulse passes from hoop to hoop, dimming where the paper overlaps, and a second camera below the water sees the same changing lanterns.",
+"form": "Build a flexible cage of hoops and align the two leading noses to a shared point.",
+"surface": "Keep the tissue pattern attached to the cage and darken the overlaps around the ribs.",
+"optics_and_light": "Mirror the illuminated school below the water and break its reflection into short horizontal ripples.",
+"timing": "Ignite the nose at 40 percent. Delay each follower by 10.4 percent of the shot and subtract 0.70 times axial position from its charge.",
+"quality_check": "The second face should warm before its tail. If the fish flashes whole, restore axial delay in the light function.",
+"cheaper_fallback": "Each fish lights all at once",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Flow",
+"light": "Night",
+"palette": [
+"#1a2134",
+"#553a37",
+"#935d41",
+"#e0532a",
+"#e5a954"
+],
+"tags": [
+"lantern",
+"fish",
+"tissue",
+"cane",
+"water",
+"reflection",
+"glow"
+]
+}

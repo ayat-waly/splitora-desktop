@@ -1,0 +1,35 @@
+{
+"id": "c66",
+"source": "cpp-3d-styles #66",
+"style": "Occultation plate",
+"example": "Two golden telescope mirrors and long blue solar panels curve around a black circle against swirling clouds.",
+"look": "A segmented mirror briefly encircles the dark centre of a gravitational lens.",
+"mechanism": "Bend sightlines at a point lens before testing them against the mirror segments, aerials and hinged solar panels. Split the colours slightly at the edge of the photographic plate after the rays meet the scene.",
+"form": "Build a triangulated telescope with thin spars and hinged panels so bent rays can hit separate parts.",
+"surface": "Give each hexagon its own optical normal. Set a burnished inner facet beside a darker bronze outer one to trace both images through alignment.",
+"optics_and_light": "Scale the ray coordinates by one minus 0.09 divided by squared radius before intersection, then separate colours near the plate edges.",
+"timing": "Weight linear and cubic lateral terms by 0.37 and 0.164 to slow the crossing. Finish straightening the array hinges by 95% of the shot.",
+"quality_check": "Check for matching blue grids beside the gold ring. If one disappears, trace the inner branch through the same mesh.",
+"cheaper_fallback": "Straight rays around the opaque disc",
+"mood": "Eerie",
+"scale": "Cosmic",
+"camera": "Pan",
+"movement": "Transformation",
+"light": "Backlit",
+"palette": [
+"#dcd8b8",
+"#adc0b1",
+"#72a1a7",
+"#3a6279",
+"#171d27"
+],
+"tags": [
+"gravity",
+"lensing",
+"satellite",
+"telescope",
+"Einstein ring",
+"solar panels",
+"space"
+]
+}

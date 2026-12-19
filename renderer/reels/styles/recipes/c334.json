@@ -1,0 +1,39 @@
+{
+"id": "c334",
+"source": "cpp-3d-styles #334",
+"style": "Hand-tinted silent comedy",
+"example": "A round glass decanter shows an upside-down face with red lips, repeated in twelve smaller bottles.",
+"look": "Every inverted face sings from the same silver print while red lips and green cuffs stray a fraction beyond their outlines.",
+"mechanism": "Photograph the bar frontally on a silver negative. Invert the performance through convex glass and brush two pigments over the projected mouths, ties, cuffs and lapels with imperfect registration.",
+"form": "Stage the business between two three-tier shelves. Give every round vessel a different chief ray and increase distortion towards the rim.",
+"surface": "Refract silver density and two pigment masks together. Offset the masks by about two pixels and gather broken brush edges along a diagonal.",
+"optics_and_light": "Use a frontal 36.8 mm lens. Let the glass turn each face upside down, keeping an untinted reflection along the curved rim.",
+"timing": "Sample the actors at 16 poses per second. Hold the double take across a beat before both arms follow the same 21-frame cycle.",
+"quality_check": "Watch the bottom row as the lips open. Red should wander slightly on still cheeks and disappear entirely in the control.",
+"cheaper_fallback": "Silver print before hand colouring",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Locked",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#aba694",
+"#545148",
+"#769d7d",
+"#47ba7b",
+"#c13e43"
+],
+"tags": [
+"hand-coloured film",
+"silent comedy",
+"early cinema",
+"hand-painted",
+"slapstick",
+"bar",
+"decanter",
+"corkscrew",
+"bow tie",
+"carmine",
+"emerald"
+]
+}

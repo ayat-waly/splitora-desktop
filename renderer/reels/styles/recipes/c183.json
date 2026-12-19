@@ -1,0 +1,38 @@
+{
+"id": "c183",
+"source": "cpp-3d-styles #183",
+"style": "Mid-century modernism",
+"example": "A brown dachshund stands on a turquoise rocking chair beneath a mobile of wooden fish.",
+"look": "A turquoise shell rolls beneath a long dog and a school of tapered wooden shapes swings out of reach.",
+"mechanism": "Carry a compound curve through six plies, the turquoise cushion and its welt. Roll the chair on circular runners and pass the nose cue to three nested mobile arms.",
+"form": "Sweep the same cambered section through the laminate and piping. Splay thin steel ties to circular wooden runners of radius 1.039 m.",
+"surface": "Expose six alternating 9 mm layers at the lip. Carry walnut grain in chair coordinates and shorten the texture scale on the woven seat.",
+"optics_and_light": "Keep the side view low enough to separate both runners. Arc 19 degrees towards broadside as a diagonal window shadow divides the room.",
+"timing": "Locate the lowest pendant from the nose on frame 51. Drive three pivots from that touch and roll the seat back with a damped cosine.",
+"quality_check": "Read six exposed bands at the shell edge and three independently turned arms above. If the assembly appears rigid, offset their yaw rates.",
+"cheaper_fallback": "Squared seat and block pendants",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Pull back",
+"movement": "Balance",
+"light": "Daylight",
+"palette": [
+"#c59c6c",
+"#815334",
+"#d27a42",
+"#f3f4e2",
+"#2e7866"
+],
+"tags": [
+"Mid-century modern",
+"Atomic Age",
+"bent plywood",
+"walnut",
+"teak",
+"turquoise upholstery",
+"rocker",
+"dachshund",
+"kinetic mobile",
+"sunburst clock"
+]
+}

@@ -1,0 +1,28 @@
+{
+"id": "e-vox-halftone",
+"source": "explainer-video/vox-halftone",
+"style": "Editorial Halftone & Relief Map",
+"tagline": "Trace Vancouver’s shoreline from orbit, then see how a slender tower meets the street.",
+"best_for": [
+"Urban planning and architecture",
+"Geographic comparisons",
+"Documentary investigations"
+],
+"palette": [
+"#FFDB26",
+"#FFFDF7",
+"#131313",
+"#E9DBBE",
+"#8FB4B4",
+"#183953",
+"#231425"
+],
+"techniques": [
+"Satellite relief with elevation displacement",
+"Textured print cartography",
+"Photographic magnification",
+"Orthographic architectural model",
+"Spherical night map and great-circle arcs"
+],
+"art_direction": "# Vox Documentary Editorial & Relief Map\n## Vox 深度新闻地形图与批注画风\n\n**Why Vancouver Builds Up** follows a single idea across five scales. A mountain range and an inlet constrain the city. The camera finds a peninsula, a waterfront tower, its street frontage and finally an architectural connection across the Pacific. The reference channel is [Vox](https://www.youtube.com/@Vox) and the editorial benchmark is [Vancouverism, explained](https://www.youtube.com/watch?v=tFHOzuW8Fio).\n\n## Shot design\n\n| Seconds | Camera and subject | Graphic treatment |\n| --- | --- | --- |\n| 0–4.6 | Pitch up from an oblique view over the Strait of Georgia toward a plan view. Push into the downtown shoreline. | Elevation displaces the satellite image. A thin white leader connects the italic city name to a yellow locator. The print starts to dissolve in at 4.2 s. |\n| 4.6–9 | Settle over Stanley Park and the adjoining downtown grid. | Deepen the green park, then sweep yellow across the built-up area. Two black place tags point to the land. Set the water name in muted blue italic. |\n| 9–13.5 | Cut to a white-bordered waterfront photograph. Push toward the glass towers. | Lift a circular enlargement off the same image. A translucent stroke follows the tower, then a solid yellow strip carries “Vancouverism.” |\n| 13.5–18.7 | Cut to the corresponding building form. Lower the camera and turn toward the shopfronts as the tower rises. | Warm windows, cool glass, terrace planting and passing cars give the model scale. Trace the slim tower first and the wider podium second. Both leaders follow projected 3D anchors. |\n| 18.7–24 | Pull the comparison out to the night side of Earth. Follow the arc from Hong Kong to Vancouver. | Hold the italic header above the route. Two finer arcs echo the main stroke. The lines represent design influence, with no traffic volumes implied. |\n\nThe stage runs **24 seconds at 30 fps**. Its chapter boundaries, English narration text, sound cues and `editorial_pulse` music selection are render metadata. The five scenes also read silently.\n\n## Color, light and type\n\n| Color | Use |\n| --- | --- |\n| `#183953` | Coastal water and cool shadows beneath the relief. Keep detail in the snow and the cloud-free forest canopy. |\n| `#E9DBBE` and `#8FB4B4` | Warm paper and sea ink. Coast bands, small parcels, fine hatching and a pair of soft fold shadows give the plate depth. |\n| `#231425` | Plum center tone in the studio gradient. Let the white photographic edge cast a broad shadow across it. |\n| `#FFDB26` | Locator, keyword strips and the leading Pacific arc. Reserve solid yellow for the current point of attention. |\n| `#131313` and `#FFFDF7` | High-contrast ink and paper for labels, leader outlines and inset borders. |\n\nUse Georgia italic with Times New Roman as fallback for the place name, water label and closing header. Set annotations in bold Helvetica Neue or Arial. Measure each term before painting its square-ended strip. Allow the strip to lead the word by several frames. Reserve rounded black tags for geographic names. Draw every line of type through `st.drawText` or `st.drawChip` to retain projected text bounds.\n\n## Camera and framing\n\n- In **1920 × 1080**, keep text within x 96–1824 and y 72–988. Offset the opening label to the left, lift the magnifier over the bridge and let the building labels flank the model.\n- In **1080 × 1920**, keep text within x 72–1008 and y 140–1700. Put the city name below its pin, reframe the photograph around the right bank of towers, stack the callouts above and below the building, and roll the globe to fit the whole arc.\n- The terrain renderer resolves occlusion along north–south scanlines. The architectural inset uses a Three.js orthographic camera. The night map and great-circle paths share a spherical projection. All cameras and reveals evaluate directly from stage time. Seed the paper and facade details once.\n- The gallery copies only the demo HTML. Four embedded JPEGs decode before the stage starts. The import map and runtime modules resolve locally. Keep the original credits with any exports."
+}

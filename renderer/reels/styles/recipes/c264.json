@@ -1,0 +1,38 @@
+{
+"id": "c264",
+"source": "cpp-3d-styles #264",
+"style": "Three-strip Technicolor",
+"example": "A cloakroom attendant in yellow raises a white glove to her mouth in front of red-lined blue coats.",
+"look": "A yellow uniform stays still against moving fields of blue while a new primary colour bursts out from inside the cloth.",
+"mechanism": "Assign saturated dyes to distinct depths. Rotate indigo wool shells around brass hooks and let the lower stations swing past them, exposing luminous scarlet satin and a warm yellow uniform against turquoise lacquer.",
+"form": "Cut two folded shells 4.2 mm apart, open the seam as the hanger turns and bind its edges with gold piping.",
+"surface": "Pin soft noise to the outside. Inside, stretch a bright strip reflection down the folds and carry the warm satin onto the cuffs.",
+"optics_and_light": "Balance a warm hard key with a cool broad fill. Reserve cyan for the counter and frame the face between complementary colours.",
+"timing": "Slow the rail from frame 50 to 72. Delay the reveal by ten frames per radian along the rail and damp the hem swing.",
+"quality_check": "The first open coats should read as long red folds while the ends still turn. In matching wool the fan loses its centre.",
+"cheaper_fallback": "Matching wool inside and out",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#16335e",
+"#cf2720",
+"#1f8875",
+"#d6a33e",
+"#755c48"
+],
+"tags": [
+"three-strip Technicolor",
+"dye transfer",
+"classic Hollywood",
+"saturated colour",
+"wool",
+"satin",
+"coats",
+"bell",
+"cloakroom",
+"costume"
+]
+}

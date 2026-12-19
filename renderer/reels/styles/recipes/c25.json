@@ -1,0 +1,34 @@
+{
+"id": "c25",
+"source": "cpp-3d-styles #25",
+"style": "Solar flux filaments",
+"example": "A loop of glowing orange threads rises from a bright yellow spot on a purple star.",
+"look": "Threads of light pinch together and shed a ring. Colour shows which way the plasma moves, and overlapping strands make the brightest knots.",
+"mechanism": "Trace the contours of a rising current above two buried magnetic poles through a stack of twisted planes. Add light where filaments overlap and separate approaching and receding strands into different colours.",
+"form": "Trace equal field values through successive twisted planes above a sphere of radius 15.",
+"surface": "Keep separate approach and recession channels for the colour pass. Favour the three nearest sheets where the hot threads overlap.",
+"optics_and_light": "Compress the peak emission at the pinch before adding velocity colour. Divide signed motion by the original total flux so the dense strands retain their hues.",
+"timing": "Centre a short exposure pulse at 54.6% with a 4.9% width parameter to mark the split.",
+"quality_check": "Inspect the bright neck for coloured threads on both flanks. Restore signed speeds if the two sides match throughout.",
+"cheaper_fallback": "Filaments without velocity colour",
+"mood": "Kinetic",
+"scale": "Cosmic",
+"camera": "Track",
+"movement": "Release",
+"light": "False colour",
+"palette": [
+"#07020a",
+"#641a60",
+"#e25630",
+"#a5263f",
+"#2b0729"
+],
+"tags": [
+"solar flare",
+"plasma",
+"filaments",
+"sun",
+"magnetic field",
+"contours"
+]
+}

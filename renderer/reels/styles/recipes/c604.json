@@ -1,0 +1,37 @@
+{
+"id": "c604",
+"source": "cpp-3d-styles #604",
+"style": "Lenticular 3D print",
+"example": "Tip the card and a red biplane flies out through a gold hoop. Tip it back and the plane retreats through the clouds.",
+"look": "Fine vertical lenses run across the face of a rigid card. The border turns as a single object while near and far details slide in opposite directions inside it.",
+"mechanism": "Fine vertical lenses run across the face of a rigid card. The border turns as a single object while near and far details slide in opposite directions inside it.",
+"form": "Build a biplane, hoop and banks of clouds at different depths. Place a printed border between the layers and let the nearest forms pass in front of its edge.",
+"surface": "Give the card a rounded rim and a narrow gold edge. Across each lenticule, compress the corresponding strip of the angular view and carry a soft reflection along the ridge.",
+"optics_and_light": "Project the inner scene from the eye in card coordinates with an off-centre lens. Reduce ridge contrast as the projected spacing falls towards two pixels.",
+"timing": "Drive the plane, propeller and viewpoint from the tilt angle alone. Reverse the turn after the plane has cleared the hoop and let the image retrace its flight.",
+"quality_check": "Compare two frames with the same tilt on opposite parts of the turn. The propeller and cloud positions should agree. Inspect the far edge for bands of moiré.",
+"cheaper_fallback": "An ordinary postcard turning with a fixed picture",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Locked",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#94765f",
+"#dfdcc4",
+"#50a5cb",
+"#1b65c1",
+"#aa521f"
+],
+"tags": [
+"lenticular print",
+"stereo depth",
+"motion parallax",
+"optical illusion",
+"ridged plastic",
+"3D postcard",
+"biplane",
+"collectible card",
+"flip image"
+]
+}

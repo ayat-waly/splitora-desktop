@@ -1,0 +1,38 @@
+{
+"id": "c627",
+"source": "cpp-3d-styles #627",
+"style": "Turned wooden toys",
+"example": "A beech duck rocks onto its bill and taps an acorn. The acorn spins on its tip as the duck rocks back to rest.",
+"look": "Let a few turned volumes and one spot of paint carry the character. Give the grain a direction through the solid and let the curved base dictate the movement.",
+"mechanism": "Let a few turned volumes and one spot of paint carry the character. Give the grain a direction through the solid and let the curved base dictate the movement.",
+"form": "Turn a spherical rocker into a plump body. Fit a beech head, pivoting oak wing and lacquered bill above it, then cut shallow flutes around the acorn cap.",
+"surface": "Cut slow growth rings and long fine fibres through each piece of timber. Let the end grain curve around the belly, with one bright reflection in the dark bead eye.",
+"optics_and_light": "Look just over the contact point to separate the two silhouettes. Keep the bill and the top of the acorn sharp against a plain sage backdrop.",
+"timing": "Draw back and roll forward until the bill meets the cap on frame 54. Give the acorn two short hops and a long spin while the heavier rocker makes a few shrinking swings.",
+"quality_check": "Trace the curved foot against the floor. As the duck dips, its centre should advance by the radius times the angle, and the acorn should wait for the tap before spinning.",
+"cheaper_fallback": "Uniform brown toy rotating about a fixed pivot",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Balance",
+"light": "Studio",
+"palette": [
+"#aecab0",
+"#76aba1",
+"#ecca86",
+"#94794f",
+"#be743b"
+],
+"tags": [
+"woodturning",
+"beech",
+"wood grain",
+"end grain",
+"rocking toy",
+"acorn",
+"duck",
+"weighted base",
+"walnut",
+"lathe"
+]
+}

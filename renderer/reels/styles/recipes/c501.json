@@ -1,0 +1,40 @@
+{
+"id": "c501",
+"source": "cpp-3d-styles #501",
+"style": "Expressive feature animation",
+"example": "A swimmer looks down, loses her brave smile and closes her eyes for one deep breath before she grins.",
+"look": "The first smile stays in the lips. The second lifts both cheeks into the lower lids, carrying a pair of bright window reflections with it.",
+"mechanism": "The first smile stays in the lips. The second lifts both cheeks into the lower lids, carrying a pair of bright window reflections with it.",
+"form": "Loft the skin in three bands that meet the lip and eyelid rims. Sculpt the jaw, cheeks and dimples with shared expression controls and wrap the lids over spherical eyes.",
+"surface": "Distinguish matte skin with fine freckles from the glossier lips, damp hair and rubber cap. Diffuse red further than blue within the skin, stopping at depth discontinuities.",
+"optics_and_light": "Use a warm window key, reflected blue under the chin and narrow light along the far cheek. Reflect the room on the corneas independently of the iris texture.",
+"timing": "Move the eyes down over frames 22 to 26. Break the smile before the head reaches its lowest point, lift the shoulders on the inhale and let the cheeks arrive after the eyes reopen.",
+"quality_check": "Compare both smiles at tile size. Check the pupil positions through the downward glance and inspect the eyelid seals, chin and neckline as the shoulders rise.",
+"cheaper_fallback": "Fixed cheeks and brows over an opening jaw",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Gesture",
+"light": "Daylight",
+"palette": [
+"#29535d",
+"#dbd6be",
+"#c1785e",
+"#68a5a9",
+"#d04448"
+],
+"tags": [
+"feature animation",
+"CGI",
+"acting",
+"swimmer",
+"eyelids",
+"freckles",
+"smile",
+"facial animation",
+"skin diffusion",
+"catchlights",
+"breath",
+"close up"
+]
+}

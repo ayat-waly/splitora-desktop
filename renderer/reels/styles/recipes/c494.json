@@ -1,0 +1,39 @@
+{
+"id": "c494",
+"source": "cpp-3d-styles #494",
+"style": "Mexican muralism",
+"example": "Three dock workers haul on a thick rope attached to a large bronze propeller.",
+"look": "A bent horizon drives the pull through six closed hands and around a brass pulley into the sweep of a broken blade.",
+"mechanism": "Build the hull, linked arms and sloping dock in one painted relief. Fold two low views around a common pulley so outsize knuckles, cable and blade carry one diagonal through the frame.",
+"form": "Plant each boot on the inclined dock. Lock curled knuckles to the same rope helix and solve elbows back to the rocking shoulders.",
+"surface": "Break ochre and iron oxides into angular value steps. Score irregular plaster joints across the dock, walls and hull in world coordinates.",
+"optics_and_light": "Place two low vanishing points around the fairlead. Blend their views at 84.8% over the main perspective and retain one depth buffer.",
+"timing": "Offset each heave by 4.2% of the shot. Let the blade pass within 0.75 units of the lens near frame 90 before the crew recovers.",
+"quality_check": "All six fists should meet the same rising line. Compare the kink in the foreground deck against the straight edge in the control.",
+"cheaper_fallback": "One perspective on the fresco",
+"mood": "Tense",
+"scale": "Monumental",
+"camera": "Push in",
+"movement": "Release",
+"light": "Daylight",
+"palette": [
+"#434748",
+"#7d7663",
+"#a04128",
+"#e5b763",
+"#b27e4c"
+],
+"tags": [
+"Mexican muralism",
+"muralismo mexicano",
+"polyangular mural",
+"fresco",
+"plaster",
+"industrial labour",
+"shipyard",
+"workers",
+"propeller",
+"rope",
+"foreshortening"
+]
+}

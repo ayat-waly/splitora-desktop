@@ -1,0 +1,38 @@
+{
+"id": "c391",
+"source": "cpp-3d-styles #391",
+"style": "Ghanaian kente weaving",
+"example": "An elephant covered in bright woven patterns reaches its curled trunk towards a fruit truck on a dirt road.",
+"look": "Striped warps run between stepped blocks of colour. Neighbouring diamonds slip past one another as the cloth pulls tight.",
+"mechanism": "Join seven narrow woven strips around a folding trunk. Draw its tip through a braided tow eye and let loose yarn catch there as the wheels climb out of stitched ruts.",
+"form": "Transport a cross section down a bent centreline. Build seven separate lengths around it and duplicate their joined edges so each can gather independently.",
+"surface": "Offset alternate lengths by 0.435 of a block. Build the diamonds on an 8 by 10 grid and shade the crossing floats in cloth coordinates.",
+"optics_and_light": "Start close enough to read the selvedges against the sunlit bend. Draw back to show the pull against the full load.",
+"timing": "Pass tension down the strips over 23 frames. Thread the final 28 percent through the tow eye and draw it back through over 11 frames before recoil.",
+"quality_check": "Compare the striped warps to the stepped blocks curling through the yellow loop. If their patterns smear across the joins, split the selvedge vertices.",
+"cheaper_fallback": "One smooth printed skin",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Pull back",
+"movement": "Release",
+"light": "Daylight",
+"palette": [
+"#9c4826",
+"#c9be8d",
+"#412f25",
+"#9d6d33",
+"#59673a"
+],
+"tags": [
+"kente",
+"Ghanaian strip weaving",
+"Asante kente",
+"narrow loom",
+"warp stripes",
+"supplementary weft",
+"elephant",
+"truck",
+"sneeze",
+"selvedge"
+]
+}

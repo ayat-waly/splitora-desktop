@@ -1,0 +1,37 @@
+{
+"id": "c188",
+"source": "cpp-3d-styles #188",
+"style": "Gravity string ballet",
+"example": "A ballerina puppet in a turquoise tutu hangs on fine strings beside a blue and gold jewellery box.",
+"look": "One straight thread reveals which wrist is bearing the weight while the other strings open into loose curves.",
+"mechanism": "Limit wrist travel from a tilted wooden cross. Solve a hanging chain for the spare length of each other string, sample by arc length and project two fine shadows onto the wall.",
+"form": "Place six eyelets on a moving cross. Cap the wrist distance at 1.327 units and solve the elbow from fixed lengths of 0.285 and 0.281.",
+"surface": "Solve each catenary in its vertical plane by 20 bisections. Space 56 segments by arc length and lift any low loops onto the box.",
+"optics_and_light": "Use a gold support thread against a dark cyclorama. Project each line twice with a 0.023 difference in horizontal slope.",
+"timing": "Let the hand exhaust its slack near frame 54. Transfer the fall to a damped swing before the trailing leg extends.",
+"quality_check": "Look for the deep loop under the lifted knee while the wrist stays taut. In the control the same pose distributes tension across every line.",
+"cheaper_fallback": "All lines straight between eyelets",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Balance",
+"light": "Studio",
+"palette": [
+"#2a3550",
+"#60404c",
+"#9d7663",
+"#d8b46d",
+"#649b91"
+],
+"tags": [
+"marionette",
+"strings",
+"catenary",
+"puppet",
+"ballet",
+"jewel box",
+"arabesque",
+"slack",
+"tension"
+]
+}

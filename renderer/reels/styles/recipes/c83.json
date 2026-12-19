@@ -1,0 +1,37 @@
+{
+"id": "c83",
+"source": "cpp-3d-styles #83",
+"style": "Scrapyard shadow puppetry",
+"example": "A huge wolf’s shadow opens its jaws beside a small mouse perched on a metal pipe.",
+"look": "A swaying heap of rusty machinery comes into register for a single bite.",
+"mechanism": "Back-project a wolf’s profile into bevelled steel blades on separate spindles along a point lamp’s rays. Pivot the lower rack of teeth and cast both racks onto chipped brick.",
+"form": "Start with the outline on the receiving wall. Place bevelled offcuts 35–59% along the rays from the lamp, on separate shafts.",
+"surface": "Carry rust pits and chisel glints on the blades’ own coordinates. Preserve open space between the two pieces forming the eye.",
+"optics_and_light": "Cast a 1640 pixel shadow map through the aligned assembly and soften with five taps over roughly two texels.",
+"timing": "Hold registration through the recoil. The prey takes off at frame 81, the jaws close by 90 and the assembly twists away after 93.",
+"quality_check": "The catchlight inside the silhouette must survive the mortar lines. Enlarge the cut between the plates before sharpening the shadow.",
+"cheaper_fallback": "Steel casts no shadow",
+"mood": "Tense",
+"scale": "Room",
+"camera": "Track",
+"movement": "Impact",
+"light": "Chiaroscuro",
+"palette": [
+"#1c1a21",
+"#7b4431",
+"#b76c43",
+"#4d3e33",
+"#eaa85a"
+],
+"tags": [
+"shadow puppet",
+"foundry",
+"scrap metal",
+"wolf",
+"mouse",
+"gear",
+"brick",
+"anamorphosis",
+"projected light"
+]
+}

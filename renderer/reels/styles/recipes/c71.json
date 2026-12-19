@@ -1,0 +1,35 @@
+{
+"id": "c71",
+"source": "cpp-3d-styles #71",
+"style": "Phosphor contouring",
+"example": "A horse made of glowing blue and pink stripes leaps across a gap above purple mountains.",
+"look": "Horizontal luminous sections describe a gallop through moving bands of light.",
+"mechanism": "Sweep luminous bands through the posed body in three dimensions and let each bright edge leave a brief horizontal afterimage. Unravel the same bands at the broken track and light the strands beneath each hoof.",
+"form": "Articulate the horse in volume. Rotate the upper arm back to keep the loaded foreleg extended as the shoulder sinks, then slice bright bands through the body and limbs.",
+"surface": "Let each luminous edge trail horizontally while separate fine strands carry the mane and tail.",
+"optics_and_light": "Reflect warm hoof light on the cooler grid and keep the dark eclipse behind the crest.",
+"timing": "Retime the 19-frame stride from frames 65 to 87. Advance the far forehoof for the first contact at 87, launch the pulse there, then let the shoulders sink before the head.",
+"quality_check": "Inspect the stripes wrapping the shoulder as the leg reaches down. Restore band shading if it reads as solid silver.",
+"cheaper_fallback": "Plain sculpture without trails",
+"mood": "Kinetic",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Flight",
+"light": "Emissive",
+"palette": [
+"#22213e",
+"#5a385f",
+"#7e9ebb",
+"#933c4c",
+"#e95b42"
+],
+"tags": [
+"horse",
+"gallop",
+"scanlines",
+"neon",
+"eclipse",
+"retro",
+"jump"
+]
+}

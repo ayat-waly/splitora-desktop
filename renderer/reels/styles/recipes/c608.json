@@ -1,0 +1,38 @@
+{
+"id": "c608",
+"source": "cpp-3d-styles #608",
+"style": "Tingatinga enamel painting",
+"example": "A crowned crane bows, lifts a foot and opens its wing. Its partner repeats the dance, then the two bills meet.",
+"look": "Spotted black birds stand in clear profile against a wide smooth band of colour. Glossy wing marks, crown tips and bright round eyes carry the movement.",
+"mechanism": "Spotted black birds stand in clear profile against a wide smooth band of colour. Glossy wing marks, crown tips and bright round eyes carry the movement.",
+"form": "Sweep a separate S-shaped neck between each body and head. Nest three rows of curved flight feathers and fit round, bright eyes on both sides of the head.",
+"surface": "Work from dark enamel to a scattering of ivory spots, then add one repeated ring to each feather. Blend the board from hot red into a wide band of yellow.",
+"optics_and_light": "Let the wing carry a moving stripe of reflected light and leave the painted field behind it quiet. Keep both faces legible through the angle change.",
+"timing": "Give the second dancer a delayed response. Bring the bills to a common point only after both lifted feet have returned to the ground.",
+"quality_check": "Watch the nearer wing through its lift. Its rings must turn with the feathers while the eye and the red throat stay visible.",
+"cheaper_fallback": "Matte plumage with the spots and rings removed",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Gesture",
+"light": "Sunset",
+"palette": [
+"#e05433",
+"#f3b73e",
+"#26262e",
+"#832a49",
+"#7d7a5e"
+],
+"tags": [
+"Tingatinga",
+"Tanzania",
+"enamel",
+"hardboard",
+"animal painting",
+"cranes",
+"bird dance",
+"plumes",
+"spots",
+"sunset"
+]
+}

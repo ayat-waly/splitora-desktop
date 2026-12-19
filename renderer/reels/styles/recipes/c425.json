@@ -1,0 +1,38 @@
+{
+"id": "c425",
+"source": "cpp-3d-styles #425",
+"style": "1980s music video",
+"example": "A boxer in red gloves casts yellow, pink and turquoise shadows as she punches in the ring.",
+"look": "Three complementary shadows echo every punch and merge into one black profile as the lights close in.",
+"mechanism": "Project independently occluded red, green and blue lamps onto a white cyclorama. Track across foreground ring ropes, cinch the spots together on the head turn and let a little delayed chroma bleed past satin edges.",
+"form": "Put a performer between three separated lights and a curved white backdrop. Keep a near rope across the dolly path for parallax.",
+"surface": "Cut wide satin stripes to follow the torso mesh. Let each lamp make its own narrow highlight on the turning gloves.",
+"optics_and_light": "Start the outer lamps 2090 mm either side of centre. Test a 1232-pixel shadow map independently for each channel and soften only the chroma.",
+"timing": "Mirror the punches on frames 22 and 48. Draw the lamps together over frames 104–117, then separate them after frame 129.",
+"quality_check": "Look for the same forward glove in all three shadows. If the colours wash out, remove ambient fill from the wall.",
+"cheaper_fallback": "Three lamps together",
+"mood": "Kinetic",
+"scale": "Room",
+"camera": "Track",
+"movement": "Impact",
+"light": "Studio",
+"palette": [
+"#cfeef1",
+"#f6f319",
+"#da5051",
+"#ee15eb",
+"#2d2b3e"
+],
+"tags": [
+"RGB shadows",
+"new wave music video",
+"eighties pop video",
+"studio pop promo",
+"boxer",
+"boxing ring",
+"cyclorama",
+"satin",
+"chroma bleed",
+"coloured shadows"
+]
+}

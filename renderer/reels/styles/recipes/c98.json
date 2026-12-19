@@ -1,0 +1,40 @@
+{
+"id": "c98",
+"source": "cpp-3d-styles #98",
+"style": "Ripple caustics",
+"example": "Bright ripples cross an oval pool towards a yellow rubber duck wearing a white sailor cap.",
+"look": "Concentrated light traces crossing wave fronts as they meet again at the opposite focus of a pool.",
+"mechanism": "Propagate a damped wave with a reflecting rim. Bend parallel rays through the slopes and add their footprints on the pool floor to draw warm folds of light.",
+"form": "Carve a reflecting ellipse with semiaxes 3.78 and 2.859. Place the source and floating subject at opposite foci, about 2.47 from centre.",
+"surface": "Advance a 282 by 216 height grid five times per frame. Match the displaced slope to the normal used for surface reflections.",
+"optics_and_light": "Deposit four rays per floor texel, distributing each between four neighbours. Blur by one texel before converting excess light to gold.",
+"timing": "Drive pitch from a pair of height samples 0.34 units apart. Add a short splash when the bill dips below the surface at frame 99.",
+"quality_check": "Two crossing ladders of bright arcs should span the pool. Check the reflecting boundary first if only the outward rings appear.",
+"cheaper_fallback": "Uniform pool floor illumination",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Impact",
+"light": "Transmitted",
+"palette": [
+"#158f95",
+"#144b53",
+"#b3b391",
+"#6fb0a1",
+"#b88f30"
+],
+"tags": [
+"water",
+"caustics",
+"ripple tank",
+"waves",
+"ellipse",
+"rubber duck",
+"refraction",
+"reflections",
+"pool",
+"sailor",
+"pool caustics",
+"ripple focus"
+]
+}

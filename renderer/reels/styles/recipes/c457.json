@@ -1,0 +1,37 @@
+{
+"id": "c457",
+"source": "cpp-3d-styles #457",
+"style": "Eyes along the flood line",
+"example": "A herd of deer with glowing amber eyes stands among reeds in a flooded blue woodland.",
+"look": "A small change in gaze switches on a pair of amber returns deep inside a cool blue scene.",
+"mechanism": "Place the rising light just behind the camera and pass its direction through a recessed pupil. Return amber through the same aperture, allowing lids and reeds to eclipse individual eyes.",
+"form": "Build an iris with a central opening and a concave receiver 0.174 to 0.269 pupil radii behind it. Give each lid a separate mesh.",
+"surface": "Project the incoming ray through the opening. Fall off towards the receiver edge and dim the return as the viewing ray leaves the axis.",
+"optics_and_light": "Raise a source behind the camera and resolve the glints at twice the output dimensions. Use the rushes to interrupt individual returns.",
+"timing": "Lift the first head after 5.8 percent of the shot. Offset the other twelve starts and let each lift take about one second.",
+"quality_check": "A hidden far eye should stay dark while its neighbour glows. Tighten aperture clipping before increasing the amber gain.",
+"cheaper_fallback": "Diffuse iris alone",
+"mood": "Eerie",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Night",
+"palette": [
+"#1c2e3b",
+"#223a50",
+"#3f383b",
+"#375874",
+"#555558"
+],
+"tags": [
+"deer",
+"eyeshine",
+"retroreflection",
+"tapetum",
+"flooded forest",
+"moonlight",
+"stag",
+"fawn",
+"rushes"
+]
+}

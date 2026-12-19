@@ -1,0 +1,26 @@
+{
+"id": "e-kinetic-data-poster",
+"source": "explainer-video/kinetic-data-poster",
+"style": "Kinetic Data Poster",
+"tagline": "A red electric sedan races from a factory floor to a global delivery tally, one illustrated chart at a time.",
+"best_for": [
+"EV and hardware launches",
+"Quarterly company results",
+"Product mix and growth comparisons"
+],
+"palette": [
+"#211E36",
+"#FFCF49",
+"#F9F7EF",
+"#EA2643",
+"#829BCD",
+"#100F19"
+],
+"techniques": [
+"Three.js orthographic projection",
+"Canvas vector illustration",
+"Area-scaled symbols",
+"Ranked bars and projections"
+],
+"art_direction": "# Kinetic Data Poster · 动能数据海报\n\nBorrow the hierarchy of a Visual Capitalist cover. Set one white condensed headline above a gold subject, then lock the takeaway into a black strip. A hand-drawn red sedan, cool silver factory and rust-colored mountains share a speckled violet sky. Use hard ink shadows, narrow highlights and large planes of color.\n\n## The 24-second cut\n\n| Seconds | Poster | Motion and reading order |\n| --- | --- | --- |\n| 0–4 | The rise of Tesla | Push past a rotating globe and solar roof as the sedan enters on the near lane. |\n| 4–9 | Quarterly ranking | Grow four bars from a common zero. The highest quarter gets the gold ink. |\n| 9–14 | Model mix | Scale disc **area** to deliveries. Keep the small group’s label outside its disc. |\n| 14–19 | Fourth-quarter pace | Compare the annual total with four repeats of Q4. Hatch the hypothetical bar and mark the two-million line. |\n| 19–24 | Delivery cadence | Resolve the annual count to seconds per vehicle. A clock hand sweeps behind the car. |\n\nProject the factory and globe with Three.js and paint their faces on the stage canvas. Dolly the artwork independently of the type. In portrait, stack the headline, illustration and comparison on separate levels. Keep every label in the stage safe area. Cut on a rush of road markings. Pair the `cyber_grid` bed with `data_tick` cues and a final chime at 30 fps.\n\n## Figures\n\nTesla Investor Relations reported 2023 deliveries in [Q1](https://ir.tesla.com/press-release/tesla-vehicle-production-deliveries-and-date-financial-results-webcast-first-quarter-2023), [Q2](https://ir.tesla.com/press-release/tesla-vehicle-production-deliveries-and-date-financial-results-webcast-second-quarter-2023), [Q3](https://ir.tesla.com/press-release/tesla-vehicle-production-deliveries-and-date-financial-results-webcast-third-quarter-2023) and [Q4 and full year](https://ir.tesla.com/press-release/tesla-vehicle-production-deliveries-and-date-financial-results-webcast-fourth-quarter-2023). The run rate assumes four identical quarters. The closing interval divides the seconds in 365 days by 1,808,581 deliveries."
+}

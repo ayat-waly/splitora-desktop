@@ -1,0 +1,37 @@
+{
+"id": "c279",
+"source": "cpp-3d-styles #279",
+"style": "Japanese origami",
+"example": "A folded paper fox with a satchel runs across a red roof, its long green scarf streaming behind.",
+"look": "A field of triangular points changes its silhouette as one connected sheet buckles under a passing load.",
+"mechanism": "Alternate offset rows of six triangular waterbomb facets on one sheet. Project shared crease lengths under successive foot loads and give the red paper an ivory reverse.",
+"form": "Stagger each row by half a bay. Connect each centre to four corners and two edge midpoints, giving six facets with shared boundaries.",
+"surface": "Keep each facet normal flat. Catch the light on narrow turned edges, then show the ivory reverse from below the red eave.",
+"optics_and_light": "Track across the pleats with a high side light. Drop the lens below the last point during launch to separate the folds against the sky.",
+"timing": "Advance the load by two rows every 11 frames. Relax the shared edges towards lengths 1, √2 and 2 while carrying the previous pose forward.",
+"quality_check": "Look for valleys closing to points inside the running shadow. If the faces separate, share the corner indices before projecting lengths.",
+"cheaper_fallback": "Smooth sheet through loaded centres",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Sunset",
+"palette": [
+"#de382a",
+"#717f71",
+"#c2905e",
+"#303746",
+"#dfdac7"
+],
+"tags": [
+"Japanese origami",
+"waterbomb tessellation",
+"paper folding",
+"mountain fold",
+"valley fold",
+"fox",
+"courier",
+"rooftops",
+"laundry"
+]
+}

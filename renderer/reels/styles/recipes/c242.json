@@ -1,0 +1,38 @@
+{
+"id": "c242",
+"source": "cpp-3d-styles #242",
+"style": "Roulette engraving",
+"example": "A passenger grips a Ferris wheel safety bar as her striped scarf flutters around a blue post.",
+"look": "Rows of punched diamonds curve around the rails and open into broader tracks under the swinging car.",
+"mechanism": "Roll staggered tracks of diamond pits along each spoke, seam and rail. Open the bands wider on their shaded sides, leaving a strip of bare paper between them.",
+"form": "Sweep rails in arc length coordinates. Wind a ribbon around a post in a helix and transport its width along the free tail.",
+"surface": "Stagger alternate rows of diamonds by half the 1.26 unit pitch. Leave every fourth row bare and widen tracks in shadow.",
+"optics_and_light": "Reserve bare paper between tracks. Blend distant pits towards their exact area coverage as the lens closes on the passenger.",
+"timing": "Brake over frames 51–63. Start a damped swing on frame 56, then wind the scarf once round the post over frames 62–115.",
+"quality_check": "Follow the brass rail between the hands. You should see diamond teeth curling round it, with a narrow paper gap between tracks.",
+"cheaper_fallback": "Solid bands at mean ink coverage",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Balance",
+"light": "Daylight",
+"palette": [
+"#3b4a60",
+"#f8ebcf",
+"#7e7570",
+"#be996e",
+"#b44c40"
+],
+"tags": [
+"roulette",
+"engraving",
+"intaglio",
+"diamond pits",
+"roller",
+"Ferris wheel",
+"fairground",
+"scarf",
+"stripes",
+"gondola"
+]
+}

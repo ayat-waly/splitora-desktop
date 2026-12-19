@@ -1,0 +1,39 @@
+{
+"id": "c465",
+"source": "cpp-3d-styles #465",
+"style": "Watchful gantries",
+"example": "A yellow harbour crane lifts a masked man in a striped jumper by a red belt loop.",
+"look": "The swing of the cranes reads as a collective turn of heads, then a single block and tackle tilts down to catch the intruder.",
+"mechanism": "Swing the braced booms about the cab pedestals, sliding the ballast to balance the turn. Bring the hook through an angled belt ring and use the loaded loop as the shared anchor.",
+"form": "Give each boom a triangulated spine and an opposing sliding counterweight. Thread a curved hook through a contrasting ring with a 0.084 unit radius.",
+"surface": "Put enamel and oxidation on the struts, carry the painted stripes with each limb and recess the cab pupils into lit panes.",
+"optics_and_light": "Follow the crawl at hand height and raise the view to include the pulley. Keep a clear sky behind the principal boom.",
+"timing": "Delay the three turns by three frames each. Land the hook by frame 82 and start lifting at 86, sharing a moving anchor with the belt.",
+"quality_check": "Look for uninterrupted cables above the red loop, a planted hook and four limbs clear of the pier. Move secondary trusses away from that contact.",
+"cheaper_fallback": "Stationary cranes miss the loop",
+"mood": "Mischievous",
+"scale": "Street",
+"camera": "Follow",
+"movement": "Pursuit",
+"light": "Sunset",
+"palette": [
+"#856344",
+"#707f77",
+"#384245",
+"#e2c58d",
+"#bd7d39"
+],
+"tags": [
+"crane",
+"gantry",
+"lattice",
+"hook",
+"belt",
+"burglar",
+"thief",
+"harbour",
+"industrial",
+"dock",
+"cable"
+]
+}

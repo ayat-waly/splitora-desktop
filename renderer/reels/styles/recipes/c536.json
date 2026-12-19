@@ -1,0 +1,39 @@
+{
+"id": "c536",
+"source": "cpp-3d-styles #536",
+"style": "Hidden-line wireframe",
+"example": "A mint-green wireframe teapot tips an amber stream into a waiting cup, then settles as the last ripples flatten.",
+"look": "Luminous mint meridians describe solid volumes against a near-black field. A second mesh in amber runs out of the spout and rises inside the cup.",
+"mechanism": "Luminous mint meridians describe solid volumes against a near-black field. A second mesh in amber runs out of the spout and rises inside the cup.",
+"form": "Turn the bellies and rims from circular profiles. Sweep smaller sections along curved handle and spout paths, then place the same kind of grid on the falling liquid.",
+"surface": "Measure screen distance to constant surface coordinates in each triangle and retain only the closest fragment. Thin the strokes where meridians converge and add a narrow halo after resolving depth.",
+"optics_and_light": "Orbit slowly with a long lens. Lift the aim as the handle rises and look across the near lip so it hides the stream until the tea reaches the brim.",
+"timing": "Lift before tipping, follow the path of each parcel after release and leave the tail falling as the pot rights itself. Let the tea settle during the descent.",
+"quality_check": "Inspect the handle against the belly and the stream behind the near wall. Rear grids must disappear cleanly and no diagonal should cut across a quad.",
+"cheaper_fallback": "Solid vessels with broad continuous shading",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Flow",
+"light": "Emissive",
+"palette": [
+"#030b0e",
+"#2b554c",
+"#407c6b",
+"#17322e",
+"#71592d"
+],
+"tags": [
+"wireframe",
+"hidden line",
+"quad mesh",
+"computer graphics",
+"teapot",
+"pour",
+"tea",
+"phosphor",
+"vector display",
+"occlusion",
+"cup"
+]
+}

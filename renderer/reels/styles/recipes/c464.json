@@ -1,0 +1,37 @@
+{
+"id": "c464",
+"source": "cpp-3d-styles #464",
+"style": "Night in the rotten log",
+"example": "A badger holds one clawed paw above branching green threads of light in a split log.",
+"look": "The amount of solid material left between the eye and a hidden network determines how suddenly the light appears.",
+"mechanism": "Grow forks in cylindrical grain coordinates. Measure the path from each luminous sample to the moving shell and use the exposed colony to light the torn lip.",
+"form": "Grow three generations of forks on a cylinder of radius 1.344. Split the outer shell along the same curving grain.",
+"surface": "Keep a separate depth for the luminous fibre. Multiply its light by exponential transmission with an extinction coefficient near 10.27 per unit.",
+"optics_and_light": "Give exposed fibres a small bright core and a wider glow. Light surrounding edges by distance and orientation to the nearest bright strand.",
+"timing": "Delay the fracture by 0.071 shot lengths per unit from the load. Lift the paw only after the light reaches both ends.",
+"quality_check": "The intact crust should barely show the buried delta. Compare the clear control and check that both still hide branches behind the paw.",
+"cheaper_fallback": "Fully transmitting bark",
+"mood": "Eerie",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Rupture",
+"light": "Emissive",
+"palette": [
+"#111619",
+"#2f2d21",
+"#4c6350",
+"#519464",
+"#7ce2ac"
+],
+"tags": [
+"badger",
+"foxfire",
+"bioluminescence",
+"mycelium",
+"fungus",
+"decayed wood",
+"attenuation",
+"animal paw",
+"bark"
+]
+}

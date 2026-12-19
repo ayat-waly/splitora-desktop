@@ -1,0 +1,36 @@
+{
+"id": "c53",
+"source": "cpp-3d-styles #53",
+"style": "Chitin interference",
+"example": "A blue and green beetle pushes a ball of golden cubes uphill with its hind legs.",
+"look": "The shell slides through spectral colours while the load flashes in discrete facets.",
+"mechanism": "Split the beetle’s wing cases into fluted rows of dimples. Two chitin layers select different wavelengths as the viewing angle changes, shifting the shell from violet to green against the angular flashes of the pyrite.",
+"form": "Pair fluted wing cases with a rolling core studded with individually oriented box crystals.",
+"surface": "Use two layer spacings and evaluate cosine interference at 632, 534 and 453 nm against the local shell angle.",
+"optics_and_light": "Track low across the ridge so the curved shell and flat ore faces cross the same light.",
+"timing": "Roll back 0.166 units before the second push. Drop the body at 83.3% and keep the near rear claw on the turning sphere through frame 124. Contact with individual crystals is approximate.",
+"quality_check": "Check that adjacent ridges carry different hues. If the shell looks dipped in one colour, restore the fluted normals before evaluating interference.",
+"cheaper_fallback": "Smooth shell without interference",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Track",
+"movement": "Release",
+"light": "Daylight",
+"palette": [
+"#b87248",
+"#301d1b",
+"#345a58",
+"#58b178",
+"#455fbc"
+],
+"tags": [
+"scarab",
+"beetle",
+"pyrite",
+"iridescence",
+"chitin",
+"thin film",
+"crystals",
+"desert"
+]
+}

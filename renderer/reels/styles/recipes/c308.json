@@ -1,0 +1,38 @@
+{
+"id": "c308",
+"source": "cpp-3d-styles #308",
+"style": "Projection workshop",
+"example": "A red peg casts a square shadow on the blue floor and a triangular one on a yellow panel.",
+"look": "Two hard coloured shadows trade places as the same solid turns between a pair of perpendicular screens.",
+"mechanism": "Intersect orthogonal square and triangular extrusions. Clip a parallel ray from each point on both glazed rulers against the five planes of the turning prism.",
+"form": "Start with two drawn apertures. Intersect their extrusions, then use the same planes for the prop and for light clipping.",
+"surface": "Inlay thin stripes across opposing faces. Track a medallion on a sloping surface to preserve orientation through the quarter turn.",
+"optics_and_light": "Clip parallel rays along +Y and −X. Swing ahead of the prop so the camera faces the exit by frame 81.",
+"timing": "Turn 90 degrees from frames 18 to 45. Hold the triangular end flush with the far gauge from frames 86 to 89.",
+"quality_check": "A triangle appears above the opening and a square on the floor. At frame 87 the red profile should nearly fill the gold rim.",
+"cheaper_fallback": "Unprojected screens",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Turn",
+"light": "Studio",
+"palette": [
+"#273758",
+"#66b1bb",
+"#d9b55a",
+"#e74736",
+"#26479b"
+],
+"tags": [
+"projection",
+"orthogonal views",
+"silhouette",
+"geometry",
+"shape sorter",
+"triangular prism",
+"square",
+"shadow",
+"peg",
+"toy"
+]
+}

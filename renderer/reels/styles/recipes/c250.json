@@ -1,0 +1,38 @@
+{
+"id": "c250",
+"source": "cpp-3d-styles #250",
+"style": "Film noir",
+"example": "A couple kiss under a black umbrella, with a large clock and glass windows behind them.",
+"look": "Bars of white rake the stairs and the lovers disappear from the beam a moment before a uniform passes.",
+"mechanism": "Bank a long lens into the diagonal of a wet staircase. Break a moving hard key into bars across rippled black silk, sculpted cheekbones and white stone, then let a tipped canopy cut the beam.",
+"form": "Pitch ten scalloped umbrella panels around a grip. Solve two heads towards the same lip position and move the shaft outside both profiles.",
+"surface": "Vary silk roughness in panel coordinates. Carry thin highlights down the metal ribs and let polished tread edges catch a broader reflection.",
+"optics_and_light": "Break the headlamp into 351 mm bands, sample the canopy shadow at four offsets and roll cheek highlights off above 139.",
+"timing": "Bring the profiles together over frames 68–91. Hold them until frame 128, with the passing cap crossing the kiss near frame 126.",
+"quality_check": "The white sleeve crosses a dark band while both lips and the near cheek stay legible. If the brow clips, lower the direct face key first.",
+"cheaper_fallback": "Diffuse station light",
+"mood": "Tense",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Pursuit",
+"light": "Chiaroscuro",
+"palette": [
+"#0c0c0c",
+"#56595a",
+"#353637",
+"#828688",
+"#c5c9cd"
+],
+"tags": [
+"film noir",
+"black and white",
+"crime",
+"umbrella",
+"rain",
+"station",
+"kiss",
+"Dutch angle",
+"hard light",
+"silhouette"
+]
+}

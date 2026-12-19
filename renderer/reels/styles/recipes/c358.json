@@ -1,0 +1,39 @@
+{
+"id": "c358",
+"source": "cpp-3d-styles #358",
+"style": "High-tech architecture",
+"example": "A red seaplane floats beneath a partly raised hangar door held up by yellow hydraulic rams.",
+"look": "Exposed cylinders and coloured service runs show how a whole illuminated wall becomes a roof.",
+"mechanism": "Put the plumbing on the occupied side of the skin. Rotate the lattice and clevis pins together, solve the ram direction between its two pins and bow the hoses across the joint.",
+"form": "Mount a 0.61 unit deep lattice inside the skin. Share the rotating basis with its clevis pins and point each cylinder between the actual pins.",
+"surface": "Use separate alloy sleeves, coloured jackets and flexible hoses. Route each hose as a cubic with end tangents tied to the moving fittings.",
+"optics_and_light": "Follow the wing under the last ram. Project the lower edge along the sun vector to sweep a band of light across the water.",
+"timing": "Rotate the wall through 1.499 radians from frames 10 to 105. Allow a small damped recoil at the lock.",
+"quality_check": "Both bright piston rods should reach the same pivot. Watch for a hose end drifting when the ram changes angle.",
+"cheaper_fallback": "Continuous folded cladding",
+"mood": "Kinetic",
+"scale": "Monumental",
+"camera": "Follow",
+"movement": "Unfold",
+"light": "Backlit",
+"palette": [
+"#6a7d80",
+"#a08c5f",
+"#d3d3b3",
+"#213340",
+"#b05c4d"
+],
+"tags": [
+"High-tech architecture",
+"Structural Expressionism",
+"inside-out architecture",
+"hydraulics",
+"truss",
+"hangar",
+"seaplane",
+"aviation",
+"ram",
+"steel",
+"services"
+]
+}

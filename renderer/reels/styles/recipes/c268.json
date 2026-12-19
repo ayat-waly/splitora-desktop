@@ -1,0 +1,38 @@
+{
+"id": "c268",
+"source": "cpp-3d-styles #268",
+"style": "A moustache on the seabed",
+"example": "A walrus’s long white whiskers curl around a striped scallop shell between its tusks above the sandy seabed.",
+"look": "Individual ivory hairs turn into two dark folds as they wrap around the shell.",
+"mechanism": "Plant two fans of tapered vibrissae and project their shafts out of a moving shell hull and a displaced seabed. Use nearby depths to darken pinched fibres and stamp narrow grooves at the tips.",
+"form": "Use 23 roots across each of nine staggered rows per side. Taper each shaft along 20 segments and leave a little curl at the tip.",
+"surface": "Project strands clear of a rounded hull and bed, then smooth four times. Replay compressed tips into a height mask with a dark centre and pale shoulder.",
+"optics_and_light": "Gather 16 nearby depths with the local normal to shade narrow gaps. Keep the hair tips in focus as caustics run over the head.",
+"timing": "Guide a few stronger hairs around the load in local coordinates. Delay release until frame 119 and give the payload a small sag first.",
+"quality_check": "Trace both groups below the shell hinge. The bypass leaves it unsupported, so keep the hooked tips in front of the lower ribs through the lift.",
+"cheaper_fallback": "Free bristles without collisions",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Underwater",
+"palette": [
+"#1d4c53",
+"#a26e4e",
+"#2e2d2a",
+"#d5d3b7",
+"#8b9783"
+],
+"tags": [
+"walrus",
+"whiskers",
+"vibrissae",
+"bristles",
+"scallop",
+"shell",
+"sand",
+"collision",
+"seabed",
+"caustics"
+]
+}

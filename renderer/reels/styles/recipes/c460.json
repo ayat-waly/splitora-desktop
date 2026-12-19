@@ -1,0 +1,39 @@
+{
+"id": "c460",
+"source": "cpp-3d-styles #460",
+"style": "Spalling pier",
+"example": "A yellow power chisel breaks away chunks of grey concrete, exposing a grid of rusty steel bars.",
+"look": "A small pit spreads into a falling mass with pale aggregate along its edges and rusted reinforcement behind it.",
+"mechanism": "Cut a concrete shell into irregular solid cells and measure the area of contact between clusters. Erode those bonds with each stroke, freeing whole clusters while keeping the steel reinforcement continuous.",
+"form": "Clip Voronoi cells around a denser impact zone. Divide them into ten clusters and measure the length of every shared boundary.",
+"surface": "Keep the hazard stripe in the original surface coordinates. Expose larger flecks of aggregate on the cuts and model helical ribs on the steel.",
+"optics_and_light": "Rake the face with cool light and let headlights pass behind the cage. Pull back and rise as the cover slips.",
+"timing": "Strike every seven frames from 20 to 76. Free each cluster when its remaining contact falls below roughly 15 to 24 percent.",
+"quality_check": "Trace the yellow stripe across the falling pieces. If the opening has already cleared, check for individual cells released on the first impact.",
+"cheaper_fallback": "Drop each cell on the first blow",
+"mood": "Tense",
+"scale": "Street",
+"camera": "Pull back",
+"movement": "Rupture",
+"light": "Night",
+"palette": [
+"#5e778c",
+"#2d3339",
+"#919d9b",
+"#967d40",
+"#c0712f"
+],
+"tags": [
+"spalling",
+"concrete",
+"reinforced concrete",
+"fracture",
+"Voronoi cells",
+"pneumatic chisel",
+"rebar",
+"demolition",
+"flyover",
+"aggregate",
+"traffic"
+]
+}

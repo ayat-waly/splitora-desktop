@@ -1,0 +1,38 @@
+{
+"id": "c313",
+"source": "cpp-3d-styles #313",
+"style": "Arena snow",
+"example": "A hockey player in striped socks sprays ice shavings across the reflections of two black skates.",
+"look": "Two blades turn and the rink mirror breaks into dark tracks fringed by pale curls of ice.",
+"mechanism": "Render the rink again from below the surface. Invert the path of each blade, scatter the reflected light in the cut and push curled ice chips out to its lips.",
+"form": "Give each runner a rockered steel edge, then invert the travel curve at each surface point to recover its cut and bank.",
+"surface": "Widen each half track from 4 to 81 mm through the turn. Roughen the lips at two frequencies and tumble tapered slivers into the banks.",
+"optics_and_light": "Reflect the camera and aim point below the ice. Flip that pass vertically, displace it across the cuts and retain stronger reflections at grazing angles.",
+"timing": "Turn the blades first, then brake quadratically to frame 105. Send shavings out between frames 27 and 99 and allow one smaller bounce.",
+"quality_check": "The far stripes stay continuous between the tracks but fracture within them. If the channels glow like rails, roughen the edges and reduce their gain.",
+"cheaper_fallback": "Uncut ice beneath the shavings",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Impact",
+"light": "Reflected",
+"palette": [
+"#728ca5",
+"#3a4d63",
+"#091e43",
+"#6f202b",
+"#7c6622"
+],
+"tags": [
+"hockey",
+"ice",
+"arena",
+"reflections",
+"ice skates",
+"chipped ice",
+"shavings",
+"sports",
+"mirror camera",
+"skid"
+]
+}

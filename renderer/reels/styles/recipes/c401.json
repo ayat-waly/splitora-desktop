@@ -1,0 +1,38 @@
+{
+"id": "c401",
+"source": "cpp-3d-styles #401",
+"style": "Sand wings",
+"example": "A ray with bright blue spots raises its fins between two curling clouds of sand above the seabed.",
+"look": "A pair of sand scrolls exposes a matching hollow where the swimmer had been.",
+"mechanism": "Release the covering grains by distance across the ray and wrap them around two opposing vortex axes. Accumulate the displaced material again from above to shade the bed.",
+"form": "Use the same changing width function for the fish, the bed depression and the grains’ starting positions. Release the outer edge first.",
+"surface": "Assign each of 98100 grains a stable size and crosswise coordinate. Roll larger radii more slowly and settle heavy grains first.",
+"optics_and_light": "Accumulate optical depth in the camera and on a 321 by 96 overhead grid. Use the second image to darken the floor.",
+"timing": "Raise the camera after 38 percent of the shot. The low angle first shows the rotation, then the high angle reveals the imprint.",
+"quality_check": "Look for a hollow spiral at each tip. If both sides become solid pillars, vary the turn angle across the lifted sheet.",
+"cheaper_fallback": "Vertical curtains without roll",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Tilt",
+"movement": "Release",
+"light": "Underwater",
+"palette": [
+"#297a7f",
+"#8d8f6c",
+"#656a52",
+"#2b544b",
+"#dbc68e"
+],
+"tags": [
+"ray",
+"stingray",
+"sand",
+"sediment",
+"vortices",
+"underwater",
+"density",
+"particles",
+"seabed",
+"imprint"
+]
+}

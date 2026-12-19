@@ -1,0 +1,35 @@
+{
+"id": "c17",
+"source": "cpp-3d-styles #17",
+"style": "Attic red figure",
+"example": "A galley with a black octopus on its orange sail rides curling waves in front of a large vase.",
+"look": "A painted sea leaves its pot with the ship still rowing across it.",
+"mechanism": "Wrap the hull, rigging and oars around the turned pot in shallow relief, then ease each section out into its sailing position from the bow aft. Carry the reserved clay and black slip through the unfolding meshes, including the scrolls of surf.",
+"form": "Wrap the hull around a turned vessel and release its sections from bow to stern.",
+"surface": "Carry black slip motifs on the clay meshes, repeating the wave curl in the vessel decoration.",
+"optics_and_light": "Push between the handles under warm side light. Ease the eye left by 0.688 units as the oars spread, separating the two raised ends of the ship from the handles.",
+"timing": "Raise the bow first and let the stern follow. Open the oars from 42.6 to 71 percent as the sea unrolls.",
+"quality_check": "Check for an octopus bending with the sail. If it slides, evaluate the slip in sail coordinates.",
+"cheaper_fallback": "Undecorated clay",
+"mood": "Elegant",
+"scale": "Room",
+"camera": "Push in",
+"movement": "Transformation",
+"light": "Studio",
+"palette": [
+"#241413",
+"#4d271b",
+"#804126",
+"#bb6132",
+"#f2984a"
+],
+"tags": [
+"amphora",
+"clay",
+"pottery",
+"black figure",
+"ship",
+"oars",
+"octopus"
+]
+}

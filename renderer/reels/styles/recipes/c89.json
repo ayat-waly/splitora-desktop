@@ -1,0 +1,38 @@
+{
+"id": "c89",
+"source": "cpp-3d-styles #89",
+"style": "Foreground precipice",
+"example": "An aviator in goggles and a trailing scarf leaps between two flat rooftops high above a city street.",
+"look": "Two precarious rooftops come apart sideways into a street model and a pair of modest stunt platforms.",
+"mechanism": "Line up a hollow foreground model with two larger practical decks at a single viewpoint. Start the dolly only after the performer fights for her footing.",
+"form": "Shrink the façades towards the camera node by a factor of 0.34. Leave the model roofs open so the performer can cross the seam.",
+"surface": "Use the same coping stones at both scales. Scale the brick courses with the walls and give the model a road on a rake.",
+"optics_and_light": "Hold both scales in focus. Keep the lens centre fixed while following the arc with a slight tilt.",
+"timing": "Land at frame 59. Let the actor recover for 18 frames before tracking 3.27 metres right and 2.61 metres back.",
+"quality_check": "The coping must continue around both corners. If it crosses a boot, trim the return wall and keep the model hollow.",
+"cheaper_fallback": "Practical decks alone",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Sunset",
+"palette": [
+"#353e49",
+"#6c5b50",
+"#c0bea1",
+"#b58e6a",
+"#8e4633"
+],
+"tags": [
+"forced perspective",
+"miniature",
+"stunt",
+"jump",
+"parallax",
+"rooftop",
+"camera trick",
+"architecture",
+"tenement",
+"model"
+]
+}

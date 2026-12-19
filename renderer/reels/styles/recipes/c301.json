@@ -1,0 +1,37 @@
+{
+"id": "c301",
+"source": "cpp-3d-styles #301",
+"style": "Speckle interferogram",
+"example": "Dark ripples cross the glowing orange cone of a loudspeaker set in a black metal rim.",
+"look": "A slowly travelling fringe breaks into a tight fan of dark arcs just ahead of a tear.",
+"mechanism": "Seed a complex return on the rest cone and add a phase-shifted copy driven by the radial and peeling modes. Amplify the gross motion separately for the camera.",
+"form": "Use a polar diaphragm with 312 sectors and 72 radial intervals. Retract the failing wedge and reveal the structure behind it.",
+"surface": "Seed real and imaginary amplitudes with two fixed noise fields on the rest surface. Add their phase-rotated copy and square the magnitude.",
+"optics_and_light": "Keep a cool grazing reflection on the case. Amplify shape and optical phase separately so that the nodes remain readable.",
+"timing": "Drive the radial mode at 0.184 radians per frame. Grow the local phase from frame 31 and delay actual release until frame 84.",
+"quality_check": "Look for dark arcs crowded at the right rim. The bypass must retain the grain and paper deformation while losing the arcs.",
+"cheaper_fallback": "Single speckled return",
+"mood": "Tense",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Rupture",
+"light": "Emissive",
+"palette": [
+"#251a1f",
+"#34313f",
+"#e04723",
+"#561b1b",
+"#842118"
+],
+"tags": [
+"interferometry",
+"laser speckle",
+"speaker",
+"acoustics",
+"vibration",
+"red light",
+"fringes",
+"paper",
+"stress test"
+]
+}

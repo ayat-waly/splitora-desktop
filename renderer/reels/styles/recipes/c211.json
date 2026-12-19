@@ -1,0 +1,37 @@
+{
+"id": "c211",
+"source": "cpp-3d-styles #211",
+"style": "Fluted slab serifs",
+"example": "A red bath duck floats in a blue water slide shaped like a lower-case g beside a round pool.",
+"look": "The walls of a waterslide draw a lowercase g, with its ear catching rain and its foot curling into a jump.",
+"mechanism": "Sweep a banked open channel down a graded double-storey g. Widen the upright strokes and set square slab ends on the ear and the launch lip.",
+"form": "Sweep a double-storey letter in 422 sections. Start with a half-width of 0.336 and add 0.194 times the squared upright tangent component.",
+"surface": "Bank the walls and water together. Drive the white wake from distance along the channel and pile it against both rails.",
+"optics_and_light": "Start beside the rider, rise to a 12.742-unit overhead view and drop to eye level at the apex of the jump.",
+"timing": "Move by arc length through frame 97. Give the rider 25 frames in free flight and start the splash on contact.",
+"quality_check": "The upper ear should finish in a blunt slab and the vertical strokes should outweigh the link. Compare the constant-width channel.",
+"cheaper_fallback": "Constant-width channel",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Overhead",
+"movement": "Flow",
+"light": "Overcast",
+"palette": [
+"#285668",
+"#25a9bc",
+"#c0cac1",
+"#d5bd5c",
+"#d23131"
+],
+"tags": [
+"typography",
+"slab serif",
+"letter g",
+"water slide",
+"duck",
+"rain",
+"rooftop",
+"pool",
+"splash"
+]
+}

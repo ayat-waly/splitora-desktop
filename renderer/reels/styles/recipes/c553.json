@@ -1,0 +1,38 @@
+{
+"id": "c553",
+"source": "cpp-3d-styles #553",
+"style": "Digital glitch",
+"example": "A spinning basketball glitches into ten coloured strips, slips through a metal grille and snaps back together for the next bounce.",
+"look": "Horizontal jumps in position and time break up a single moving object. Red and cyan edges leak into short runs of missing data as its parts slide apart.",
+"mechanism": "Horizontal jumps in position and time break up a single moving object. Red and cyan edges leak into short runs of missing data as its parts slide apart.",
+"form": "Divide a sphere into ten capped bands. Compress each band to fit the pitch of an actual metal grille and give it an individual lead or lag through the slot.",
+"surface": "Map the seams and pebbled rubber in the spinning ball's coordinates. On a few rows fetch the red and green channels from an earlier angle, then restore alignment.",
+"optics_and_light": "Track at court level and swing across the grille as the pieces pass. Give each band a contact shadow while keeping the bright court and its markings completely stable.",
+"timing": "Establish a full bounce before the first dropout. Stagger the ten crossings over the middle two seconds, then restore the surface in time to squash on the floor.",
+"quality_check": "Inspect the ball on either side of the grille. A visible split in a black seam after the second bounce or any jump in a court marking gives the effect away.",
+"cheaper_fallback": "A whole ball bouncing across an open court",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Track",
+"movement": "Rupture",
+"light": "Daylight",
+"palette": [
+"#c1cfd6",
+"#4f5b69",
+"#13171c",
+"#bf2b29",
+"#9e575e"
+],
+"tags": [
+"digital glitch",
+"channel separation",
+"RGB split",
+"data corruption",
+"displacement",
+"basketball",
+"slow motion",
+"bounce",
+"scan lines",
+"signal loss"
+]
+}

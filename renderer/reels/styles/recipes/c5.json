@@ -1,0 +1,35 @@
+{
+"id": "c5",
+"source": "cpp-3d-styles #5",
+"style": "Soot in the sun",
+"example": "A peregrine falcon banks over the water as a dense flock curves across the pink sky behind it.",
+"look": "A flock draws a moving window around the hunter.",
+"mechanism": "Give 17,700 articulated birds permanent places in a twisting volume and separate their flight paths ahead of the hunter. Focus shifts from the amount of sunset visible between wings to the bars on individual feathers.",
+"form": "Distribute 17,700 birds through a twisted tube and retain each radial coordinate through the split.",
+"surface": "Bank individual silhouettes around their flight axes and offset each wingbeat with a persistent random phase.",
+"optics_and_light": "Place the densest strand across the sun and carry its warm light down into broken water reflections.",
+"timing": "Ramp the split from 16% to 44.8% of the shot. Delay the outer primaries behind the wrist through the bank and break the regularity of the underwing bars in local coordinates.",
+"quality_check": "Look for two distinct streams around the hunter. If birds jump across the gap, compute branch membership in resting coordinates.",
+"cheaper_fallback": "Flock without evasive turn",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Pan",
+"movement": "Flight",
+"light": "Sunset",
+"palette": [
+"#40424c",
+"#71625f",
+"#9e998a",
+"#a57a64",
+"#debd94"
+],
+"tags": [
+"starlings",
+"murmuration",
+"falcon",
+"flock",
+"swarm",
+"sunset",
+"river"
+]
+}

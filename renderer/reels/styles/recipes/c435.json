@@ -1,0 +1,38 @@
+{
+"id": "c435",
+"source": "cpp-3d-styles #435",
+"style": "Suspended noodle calligraphy",
+"example": "Red chopsticks lift a single pale noodle among twisting black strands above a white bowl of brown soup.",
+"look": "The black strand bundle reads as a brushstroke whose pale counterstroke lands in the soup.",
+"mechanism": "Taper a bundle of swept strands into one narrow grip. Group wet highlights in two broad bands and displace a reflected pass by the rippling surface.",
+"form": "Cluster twenty-four swept strands at one pinch. Flare their elliptical bundle from 2 to 14 mm and free every sixth end early.",
+"surface": "Group highlights by height and view angle. An extra render mirrored about the 64 mm broth plane bends with its normals.",
+"optics_and_light": "Keep the bowl and backdrop near white. Pull back as the chopsticks rise 145 mm to leave a clean field behind the stroke.",
+"timing": "Feed the pale strand onto a surface curve quadratically over frames 85 to 108. Drive the wake from the current point of contact.",
+"quality_check": "Check for one dark flowing silhouette with small breaks at its edge. A comb of parallel lines means the grip needs tightening.",
+"cheaper_fallback": "Evenly spaced dry strands",
+"mood": "Elegant",
+"scale": "Macro",
+"camera": "Pull back",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#faf8f2",
+"#b4a69b",
+"#2c2222",
+"#7a411a",
+"#b73226"
+],
+"tags": [
+"calligraphy",
+"brushstroke",
+"noodles",
+"ramen",
+"chopsticks",
+"wet highlights",
+"broth",
+"porcelain",
+"food styling",
+"lacquer"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c332",
+"source": "cpp-3d-styles #332",
+"style": "Sunken mirror extensions",
+"example": "A figure stands between red curtains in a submerged tower with tiny fish swimming past the lit windows.",
+"look": "A moonlit reflection grows into a neighbourhood with its own bedtime.",
+"mechanism": "Build two towns across a water plane. Insert compressed rooms below the reflected clock, pushing the spire down while the camera dives after it.",
+"form": "Duplicate the town across y = 0. Insert three 1.57-unit storeys and a taller inhabited room between the inverted clock and its roof.",
+"surface": "Intersect each sightline with the water. Warp the far side with travelling wave bands and increase the reflected sky contribution at grazing angles.",
+"optics_and_light": "Dive through the plane around frame 31. Replace distant sunset haze with blue shafts and sweep caustics across the masonry.",
+"timing": "Start extending at frame 14. Unfold each storey over 21 frames with a 14-frame stagger, carrying the inverted roof along.",
+"quality_check": "Count three extra tiers below the clock. If the spire separates, move it by the sum of the current floor heights.",
+"cheaper_fallback": "Exact reflected height",
+"mood": "Dreamlike",
+"scale": "Street",
+"camera": "Push in",
+"movement": "Growth",
+"light": "Underwater",
+"palette": [
+"#124863",
+"#1f6882",
+"#2392ae",
+"#aca681",
+"#33deeb"
+],
+"tags": [
+"reflection",
+"underwater",
+"city",
+"clock tower",
+"fish",
+"curtains",
+"waterline",
+"architecture",
+"caustics",
+"moonlight"
+]
+}

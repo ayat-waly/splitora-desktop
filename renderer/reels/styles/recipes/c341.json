@@ -1,0 +1,38 @@
+{
+"id": "c341",
+"source": "cpp-3d-styles #341",
+"style": "Neon cyberpunk",
+"example": "A blue beam crosses an eye peering through a circular hole in ice edged with pink light.",
+"look": "Alternating pink and cyan reflections fracture across swinging vinyl before the light tightens to a line across one eye.",
+"mechanism": "Light a cold store with pink and cyan tubes in the bays and on the gate. Bend the stored scene through individual moving vinyl strips and illuminate the eye and machined brow through a real hole in the ice.",
+"form": "Run mesh rings from a 41 mm bore to the bevels of a 248 mm block. Wrap dark fingers across the lit edges.",
+"surface": "Anchor bubbles in the slab. Distort the underlying radiance along each strip normal, concentrating highlights on scratches and edges.",
+"optics_and_light": "Run blue and pink practicals along opposite aisles. Light the brow, glass and iris with one moving height function.",
+"timing": "Bow the 15 strips apart over 48 frames. Keep the bays low until the fingers clear them and raise the light for the scan.",
+"quality_check": "The line must continue across ice and pupil. At frame 44 check the grip against the milky ice and dim the bays if the hands vanish.",
+"cheaper_fallback": "Diffuse overhead light only",
+"mood": "Tense",
+"scale": "Room",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Night",
+"palette": [
+"#66afc3",
+"#27334a",
+"#65233f",
+"#a39aaf",
+"#dd267c"
+],
+"tags": [
+"neon cyberpunk",
+"science fiction",
+"courier",
+"ice",
+"vinyl",
+"laser",
+"checkpoint",
+"implant",
+"wet metal",
+"reflections"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c599",
+"source": "cpp-3d-styles #599",
+"style": "Googie roadside architecture",
+"example": "The EAT sign lights one letter at a time and a turquoise coupé follows the chasing bulbs to the diner.",
+"look": "A butterfly roof and raked supports turn the building itself into a roadside sign. The smaller fins on the approaching car pick up the same angle.",
+"mechanism": "A butterfly roof and raked supports turn the building itself into a roadside sign. The smaller fins on the approaching car pick up the same angle.",
+"form": "Balance the lifted roof against a narrow sign tower with a rotating starburst. Keep the counter low and leave a clear lane between the front row of stools and the camera.",
+"surface": "Edge the teal fascia with hot pink and cool cyan tubes. Repeat the enamel on the car and let the lamps pick up in its chrome and on the road.",
+"optics_and_light": "Track at headlight height through dusk. Hold the lamps against the deepest sky and leave enough detail in the amber window bays to see each pendant.",
+"timing": "Strike the letters in order, chase the bulbs towards the counter and roll the car to a stop. Let its sprung body settle above the wheels.",
+"quality_check": "Cover the neon sign. The high roof tips, diagonal props and window wall should still identify the period at a glance.",
+"cheaper_fallback": "An ordinary low roadside café",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Emissive",
+"palette": [
+"#2a1a34",
+"#814350",
+"#d37a3f",
+"#4c99a2",
+"#e8447e"
+],
+"tags": [
+"Googie architecture",
+"roadside futurism",
+"Space Age",
+"diner",
+"butterfly roof",
+"neon sign",
+"starburst",
+"tail fins",
+"drive-in",
+"1950s"
+]
+}

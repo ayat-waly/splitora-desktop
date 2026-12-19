@@ -1,0 +1,38 @@
+{
+"id": "c95",
+"source": "cpp-3d-styles #95",
+"style": "White correction pen",
+"example": "In an upside-down black and white portrait, a woman with tightly curled hair sticks out her tongue.",
+"look": "Interrupted white ridges tunnel into deep black until an upside-down face resolves between them.",
+"mechanism": "Draw broken white nibs on alternate pleats of a fixed-length concertina. Photograph the sitter with another camera, invert the frame on the ground glass and vary the focus with the rack.",
+"form": "Connect successive rectangular sections with equal folds. Hold the sloping length at 0.14 units and derive the radial offset from each new spacing.",
+"surface": "Divide a long edge into 23 strokes. Skip about one in ten using the edge number as a seed and leave the return dark.",
+"optics_and_light": "Render an inverted second view on the far plane. Reduce its blur from 2.3% of image width to zero as the lens approaches.",
+"timing": "Spread the 32 folds over frames 7 to 89. Pass through the opening before the distant subject moves.",
+"quality_check": "The lit edges should read as a maze with breathing space between turns. Reduce pen width first if the distant corners merge.",
+"cheaper_fallback": "Every edge inked continuously",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Fly through",
+"movement": "Reveal",
+"light": "Chiaroscuro",
+"palette": [
+"#12151f",
+"#3a3c40",
+"#646665",
+"#999a95",
+"#e5e7dd"
+],
+"tags": [
+"white ink",
+"correction fluid",
+"pen",
+"black paper",
+"bellows",
+"camera",
+"portrait",
+"focus",
+"inverted",
+"optical illusion"
+]
+}

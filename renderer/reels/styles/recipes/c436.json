@@ -1,0 +1,38 @@
+{
+"id": "c436",
+"source": "cpp-3d-styles #436",
+"style": "A carpet against the grain",
+"example": "A brown shrew stretches its pointed nose towards orange toadstools beside a silvery trail in frosty grass.",
+"look": "A trail of wet shadow flanked by silver needles flips sides when the traveller returns.",
+"mechanism": "Plant each paw in world coordinates and brush rooted moss alongside the body. Remember the direction of passage so one flank shows wet stems while the other flashes ice.",
+"form": "Scatter rooted stems at 0.052 unit intervals. Rotate each branch with its stem towards the direction of the last loaded pass.",
+"surface": "Place dark wet stems below tilted blades. Turn ice facets on one flank into the light while the nap collapses.",
+"optics_and_light": "Keep the sun behind the subject. Lower the lens to expose alternating paw plants and track focus towards the eyes during the pivot.",
+"timing": "Fix diagonal paw pairs for 39.7 percent of the stride. Drop the shoulders after each 1.083 unit bound and weaken the trail beneath it.",
+"quality_check": "The near paw should compress the moss and a dark groove should flank the silver track. Sign the lateral offset by travel direction.",
+"cheaper_fallback": "Instant springback",
+"mood": "Tender",
+"scale": "Macro",
+"camera": "Follow",
+"movement": "Turn",
+"light": "Backlit",
+"palette": [
+"#233d32",
+"#714229",
+"#597577",
+"#bf6937",
+"#80654c"
+],
+"tags": [
+"shrew",
+"frost",
+"moss",
+"directional pile",
+"nap",
+"bent grass",
+"guard hairs",
+"ice crystals",
+"mushrooms",
+"paw prints"
+]
+}

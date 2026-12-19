@@ -1,0 +1,36 @@
+{
+"id": "c65",
+"source": "cpp-3d-styles #65",
+"style": "Red earth fresco",
+"example": "An elephant calf and an adult link trunks at the water’s edge in golden sunlight.",
+"look": "Oxide washes wrap around the folds of a moving animal.",
+"mechanism": "Lay down broad shadows in red oxide and indigo over moving anatomy. Bend creases around the trunks and let pits in the plaster break the brightest pigment.",
+"form": "Bow the adult trunk into an arc 1.533 units long. Guide the calf along a cubic curve and wrap its last third around the local axis at 91.2% of the adult arc.",
+"surface": "Sample pigment noise in local coordinates and feed the rib pattern into both shading and surface normals.",
+"optics_and_light": "Frame the small animal against cobalt water and crop the helper against a warm disc of light.",
+"timing": "The calf slumps at 26.5%. The trunks overlap on screen near frame 52. Skin contact starts near 59, the calf settles into the hold at 62 and its tip finishes curling at 70. Both rear feet are ashore by 142.",
+"quality_check": "Inspect the underside of the curled trunk. If pigment slides over the folds, sample the wash in tube coordinates.",
+"cheaper_fallback": "Diffuse skin without wall finish",
+"mood": "Tender",
+"scale": "Street",
+"camera": "Track",
+"movement": "Gesture",
+"light": "Sunset",
+"palette": [
+"#497368",
+"#6e382d",
+"#9c6e45",
+"#cd9151",
+"#c4c494"
+],
+"tags": [
+"elephant",
+"calf",
+"savanna",
+"mural",
+"plaster",
+"ochre",
+"water",
+"rescue"
+]
+}

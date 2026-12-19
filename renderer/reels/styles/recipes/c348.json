@@ -1,0 +1,39 @@
+{
+"id": "c348",
+"source": "cpp-3d-styles #348",
+"style": "Panning sports photography",
+"example": "A brown and white greyhound in a turquoise racing vest bounds forward, tongue lolling to one side.",
+"look": "The eye holds still as the fence sweeps past the muzzle and the track blurs beneath the feet.",
+"mechanism": "Pan with the head through a full gallop. Integrate each moving joint over the shutter, smear the stands by inverse depth and solve how long the crossing wires obscure each ray.",
+"form": "Drive the whole gait from distance. Subtract the first 451 mm of each 2920 mm stride at the planted paw.",
+"surface": "Integrate the moving wire crossings along each ray. Spread background colours by inverse depth so near rails outrun distant flags.",
+"optics_and_light": "Track the head at 53.3 mm. Average 13 poses over 0.398 frame with fresh occlusion. Switch to three samples at frame 111 as the dog slows.",
+"timing": "Brake over frames 83 to 121. Lock each paw into the same curved trouser mesh at frames 123 and 126 as the grip closes.",
+"quality_check": "The eye stays legible behind blurred wire. At frame 126 check that the gaze lowers and the sleeve folds into the elbow over both planted paws.",
+"cheaper_fallback": "Shutter midpoint only",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Pan",
+"movement": "Pursuit",
+"light": "Daylight",
+"palette": [
+"#30464a",
+"#a38a5a",
+"#b0a89e",
+"#a8593e",
+"#546550"
+],
+"tags": [
+"panning",
+"sports photography",
+"slow shutter",
+"motion blur",
+"action",
+"greyhound",
+"dog",
+"fence",
+"parallax",
+"sprinting",
+"gallop"
+]
+}

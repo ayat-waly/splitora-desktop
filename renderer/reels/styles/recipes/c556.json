@@ -1,0 +1,38 @@
+{
+"id": "c556",
+"source": "cpp-3d-styles #556",
+"style": "Knolling",
+"example": "Three pencils swing off a notebook, a set square trades corners with a tape roll and the scissors close the last gap.",
+"look": "Loose tools square up in groups. Three graphite points, a notebook edge and the ends of the handles all come close to one line.",
+"mechanism": "Loose tools square up in groups. Three graphite points, a notebook edge and the ends of the handles all come close to one line.",
+"form": "Pack genuine three-dimensional objects into adjoining rectangular footprints. Leave the triangular space beside a set square available to a round accessory.",
+"surface": "Repeat one red across the tape, handles and clip. Give the steel a narrow reflected stripe and bring the texture of the notebook forward only in the dark blue areas.",
+"optics_and_light": "Hold the lens almost directly overhead. Use a single upper-left lamp so the lengths of the cast shadows show which pieces have left the desk.",
+"timing": "Lift the three pencils together, delay their landings and send the paired tools through a half turn. Save the last few degrees of rotation for the scissors.",
+"quality_check": "Follow the equal gaps between the pencils during their turn. If the tips cut across one another, rotate the spacing vector with the bundle.",
+"cheaper_fallback": "A scattered arrangement without common edges",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Overhead",
+"movement": "Assembly",
+"light": "Studio",
+"palette": [
+"#c4cfd1",
+"#537f85",
+"#173966",
+"#e0af34",
+"#f05840"
+],
+"tags": [
+"knolling",
+"orthogonal flat lay",
+"overhead still life",
+"stationery",
+"organised objects",
+"scissors",
+"pencil",
+"drawing kit",
+"grid arrangement",
+"stop motion layout"
+]
+}

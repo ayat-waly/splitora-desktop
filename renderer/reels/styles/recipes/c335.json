@@ -1,0 +1,38 @@
+{
+"id": "c335",
+"source": "cpp-3d-styles #335",
+"style": "Islamic geometric pattern",
+"example": "Seen from above, a puppy rests in a star of sunlight framed by intricate brass and turquoise latticework.",
+"look": "Raised crossings link ten brass bays around a sharp star of sunlight that lands intact on the floor.",
+"mechanism": "Hinge ten sectors carrying regular decagons with matching side edges. Interlace turquoise and brass straps by raising alternate crossings, then descend through the star to its shadow.",
+"form": "Rotate a 36 degree sector ten times. Set each decagon radius to its centre distance times tan(18 degrees) so neighbouring edges coincide.",
+"surface": "Join every third vertex with a bevelled strap. Sort the intersections along each chord and alternate the height by 0.047 units at each crossing.",
+"optics_and_light": "Use a high, distant key near the rosette axis. Travel through the opening into the matching shadow before lowering the lens towards the subject.",
+"timing": "Delay successive hinges by about three frames and give each one a small rebound. Keep the interior still until the final interlace settles.",
+"quality_check": "Follow a turquoise strap through a complete rosette. Broken tips indicate inconsistent sector angles or the wrong phase of the outer decagon.",
+"cheaper_fallback": "Radial slats with similar coverage",
+"mood": "Elegant",
+"scale": "Room",
+"camera": "Fly through",
+"movement": "Assembly",
+"light": "Daylight",
+"palette": [
+"#7a663a",
+"#578b68",
+"#ad7438",
+"#2e3328",
+"#d9c06d"
+],
+"tags": [
+"Islamic geometric pattern",
+"girih",
+"tenfold star",
+"strapwork",
+"Persian tiling",
+"brass",
+"interlace",
+"dog",
+"orchard",
+"courtyard"
+]
+}

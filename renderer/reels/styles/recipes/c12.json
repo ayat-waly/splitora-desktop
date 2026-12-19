@@ -1,0 +1,35 @@
+{
+"id": "c12",
+"source": "cpp-3d-styles #12",
+"style": "Glacial backlight",
+"example": "The low sun shines through a gap between jagged mountain peaks streaked with snow.",
+"look": "A passing veil of snow clears to expose a backlit saddle.",
+"mechanism": "Sweep sunlight along a scoured height field in metres, letting slope and exposure decide which ledges hold snow. Integrate light through three moving cloud layers right up to each visible rock, then spread its image along its projected path during the shutter interval.",
+"form": "Fly across a height field with a near ridge crossing the distant peak at a much higher angular speed.",
+"surface": "Hold snow on ledges selected by slope. Advect a ragged low-density layer with the spindrift to glimpse the summit through it, then integrate the air up to each visible rock.",
+"optics_and_light": "Set focal length to 0.928 image widths and gate the solar halo by terrain visibility.",
+"timing": "Ramp the near plume from 1.9% to 13.5% and add 24 units of climb between 36% and 82%.",
+"quality_check": "Look for a faint summit above the passing foreground. Reduce plume density if the whole ridge disappears.",
+"cheaper_fallback": "Uniform haze without solar glare",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Fly through",
+"movement": "Reveal",
+"light": "Backlit",
+"palette": [
+"#606d85",
+"#baa298",
+"#3e424e",
+"#807273",
+"#e0d0bb"
+],
+"tags": [
+"mountains",
+"spindrift",
+"snow",
+"clouds",
+"alpine",
+"sunrise",
+"parallax"
+]
+}

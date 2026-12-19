@@ -1,0 +1,38 @@
+{
+"id": "c577",
+"source": "cpp-3d-styles #577",
+"style": "Sculptural encaustic painting",
+"example": "A hot iron passes over a winter orchard. A black crow emerges from the milky wax and fades again from the tail upwards as it cools.",
+"look": "Pigment hangs at different depths beneath a translucent skin. A pass of heat clears the image and leaves a smoother path through the raised marks as the wax cools.",
+"mechanism": "Pigment hangs at different depths beneath a translucent skin. A pass of heat clears the image and leaves a smoother path through the raised marks as the wax cools.",
+"form": "Deposit overlapping strokes for the orchard, build up the bird in domed strokes and put ridges and droplets into a separate skin. Compress that upper surface under the sole.",
+"surface": "Let cold wax scatter the deeper picture into a milky veil. When heated, pass the dark pigment through with much less diffusion and keep highlights on the wax above it.",
+"optics_and_light": "Use a high, glancing light and a small change of viewing angle. Let the ridges catch sharp glints beside the broader reflection on the smoothed wax.",
+"timing": "Begin on the ghost of the crow, carry the iron across from tail to beak and hold the dark impression. Calculate cooling from the time of local contact so the tail goes first.",
+"quality_check": "Does the tool change the actual surface as well as the colour? Compare the ridges just ahead of the sole with the smooth trail behind it and watch for the staggered return of the veil.",
+"cheaper_fallback": "A painted image fading uniformly through white",
+"mood": "Quiet",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#a9b2a0",
+"#3c4441",
+"#a6703e",
+"#d87941",
+"#62371f"
+],
+"tags": [
+"encaustic",
+"wax relief",
+"pigment",
+"winter orchard",
+"crow",
+"hot iron",
+"translucency",
+"brush ridges",
+"cooling",
+"raking light"
+]
+}

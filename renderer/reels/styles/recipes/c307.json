@@ -1,0 +1,38 @@
+{
+"id": "c307",
+"source": "cpp-3d-styles #307",
+"style": "Dry stone coursing",
+"example": "A brown and white terrier crouches in the grass with a slab of slate across its back.",
+"look": "A blade of daylight opens under an uneven bed and the weight passes to the next pair of stones.",
+"mechanism": "Chip six cross-sections along the beds. Let the terrier turn under the slate, flatten the coat where the underside bears and brace the hindlegs when it slips back.",
+"form": "Chip six cross-sections per block. Keep the through-stone’s 1.852-unit bed flat and compress the moving support against its underside.",
+"surface": "Break the visible corners independently. Layer fine striations across the grain and place lichen in local stone coordinates so it travels with the block.",
+"optics_and_light": "Light the field through the joints. Bring the lens down to 0.119 units so the silhouette of the load crosses the skyline.",
+"timing": "Drop one course from frame 73. Turn the support beneath the load, slip it back 0.146 units over seven frames and flex the rear support to catch it.",
+"quality_check": "Look for daylight between the wall stones. Later, at frame 96, check for continuous contact from shoulder to rump and flatten the fur to the bed.",
+"cheaper_fallback": "Joints pointed flush with mortar",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Release",
+"light": "Daylight",
+"palette": [
+"#605b46",
+"#85abbc",
+"#a5a237",
+"#c5cebd",
+"#944b2e"
+],
+"tags": [
+"dry stone wall",
+"slate",
+"masonry",
+"through stone",
+"stonework",
+"terrier",
+"dog",
+"foxgloves",
+"lichen",
+"countryside"
+]
+}

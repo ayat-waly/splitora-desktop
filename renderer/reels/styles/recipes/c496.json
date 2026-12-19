@@ -1,0 +1,38 @@
+{
+"id": "c496",
+"source": "cpp-3d-styles #496",
+"style": "Comic book animation",
+"example": "A mechanical arm dips a mop into a bucket as red paint splashes towards a man in white shoes.",
+"look": "Ink gathers at the barrel lip on impact, then a field of cyan dots turns beneath a lifted white shoe.",
+"mechanism": "Set solid black shadow shapes against coarse halftones wrapped around moving surfaces. Curve hatch strokes into the shadows and crowd the speed lines together as both brushes hit.",
+"form": "Drive the small brush and mop from one stroke with a vertical travel ratio of 1 to 1.682. Carry the splash over two joined cubic curves.",
+"surface": "Rotate the halftone lattice through local surface coordinates. Set its frequency to 19.471 cycles per unit on the shoe and vary dot radius with illumination.",
+"optics_and_light": "Cut the darkest values to solid ink. Roll the camera towards the crest, then close on the toe so the screened shadow crosses the curved leather.",
+"timing": "Accelerate the plunge from frames 29 to 46 with a power of 2.427. Shorten the long strokes and hook their ends between 43 and 47.",
+"quality_check": "Dots should thin out towards the white vamp while the sole stays black. Compare with frame 46 for the bunched strokes at the rim.",
+"cheaper_fallback": "Continuous shading without speed lines",
+"mood": "Kinetic",
+"scale": "Room",
+"camera": "Track",
+"movement": "Impact",
+"light": "Chiaroscuro",
+"palette": [
+"#2e3b4a",
+"#d79e44",
+"#776044",
+"#d5caa1",
+"#a42839"
+],
+"tags": [
+"comic art",
+"graphic novel animation",
+"comic book inking",
+"halftone comics",
+"speed lines",
+"cross hatching",
+"paint splash",
+"machinery",
+"shoes",
+"brush"
+]
+}

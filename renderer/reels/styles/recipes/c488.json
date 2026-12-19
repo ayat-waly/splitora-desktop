@@ -1,0 +1,37 @@
+{
+"id": "c488",
+"source": "cpp-3d-styles #488",
+"style": "Swing-lens panoramic photography",
+"example": "In a wide group photograph, the same smiling cook holds a copper pot at both ends of the row.",
+"look": "A curved group photograph opens to reveal the same cook holding the same copper pot at both ends.",
+"mechanism": "Stage the brigade in an arc around the lens pivot. Give each narrow vertical frustum a successive exposure time and composite the moving cook against cylindrical depth before unfurling the photograph.",
+"form": "Arrange a stationary row on a shallow arc. Give one distinctive person enough space to leave the row and return at the opposite end.",
+"surface": "Map the cylindrical image inside a narrow print margin. Decrease the half-angle of the curl from 1.84 to 0.21 radians under the thumbs.",
+"optics_and_light": "Trace 68 rotating frusta of 20 columns each. Convert the stationary row to radial depth before testing occlusion against each new pose.",
+"timing": "Expose frames 5–73 in order. Begin the dash after frame 20 and finish by frame 60 to leave time for both poses.",
+"quality_check": "The pot should bookend an unbroken line of five colleagues. Compare the right edge with the simultaneous exposure to verify the second pose.",
+"cheaper_fallback": "One time for every slit",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Pan",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#32382d",
+"#b6733e",
+"#e5d5ac",
+"#64432f",
+"#a48c6b"
+],
+"tags": [
+"rotating lens panorama",
+"panoramic group portrait",
+"slit-scan panorama",
+"swing lens",
+"kitchen brigade",
+"stockpot",
+"panoramic camera",
+"cooks",
+"curling photograph"
+]
+}

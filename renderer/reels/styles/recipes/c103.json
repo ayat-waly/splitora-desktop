@@ -1,0 +1,37 @@
+{
+"id": "c103",
+"source": "cpp-3d-styles #103",
+"style": "Black velvet levitation",
+"example": "Two masked figures in dark suits each hold a white lace-up boot above a row of glowing footlights.",
+"look": "The patent toes keep catching light even when the operators behind them disappear into their costumes.",
+"mechanism": "Solve both hidden wrists into the uppers. Match the velvet to the unlit void and bring back its pile on grazing faces as a lamp sweeps across.",
+"form": "Loft the shoe on thirteen sections, then attach the wrist inside the opening. Solve the forearm and shoulder back from each accent.",
+"surface": "Return just 0.003 of the cool diffuse wash from velvet. During the sweep add the fourth power of the grazing factor for pile.",
+"optics_and_light": "Give the polished leather a strip light and reflected footlights. Keep direct bulbs ahead of the operators’ knees.",
+"timing": "Alternate the toe lifts in opposite phase. Pull back from frames 56 to 93, then let the free hands fly up on 98.",
+"quality_check": "You should see daylight between each shoe and its shadow. Check the wrist socket in the cotton comparison before lowering the diffuse return.",
+"cheaper_fallback": "Ordinary diffuse cotton",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Chiaroscuro",
+"palette": [
+"#13101a",
+"#464a69",
+"#6d5444",
+"#b58f52",
+"#cecacf"
+],
+"tags": [
+"black theatre",
+"velvet",
+"puppeteer",
+"levitation",
+"tap dance",
+"shoes",
+"magic",
+"footlights",
+"patent leather"
+]
+}

@@ -1,0 +1,39 @@
+{
+"id": "c239",
+"source": "cpp-3d-styles #239",
+"style": "Psychedelic poster",
+"example": "A musician in purple plays a bright orange horn whose tubing spells WOW against a floral backdrop.",
+"look": "A rolling breath turns the brasswork into swollen orange lettering. Every purple gap becomes a second contour.",
+"mechanism": "Sweep orange enamel around two hand-drawn W shapes. Inflate their low turns against a ruffled violet stage, inlay red and yellow countercurves and carry the camera through the flared O.",
+"form": "Plot each W through 17 uneven stations. Scoop out the two valleys, pinch the return strokes and connect their high ends behind a flared bell.",
+"surface": "Raise two ribbons along each tube, shifting their angular positions with the bends. Compress stage reflections into stripes of gold, vermilion and violet.",
+"optics_and_light": "Start beside the player’s cheek. Pull back until both outer curves clear the frame, then widen to about 82 degrees inside the bell.",
+"timing": "Start the pressure front at frame 25. Swell each station from a radius of 0.051 over 13 frames, with a brief overshoot before it settles.",
+"quality_check": "Read WOW at thumbnail size. If the middle strokes fuse, narrow their returning sides while keeping the bottom curves heavy.",
+"cheaper_fallback": "Regular coils around the same bell",
+"mood": "Kinetic",
+"scale": "Room",
+"camera": "Fly through",
+"movement": "Transformation",
+"light": "Studio",
+"palette": [
+"#69199b",
+"#3e0f70",
+"#ea5a18",
+"#dc8a1f",
+"#705150"
+],
+"tags": [
+"Psychedelic poster",
+"acid rock",
+"concert poster",
+"psychedelic lettering",
+"sixties",
+"horn",
+"music",
+"complementary colours",
+"letterforms",
+"flower power",
+"WOW"
+]
+}

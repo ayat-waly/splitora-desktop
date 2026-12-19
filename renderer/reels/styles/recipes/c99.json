@@ -1,0 +1,38 @@
+{
+"id": "c99",
+"source": "cpp-3d-styles #99",
+"style": "Cylindrical mirror caricature",
+"example": "A silver ice bucket with a curled moustache holds a striped straw between its red lips.",
+"look": "A seemingly careless splash of lipstick on a flat tray draws a precise kiss on a silver cylinder.",
+"mechanism": "Solve the reflected ray constraint on a cylinder to lay each ink mark on a flat tray. Trace the moving wall back to that same sheet and test the outgoing ray against the drinking straw.",
+"form": "Turn a vertical wall at radius 1.073. Roll the rims separately so a bevel cannot warp the central drawing.",
+"surface": "Solve the horizontal reflection angle with three Newton iterations per tray sample, then use the vertical ray distance to locate each feature.",
+"optics_and_light": "Design from an eye 5.15 units up and 7.34 back. Reflect each live viewing ray through the moving wall onto the finished artwork.",
+"timing": "Let the container rebound at frame 48. Bring the camera into register by 78 and slide a real prop into the reflection over 35 frames.",
+"quality_check": "The straw and its reflection should meet inside the lips. Expand the tray beyond radius 4.5 if the rim slices through the lashes.",
+"cheaper_fallback": "Undistorted tray print",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#ebe4cd",
+"#302a2b",
+"#a38f7a",
+"#e8c97a",
+"#b92c3a"
+],
+"tags": [
+"cylindrical mirror",
+"anamorphosis",
+"chrome",
+"reflection",
+"lips",
+"moustache",
+"optical illusion",
+"ice bucket",
+"striped straw",
+"room service"
+]
+}

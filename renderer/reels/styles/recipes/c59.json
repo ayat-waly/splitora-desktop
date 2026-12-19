@@ -1,0 +1,35 @@
+{
+"id": "c59",
+"source": "cpp-3d-styles #59",
+"style": "Interference stain",
+"example": "Fine blue threads stretch towards two clusters of red chromosomes inside a dividing cell.",
+"look": "A pale blue cell pinches apart under coloured relief with a thread still joining the halves.",
+"mechanism": "Integrate the chord lengths of the membrane, granules and bent fibres into an optical path and two dye densities. Compare the path along two slightly offset rays for the coloured relief.",
+"form": "Calculate membrane and granule chord lengths along each ray and accumulate separate red and blue stain densities.",
+"surface": "Let bent spindle fibres contribute to optical thickness so detail stays embedded in the cytoplasm.",
+"optics_and_light": "Difference neighbouring ray paths for directional relief while retaining the two dye channels under transmitted light.",
+"timing": "Ease 11 percent closer as the spindle tightens. Split the membrane between 71.6 and 78 percent, concentrating dye at the tether until it breaks.",
+"quality_check": "Check opposite sides of the bridge for relief against cream. Flat dye requires restoring the offset path difference.",
+"cheaper_fallback": "Two stains without ray difference",
+"mood": "Quiet",
+"scale": "Microscopic",
+"camera": "Overhead",
+"movement": "Rupture",
+"light": "Transmitted",
+"palette": [
+"#dfd9bc",
+"#b8d2cd",
+"#cdc7af",
+"#96b9bf",
+"#9a5160"
+],
+"tags": [
+"mitosis",
+"cell",
+"chromosomes",
+"stain",
+"microscope",
+"interference contrast",
+"division"
+]
+}

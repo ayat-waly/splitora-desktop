@@ -1,0 +1,39 @@
+{
+"id": "c625",
+"source": "cpp-3d-styles #625",
+"style": "Inflatable typography",
+"example": "A crumpled red U and P fill with air. The P floats up, pulls the thread tight and lifts the U after it.",
+"look": "Two sheets of glossy red film swell from a shared outline. Broad white reflections replace the small, broken ones as pressure smooths the faces. A fine lip remains around every curve.",
+"mechanism": "Two sheets of glossy red film swell from a shared outline. Broad white reflections replace the small, broken ones as pressure smooths the faces. A fine lip remains around every curve.",
+"form": "Sweep each stroke along a letter skeleton. Pair a front and back skin, join them at a narrow uninflated weld and preserve the inner opening of the P. Tuck a brass eyelet into each tab.",
+"surface": "Let loose film buckle in depth and gather fine wrinkles close to the weld. Use long white studio panels that reflect around the rounded faces without drowning the red.",
+"optics_and_light": "Start just above the floor. Follow the rising pair and soften their shadows with height so the gap under each letter stays visible.",
+"timing": "Inflate the P slightly ahead of the U. Let the cord hang in a deep curve until its ends reach the full thread length, then carry the U upward with a small roll and a shared bob.",
+"quality_check": "Track the lower curve of the U as the P takes off. The U must stay grounded until the thread straightens, with no stretch afterward. Watch the opening of the P for pinching.",
+"cheaper_fallback": "Rigid lettering with an even gloss",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Follow",
+"movement": "Growth",
+"light": "Studio",
+"palette": [
+"#badfe3",
+"#e5242e",
+"#bd1623",
+"#df535c",
+"#d59ba2"
+],
+"tags": [
+"typography",
+"inflatable",
+"foil balloons",
+"lettering",
+"red",
+"tether",
+"inflation",
+"crumpled foil",
+"softbox",
+"lift",
+"air pressure"
+]
+}

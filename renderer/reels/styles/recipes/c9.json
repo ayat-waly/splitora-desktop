@@ -1,0 +1,38 @@
+{
+"id": "c9",
+"source": "cpp-3d-styles #9",
+"style": "Cathedral flash glass",
+"example": "A moth spreads orange wings with blue eyespots in front of a gap in a stained glass window.",
+"look": "The same pattern reads as architecture and then as a living wing.",
+"mechanism": "Bend the patterned panes around the wing roots, carrying the raised lead seams with them. Sample the moving window through the glass and scatter the light from the vacated aperture through the room.",
+"form": "Bend panes and raised leading together around paired hinges while leaving their silhouette open in the background.",
+"surface": "Refract the window through marbled panes. Compare the nearest glass and window depths with the final visible surface so raised lead and bronze interrupt the scattered light.",
+"optics_and_light": "Increase background blur to 0.275% of image width as the wings clear the opening.",
+"timing": "Release at 33–46% of the shot and begin banking at 46% to separate detachment from flight.",
+"quality_check": "Follow the left wing root across the sun at frames 60–64 and the lower panes at 78–90. Keep the warm transmitted flare inside the dark metal ribs.",
+"cheaper_fallback": "Pigment alone with fixed focus",
+"mood": "Awe",
+"scale": "Room",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Transmitted",
+"palette": [
+"#11151c",
+"#433f39",
+"#c1ddd5",
+"#9b4334",
+"#ba9959"
+],
+"tags": [
+"stained glass",
+"moth",
+"window",
+"cathedral",
+"lead",
+"refraction",
+"coloured glass",
+"painted light",
+"backlit window",
+"light through glass"
+]
+}

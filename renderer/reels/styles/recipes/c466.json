@@ -1,0 +1,38 @@
+{
+"id": "c466",
+"source": "cpp-3d-styles #466",
+"style": "Precisionism",
+"example": "Golden grain pours from a red lorry on a tilted platform between tall white silos.",
+"look": "One blade of blue shade crosses the curved silo walls and the moving curtain of grain.",
+"mechanism": "Extend the angles of gantry and hopper through the silo gradients. Stagger the falling grain across the width of the gate and carry the same blue cut through the loose kernels.",
+"form": "Group truck and lift around one pivot. Build the cylinders with 84 radial divisions and stagger 55 granular streams across the gate.",
+"surface": "Lay a clean ivory gradient on the cylinder. Extend two architectural cuts through that gradient with opposing slopes of 0.619 and 0.558.",
+"optics_and_light": "Climb 2.16 units with the rams while widening the lens. Preserve the long diagonals through the projected air.",
+"timing": "Tip through 0.488 radians. Start loose kernels at 44.7%, let the centre outrun the edges and rebound in short parabolas above the heap.",
+"quality_check": "The blue cut should cross both the dense flow and the loose leading grains. If the front looks squared, increase the delay at both shoulders.",
+"cheaper_fallback": "Local shading and cast shadows",
+"mood": "Elegant",
+"scale": "Monumental",
+"camera": "Track",
+"movement": "Flow",
+"light": "Daylight",
+"palette": [
+"#5e869c",
+"#e0d5c2",
+"#274361",
+"#e04228",
+"#b36c4a"
+],
+"tags": [
+"American Precisionism",
+"Cubo-Realism",
+"grain elevator",
+"silos",
+"hydraulics",
+"truck",
+"industrial painting",
+"geometry",
+"gantry",
+"grain"
+]
+}

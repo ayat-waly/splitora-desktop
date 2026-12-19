@@ -1,0 +1,39 @@
+{
+"id": "c378",
+"source": "cpp-3d-styles #378",
+"style": "Tuned mass section",
+"example": "A large orange weight hangs between exposed office floors beneath a rooftop pool of turquoise water.",
+"look": "A calm horizon exposes three different rhythms in the same tower, from the hanging weight to the crest of a wave.",
+"mechanism": "Couple two damped oscillators to carry the tower and its absorber. Drive hanging lights and a pair of surface waves from the resulting floor acceleration.",
+"form": "Leave a four-storey bay open. Stack 21 iron plates on a cradle and recover vertical lift from lateral travel and a 2.604-unit cable.",
+"surface": "Drive two surface modes from floor acceleration. Continue the displaced top down the transparent walls and use a bright meniscus to reveal the tilt.",
+"optics_and_light": "Orbit across the cutaway with distant towers at six depths. Clip falling rain against geometry and keep it outside the exposed rooms.",
+"timing": "Use an absorber mass of 21.7% of the frame mass. Step the two oscillators at 0.13 and 0.115 radians per frame with 48 substeps.",
+"quality_check": "The absorber should swing left as the tower moves right. Peak tower travel over the last 32 frames fell from 1.044 to 0.165 units.",
+"cheaper_fallback": "Absorber locked to tower",
+"mood": "Tense",
+"scale": "Monumental",
+"camera": "Orbit",
+"movement": "Balance",
+"light": "Overcast",
+"palette": [
+"#506b7a",
+"#2b3b47",
+"#7499a8",
+"#765d41",
+"#bc5f15"
+],
+"tags": [
+"architecture",
+"skyscraper",
+"cutaway",
+"damper",
+"oscillator",
+"rain",
+"pendulum",
+"cross section",
+"structural engineering",
+"sloshing",
+"pool"
+]
+}

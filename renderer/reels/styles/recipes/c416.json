@@ -1,0 +1,39 @@
+{
+"id": "c416",
+"source": "cpp-3d-styles #416",
+"style": "Palm-sized stage recursion",
+"example": "A blue glove holds a theatre with red curtains framing a smaller glove and stage.",
+"look": "A limp glove gains a wave. Each palm becomes a miniature proscenium where the gesture starts again.",
+"mechanism": "Clip the incoming fingers at the wrist binding. Fill the glove one finger at a time and lift two smaller gloved hands through working curtains on the moving palms.",
+"form": "Fit a stage at 0.581 scale to the filled palm. Raise a 0.548 scale glove from its sill and clip the sleeve there.",
+"surface": "Transport a frame along each joint chain to carry gold piping around bent knuckles. Gather velvet folds at the curtain ties.",
+"optics_and_light": "Light the blue fingers from upper left. Follow the wrist when moving in and keep the next curtain clear of the parent palm.",
+"timing": "Start filling successive fingers five frames apart. Delay each curtain by 27 frames so the audience can follow the transfer.",
+"quality_check": "Two sets of red curtains frame a light on the smallest palm. Move the backing forward if blue cloth breaks through the folds.",
+"cheaper_fallback": "Plain lining in the waving palm",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Gesture",
+"light": "Chiaroscuro",
+"palette": [
+"#1a1c30",
+"#224066",
+"#70191a",
+"#5d4536",
+"#ac8451"
+],
+"tags": [
+"puppet theatre",
+"velvet",
+"glove",
+"hands",
+"brass",
+"stage",
+"recursion",
+"embroidery",
+"curtains",
+"miniature",
+"wave"
+]
+}

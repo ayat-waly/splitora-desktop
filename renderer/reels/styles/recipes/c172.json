@@ -1,0 +1,38 @@
+{
+"id": "c172",
+"source": "cpp-3d-styles #172",
+"style": "Lifted aquatint",
+"example": "A brown bear with rough white streaks across its back steps out of black water among pale birches.",
+"look": "A rolling shiver strips connected islands of colour out of a finely pitted coat.",
+"mechanism": "Cut a pitted wash into the hide coordinates and propagate a torsional shake along the spine. Lift colour wherever local peak acceleration exceeds the resistance of the wash.",
+"form": "Rotate successive cross sections of the hide and tip the 4,050 tapered tufts outwards during the shake.",
+"surface": "Compare retained angular acceleration with four scales of resist in skin coordinates. Preserve the fine pits inside lifted regions.",
+"optics_and_light": "Keep the bank pale and the water almost black. Blend two lighter shutter samples at offsets of 0.152 frames around the shake.",
+"timing": "Delay the last section by 26 frames. Give the spray the local surface velocity at launch before integrating gravity.",
+"quality_check": "A pale broken swathe should reach from the shoulder to the rump. If it pulses with each shiver, retain the peak acceleration.",
+"cheaper_fallback": "Brown wash with pits intact",
+"mood": "Playful",
+"scale": "Landscape",
+"camera": "Follow",
+"movement": "Release",
+"light": "Overcast",
+"palette": [
+"#d8bf96",
+"#f2dfb4",
+"#755037",
+"#b4906b",
+"#3d2a22"
+],
+"tags": [
+"aquatint",
+"etching",
+"lift ground",
+"ink wash",
+"bear",
+"animal",
+"fur",
+"water droplets",
+"winter",
+"sepia"
+]
+}

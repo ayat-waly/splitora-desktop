@@ -1,0 +1,35 @@
+{
+"id": "c40",
+"source": "cpp-3d-styles #40",
+"style": "Thermal survey",
+"example": "Orange lava sprays from a glowing crack in dark rock beneath clouds of purple smoke.",
+"look": "A seam of white heat opens under purple crust before throwing cooling fragments into the air.",
+"mechanism": "Tilt chilled plates as the fissure opens and cool each fragment along its arc. Pass the heat through rising gas and soften the brightest signals before translating them into false colour.",
+"form": "Open irregular banks around a moving seam. Let large cold slabs hinge up beside the smaller debris and emit ballistic fragments with individual heat values.",
+"surface": "Feed gas-filtered heat and 0.49 times the bloom into the spectrum. Roll the hottest values off above 0.775 and taper the halo over fresh ejecta.",
+"optics_and_light": "Hold cold rock at deep violet to expose faint warm edges around broken slabs.",
+"timing": "Lower the eye by 25.7 units through 82% and ease up late to follow the fountain.",
+"quality_check": "Look for darker orange grains above the white vent. Increase cooling along the arc if the whole spray stays white.",
+"cheaper_fallback": "Greyscale without thermal variation",
+"mood": "Kinetic",
+"scale": "Landscape",
+"camera": "Follow",
+"movement": "Rupture",
+"light": "False colour",
+"palette": [
+"#21233b",
+"#5d235a",
+"#a6304c",
+"#e76132",
+"#f5c764"
+],
+"tags": [
+"lava",
+"thermal imaging",
+"basalt",
+"volcano",
+"fissure",
+"infrared",
+"eruption"
+]
+}

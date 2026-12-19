@@ -1,0 +1,36 @@
+{
+"id": "c28",
+"source": "cpp-3d-styles #28",
+"style": "Banded carnelian",
+"example": "A slab falls from a striped rock arch above turquoise water as gulls circle overhead.",
+"look": "Mineral stripes trace the original arch even as its blocks rotate into surf.",
+"mechanism": "Warp a continuous set of coloured mineral layers through the arch before splitting it into rotating blocks. Echo those bands in the wave crests and drive the spray from the landing time of each block.",
+"form": "Cut a continuous warped rock profile into independently turning pieces and retain each original position for colouring.",
+"surface": "Carry the same bedding coordinates across seams and interrupt fine lines with mineral pits.",
+"optics_and_light": "Use sharp glints on lit facets and repeat the pale bedding colours in narrow bands on the sea.",
+"timing": "Drop the narrow keystone at frame 30. Release the flanking slabs at 48 and 54, then the shoulders at 57 through 71. Follow each rotating block down to its first contact with the swell and spread spray across its entering face.",
+"quality_check": "Check tilted strata on the lowest falling pieces. Horizontal bands there mean the field was sampled after rotation.",
+"cheaper_fallback": "Bare rock facets",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Pull back",
+"movement": "Rupture",
+"light": "Daylight",
+"palette": [
+"#4a9089",
+"#ddd5a9",
+"#dbad69",
+"#a36a48",
+"#563939"
+],
+"tags": [
+"sea arch",
+"sandstone",
+"strata",
+"cliff",
+"collapse",
+"waves",
+"gulls",
+"spray"
+]
+}

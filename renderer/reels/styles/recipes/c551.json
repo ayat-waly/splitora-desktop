@@ -1,0 +1,38 @@
+{
+"id": "c551",
+"source": "cpp-3d-styles #551",
+"style": "Early ray-traced CGI",
+"example": "A gold pendulum strikes a row of chrome balls and sends a ruby glass ball swinging over its own inverted chequerboard.",
+"look": "Polished primitives mirror a bright square lamp and a tiled floor. The glass turns the same grid upside down against a strip of blue sky.",
+"mechanism": "Polished primitives mirror a bright square lamp and a tiled floor. The glass turns the same grid upside down against a strip of blue sky.",
+"form": "Suspend five tangent spheres from equal pendulums. Intersect spheres, thin cylindrical suspension wires, pyramids and the floor directly with each camera ray.",
+"surface": "Tint reflections at the gold end. At the glass end refract through the entry surface, find the opposite wall along the chord and absorb green and blue over the distance travelled.",
+"optics_and_light": "Reflect up to five times and keep one hard specular light. Average each distant check over the footprint of the ray to keep the horizon still.",
+"timing": "Exchange angular speed between the ends every 33 frames at the bottom of the swing. Ease the camera around the row so the moving ball crosses its reflection.",
+"quality_check": "Pause at frame 23. All five spheres must meet. Advance a frame and verify that only the glass end has moved away and its red shadow has followed.",
+"cheaper_fallback": "Matte balls on a plain floor",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Collision",
+"light": "Reflected",
+"palette": [
+"#bdb6c1",
+"#322c4f",
+"#2744df",
+"#786ac6",
+"#9f454d"
+],
+"tags": [
+"early CGI",
+"ray tracing",
+"chrome spheres",
+"glass ball",
+"chequerboard",
+"retro computer graphics",
+"Newton's cradle",
+"pendulum",
+"1980s",
+"Phong highlights"
+]
+}

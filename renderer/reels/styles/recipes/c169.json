@@ -1,0 +1,38 @@
+{
+"id": "c169",
+"source": "cpp-3d-styles #169",
+"style": "Art Nouveau",
+"example": "A woman in an orange raincoat holds an upturned umbrella as water pours from a curved glass shelter.",
+"look": "An iron whiplash rolls back on itself and opens a shell of luminous glass over the passenger.",
+"mechanism": "Branch a tapering iron rail into a reverse curve. Spread eight petals of opaline glazing from its moving spine and pinch the runoff through one curled lip.",
+"form": "Join two cubic curves at a raised crown. Share the growing spine between eight glazed bays, tapered ribs and the scroll at their base.",
+"surface": "Bow each coloured pane by 43 mm between ribs and model a second pointed petal inside the leadwork. Mottle the transmitted colour at two scales.",
+"optics_and_light": "Render a second camera reflected in the paving before adding the ground. Blur that view by one sample and displace it with ripples.",
+"timing": "Invert the umbrella by frame 26. Start raising the iron on 25 and delay the glass fan by 14 frames so the stem leads.",
+"quality_check": "Trace the rail from its foot through the reverse bend and the pointed panes. If the roof reads separately, eliminate any gap at the branching point.",
+"cheaper_fallback": "Straight post and flat glazing",
+"mood": "Dreamlike",
+"scale": "Street",
+"camera": "Orbit",
+"movement": "Unfold",
+"light": "Night",
+"palette": [
+"#233542",
+"#436e60",
+"#6f5042",
+"#c65129",
+"#c4b25d"
+],
+"tags": [
+"Art Nouveau",
+"Jugendstil",
+"whiplash curve",
+"sinuous ironwork",
+"opal glass",
+"rain",
+"umbrella",
+"underground station",
+"wet pavement",
+"botanical"
+]
+}

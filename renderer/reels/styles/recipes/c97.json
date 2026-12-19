@@ -1,0 +1,37 @@
+{
+"id": "c97",
+"source": "cpp-3d-styles #97",
+"style": "Pierced terracotta",
+"example": "A huge copper jug spills glowing golden petals over the rooftops of a dark harbour town.",
+"look": "The hole pattern in a ceramic vessel breaks one light into a moving flood of bright ovals.",
+"mechanism": "Tile a coiled pot’s lip around tapered holes. Slide a coal forward as the yoke turns and test each roof, wave and sample of mist against its moving shadow map.",
+"form": "Tile each radial sector from an ellipse to its rectangular boundary. Recess the inner edge by six units and shrink it to 88%.",
+"surface": "Ripple the ceramic radius with a low spiral ridge and attach contrasting slips along lines of latitude.",
+"optics_and_light": "Share a 1568 pixel shadow map between solid receivers and a 34 sample mist integral. Clip the mist at camera depth.",
+"timing": "Rotate the spout by 2.13 radians over frames 5–91. Keep sliding the source towards the screen through frame 126 to widen the projection.",
+"quality_check": "The ring of bright holes should break at every roof edge. If the beam continues in front, stop integration at the first visible surface.",
+"cheaper_fallback": "Sealed apertures in the light pass",
+"mood": "Dreamlike",
+"scale": "Monumental",
+"camera": "Push in",
+"movement": "Flow",
+"light": "Transmitted",
+"palette": [
+"#222a3c",
+"#574544",
+"#8e4f2b",
+"#eba547",
+"#bc9167"
+],
+"tags": [
+"pierced clay",
+"terracotta",
+"pitcher",
+"ewer",
+"perforation",
+"volumetric light",
+"harbour",
+"miniature",
+"ceramics"
+]
+}

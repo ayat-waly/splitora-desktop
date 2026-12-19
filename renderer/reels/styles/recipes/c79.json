@@ -1,0 +1,36 @@
+{
+"id": "c79",
+"source": "cpp-3d-styles #79",
+"style": "Refracted breath",
+"example": "A swimmer watches a goldfish inside a ring of air just below the rippling blue surface.",
+"look": "A fish passes through a rising lens of air and sends a smaller one back.",
+"mechanism": "Project caustics from a moving surface over swimmer, fish and flooded avenue. Bend the scene through two rising air vortices and switch from transmission to reflection near the rim of each tube.",
+"form": "Sweep two uneven hoops around rising centres and release each from its own moving mouth.",
+"surface": "Project moving caustics across the subjects and rasterise the bubbles separately against the saved scene depth.",
+"optics_and_light": "Sample the colour plate bilinearly through the tube and switch to reflection when the refraction discriminant at index 1.333 turns negative.",
+"timing": "Release the first ring over frames 37–43. Carry the fish forward through it and dip below the rim. Start the swimmer’s blink at 88. Release the smaller ring from the snout over 104–109.",
+"quality_check": "Check the fish occludes only the rim behind its head. If a complete ellipse overlays it, restore the depth comparison before sampling.",
+"cheaper_fallback": "Opaque hoops without water optics",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Flow",
+"light": "Underwater",
+"palette": [
+"#72c9cd",
+"#2b8398",
+"#33342f",
+"#125368",
+"#957553"
+],
+"tags": [
+"refraction",
+"air ring",
+"bubbles",
+"goldfish",
+"fish",
+"swimmer",
+"caustics",
+"underwater"
+]
+}

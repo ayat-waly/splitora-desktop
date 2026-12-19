@@ -1,0 +1,38 @@
+{
+"id": "c428",
+"source": "cpp-3d-styles #428",
+"style": "Radial breakfast layout",
+"example": "A knife and fork form clock hands encircled by eleven fried eggs and a rasher of bacon.",
+"look": "At table height, the repeated shapes hide a circle. As the camera settles directly above them, one moving piece slips into its only gap.",
+"mechanism": "Register eleven iron plates at equal angles around a red tabletop. Give their yolks a delayed wobble and integrate the sliding rasher against friction as the wedge levels the table.",
+"form": "Space 134 mm plates at thirty-degree intervals on a 274 mm radius. Keep one empty interval aligned with the short leg.",
+"surface": "Ruffle each egg white with five angular frequencies. Expose the browned rim beneath the bubbles and reflect a long softbox across the yolk.",
+"optics_and_light": "Start beside the chock and crane overhead between frames 21 and 68. Let the red table isolate the black plates.",
+"timing": "Delay each yolk by 0.475 frames around the ring. Integrate the sliding strip five times per frame and arrest it at 274 mm.",
+"quality_check": "The bacon should fit the sixth hour without covering a plate. Compare the staggered control to check how strongly the missing interval reads.",
+"cheaper_fallback": "Staggered plate radii and angles",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Overhead",
+"movement": "Balance",
+"light": "Studio",
+"palette": [
+"#256168",
+"#d74b2a",
+"#253336",
+"#ebcd96",
+"#85432f"
+],
+"tags": [
+"breakfast",
+"fried egg",
+"bacon",
+"clock",
+"radial layout",
+"food styling",
+"symmetry",
+"diner",
+"overhead",
+"table"
+]
+}

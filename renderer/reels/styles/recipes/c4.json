@@ -1,0 +1,36 @@
+{
+"id": "c4",
+"source": "cpp-3d-styles #4",
+"style": "Thumbprint clay",
+"example": "A green toad sits on a lily pad and looks sideways at a fluffy white dandelion.",
+"look": "A soft pressed face holds still while tiny airborne spokes keep moving.",
+"mechanism": "Split a displaced clay head along the lip and roll glass eyes under separate swept lids. Bend a fingerprint field into the clay, holding each pose for two exposures until the sneeze.",
+"form": "Split the head mesh at the smile and sweep lids over separate glass eyes.",
+"surface": "Displace local head points along their radius with noise at 3.3 and 7.4 times position under the print ridges.",
+"optics_and_light": "Keep the pupil's catchlight above the drooping seed head and soften the vertical reeds behind the toad.",
+"timing": "Hold poses for two frames then expose every frame from 76 through 96 for the explosive release.",
+"quality_check": "Magnify the closed eyelids. The impressed ridges should curl round the nostrils too. Restore local displacement if the jaw resembles moulded vinyl.",
+"cheaper_fallback": "Smooth clay without print ridges",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Locked",
+"movement": "Release",
+"light": "Daylight",
+"palette": [
+"#243e2e",
+"#466334",
+"#98a544",
+"#826937",
+"#b8b17e"
+],
+"tags": [
+"held puppet acting",
+"frog",
+"toad",
+"clay",
+"stop motion",
+"dandelion",
+"fingerprint",
+"sneeze"
+]
+}

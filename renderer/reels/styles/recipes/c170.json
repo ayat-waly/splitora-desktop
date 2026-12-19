@@ -1,0 +1,37 @@
+{
+"id": "c170",
+"source": "cpp-3d-styles #170",
+"style": "Load-bearing silhouettes",
+"example": "Ants form a sagging bridge across a gap beneath a bright green leaf patterned with their shadows.",
+"look": "One procession bows beneath another, with both ranks visible as shadows through their cargo.",
+"mechanism": "Solve a pinned string under the moving carriers and articulate one insect between each pair of nodes. Cast the colony through the load from behind and below.",
+"form": "Pin the two ends of a nine-link chain. Iterate the weighted average of neighbouring heights 96 times, then orient a body along each segment.",
+"surface": "Drape a serrated membrane over the carriers. Warm the margins and preserve a raised longitudinal vein.",
+"optics_and_light": "Backlight from below at a vertical slope of 0.889 and limit the shadow map to the procession and its load.",
+"timing": "Launch three helpers seven frames apart. Reduce the deflection by 26 percent as they hook beneath the span.",
+"quality_check": "The silhouettes should follow the sag in two tiers. If distant trees black out the load, exclude them from its shadow pass.",
+"cheaper_fallback": "Rigid unloaded arch",
+"mood": "Tense",
+"scale": "Macro",
+"camera": "Track",
+"movement": "Balance",
+"light": "Transmitted",
+"palette": [
+"#ac5e24",
+"#e5de37",
+"#552b15",
+"#7d8415",
+"#cd380f"
+],
+"tags": [
+"ants",
+"leafcutter",
+"living bridge",
+"silhouette",
+"load sharing",
+"insect colony",
+"grass",
+"tension",
+"translucency"
+]
+}

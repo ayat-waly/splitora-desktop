@@ -1,0 +1,34 @@
+{
+"id": "c52",
+"source": "cpp-3d-styles #52",
+"style": "Mineral radiography",
+"example": "A brass cutting wheel breaks through a wall of dark crystal, scattering sharp turquoise shards.",
+"look": "A stress pulse reveals machinery through a mineral wall.",
+"mechanism": "Sum signed distances to entry and exit faces of each fracture cell, stopping at the first metal surface. Use that thickness to attenuate the cutter and shift bands of colour under the rolling teeth as the cells break free.",
+"form": "Build a rotating cutter on concentric collars and fracture a polygonal wall around its axis.",
+"surface": "Integrate the distance through closed fracture cells to the nearest metal. At the advancing hub, reduce facet glare with accumulated thickness to expose the rotating teeth.",
+"optics_and_light": "Track to an oblique view of the brass shield, opening the vertical field from 36.61 to 38.8 degrees. Spread bright detail through two glow radii.",
+"timing": "Build pressure with pulses centred at 31% and 46.1%. Release fragments from the centre out and give each a separate spin and bounce.",
+"quality_check": "Find the hub through the facets. Reduce edge intensity if the central circle is unreadable.",
+"cheaper_fallback": "Opaque mineral and plain metal",
+"mood": "Tense",
+"scale": "Monumental",
+"camera": "Track",
+"movement": "Rupture",
+"light": "Transmitted",
+"palette": [
+"#17333b",
+"#3b6d77",
+"#544964",
+"#9d7865",
+"#d0b089"
+],
+"tags": [
+"crystal",
+"tunnel",
+"boring machine",
+"fracture",
+"radiography",
+"brass"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c293",
+"source": "cpp-3d-styles #293",
+"style": "Korean jogakbo",
+"example": "A ginger kitten reaches for a blue fish through a window in a house of translucent patchwork.",
+"look": "Daylight pools in irregular scraps and deepens to a narrow dark ridge wherever two hems meet.",
+"mechanism": "Piece irregular translucent scraps across a common folding volume. Project the sill out of the wall, turn each join twice and composite the dyed cloth in depth order.",
+"form": "Divide the longer dimension of each scrap at 28 to 74 percent. Bend the entire assembly through one pleat field including the projecting sill.",
+"surface": "Turn both adjoining edges into raised strips up to 0.058 units wide. Add small running stitches and vary fibre density separately along warp and weft.",
+"optics_and_light": "Composite fine panels from back to front, tinting transmitted light at each crossing. Give the folded hem a second pass over the cloth.",
+"timing": "Open the width by frame 46, then finish pulling the seams upright by 69. Let the occupant lean through after the floor has settled.",
+"quality_check": "Trace the dark double line across the balcony lip. If the cloth resembles coloured glazing, check for a raised fold on both sides of each join.",
+"cheaper_fallback": "Flush joins without turned hems",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Unfold",
+"light": "Transmitted",
+"palette": [
+"#557567",
+"#ba9168",
+"#bacaa5",
+"#aa5540",
+"#e7d28c"
+],
+"tags": [
+"jogakbo",
+"chogakpo",
+"Korean patchwork",
+"bojagi",
+"ramie",
+"enclosed seam",
+"wrapping cloth",
+"translucent",
+"cat",
+"window"
+]
+}

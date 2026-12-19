@@ -1,0 +1,39 @@
+{
+"id": "c400",
+"source": "cpp-3d-styles #400",
+"style": "Coaxial precision controls",
+"example": "A finely milled silver camera dial sits beside a screen showing a brown and white puppy.",
+"look": "Sunburst highlights cross concentric metal grooves and break into tiny diamonds on the grip.",
+"mechanism": "A ball follows the scalloped brass cam. The last detent releases an inner ring and flips a real mirror up into the light.",
+"form": "Nest turned profiles around one spindle. Cut two opposing helices around the outer grip with 111 repeats and a peak depth of 0.018.",
+"surface": "Use the circumferential tangent on the face. On the knurl, tilt it towards the axle and displace the mesh at each crossing.",
+"optics_and_light": "Sweep the lens past two reflected panels. Shape each glint by the squared tangent dot half vector, with gains of 8.6 and 6.1 before squaring.",
+"timing": "Slow into each of four detents between frames 15 and 70. Release the inner collar over 14 frames and bring the mirror up behind it.",
+"quality_check": "A bright sector should cross several grooves while the rim breaks into facets. Check the local tangent and actual relief if both read as satin.",
+"cheaper_fallback": "Smooth satin drums",
+"mood": "Mischievous",
+"scale": "Macro",
+"camera": "Track",
+"movement": "Turn",
+"light": "Studio",
+"palette": [
+"#1c2025",
+"#555c65",
+"#9bb0a9",
+"#91603f",
+"#cd5d27"
+],
+"tags": [
+"turned aluminium",
+"diamond knurling",
+"anisotropy",
+"machining",
+"camera",
+"viewfinder",
+"detent",
+"dial",
+"terrier",
+"dog",
+"eye"
+]
+}

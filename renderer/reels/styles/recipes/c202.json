@@ -1,0 +1,37 @@
+{
+"id": "c202",
+"source": "cpp-3d-styles #202",
+"style": "Kerf-cut plywood concertina",
+"example": "A wooden dachshund stretches through a cat flap towards a dangling sausage, its tail still on the cushion.",
+"look": "A running wave fans the saw cuts apart on one side of a wooden puppet and presses them shut on the other.",
+"mechanism": "Open the cuts between plywood ribs along a flexing central web. Trim each inside face to its neighbour as the spine bends, then bunch the ribs together on the recoil.",
+"form": "Sample 25 cross sections on a flexible web. Limit each rib’s half width to 5.3 mm and trim its faces against the midplanes between neighbours.",
+"surface": "Offset alternate ribs by 2.24 mm. Shade each exposed cheek from dark walnut at the web to honey at the rim.",
+"optics_and_light": "Shoot low across a pale floor. Leave light visible through the widest cuts and cast each rib’s shadow separately.",
+"timing": "Keep one end pinned. Drive the other with a 23-frame gallop and delay the crest of the bend along the body.",
+"quality_check": "The inside edges of the arch should nearly touch. Intersections mean the face width needs a tighter limit against the neighbouring plane.",
+"cheaper_fallback": "Continuous plywood skin",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Track",
+"movement": "Pursuit",
+"light": "Daylight",
+"palette": [
+"#b8b398",
+"#3a5f5d",
+"#4b8f7f",
+"#5e3d2a",
+"#b55939"
+],
+"tags": [
+"kerf bending",
+"plywood",
+"dachshund",
+"dog",
+"sausage",
+"wooden toy",
+"lamination",
+"saw cuts",
+"concertina"
+]
+}

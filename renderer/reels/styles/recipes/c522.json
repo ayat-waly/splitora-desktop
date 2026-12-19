@@ -1,0 +1,38 @@
+{
+"id": "c522",
+"source": "cpp-3d-styles #522",
+"style": "Didone fashion masthead",
+"example": "A length of crimson silk slips through the O of MODE as the four black capitals draw closer on ivory.",
+"look": "Vertical stress, very thin unbracketed serifs and upright black stems set the rhythm. One continuous red fold passes through a counter and across the baseline.",
+"mechanism": "Vertical stress, very thin unbracketed serifs and upright black stems set the rhythm. One continuous red fold passes through a counter and across the baseline.",
+"form": "Pair separate inner and outer curves for the bowls. Cut the hairlines about a tenth the weight of a stem, slightly overshoot the round letters and extrude the whole setting.",
+"surface": "Give the faces a deep neutral black and the narrow reveals a warmer sheen. Twist a rippled silk strip about its tangent, rolling a pair of small hems down both edges.",
+"optics_and_light": "Set ivory well behind the lettering to soften the shadows. Keep the lens nearly square to the capitals and let the silk move from the back plane to the front through the O.",
+"timing": "Let the leading folds establish the diagonal. Pull the tail through the opening around frame 70, close the tracking as tension comes off the silk and hold the finished setting.",
+"quality_check": "Check that the silk passes behind the left stem of the O and in front of the right one. Can you still see the thin cross strokes and read all four capitals on a small tile?",
+"cheaper_fallback": "Even-weight type with a flat red diagonal",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#f4f1e7",
+"#c2bab0",
+"#221d1d",
+"#bc122a",
+"#841324"
+],
+"tags": [
+"Didone",
+"editorial design",
+"fashion",
+"typography",
+"hairline serifs",
+"masthead",
+"negative space",
+"satin",
+"ivory",
+"crimson"
+]
+}

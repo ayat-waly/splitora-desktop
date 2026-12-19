@@ -1,0 +1,35 @@
+{
+"id": "c57",
+"source": "cpp-3d-styles #57",
+"style": "Piped gingerbread",
+"example": "A gingerbread passenger waves from a red cable car beside a towering wall of swirled white icing.",
+"look": "Confectionery piping becomes a rolling mountain of snow.",
+"mechanism": "Swing a boiled-sweet cabin beneath liquorice sheaves. Roll six-lobed icing into curls and pulled peaks, then throw off tumbling dollops as the front catches the tower and the car.",
+"form": "Suspend the cabin below the wheels. Roll half-folds and full rosettes out of the advancing front. Break off peaked dollops at the middle trestle and again at the rear of the car.",
+"surface": "Twist a six-lobed section with 19.3% relief along each curve. Carry the section from ring to ring without flipping the ridges as the tips roll edge-on.",
+"optics_and_light": "Pass dark wheel rims against a low white sun to keep the suspension readable.",
+"timing": "Build alarm at 24.5–37%, burst over the trestle at frame 74 and duck before the second spray at 93. Begin the wave at 88.7% as the icing falls away.",
+"quality_check": "Follow the tumbling peaks past the rear cane. The face should still read as the passenger tucks below the rail and the cabin floor should stay clear.",
+"cheaper_fallback": "No piping, icing rolls or crumb",
+"mood": "Tense",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Pursuit",
+"light": "Sunset",
+"palette": [
+"#978787",
+"#dabbad",
+"#5b3f55",
+"#984235",
+"#d38a47"
+],
+"tags": [
+"cookie",
+"gingerbread",
+"icing",
+"meringue",
+"avalanche",
+"cable car",
+"sugar"
+]
+}

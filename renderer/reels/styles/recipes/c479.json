@@ -1,0 +1,39 @@
+{
+"id": "c479",
+"source": "cpp-3d-styles #479",
+"style": "Flour silhouettes",
+"example": "A baker sits beside a sleeping white lion with a flour-dusted mane near a glowing oven.",
+"look": "A furrow of eyelashes and a mane of curved locks emerge as airborne flour catches, settles and slides off an invisible coat.",
+"mechanism": "Trace a hidden coat through a powder cloud, weighting collection by blast visibility and upward-facing slopes. Shed loose grains under gravity and cut through the cloud along the breath.",
+"form": "Model the receiving shape separately from the room. Use 114 tapering swept locks around the face and let the ribs and head rise at different amplitudes.",
+"surface": "Test powder visibility from the burst, then shade the collected flour from above. Break coverage with rest-space noise and let the loose grains fall.",
+"optics_and_light": "Push in slowly against dark shelves, keeping the fur in cool shadow opposite warm oven light. Resolve the room before sampling the powder.",
+"timing": "Delay collection by 11.7 frames per unit of distance. Start the breath at frame 90 and clear a cone widening by 0.231 per unit.",
+"quality_check": "The baker’s smile should be clear inside the ring of powder. If the snout vanishes too, delay stripping close to the nostrils.",
+"cheaper_fallback": "Flour passes through",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Firelight",
+"palette": [
+"#432e27",
+"#e5d3b9",
+"#998c80",
+"#855435",
+"#f09031"
+],
+"tags": [
+"flour",
+"lion",
+"powder",
+"ghost",
+"baker",
+"sleep",
+"dust",
+"invisibility",
+"particles",
+"breath",
+"mane"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c574",
+"source": "cpp-3d-styles #574",
+"style": "Bleach bypass print",
+"example": "A steam engine vents beneath its cylinder, then the polished rods drive two red wheels up to speed.",
+"look": "Hard black recesses, glancing silver edges and a residue of oxide red. The moving surface reveals a little more colour whenever it leaves the reflection.",
+"mechanism": "Hard black recesses, glancing silver edges and a residue of oxide red. The moving surface reveals a little more colour whenever it leaves the reflection.",
+"form": "Give the spoked drivers a shared rolling distance and put the crank pins at equal phase. Solve the crosshead position on a fixed guide from the rod length at each exposure.",
+"surface": "Break the steel reflections with grease, pitting and narrow scratches. Mix the restrained colour response with a steeper neutral silver curve that deepens the shadows.",
+"optics_and_light": "Track at axle height, drifting across the near side as the wheels accelerate. Hold focus on the machinery, let the ground move and catch the broad white sky in the polished tyres.",
+"timing": "Vent the cylinder before the wheels move, then bring the running gear up to speed over three seconds. A shorter puff clears in time for the last full turn.",
+"quality_check": "Follow a single joint through both dead centres. Its bearing must stay concentric, the rod must retain its length and the silver edge should remain separate from the red spokes.",
+"cheaper_fallback": "Open shadows and saturated red paint",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Release",
+"light": "Overcast",
+"palette": [
+"#0d0d0e",
+"#404244",
+"#a6adb3",
+"#717579",
+"#3c2722"
+],
+"tags": [
+"bleach bypass",
+"retained silver",
+"steam engine",
+"connecting rod",
+"locomotive",
+"steel",
+"desaturation",
+"oxidised paint",
+"piston",
+"high contrast"
+]
+}

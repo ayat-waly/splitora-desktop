@@ -1,0 +1,39 @@
+{
+"id": "c544",
+"source": "cpp-3d-styles #544",
+"style": "Bent wire portraiture",
+"example": "A woman turns and smiles. Her iron eyelids close, a red earring swings and her profile changes again in the shadow on the wall.",
+"look": "Open wire bends describe a face at several depths. The same curves cast a second portrait with a different view of the ear, brow and cheek.",
+"mechanism": "Open wire bends describe a face at several depths. The same curves cast a second portrait with a different view of the ear, brow and cheek.",
+"form": "Carry heavy round wire from the forehead under the chin. Bind the thin eyelid and ear returns to the outer bends, then wind a larger helix behind the skull.",
+"surface": "Pick out narrow glints on blackened wire, loop two small joins in brass and reserve a single saturated colour for the swinging bead.",
+"optics_and_light": "Stand the work clear of pale plaster. Move a side light until its projected profile has room to turn without crossing the near eye.",
+"timing": "Turn slowly through a third of a right angle. Let the lids meet before the smile, then integrate the earring as a pendulum from the acceleration of its hook.",
+"quality_check": "Cover the wall shadow and watch the ear cross the hair coil. If they move as one line, increase their separation in depth and inspect both silhouettes again.",
+"cheaper_fallback": "Flatten the wire bends into one depth plane",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Turn",
+"light": "Studio",
+"palette": [
+"#fae8c3",
+"#d5ad79",
+"#e6c89d",
+"#a58565",
+"#6d675d"
+],
+"tags": [
+"wire",
+"portrait",
+"profile",
+"bent iron",
+"assemblage",
+"contour",
+"negative space",
+"silhouette",
+"shadow",
+"earring",
+"expression"
+]
+}

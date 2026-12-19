@@ -1,0 +1,40 @@
+{
+"id": "c397",
+"source": "cpp-3d-styles #397",
+"style": "Butter strata",
+"example": "The iced top of a millefeuille tilts sideways, scattering pastry flakes over a waiter’s white cuff.",
+"look": "A travelling cut exposes pale rippled edges beneath the glaze and turns brittle layers into a shower of flakes.",
+"mechanism": "Give each of three decks twelve separately buckling pastry sheets. Follow the blade through the exposed edges, then tip the top deck about its last support while the debris falls onto a curved sleeve.",
+"form": "Loft 36 thin sheets in three decks. Vary their edge phase, then move paired fracture faces apart as the cutting edge passes.",
+"surface": "Give broken edges a lighter porous grain and outer faces a deeper baked colour. Tether the flecks to the sheet until their release.",
+"optics_and_light": "Begin at 65 mm and finish at 68 mm. Bring focus forward by another 26 mm as the upper deck skates toward the lens.",
+"timing": "Slide the upper deck 35 mm over frames 58 to 104. Rotate it around its last contact and damp debris impacts against the cuff.",
+"quality_check": "At frame 107 the broken sheets should still read through falling flakes. If the cut sheds crumbs too soon, solve for blade height at release.",
+"cheaper_fallback": "Fused pastry with a smooth cut",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Track",
+"movement": "Rupture",
+"light": "Studio",
+"palette": [
+"#e8ece6",
+"#bb9f6e",
+"#bfbeb4",
+"#a07146",
+"#787d79"
+],
+"tags": [
+"puff pastry",
+"millefeuille",
+"pastry",
+"butter",
+"lamination",
+"food",
+"macro",
+"crumbs",
+"knife",
+"raspberry",
+"cream",
+"slow motion"
+]
+}

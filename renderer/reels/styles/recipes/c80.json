@@ -1,0 +1,36 @@
+{
+"id": "c80",
+"source": "cpp-3d-styles #80",
+"style": "Amber stunt print",
+"example": "Oranges and broken wooden slats fly around a yellow taxi with a black and white chequered stripe.",
+"look": "A sharp checker stripe cuts through warm dust and tumbling foreground fruit.",
+"mechanism": "Pan at axle height, holding focus on the cab as the slats and fruit cross it on separate trajectories. Spread the street along the pan, soften debris by its distance from the focal plane and scatter amber sunlight through dust released at impact.",
+"form": "Build the obstacle from loose slats and individual fruit, then resolve their paths against the moving coachwork.",
+"surface": "Carry a checker band along the yellow body and break up asphalt reflections with patches of wet aggregate.",
+"optics_and_light": "Pan at axle height and shorten the focal parameter from 1.116 to 0.822 as debris approaches the lens.",
+"timing": "Raise the dust pulse from 36.3–59.6% of the shot and let it disperse while the vehicle clears the wreckage.",
+"quality_check": "Compare the soft foreground oranges with the crisp door stripe. Restore depth blur around the vehicle focus plane if both look equally sharp.",
+"cheaper_fallback": "No depth blur, pan smear, dust or glow",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Pan",
+"movement": "Impact",
+"light": "Sunset",
+"palette": [
+"#393934",
+"#5d4e3d",
+"#8c714b",
+"#965822",
+"#cd8d1e"
+],
+"tags": [
+"taxi",
+"cab",
+"oranges",
+"fruit stall",
+"crates",
+"stunt",
+"dust",
+"slow motion"
+]
+}

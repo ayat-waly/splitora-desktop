@@ -1,0 +1,38 @@
+{
+"id": "c186",
+"source": "cpp-3d-styles #186",
+"style": "Spirits in wet lacquer",
+"example": "Ripples circle a single blue ice cube in a shallow glass of shimmering purple liquid.",
+"look": "A violet splash breaks into opalescent windows as clear solvent corrals the colour into narrow borders.",
+"mechanism": "Thin sheets break away from the swell and scatter drops at different angles. The solvent wave that follows leaves colour where clear cells meet.",
+"form": "Trace a tilted bowl with a sloping disc and extend its coordinates up the rim. Stretch 16 curved sheets out from the first swell.",
+"surface": "On a 609 square grid track the two nearest expanding fronts. Push pigment to their shared boundary and wrinkle the lookup in liquid coordinates.",
+"optics_and_light": "Reflect narrow cyan and rose strips across the moving normals. Lower their intensity as the camera rises to expose the pattern.",
+"timing": "Strike at frame 22. Pinch each flying lip after 1.72 to 7.06 frames and delay each solvent site by half its distance from impact.",
+"quality_check": "Follow a violet seam up the rear wall. If it breaks at the waterline, extend coordinates by the height climbed from the same radius.",
+"cheaper_fallback": "Splash with stationary pigment",
+"mood": "Dreamlike",
+"scale": "Macro",
+"camera": "Tilt",
+"movement": "Impact",
+"light": "Night",
+"palette": [
+"#1b0d11",
+"#6f4ea2",
+"#a94a74",
+"#629bbd",
+"#a59595"
+],
+"tags": [
+"lacquer",
+"alcohol ink",
+"solvent",
+"cells",
+"liquor",
+"cocktail",
+"ice cube",
+"splash",
+"violet",
+"glass"
+]
+}

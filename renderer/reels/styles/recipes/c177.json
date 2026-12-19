@@ -1,0 +1,38 @@
+{
+"id": "c177",
+"source": "cpp-3d-styles #177",
+"style": "Pulsed woodland illumination",
+"example": "Two glowing fireflies face each other over a blue stream in a dark forest dotted with yellow lights.",
+"look": "A distant answer becomes visible in the shapes it illuminates, from ribbed bark to broken reflections.",
+"mechanism": "Couple delayed flash clocks by proximity and deposit the light from each abdomen in a voxel grid around the roots. Shade the bark and sample the same volume along the brook’s reflected rays.",
+"form": "Model the nearest beetles with separate wing cases and hind wings. Register obstacles along each root in a 77 by 46 by 73 grid.",
+"surface": "Deposit coloured energy and a directional sum per voxel. Test three points along each light path for intervening wood.",
+"optics_and_light": "Gather trilinear irradiance at surfaces and three samples along each reflected water ray. Add soft halos only where the sources are visible.",
+"timing": "Let two solos establish the rhythm, then average response times twice among neighbours within 1.6 units.",
+"quality_check": "Look for amber patches high in the fork and cyan in the water. Suppress the volume to check that each original abdomen remains visible.",
+"cheaper_fallback": "Flashes without shared illumination",
+"mood": "Dreamlike",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Emissive",
+"palette": [
+"#1b2721",
+"#3f5331",
+"#87a153",
+"#7ed7c6",
+"#4f8b8d"
+],
+"tags": [
+"fireflies",
+"glowworms",
+"bioluminescence",
+"swarm",
+"night",
+"forest",
+"irradiance",
+"reflection",
+"stream",
+"synchronisation"
+]
+}

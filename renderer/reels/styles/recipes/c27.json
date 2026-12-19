@@ -1,0 +1,35 @@
+{
+"id": "c27",
+"source": "cpp-3d-styles #27",
+"style": "Moonlit brocade",
+"example": "Orange lanterns float across a full moon between folds of red fabric patterned with flowers.",
+"look": "Moonlight catches billowing embroidered hems before floating lanterns fill the gap.",
+"mechanism": "Integrate a travelling bend across each width of silk and pin its inner seam until the gust reaches it. Stitch the flowers in fabric coordinates and vary dye, sheen and transmitted moonlight with each fold.",
+"form": "Integrate folds on two 89 by 579 grids, each 47 units long. Stagger the inner hems in depth as the gust passes.",
+"surface": "Pin floral motifs and border diamonds in cloth coordinates so their projected spacing changes with each fold.",
+"optics_and_light": "Combine transmitted moonlight with warm local pools from lanterns and tilt from 10 to 55.4 degrees.",
+"timing": "Ease the opening from 38% to 72%, offsetting local time by 0.012 per length unit to propagate the gust.",
+"quality_check": "Trace a gold diamond beside the moon. If it slides over the crest, sample embroidery before bending the cloth.",
+"cheaper_fallback": "Silk without transmission or sheen",
+"mood": "Dreamlike",
+"scale": "Street",
+"camera": "Tilt",
+"movement": "Reveal",
+"light": "Transmitted",
+"palette": [
+"#a61f25",
+"#601921",
+"#3f4058",
+"#d68639",
+"#e5eae8"
+],
+"tags": [
+"silk",
+"embroidery",
+"moon",
+"lanterns",
+"festival",
+"canopy",
+"cloth"
+]
+}

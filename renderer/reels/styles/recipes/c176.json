@@ -1,0 +1,38 @@
+{
+"id": "c176",
+"source": "cpp-3d-styles #176",
+"style": "Art Deco",
+"example": "A glossy black stage reflects a seated organist surrounded by a fan of golden pipes.",
+"look": "An ascending terraced skyline splits into radial brass ranks that reach just as far down through black lacquer.",
+"mechanism": "Pair stepped ranks of speaking pipes with a second rank splaying behind them. Carry the chevron grilles up on the lifts and clip the pipes at floor level before rendering their reflection.",
+"form": "Build two ranks on either side. Step 14 pipes towards a high centre and open a second bank of 17 per side at 0.072 radian intervals.",
+"surface": "Use dark mouth slots and triangular lips to break each pipe. Sweep paired vertical highlights across the brass and keep chevron recesses black.",
+"optics_and_light": "Cut the moving ranks at floor level and reflect the camera through that plane. Blur the reflection by one pixel and mix in warm lacquer.",
+"timing": "Drop the pedal over frames 14 to 20. Open the fan from 36 to 101 and let the five crown pipes finish rising on 104.",
+"quality_check": "The centreline should bisect both the raised arms and the reflected pipe crown. If the floor halves split, clip the geometry before reflecting.",
+"cheaper_fallback": "Level ranks without sunburst",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#250e19",
+"#3c271f",
+"#5c4029",
+"#7c5c37",
+"#ab874b"
+],
+"tags": [
+"Art Deco",
+"Style Moderne",
+"theatre organ",
+"sunburst",
+"chevron",
+"brass fluting",
+"black lacquer",
+"mirrored stage",
+"pedal",
+"organist"
+]
+}

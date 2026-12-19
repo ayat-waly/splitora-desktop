@@ -1,0 +1,38 @@
+{
+"id": "c184",
+"source": "cpp-3d-styles #184",
+"style": "A shield of turning bees",
+"example": "A large hornet with brown wings hovers beside a golden honeycomb crowded with rows of striped bees.",
+"look": "The same crowd changes from bronze stripes to a dark raised crescent as the sign of alarm passes.",
+"mechanism": "Propagate activation through occupied sites on a sagging comb. Roll each abdomen out toward the lens to expose a dark belly while the feet remain on the wax.",
+"form": "Place a thorax at each occupied site on a curved hexagonal wall. Connect only neighbours within 0.674 units, leaving open cells around the leak.",
+"surface": "Stripe each abdomen in its own coordinates and keep its underside nearly black. Combed hairs on the stationary thorax help anchor the turn.",
+"optics_and_light": "Arc the camera round the comb so the raised profiles of the second wave sit against a brighter patch of wax.",
+"timing": "Propagate arrival times by shortest paths. Flip up to 2.614 radians over seven frames and send a weaker echo 45 frames later.",
+"quality_check": "Check for two fronts bending round the uncovered wax. A dark band travelling straight through the gap indicates excessive connection range.",
+"cheaper_fallback": "Resting abdomen angles",
+"mood": "Tense",
+"scale": "Macro",
+"camera": "Orbit",
+"movement": "Turn",
+"light": "Daylight",
+"palette": [
+"#52301b",
+"#241a20",
+"#814f25",
+"#664c65",
+"#bb8235"
+],
+"tags": [
+"bees",
+"hornet",
+"shimmering",
+"defence",
+"swarm",
+"honeycomb",
+"honey",
+"crowd wave",
+"abdomen",
+"insects"
+]
+}

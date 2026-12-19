@@ -1,0 +1,38 @@
+{
+"id": "c127",
+"source": "cpp-3d-styles #127",
+"style": "Constructivism",
+"example": "Two workers hold ropes attached to a black steel letter Ж beneath a steam train on a red bridge.",
+"look": "A black letter seats between red girders while grainy silver figures haul on the diagonals.",
+"mechanism": "Rivet a load-bearing Cyrillic letter from black channel sections. Cant the horizon and drive the monochrome figures into vermilion diagonals against the warm stock.",
+"form": "Make type structural. Weld each of six terminals to a bearing, carrying the same 0.331 unit channel along the four oblique strokes.",
+"surface": "Separate figures and engine onto a high-contrast grey plate with crossed screen dots in the midtones. Keep the red flanges solid over warm paper grain.",
+"optics_and_light": "Cant the lens 14 to 19 degrees. Pull back and look up from below the deck to preserve open paper around the workers.",
+"timing": "Damp the swing by frame 69 and shake the bearings. Drop the tag lines with the lost tension and clear the crane before the load crosses.",
+"quality_check": "A single black Ж should be readable under the wheels. If it merges into the train, open a red gap across the six bearings.",
+"cheaper_fallback": "Rectangular lattice panel",
+"mood": "Kinetic",
+"scale": "Monumental",
+"camera": "Pull back",
+"movement": "Assembly",
+"light": "Daylight",
+"palette": [
+"#ecd9b2",
+"#252120",
+"#a52a19",
+"#d42713",
+"#7c7063"
+],
+"tags": [
+"Constructivism",
+"Russian Constructivism",
+"photomontage",
+"Cyrillic",
+"typography",
+"vermilion",
+"industrial poster",
+"riggers",
+"steel bridge",
+"freight train"
+]
+}

@@ -1,0 +1,37 @@
+{
+"id": "c495",
+"source": "cpp-3d-styles #495",
+"style": "Photo booth portraiture",
+"example": "A hand holds a photo booth strip showing two friends laughing and a final frame of bare curtains.",
+"look": "Four square portraits catch the same velvet folds behind two laughing faces, one face and finally no faces at all.",
+"mechanism": "Expose the same booth through a fixed frontal lens at each burst, preserving the moving shadows on the velvet. Wrap the four exposures around a continuous curling strip pulled between two chrome rollers.",
+"form": "Trap the sitters between a shallow stool and a high shelf. Let one shoulder drive the other off balance.",
+"surface": "Fit four 315-pixel square exposures inside cream margins. Curl the continuous strip from a roller to a fingertip as the draw reaches 341 mm.",
+"optics_and_light": "Render a second view through a fixed 2.15 focal multiplier for every exposure. Cast hard shadows back onto pleated velvet.",
+"timing": "Flash on frames 10, 35, 61 and 88. Delay the off-balance sitter by six frames to catch a different silhouette every time.",
+"quality_check": "Follow the pleats through all four portraits. If the final cell still has a pair of faces, verify the exposure index per cell.",
+"cheaper_fallback": "Repeat the first portrait",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Gesture",
+"light": "Studio",
+"palette": [
+"#132631",
+"#5b494c",
+"#a1aa9c",
+"#ad5336",
+"#efed66"
+],
+"tags": [
+"photobooth strip",
+"automatic portrait photography",
+"four-frame photo strip",
+"photo booth",
+"friends",
+"flash photography",
+"velvet curtain",
+"portraits",
+"chrome rollers"
+]
+}

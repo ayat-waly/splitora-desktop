@@ -1,0 +1,27 @@
+{
+"id": "e-intuitive-3d-physics",
+"source": "explainer-video/intuitive-3d-physics",
+"style": "Intuitive 3D Physics",
+"tagline": "Follow the red arrows around a gold circuit, then look inside the transistor to see what sets the electrons in motion.",
+"best_for": [
+"Transistors and circuits",
+"Electric fields and charge transport",
+"Vector diagrams in three dimensions"
+],
+"palette": [
+"#000000",
+"#FFCA22",
+"#FF1018",
+"#173DFF",
+"#28ED42",
+"#75E5FF"
+],
+"techniques": [
+"Three.js",
+"Orthographic camera",
+"Phong shading",
+"Electric field vectors",
+"Canvas 2D labels"
+],
+"art_direction": "# 138 · Intuitive 3D Physics / 直观三维物理演示\n\nA circuit floats in black space. Turn down the green control and the red arrows disappear, even as the battery voltage holds steady. A cut through the blue transistor reveals why.\n\n## Visual direction\n\n- **Camera** — Follow the stepped, three-quarter view in the supplied Physics Videos by Eugene Khutoryansky thumbnail. Orbit slowly with an orthographic lens. Keep the supply on the right and the gate control on the left. In portrait, stretch the vertical branches and move the explanation above the apparatus.\n- **Materials** — Use polished gold strips, a cobalt schematic symbol and a striped cylindrical battery. Narrow highlights on the arrow shafts and darker bevels on the metal make depth legible against pure black.\n- **Notation** — Red arrows follow conventional current. A green double arrow spans the battery terminals. In the enlarged section, green vectors point from the positive gate toward the silicon. Blue electrons drift against the red arrows. Spacing, speed and field strength are qualitative.\n- **Type** — Set short italic labels next to their objects, with a bright face and a colored edge. Keep the explanation in plain light gray. Leave the black around the lettering clear.\n- **Sound** — Leave room for narration over a quiet `cyber_grid` bed. Use soft clicks at control changes and short transition cues at the two cuts.\n\n## Demonstration · 24 seconds at 30 fps\n\n| Time | Action |\n| --- | --- |\n| 0–5.5 s | Trace the conducting loop. Lower the gate voltage until the drain current stops. |\n| 5.5–9 s | Enlarge the MOSFET. Separate its gate and insulating layer from the silicon for inspection. |\n| 9–13 s | Raise the gate voltage. The field draws electrons toward the surface. |\n| 13–18.5 s | Follow the channel from source to drain and compare electron drift with conventional current. |\n| 18.5–24 s | Return to the same supply voltage. Raise the control and watch the drain current increase. |"
+}

@@ -1,0 +1,35 @@
+{
+"id": "c30",
+"source": "cpp-3d-styles #30",
+"style": "Broken gilt",
+"example": "A gold arrowhead points straight at the tail of a red arrow with striped orange and black feathers.",
+"look": "A gold point opens lacquered wood into curling feathered strips.",
+"mechanism": "Put leaf seams and hammered facets beneath a moving warm reflection. Bend each strip of the original shaft around the advancing point, then release it with its curved feather barbs intact.",
+"form": "Partition the shaft lengthwise and carry feather barbs on the same bending strips as the split advances.",
+"surface": "Warp foil seams by wrinkles and grit, reducing brightness by up to 26% along the joints.",
+"optics_and_light": "Reflect a broad window in the lacquer. Put a dark reflection under the point between the bright bevel and the gold collar.",
+"timing": "Strike at frame 47 and stop at 98, tracking the point down a shaft 0.75 units long.",
+"quality_check": "Watch the collar open around the point. If the feather slides across the cut, bind its root to the strip.",
+"cheaper_fallback": "Even foil without window reflections",
+"mood": "Tense",
+"scale": "Macro",
+"camera": "Track",
+"movement": "Rupture",
+"light": "Reflected",
+"palette": [
+"#795d2b",
+"#434728",
+"#1e2a1d",
+"#dc461a",
+"#952911"
+],
+"tags": [
+"gold leaf",
+"lacquer",
+"archery",
+"arrow",
+"feather",
+"splinters",
+"gilding"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c357",
+"source": "cpp-3d-styles #357",
+"style": "Oil streaks on a hull",
+"example": "A grey fin with an orange tip rises from a curved strip of polished metal surrounded by amber oil.",
+"look": "A bright, forked track in a wet surface makes the flow around a rising obstacle visible.",
+"mechanism": "Transport oil volume and tracer mass over a convex surface in a prescribed shear field. Divert flow from the fin and absorb reflected light in proportion to the remaining coating.",
+"form": "Weight thickness by the local area of a curved hull on a 496 by 192 grid. Leave a sheltered strip behind the fin.",
+"surface": "Send each cell’s oil and tracer mass to four neighbours in four substeps per frame. Keep incoming tracer variations at the upstream edge.",
+"optics_and_light": "Raise the wet surface by 0.009 per thickness unit. Apply stronger blue than red absorption so the steel reads cool inside the track.",
+"timing": "Raise the fin over frames 18–61. Delay the downstream change by 20 frames per unit so the clearing travels along the skin.",
+"quality_check": "Look for a bright fork with oil still between the arms. If it clears everywhere at once, check the downstream delay.",
+"cheaper_fallback": "Frozen oil transport",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Flow",
+"light": "Reflected",
+"palette": [
+"#1c2d39",
+"#6c3b23",
+"#8497a3",
+"#be633d",
+"#c0af93"
+],
+"tags": [
+"oil film",
+"wall shear",
+"streaks",
+"viscosity",
+"aerodynamics",
+"fin",
+"hull",
+"amber",
+"metal",
+"boundary layer"
+]
+}

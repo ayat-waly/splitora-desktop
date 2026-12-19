@@ -1,0 +1,38 @@
+{
+"id": "c333",
+"source": "cpp-3d-styles #333",
+"style": "Renaissance",
+"example": "A mason in puffed red sleeves leans towards the huge carved eye of a white marble head.",
+"look": "Converging arches pass the eye to two profiles modelled in the same softly joined passages of light.",
+"mechanism": "Build an axial loggia with nested semicircular arches over a tiled vanishing grid. Model the closing triangle in a shared sequence of earth shadow, warm half-light and lead white, carrying blue air into the far bays.",
+"form": "Set columns 3380 units apart in depth. Echo their intervals at floor level and close the diagonal of two braced bodies against that axis.",
+"surface": "Lay a warm earth shadow beneath every material. Glaze through the half-light into lead white and rub back hard edges with two sizes of soft brush.",
+"optics_and_light": "Move 1120 units along the tiled axis. Save a further 2320 units of travel for the paired profiles after the load stops.",
+"timing": "Close the fingers over separate irons by frame 67. Drop the hips 252 units under the swing and delay the answering gaze until frame 83.",
+"quality_check": "Read the carved iris opposite the living eye, above both clenched hands. Keep the distant arch quieter than the two profiles.",
+"cheaper_fallback": "Crisp local diffuse shading",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Push in",
+"movement": "Balance",
+"light": "Daylight",
+"palette": [
+"#a48369",
+"#e9c296",
+"#684e3c",
+"#a1341f",
+"#9ca6a0"
+],
+"tags": [
+"High Renaissance",
+"Italian Renaissance",
+"sfumato",
+"linear perspective",
+"aerial perspective",
+"sculpture",
+"marble",
+"mason",
+"cloister",
+"laurel"
+]
+}

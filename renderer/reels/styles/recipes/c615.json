@@ -1,0 +1,38 @@
+{
+"id": "c615",
+"source": "cpp-3d-styles #615",
+"style": "Aerial wildlife tracking",
+"example": "A scarlet macaw banks over the rainforest and glides between waterfalls above a turquoise gorge.",
+"look": "A wide lens flies beside the animal and slips behind it as a gorge opens below. Nearby treetops rush past while distant ridges shift slowly through haze.",
+"mechanism": "A wide lens flies beside the animal and slips behind it as a gorge opens below. Nearby treetops rush past while distant ridges shift slowly through haze.",
+"form": "Build the route through a three-dimensional valley with different heights of canopy, cliff ledges and cataracts. Fan individual primary feathers from a wrist that follows the elbow on each beat.",
+"surface": "Shade the overlapping vanes, soften distant ridges by range and concentrate the spray where each sheet of water strikes the river.",
+"optics_and_light": "Follow the flight path with a changing lateral offset and a small fraction of the bank angle. Reproject the landscape over the shutter and sample the moving feathers separately.",
+"timing": "Start alongside the bird on a run of wingbeats. Pull over its shoulder on the descent, pass the falling water on a bank and let the wings open out for the final glide.",
+"quality_check": "Compare a nearby branch with the far wall throughout the bank. Check that both wing tips clear the frame and the head stays sharp when the feathers blur.",
+"cheaper_fallback": "The bird crosses a stationary view of the gorge",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Daylight",
+"palette": [
+"#4b5c4b",
+"#92a9a1",
+"#56723c",
+"#284572",
+"#b43e21"
+],
+"tags": [
+"aerial tracking",
+"parallax",
+"macaw",
+"rainforest",
+"waterfalls",
+"river gorge",
+"wing beats",
+"flight feathers",
+"spray",
+"motion blur"
+]
+}

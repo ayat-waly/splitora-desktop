@@ -1,0 +1,37 @@
+{
+"id": "c336",
+"source": "cpp-3d-styles #336",
+"style": "Wind tunnel comb",
+"example": "White smoke trails bend around a yellow wing and curl into a tight spiral behind its orange flap.",
+"look": "Eleven parallel wisps keep their origins in view while the lower sheet rolls into a single coil.",
+"mechanism": "Advect five soft strands per injector around the cambered section and moving flap. Integrate their angular velocity about a downstream core and accumulate their density against the tunnel depth.",
+"form": "Give the wing and flap their own thickness functions. Correct each near-wall streamline against the moving sections before integrating the wake.",
+"surface": "Emit five strands per nozzle. Carry the density modulation downstream at 0.088 units per frame and subdivide stretched segments before deposition.",
+"optics_and_light": "Clip the volume at the model depth. Map summed density to opacity exponentially so overlapping wisps retain separation.",
+"timing": "Pitch the flap across frames 37–57. Start integrating the downstream angular rate after frame 51 and let its core move away.",
+"quality_check": "The wake should already have a dark eye. If the core fills solid, reduce the contribution of the most stretched segments.",
+"cheaper_fallback": "Attached flow through the wake",
+"mood": "Kinetic",
+"scale": "Room",
+"camera": "Track",
+"movement": "Flow",
+"light": "Studio",
+"palette": [
+"#172736",
+"#384c62",
+"#627991",
+"#97aabb",
+"#c29136"
+],
+"tags": [
+"wind tunnel",
+"streamlines",
+"smoke trails",
+"aerodynamics",
+"flow separation",
+"airfoil",
+"flap",
+"vortex",
+"downforce"
+]
+}

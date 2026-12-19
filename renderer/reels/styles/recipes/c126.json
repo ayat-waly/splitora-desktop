@@ -1,0 +1,38 @@
+{
+"id": "c126",
+"source": "cpp-3d-styles #126",
+"style": "Time as altitude",
+"example": "Two skaters in short flared dresses glide beneath intertwined spirals of red and blue light.",
+"look": "Two blade marks climb through the roof of their duet, preserving the narrow instant of contact.",
+"mechanism": "Sample the blade contact path three times per frame and raise older sections by elapsed time. Extend a ruled ribbon along the edges and mirror the performance beneath scratched ice.",
+"form": "Evaluate the supporting foot on a shared curve. Offset paired edges along the local side vector by 0.147 m and join adjacent samples.",
+"surface": "Use a faint sheet with solid bright rims and fine cross ribs. Dim the entire sheet over skin and costume at depth crossings.",
+"optics_and_light": "Orbit down from above the rink. Reflect the actual meshes below a mottled ice plane, fading the return at steep sight lines.",
+"timing": "Raise the trace 0.0268 m per elapsed frame. Tighten the orbit between frames 14 and 62, then increase angular speed through the clasp.",
+"quality_check": "The waist should hang above two separated skaters. If the dancers disappear behind the helix, apply the opacity mask to the rims as well.",
+"cheaper_fallback": "Tracks stay on the ice",
+"mood": "Elegant",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Turn",
+"light": "Reflected",
+"palette": [
+"#0c192a",
+"#2c4760",
+"#44bdd8",
+"#87696a",
+"#d85a4d"
+],
+"tags": [
+"time axis",
+"trajectory",
+"figure skating",
+"ice",
+"pair",
+"helix",
+"dance",
+"ribbons",
+"reflection",
+"sports"
+]
+}

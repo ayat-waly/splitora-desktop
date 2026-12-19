@@ -1,0 +1,37 @@
+{
+"id": "c216",
+"source": "cpp-3d-styles #216",
+"style": "Split bamboo thunder",
+"example": "An acrobat in red balances with one foot on each half of a split bamboo stalk.",
+"look": "Two curling rims carry a dancer’s weight while the split runs down a hollow stem and stops at a swollen joint.",
+"mechanism": "Drive the fracture down to the first node and bend the two halves as circular arcs of constant length. Pin each shoe to a different rim and solve both knees from the moving footholds.",
+"form": "Use two half cylinders around a 37 mm radius. Vary wall thickness around the circumference and thicken it near each fibrous diaphragm.",
+"surface": "Map streaks in circumferential distance and stem height. Grow uneven fibres from both broken edges as the tip passes.",
+"optics_and_light": "Place a gold rim light behind the stalk. Frame the first node and the raised hands together once the split opens.",
+"timing": "Advance the crack 172 mm from frames 72 to 87. Bend each half along a circular arc and attach the ankles before solving the knees.",
+"quality_check": "Magnify the split from the ballet slippers to the first bamboo node. The fibres should end there. If the feet skate, derive their position from each half’s rotated top section.",
+"cheaper_fallback": "Smooth tubes with square edges",
+"mood": "Tense",
+"scale": "Landscape",
+"camera": "Follow",
+"movement": "Balance",
+"light": "Sunset",
+"palette": [
+"#4a6e63",
+"#ebd794",
+"#86855b",
+"#662524",
+"#a83523"
+],
+"tags": [
+"bamboo",
+"split cane",
+"internodes",
+"fibres",
+"acrobat",
+"balance",
+"fracture",
+"inverse kinematics",
+"dancer"
+]
+}

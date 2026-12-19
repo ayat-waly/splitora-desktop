@@ -1,0 +1,40 @@
+{
+"id": "c581",
+"source": "cpp-3d-styles #581",
+"style": "Rotating polariser",
+"example": "A break in the reflected canopy reveals a red and white koi, then gold leaves fill the pond again.",
+"look": "The lens turns through a half circle. A reflected canopy thins to a veil and builds back up while a lily on the surface keeps its full colour.",
+"mechanism": "The lens turns through a half circle. A reflected canopy thins to a veil and builds back up while a lily on the surface keeps its full colour.",
+"form": "Model the swimmer, gravel bed, floating leaves and trees at four separate depths. Let the tail trace a larger arc than the head and the long fins trail each turn.",
+"surface": "Bend the submerged view through the waterline. Ripple the reflected tree with the same surface slopes and leave a soft swimming shadow on the stones.",
+"optics_and_light": "Look down about 37 degrees from horizontal. Project the filter axis onto each ray and weight the two Fresnel reflectances by the squared components along and across its plane of incidence.",
+"timing": "Track the fish almost at its swimming speed. Reach the clearest angle after two and a half seconds, dwell for a second, then complete the turn.",
+"quality_check": "Watch the white petals, the fish and the sky at once. The petals should hold steady while the sky recedes unevenly across the ripples and the fish becomes easy to see.",
+"cheaper_fallback": "Hold the filter parallel to the reflected glare",
+"mood": "Quiet",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#314240",
+"#7f5f40",
+"#467436",
+"#5e98a8",
+"#b7ad9c"
+],
+"tags": [
+"polariser",
+"polarization",
+"koi",
+"clear water",
+"glare",
+"water lily",
+"refraction",
+"reflections",
+"optical filter",
+"autumn",
+"maple",
+"ripples"
+]
+}

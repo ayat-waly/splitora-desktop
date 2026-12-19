@@ -1,0 +1,37 @@
+{
+"id": "c282",
+"source": "cpp-3d-styles #282",
+"style": "Hair ice on black alder",
+"example": "Fine white strands of ice curl around a loose chip of bark beneath a mossy branch.",
+"look": "Hundreds of lit curves merge into a white lock that separates into individual threads at its tips.",
+"mechanism": "Extrude a circular sweep at each pore, varying its curvature slowly across the branch. Integrate fine projected widths and light each thread by its tangent.",
+"form": "Seed 30 bands of pores across the substrate. Sweep tilted arcs with local noise shared between neighbours and vary radius across each bundle.",
+"surface": "Project the width of each thread and integrate coverage along the longer screen axis. Taper its final eighth and darken its root.",
+"optics_and_light": "A grazing key catches tangents perpendicular to the half vector. Focus moves from the wood to the loosening flake.",
+"timing": "Extend a fixed arc in 0.1 radian steps with a fractional tip. Let the trapped object tilt before it falls at frame 100.",
+"quality_check": "The arch should sweep beneath the bark chip in one stroke. If individual tips look dashed, exclude the distant background from their focus estimate.",
+"cheaper_fallback": "Independent curl at each pore",
+"mood": "Quiet",
+"scale": "Macro",
+"camera": "Pull back",
+"movement": "Growth",
+"light": "Backlit",
+"palette": [
+"#415f5b",
+"#a5c4d4",
+"#646d4d",
+"#402f28",
+"#955e37"
+],
+"tags": [
+"hair ice",
+"frost",
+"ice needles",
+"bark",
+"alder",
+"winter",
+"fibres",
+"time lapse",
+"forest"
+]
+}

@@ -1,0 +1,36 @@
+{
+"id": "c67",
+"source": "cpp-3d-styles #67",
+"style": "Fissured limestone",
+"example": "A grey pigeon spreads its wings above a stone head with glowing eyes and bright gold cracks.",
+"look": "A branching incandescent fracture wakes a weathered stone head.",
+"mechanism": "Carve the lids, laurels and beard in pitted stone. Start a branching fracture at the beak, throw chips off the moving sculpture and let the hot edges cool after the eyes open.",
+"form": "Build separate carved locks, eyelids and laurel leaves and start branching segments beneath a small intruder.",
+"surface": "Transform stone samples into skull coordinates before adding multiscale pits, olive lichen and a shared fracture field.",
+"optics_and_light": "Darken the crack bed by up to 87% before adding orange heat and separate light around the sockets.",
+"timing": "Plant each foot on a separate ridge. Open the lids over 64–72 and raise eye fire over 66–78. Catch the feather on the nose at 130.",
+"quality_check": "Trace a branch across the brow. If it slips as the head turns, sample the fracture after applying the inverse skull transform.",
+"cheaper_fallback": "Plain statue without heat or chips",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Rupture",
+"light": "Emissive",
+"palette": [
+"#6d7665",
+"#3b4438",
+"#4a7079",
+"#9b9474",
+"#d1ab51"
+],
+"tags": [
+"stone",
+"bust",
+"pigeon",
+"statue",
+"fracture",
+"glow",
+"lichen",
+"feather"
+]
+}

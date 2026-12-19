@@ -1,0 +1,38 @@
+{
+"id": "c431",
+"source": "cpp-3d-styles #431",
+"style": "Reflected colour painting",
+"example": "A roll of bright red carpet lies before a queue of formally dressed guests behind velvet ropes.",
+"look": "A travelling band of warm underlight shows who has noticed the approaching guest.",
+"mechanism": "Integrate the rolling carpet as sixteen patches, then split the projected colour into three painted values on the cheeks, gloves and collars. Turn each hand independently to catch and lose the light.",
+"form": "Space varied profiles 637 mm apart alongside the strip. Rotate the wrist and each finger joint separately so the light rolls across them.",
+"surface": "Paint the canopy in violet. Divide reflected scarlet into three levels on cheeks, coat folds and the undersides of fingers.",
+"optics_and_light": "Integrate an 8 by 2 grid of projected areas across a strip 1900 mm wide. Favour downward normals to keep the coats legible.",
+"timing": "Delay one turn until 51% of the shot. During the wave, offset neighbouring fingers by 1.06 radians so their highlights arrive separately.",
+"quality_check": "The first cheeks glow while the last three faces stay violet. Cut the return on upward normals if it floods the hats.",
+"cheaper_fallback": "Direct canopy light alone",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#221c3b",
+"#563d6d",
+"#f62f39",
+"#9d8688",
+"#9e495e"
+],
+"tags": [
+"reflected light",
+"colour bleed",
+"bounce light",
+"red carpet",
+"theatre",
+"premiere",
+"gouache",
+"monocle",
+"wave",
+"violet"
+]
+}

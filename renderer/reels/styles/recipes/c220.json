@@ -1,0 +1,38 @@
+{
+"id": "c220",
+"source": "cpp-3d-styles #220",
+"style": "Stolen depth",
+"example": "A giant in a red cap watches a small man pull an orange cord from his coat.",
+"look": "A loop of cord runs between two coats. Every ridge stripped from the broad chest pads the smaller waist.",
+"mechanism": "Balance the vertical length of raised ribs on two fitted jackets against the measured braid passing through the thief’s hands. Seat buttons and fibres on the changing pile.",
+"form": "Match total vertical rib length across fitted shells. Here 24 ribs of 276 units trade for 36 of 184, less the braid in transit.",
+"surface": "Use ten mesh cells across each rib. Radially displace the cloth, then attach fibres, trim and buttons to the displaced points.",
+"optics_and_light": "Set a warm key high in front and a cool fill across the grooves. Soften the carriage windows beyond 1,456 units of camera depth.",
+"timing": "Measure the braid in 120 segments before swelling the receiving jacket. Slow both hands around frame 69 for the exchanged glance.",
+"quality_check": "Both hems should carry pile with bare weave above. If the smaller coat swells early, subtract the loop length before displacing its surface.",
+"cheaper_fallback": "All ribs stay on the giant",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Transformation",
+"light": "Chiaroscuro",
+"palette": [
+"#305062",
+"#662e2b",
+"#331c23",
+"#e48342",
+"#a93529"
+],
+"tags": [
+"corduroy",
+"pile",
+"ribbed fabric",
+"displacement",
+"braid",
+"tailoring",
+"theft",
+"giant",
+"pickpocket",
+"thread"
+]
+}

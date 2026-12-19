@@ -1,0 +1,39 @@
+{
+"id": "c606",
+"source": "cpp-3d-styles #606",
+"style": "Gond animal painting",
+"example": "A stag takes a step and lifts its head. Leaves in four colours open along its antlers, from the ears to the furthest twigs.",
+"look": "Trains of seeds and short strokes follow each form. The same marks change scale and direction as the animal turns into a tree in leaf.",
+"mechanism": "Trains of seeds and short strokes follow each form. The same marks change scale and direction as the animal turns into a tree in leaf.",
+"form": "Sweep the torso, neck and jointed legs along separate curves. Grow both branches from the turning skull and open leaves towards the light in staggered groups.",
+"surface": "Carry a rolling stripe of round ivory seeds across the flank. Turn the shorter marks around the limbs and divide each leaf with a central vein.",
+"optics_and_light": "Hold the painted contours in a narrow range of values. Use the camera move to separate the paired legs, ears and branches against warm paper.",
+"timing": "Set the leading hoof down as the head comes up. Let the first leaves open close to the ears and the last ones turn outwards beyond the tail.",
+"quality_check": "Pause with one ear against a branch. The marks on each should follow its own direction all the way to the overlap.",
+"cheaper_fallback": "Uniform dots across every surface",
+"mood": "Dreamlike",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Growth",
+"light": "Daylight",
+"palette": [
+"#f7eed4",
+"#61958a",
+"#4a687f",
+"#aa623d",
+"#daa74a"
+],
+"tags": [
+"Gond",
+"India",
+"Madhya Pradesh",
+"stag",
+"antlers",
+"animal painting",
+"tree",
+"leaves",
+"dashes",
+"dots",
+"pattern"
+]
+}

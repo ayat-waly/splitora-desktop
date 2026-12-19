@@ -1,0 +1,38 @@
+{
+"id": "c485",
+"source": "cpp-3d-styles #485",
+"style": "Tide marks above the desert",
+"example": "Pale horizontal bands run across a red rock arch spanning a narrow stretch of turquoise water.",
+"look": "The lake leaves horizontal white lines that count its pauses across both ends of an emerging arch.",
+"mechanism": "Clip a vaulted sandstone mesh at a descending plane and render its exposed faces again in reflection. Keep the last wet time and accumulated mineral deposit for each height on the rock.",
+"form": "Build a single vault with a dipping top and a separate underside. Start the water at 5.738 units above a channel cut through the terraces.",
+"surface": "Accumulate salts at 0.002 unit height intervals. Offset the lookup by small surface grooves and prolong dampness in the recesses.",
+"optics_and_light": "Sink the lens from 11.42 to 2.50 units while circling the rock. Clip submerged triangles before taking the reflection.",
+"timing": "Drop in four bursts with pauses between. Keep freshly exposed stone dark for up to 28% of the move and let the salt dry bright.",
+"quality_check": "Find three pale bands stacked above the retreating lake. If they drift, index their history by rock height and sample the live plane separately.",
+"cheaper_fallback": "Stone dries clean on emergence",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Orbit",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#6b453a",
+"#c8815d",
+"#6b96ab",
+"#d0c0b0",
+"#567d6f"
+],
+"tags": [
+"desert",
+"sandstone",
+"arch",
+"mineral deposits",
+"time lapse",
+"drought",
+"lake",
+"reflection",
+"geology",
+"waterline"
+]
+}

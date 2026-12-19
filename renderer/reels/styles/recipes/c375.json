@@ -1,0 +1,38 @@
+{
+"id": "c375",
+"source": "cpp-3d-styles #375",
+"style": "Surrealism",
+"example": "A crocodile’s amber eye and tiny pointed teeth emerge from the grain of wooden planks.",
+"look": "An amber eye opens inside the rubbed growth rings and the wood carries those same rings away across the lake.",
+"mechanism": "Rub graphite over the same grain relief on the deck and the resting animal. Keep those coordinates attached to every moving fibre and open a glass eye inside the growth rings.",
+"form": "Project the sleeping mesh from above into a 2432 by 1408 stencil. Extrude the whole outline down 185 mm, preserving the spaces between the toes.",
+"surface": "Store each vertex’s resting deck coordinates. Press graphite onto raised fibres, curving 72 grain cycles per metre into rings around the eyelids.",
+"optics_and_light": "Focus across the eye at first. Widen from about half a metre to 5.7 metres before the animal leaves the deck.",
+"timing": "Open the two lids between 12% and 28% of the shot. Pass the first breath from head to tail before applying any forward thrust.",
+"quality_check": "The ridges must still carry the jetty’s timber. If the lines slide across the tail, sample the resting coordinates before bending the spine.",
+"cheaper_fallback": "Ordinary scales against rubbed timber",
+"mood": "Eerie",
+"scale": "Macro",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#b19f83",
+"#736858",
+"#36332d",
+"#d59943",
+"#755223"
+],
+"tags": [
+"Surrealism",
+"surrealist frottage",
+"oneiric painting",
+"wood grain",
+"graphite rubbing",
+"amber eye",
+"crocodile",
+"jetty",
+"water",
+"negative space"
+]
+}

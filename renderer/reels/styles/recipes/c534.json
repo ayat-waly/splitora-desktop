@@ -1,0 +1,38 @@
+{
+"id": "c534",
+"source": "cpp-3d-styles #534",
+"style": "One-bit ordered dithering",
+"example": "A lighthouse sweeps a row of puffins. Two duck in time and the third waits until the beam catches its face.",
+"look": "Every dot is ivory or midnight. An eight by eight threshold screen turns the rotating shaft of light into a procession of increasingly dense chequers.",
+"mechanism": "Every dot is ivory or midnight. An eight by eight threshold screen turns the rotating shaft of light into a procession of increasingly dense chequers.",
+"form": "Build a tapered tower on the far side of a water plane. Give each bird a pivoting body, planted toes, an independent head and a banded horn bill.",
+"surface": "Light the solid forms in greyscale. Average each group of four samples, compare it with a fixed Bayer threshold and print a single two-pixel square in one ink.",
+"optics_and_light": "Intersect the camera ray with a rotating cone in the mist and stop the integral at the nearest surface. Reserve the darkest ink for eyes and mantle feathers.",
+"timing": "Set the first two crouches just ahead of the passing light. Give the last bird an extra half beat upright in the glare before it tucks its head.",
+"quality_check": "Step through the lit cheeks. Eyes should survive the brightest pass and the chequer pattern should stay still as the cone moves through it.",
+"cheaper_fallback": "Continuous grey shading in the mist",
+"mood": "Mischievous",
+"scale": "Landscape",
+"camera": "Locked",
+"movement": "Gesture",
+"light": "Night",
+"palette": [
+"#0c131a",
+"#444949",
+"#747771",
+"#a2a398",
+"#21272b"
+],
+"tags": [
+"one bit",
+"Bayer matrix",
+"puffins",
+"seabirds",
+"lighthouse",
+"beam",
+"two inks",
+"pixel art",
+"fog",
+"dither"
+]
+}

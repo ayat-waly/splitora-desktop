@@ -1,0 +1,38 @@
+{
+"id": "c452",
+"source": "cpp-3d-styles #452",
+"style": "Abstract Expressionism",
+"example": "A broad stroke of white paint loops across a tangle of black, red and turquoise lines.",
+"look": "A single thrust leaves an allover tangle of loaded, broken and almost dry lines.",
+"mechanism": "Build up shallow raised strokes in physical order. Let stored bend separate the tufts, then vary the width and height of each airborne strand as the load thins and spreads on landing.",
+"form": "Layer shallow paint ridges before the sweep. Fan 232 independently bent bristles across a ferrule and keep the tips on the surface until release.",
+"surface": "Carry pressure into the gaps between strands. Broaden the wet cross section by 76% on landing while flattening its crown.",
+"optics_and_light": "Rise from 0.483 radians above the canvas to a near vertical view. Rake a hard light across crossings to expose their order.",
+"timing": "Release between 36.4% and 57.1% of the shot. Give the tail the longest flight so it travels back across the first mark.",
+"quality_check": "Fine white strands should cross their own broad base. Narrow the middle of the thrown thread if the loop reads as a uniform ribbon.",
+"cheaper_fallback": "Uniform paint cord",
+"mood": "Kinetic",
+"scale": "Room",
+"camera": "Overhead",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#282728",
+"#505c51",
+"#937244",
+"#6f3c30",
+"#cdcaae"
+],
+"tags": [
+"action painting",
+"gestural abstraction",
+"New York School",
+"drip painting",
+"abstract expressionism",
+"bristle",
+"broom",
+"canvas",
+"impasto",
+"paint"
+]
+}

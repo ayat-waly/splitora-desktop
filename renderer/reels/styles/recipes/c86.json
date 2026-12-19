@@ -1,0 +1,37 @@
+{
+"id": "c86",
+"source": "cpp-3d-styles #86",
+"style": "Snell’s window",
+"example": "An elephant reaches its trunk down towards us through a circular opening in the leafy canopy.",
+"look": "A circle of open sky breaks into mirror fragments as a nose crosses the waterline.",
+"mechanism": "Solve the refracted position of every mesh vertex at the calm water plane, then look up that projection using wave normals and the sampled height. Switch to the reflected riverbed at the critical angle.",
+"form": "Place a camera 0.88 units below the surface. Solve the entry point for each vertex by bisecting the tangent of the ray angle.",
+"surface": "Build tangled roots and ribbon plants below the eye. Project that bed from a mirrored eye and perturb its lookup with the surface normal.",
+"optics_and_light": "Use a water index of 1.33333 and a focal length of 0.419 frame heights. Blend to full reflection near 49 degrees.",
+"timing": "Launch a pressure ring at 53.6 percent of the shot, then let the narrower ripples follow the submerged tip.",
+"quality_check": "The tusks remain in the window while the bubbles split its lower rim. If greenery fills the corners, check the refracted direction’s discriminant.",
+"cheaper_fallback": "Transmission beyond the critical angle",
+"mood": "Awe",
+"scale": "Intimate",
+"camera": "Locked",
+"movement": "Impact",
+"light": "Underwater",
+"palette": [
+"#212f22",
+"#4a4327",
+"#556126",
+"#928f61",
+"#c8d6cc"
+],
+"tags": [
+"Snell's window",
+"total internal reflection",
+"refraction",
+"elephant",
+"trunk",
+"forest",
+"water",
+"river",
+"critical angle"
+]
+}

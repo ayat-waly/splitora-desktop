@@ -1,0 +1,27 @@
+{
+"id": "e-clean-vector-explainer",
+"source": "explainer-video/clean-vector-explainer",
+"style": "Clean Vector Explainer",
+"tagline": "A tiny runner pushes a giant switch. Each morning, a colored signal traces the habit taking shape.",
+"best_for": [
+"Habit formation and behavioral science",
+"Feedback loops and control systems",
+"Visual lessons about daily routines"
+],
+"palette": [
+"#B9E6F7",
+"#162A45",
+"#FF7848",
+"#3677F6",
+"#16B994",
+"#FFF8E6"
+],
+"techniques": [
+"Canvas 2D vector cutouts",
+"Two-link inverse kinematics",
+"Three.js Bézier paths",
+"Analytical springs",
+"Multiplane parallax"
+],
+"art_direction": "# Clean Vector Explainer · 极简矢量视觉科普\n\nA white figure in a vermilion scarf leans into a switch bigger than its body. By the final shot the same switch clicks over unaided. Keep the camera side-on so the change in effort reads from the silhouette alone.\n\n## Visual language\n\n- Draw the runner with round joints, a thin midnight outline and a cool shadow on the far limbs. Let the trailing scarf show speed and direction.\n- Layer sunlit peaks, lake reflections and a dark foreground beneath a clear patch of sky. Reserve that sky for one tracked uppercase heading and one sentence.\n- Give each physical card a distinct color and shape. Orange keeps time, blue carries the stride and green smiles on landing. Keep the shallow bevels and contact shadows consistent across scales.\n- Match motion across cuts. Settle the switch with a spring, ring the bells, catch each footfall on the blue deck and light the green tile on impact.\n\n## How Compound Decisions Wire a Habit Loop\n\n| Seconds | Picture |\n| --- | --- |\n| 0–3.6 | A first shove slips. The runner braces and pushes the clock across its track. |\n| 3.6–7 | Cut in on the same dial. At seven the bells swing and a signal leaves the socket. |\n| 7–10.4 | Track the runner as the blue chevrons light underfoot. |\n| 10.4–14 | The runner leaps into sunlight and lands on a smiling green tile. |\n| 14–20.4 | The three objects form a circuit. Each pass closes the switch faster and strengthens the line. |\n| 20.4–24 | Return to the trail. The alarm now sends the runner straight into stride. |\n\nIn landscape, follow the three cards from left to right and return underneath. In portrait, follow them clockwise from the top. The path length determines signal travel within each leg. Clicks, footfalls and the landing chime sit over `bento_warm`."
+}

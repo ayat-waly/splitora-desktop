@@ -1,0 +1,34 @@
+{
+"id": "c7",
+"source": "cpp-3d-styles #7",
+"style": "Furnace halation",
+"example": "Sparks fly as a heavy black steam hammer presses down on a glowing bar of metal.",
+"look": "Two blows leave a permanent change in a luminous billet.",
+"mechanism": "Widen each cross section of the stock as the die lowers and carry the cooler crust with that section. Integrate the heat along the billet to light nearby metal, then spread the overexposure through drifting steam and a narrow red halo.",
+"form": "Drive die and stock from a shared stroke curve. Compress the section from 0.96 to 0.57 units.",
+"surface": "Carry oxide in stock coordinates and split it where the shoulder stretches. Throw more scale towards the fresh metal on the second bite.",
+"optics_and_light": "Return orange light to the press columns against cool distant windows and soften the hottest contours.",
+"timing": "Strike at frames 36 and 99 and advance the bar 1.67 units between frames 53 and 84.",
+"quality_check": "Check that the die seats against the flattened stock. Synchronise the three compression frames if daylight appears.",
+"cheaper_fallback": "No reflected heat, steam or halation",
+"mood": "Kinetic",
+"scale": "Room",
+"camera": "Track",
+"movement": "Impact",
+"light": "Emissive",
+"palette": [
+"#34393e",
+"#5b382f",
+"#4d616b",
+"#b36743",
+"#f4c462"
+],
+"tags": [
+"forge",
+"steel",
+"hammer",
+"industrial",
+"sparks",
+"halation"
+]
+}

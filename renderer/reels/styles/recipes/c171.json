@@ -1,0 +1,38 @@
+{
+"id": "c171",
+"source": "cpp-3d-styles #171",
+"style": "Needle-eye landscapes",
+"example": "A tailor in an oval frame grips two thick red ropes stretching towards snowy villages across a fjord.",
+"look": "The eye of a rising needle opens into a shop where the shoreline fits between two hands.",
+"mechanism": "Clip the workshop meshes to the projected opening of a steel needle. Send a three-strand braid through its lower lip and solve the two sets with the same lens.",
+"form": "Give the steel loop radii of 1.211 and 1.927 units. Place the second set in its moving frame and anchor each crossing strand just above the lip.",
+"surface": "Wind three 0.043-unit fibres around a darker core. Move the twist as the tailor takes in slack and keep the highlights on the polished rim.",
+"optics_and_light": "Project the loop in 108 segments and clip workshop triangles to its scanlines. Push in on the hands and pull back to recover both shores.",
+"timing": "Take up slack on frames 51 to 72. Let the wrists pull before the villages begin crossing 2.82 units each at frame 81.",
+"quality_check": "Follow both red lines from the brass rings into the hands. If the table spills onto the peaks, clip the furniture in the needle’s frame.",
+"cheaper_fallback": "An open eye onto the far shore",
+"mood": "Dreamlike",
+"scale": "Landscape",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#abcace",
+"#597a8c",
+"#e0af65",
+"#724e3f",
+"#db4439"
+],
+"tags": [
+"needle eye",
+"portal",
+"aperture",
+"forced perspective",
+"fjord",
+"islands",
+"rope",
+"tailor",
+"thread",
+"miniatures"
+]
+}

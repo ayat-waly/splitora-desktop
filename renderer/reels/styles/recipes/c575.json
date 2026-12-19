@@ -1,0 +1,39 @@
+{
+"id": "c575",
+"source": "cpp-3d-styles #575",
+"style": "Super 8 daylight reversal",
+"example": "A striped beach ball bounces past a pier and slows just as a wash of turquoise water reaches it.",
+"look": "Dense red and yellow vinyl against a turquoise sea, with pearly whites that run quickly into the shoulder. The small gate wanders slightly as the operator follows the bounce.",
+"mechanism": "Dense red and yellow vinyl against a turquoise sea, with pearly whites that run quickly into the shoulder. The small gate wanders slightly as the operator follows the bounce.",
+"form": "Stitch six curved panels onto a rotating inflatable ball. Shorten each successive flight, squash the ball at contact, then let the moving swash lift it in the shallows.",
+"surface": "Hold rich primary dyes under direct summer light. Use a short highlight roll-off, coarse clumped grain and smaller independent fluctuations in the three dye records.",
+"optics_and_light": "Use a deep field with a gentle falloff towards the corners. Track with a slight delay and reflect the spinning ball in the wet sand using a return ray.",
+"timing": "Pull each 24 fps exposure partway towards its nearest 18 fps gate position. Place the shrinking impacts at sampled instants so the beach ball really touches the surface.",
+"quality_check": "Step through the first landing. Watch the gap between the ball and its shadow close, then check that the coloured seams stay on the vinyl through the rebound.",
+"cheaper_fallback": "Clean stabilised video with even cadence",
+"mood": "Playful",
+"scale": "Landscape",
+"camera": "Handheld",
+"movement": "Impact",
+"light": "Daylight",
+"palette": [
+"#b9c1bb",
+"#669fb1",
+"#b49967",
+"#3d998d",
+"#e63c1d"
+],
+"tags": [
+"Super 8",
+"reversal",
+"home movie",
+"beach ball",
+"seaside",
+"summer",
+"sand",
+"pier",
+"Ferris wheel",
+"gate weave",
+"grain"
+]
+}

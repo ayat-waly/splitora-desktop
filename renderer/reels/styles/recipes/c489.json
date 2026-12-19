@@ -1,0 +1,39 @@
+{
+"id": "c489",
+"source": "cpp-3d-styles #489",
+"style": "Cinematic anime",
+"example": "A florist offers a red poppy to a woman in round glasses leaning over a balcony rail.",
+"look": "Motion stops at the face while the irises, hanging laundry and last lock of hair finish the thought.",
+"mechanism": "Cut a pointed eyelid surface into a sculpted three-quarter face and sweep angular locks over the brow. Tilt past windblown laundry, then hold on a tiny change of gaze and moving sky reflections.",
+"form": "Fit the eyelids to a tapered jaw and a curved forehead. Loft each lock through 20 cross sections and narrow it to a sharp point.",
+"surface": "Paint separate iris, pupil and outer ring fields on the eye surface. Sweep a slanted blue reflection across them under two glints fixed to the pupil.",
+"optics_and_light": "Tighten the field from 6.779 units towards 1.635 at eye level. Keep power lines and sunlit linen moving in soft focus behind the head.",
+"timing": "Settle the head after overshooting the balcony. Dart the gaze over frames 82 to 85 and pinch the opening slightly before the blink at 101.",
+"quality_check": "The glints should travel with both pupils while the blue band crosses them. If the gaze goes flat, decouple reflection phase from iris position.",
+"cheaper_fallback": "Small eyes and rounded hair",
+"mood": "Tender",
+"scale": "Street",
+"camera": "Tilt",
+"movement": "Gesture",
+"light": "Daylight",
+"palette": [
+"#f1efe0",
+"#ce9577",
+"#473e72",
+"#576378",
+"#a4bfd0"
+],
+"tags": [
+"anime",
+"Japanese animation",
+"anime film",
+"manga",
+"cel shading",
+"eye highlights",
+"layered irises",
+"florist",
+"laundry",
+"poppy",
+"balcony"
+]
+}

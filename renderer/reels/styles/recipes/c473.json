@@ -1,0 +1,38 @@
+{
+"id": "c473",
+"source": "cpp-3d-styles #473",
+"style": "Chinese ink wash painting",
+"example": "Two figures hold a billowing white sheet on a wooden platform beside a waterfall between grey cliffs.",
+"look": "Dark fibres split over the cliffs and vanish into blank paper, leaving a single quivering hem to measure the wind.",
+"mechanism": "Split tapering fibres across sculpted ridges and let drifting spray erase entire crags. Keep two free corners and draw dilute pleat shadows diagonally from each grip.",
+"form": "Layer broken rock lofts and bent pines. Pull two corners of a 92 by 63 cloth grid taut and deepen diagonal pleats from each grip.",
+"surface": "Lay 216 groups of bristles per near cliff in its own surface coordinates. Swell each stroke through the middle and split off finer grey fibres.",
+"optics_and_light": "Drop 6.13 units beside the falls. Drive mist with drifting spatial noise and restore bare paper between densities 0.27 and 0.646.",
+"timing": "Build spray from 17.7% of the shot and clear it by 68.3%. Stagger the two bodies’ responses to the pull of the wet cloth.",
+"quality_check": "Two free corners should still read against the bare paper, with diagonal folds leading to both hands. Reinforce the double hem if the sheet disappears.",
+"cheaper_fallback": "Continuous rock tone and grey fog",
+"mood": "Dreamlike",
+"scale": "Landscape",
+"camera": "Tilt",
+"movement": "Reveal",
+"light": "Overcast",
+"palette": [
+"#ece8d6",
+"#a8a89c",
+"#cfcdbd",
+"#797a6f",
+"#444a43"
+],
+"tags": [
+"Shuimo",
+"shanshui",
+"Chinese brush painting",
+"ink wash",
+"dry brush",
+"waterfall",
+"negative space",
+"laundry",
+"pine",
+"fog"
+]
+}

@@ -1,0 +1,36 @@
+{
+"id": "c18",
+"source": "cpp-3d-styles #18",
+"style": "Chased silver",
+"example": "A silvery egret holds a small fish in its beak above concentric ripples in black water.",
+"look": "Thin silver highlights trace a coiled neck into a black pool.",
+"mechanism": "Cut grooves along each curved vane and reflect narrow strips of light across the silver. A neck of 192 equal links unwinds above a second camera looking up through the disturbed surface.",
+"form": "Fit 192 equal links between shoulder and skull by varying the amplitude of a cosine bend.",
+"surface": "Run fine grooves along curved feather vanes and use the local tangent to steer scratched silver highlights.",
+"optics_and_light": "Reflect a narrow strip across the metal and sample a second view through rippled water below.",
+"timing": "Drive the dive from 38.9% to 48.3% of the shot and close the grip between 47.6% and 51.4%.",
+"quality_check": "Check that a bright line bends through the neck into the head. If it vanishes, widen the reflected strip slightly.",
+"cheaper_fallback": "Diffuse metal",
+"mood": "Tense",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Impact",
+"light": "Chiaroscuro",
+"palette": [
+"#0a0b0c",
+"#232526",
+"#45494a",
+"#6e7273",
+"#a9adaf"
+],
+"tags": [
+"silver",
+"heron",
+"fish",
+"metal",
+"engraving",
+"reflection",
+"water",
+"bird"
+]
+}

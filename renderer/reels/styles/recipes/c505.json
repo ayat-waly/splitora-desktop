@@ -1,0 +1,40 @@
+{
+"id": "c505",
+"source": "cpp-3d-styles #505",
+"style": "Reflections in a train window",
+"example": "As a train goes into a tunnel, an Alpine lake gives way to a sleeping tabby in the glass. Sunlight returns over a stone viaduct.",
+"look": "A lamp stays in the glass as a whole valley rushes through it. The passing tunnel wall makes a dim travelling companion visible.",
+"mechanism": "A lamp stays in the glass as a whole valley rushes through it. The passing tunnel wall makes a dim travelling companion visible.",
+"form": "Place the near subject behind the observer in a lit compartment. Move the observer and compartment together along a lake, passing a dark wall close enough to sweep quickly across the view.",
+"surface": "Separate two 4 mm panes by 9.5 mm of air. Use the depth of each reflected surface to displace its fainter duplicate and keep the small marks on the glass itself.",
+"optics_and_light": "Reflect the lens position and axes in the two panes. Use the angle of each ray to weight the four returns by Fresnel reflection and add the transmitted daylight before adjusting exposure.",
+"timing": "Approach in daylight for two seconds, let the wall move over the glass and allow time for the eye to adjust. Let the next burst of sun catch the lens before it settles.",
+"quality_check": "Follow the lamp chain through the mouth of the tunnel. It should stay with the carriage while individual trees and the dark edge rush through it at different speeds.",
+"cheaper_fallback": "Clear view of the passing landscape alone",
+"mood": "Quiet",
+"scale": "Room",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#201d17",
+"#5b3014",
+"#c1c7be",
+"#939348",
+"#758979"
+],
+"tags": [
+"reflection",
+"glass",
+"train",
+"railway",
+"tunnel",
+"window",
+"Fresnel",
+"parallax",
+"alpine lake",
+"cat",
+"lamp",
+"double glazing"
+]
+}

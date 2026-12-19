@@ -1,0 +1,38 @@
+{
+"id": "c92",
+"source": "cpp-3d-styles #92",
+"style": "Sunshade pictograms",
+"example": "A diver in red leaps from a yellow board towards a giant eye in a turquoise pool.",
+"look": "A black shadow squints on the rippled pool surface while the swimming lanes and diving board hold still.",
+"mechanism": "Trace a solar ray from rippling tiles to a slatted canopy. Cut the paired profiles around a sliding iris, then bring them together as the diver punches a crown of water through the pupil.",
+"form": "Cut upper and lower banks around an almond with a 3.79 unit half span. Leave space for the iris to move independently.",
+"surface": "Deflect the receiving point by the water normal before testing the canopy. Let grout, caustics and contact shadows keep their own coordinates.",
+"optics_and_light": "Trace the sun ray to the canopy at height 6.4 and evaluate each 0.169 wide blade there. Feather the cut by 0.02.",
+"timing": "Release the board on frame 32. Follow the diver with the iris, then close the lids over frames 77 to 95.",
+"quality_check": "Fingertips should meet the reflected highlight just before entry. A rigid eye means the receiving normal has dropped out of the solar lookup.",
+"cheaper_fallback": "Straight sunshade slats",
+"mood": "Mischievous",
+"scale": "Monumental",
+"camera": "Overhead",
+"movement": "Impact",
+"light": "Daylight",
+"palette": [
+"#cae7d6",
+"#6bb3a5",
+"#172134",
+"#f7e036",
+"#d86040"
+],
+"tags": [
+"eye",
+"sunshade",
+"shadow theatre",
+"swimming pool",
+"springboard",
+"diver",
+"water",
+"blink",
+"slats",
+"pictogram"
+]
+}

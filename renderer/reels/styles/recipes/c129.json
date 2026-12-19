@@ -1,0 +1,39 @@
+{
+"id": "c129",
+"source": "cpp-3d-styles #129",
+"style": "Object animation",
+"example": "A heron made from scissors, a whisk and spoons lifts a pink icing swirl above a turquoise bowl.",
+"look": "The silverware keeps its ordinary shapes as one pair of teaspoons learns to walk.",
+"mechanism": "Use the hinge of crossed sugar nips as an eye, a whisk as the ribs and dished teaspoons as rocking feet. Hold pairs of frames against a continuous camera slide.",
+"form": "Give each implement a job. Sweep a whisk around the rib cage and cross two pairs of flared jaws around the eye pin.",
+"surface": "Model the inside and outside of the spoon. Modulate its normal with fine scratches elongated along the local metal surface.",
+"optics_and_light": "Reflect three broad studio panels and a narrow strip. Reserve the darkest reflections for separating individual wires against the kitchen.",
+"timing": "Hold every pose for two frames. Stagger the spoon starts by 17 frames, then close the jaws at frame 72 and attach the prize.",
+"quality_check": "The lifted foot shows a white reflection inside a hollow spoon. Check that the other bowl meets its shadow through the roll.",
+"cheaper_fallback": "Jointed sculpture without utensils",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Gesture",
+"light": "Studio",
+"palette": [
+"#206b73",
+"#f1eee0",
+"#a26642",
+"#b08184",
+"#71b6a1"
+],
+"tags": [
+"found object animation",
+"kitchen",
+"object stop motion",
+"everyday object animation",
+"cutlery",
+"heron",
+"tongs",
+"spoons",
+"silver",
+"icing",
+"whisk"
+]
+}

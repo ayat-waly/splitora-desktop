@@ -1,0 +1,38 @@
+{
+"id": "c93",
+"source": "cpp-3d-styles #93",
+"style": "Inferior mirage",
+"example": "A long-horned oryx gallops across a pale salt flat, its legs mirrored beneath it.",
+"look": "A second gallop hangs upside down under the first until a low ridge cuts through the image.",
+"mechanism": "Integrate the vertical ray slope through a shallow exponential gradient. Reuse the resulting elevation table for the running mesh and the distant ridge, clipping any ray that strikes the pan first.",
+"form": "Model a single galloping animal with separate elbow, knee and hock solutions. Hold the hoof against the pan for 20.4 percent of each stride.",
+"surface": "Keep the dark stockings and pale shins separate. Move thermal variations more slowly than the camera so returning rays break into coherent ripples.",
+"optics_and_light": "Start 0.36 metres above the pan. Integrate 275 one-metre steps through a refractive index change of 0.00000885 over a 24 mm scale height.",
+"timing": "Lower the thermal gradient after 15.42 metres of travel. Bring up the pan and release dust from the same planted foot positions.",
+"quality_check": "Both sets of hooves should clear the horizon. If their gap remains fixed as they descend, check the minimum height of the bent rays.",
+"cheaper_fallback": "Straight rays over the pan",
+"mood": "Kinetic",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Pursuit",
+"light": "Daylight",
+"palette": [
+"#c7c0be",
+"#cdb391",
+"#9c9fb1",
+"#5181b2",
+"#6c533d"
+],
+"tags": [
+"mirage",
+"heat haze",
+"oryx",
+"gemsbok",
+"antelope",
+"salt flat",
+"desert",
+"telephoto",
+"refraction",
+"gallop"
+]
+}

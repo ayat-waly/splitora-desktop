@@ -1,0 +1,37 @@
+{
+"id": "c554",
+"source": "cpp-3d-styles #554",
+"style": "Lorenz strange attractor",
+"example": "A spark circles a copper spiral, swings wide across its waist and winds itself into a second spiral of blue light.",
+"look": "A single wandering orbit traces two luminous coils in space. The gaps between the turns tighten into fine bands, then open around a pair of dark eyes.",
+"mechanism": "A single wandering orbit traces two luminous coils in space. The gaps between the turns tighten into fine bands, then open around a pair of dark eyes.",
+"form": "Integrate the Lorenz equations at fixed intervals with a fourth-order Runge–Kutta step. Record arc length along the resulting space curve so a light can travel over it at a controlled pace.",
+"surface": "Treat each short length as a translucent filament. Tint by lobe and tangent direction, brighten the fibres near the spark and taper its wake along the same curve.",
+"optics_and_light": "Orbit through the broadside view where both eyes are open. Integrate the projected width and ends of every segment before compressing the bright intersections.",
+"timing": "Start inside the first coil. Let the spark take one long outer turn before it crosses the waist and settles into tighter turns on the far side.",
+"quality_check": "Step through the crossover at frames 75 to 88. The tip must follow an existing filament, and the receding loops must move against the near ones as the camera turns.",
+"cheaper_fallback": "Two static loops with a dot jumping between them",
+"mood": "Elegant",
+"scale": "Cosmic",
+"camera": "Orbit",
+"movement": "Flow",
+"light": "Emissive",
+"palette": [
+"#050509",
+"#4a2c26",
+"#252c4e",
+"#26475c",
+"#896160"
+],
+"tags": [
+"strange attractor",
+"Lorenz system",
+"chaos theory",
+"butterfly effect",
+"phase space",
+"mathematical visualisation",
+"light trails",
+"filaments",
+"dynamical systems"
+]
+}

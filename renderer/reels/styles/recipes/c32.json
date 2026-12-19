@@ -1,0 +1,35 @@
+{
+"id": "c32",
+"source": "cpp-3d-styles #32",
+"style": "Limewash automata",
+"example": "A boat with orange sails passes between two waterfront buildings tilted back on blue and yellow wheels.",
+"look": "A painted waterfront hinges open above its shattered reflection.",
+"mechanism": "Bevel the houses like chipped plaster and pin pores to each moving block. Render the inverted harbour again and break it into coloured strokes using the slopes of the boat’s wake.",
+"form": "Parent complete houses and their window boxes to two opposed axles at water level.",
+"surface": "Layer coarse plaster noise with pores near 72 samples per unit and fade the finest layer between 7 and 34 units.",
+"optics_and_light": "Render the harbour inverted and displace the reflected image with wake slopes for broken colour.",
+"timing": "Tilt through 1.239 radians by 47% and wait until 71% to close behind the passing subject.",
+"quality_check": "Look below the blue bow. If the reflection reads as a solid copy, increase the wake contribution to distortion.",
+"cheaper_fallback": "Plain plaster and unreflected water",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Track",
+"movement": "Unfold",
+"light": "Daylight",
+"palette": [
+"#5ba7b4",
+"#304f72",
+"#d3bc97",
+"#5a5e57",
+"#c3573a"
+],
+"tags": [
+"limewash",
+"drawbridge",
+"sailboat",
+"canal",
+"plaster",
+"reflection",
+"automata"
+]
+}

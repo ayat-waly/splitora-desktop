@@ -1,0 +1,39 @@
+{
+"id": "c257",
+"source": "cpp-3d-styles #257",
+"style": "Golden Age Hollywood musical",
+"example": "Seen from above, a choir’s open white music books form rings around a soloist in red.",
+"look": "A soloist starts a wave of opening books and a crane turns the chorus into two scrolls of ivory.",
+"mechanism": "Crane past a startled singer into two rising spirals of 54 singers each. Let a page curl pass around both rows above a burgundy floor and amber footlights.",
+"form": "Wind two risers around the same axis at 342 mm of radial growth per radian. Space 54 singers along each by interpolating squared radius.",
+"surface": "Build the score leaves on a stitched spine. Add a travelling curl to a free sheet, warm piping on the velvet and bulbs on each rail.",
+"optics_and_light": "Lift the lens inside the inner rail first. Turn the camera to vertical while retreating to 20.95 m, keeping the soloist on axis.",
+"timing": "Turn the first page in frames 7–20. Delay the gallery response by distance along each spiral, spreading the cue over 56 frames.",
+"quality_check": "Two white scrolls should curl around the red dress. If the inner books overlap, distribute by arc length and check their width against hand spacing.",
+"cheaper_fallback": "Six straight chorus lines",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Pull back",
+"movement": "Unfold",
+"light": "Studio",
+"palette": [
+"#835a42",
+"#312131",
+"#60323d",
+"#ede4d9",
+"#9d8888"
+],
+"tags": [
+"overhead chorus geometry",
+"Golden Age Hollywood musical",
+"geometric dance number",
+"overhead choreography",
+"crane shot",
+"spiral",
+"score",
+"chorus",
+"Art Deco",
+"footlights",
+"rosette"
+]
+}

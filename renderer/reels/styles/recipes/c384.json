@@ -1,0 +1,37 @@
+{
+"id": "c384",
+"source": "cpp-3d-styles #384",
+"style": "Replacement animation",
+"example": "A railway clerk’s cheek stretches sideways and his round spectacles fly askew beside a brass speaking tube.",
+"look": "The eyes stay still as a sequence of whole jaw plates changes the silhouette of the head in emphatic jumps.",
+"mechanism": "Seat each carved jaw on a stepped rebate beneath the eye block. Register successive plates on the same two slotted pins and change the mouth, folds and outer bevel in one exposure.",
+"form": "Cut matching steps into the eye block and the top of each jaw plate. Lock the first 6.2 percent of every jaw profile to this seat.",
+"surface": "Recess the joint 0.069 units and catch light on both bevels. Hold two brass pins at fixed angles while changing each cheek’s chisel planes.",
+"optics_and_light": "Arc past the mouthpiece towards a raking view of the cheek. Keep the metal rim and the moving mouth within the sharp depth band.",
+"timing": "Swap the inflating plates at frames 44, 50 and 60. Hold the largest cut for 16 frames as the rest of the head recoils.",
+"quality_check": "Find the dark step just above the bright screw. If the cheek looks elastic, keep that ledge rigid and cut the next jaw wider in one frame.",
+"cheaper_fallback": "Continuous flexible face",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Gesture",
+"light": "Daylight",
+"palette": [
+"#2a414b",
+"#e6d390",
+"#ac8961",
+"#72402d",
+"#9bd5dc"
+],
+"tags": [
+"replacement stop motion",
+"face replacement",
+"substitution animation",
+"registration pins",
+"carved faces",
+"railway clerk",
+"spectacles",
+"speaking tube",
+"ink"
+]
+}

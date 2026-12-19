@@ -1,0 +1,39 @@
+{
+"id": "c247",
+"source": "cpp-3d-styles #247",
+"style": "Water in a desert rosette",
+"example": "Seen from above, green moss forms a star in a shallow pool surrounded by red sandstone.",
+"look": "The first hint of green travels out from the flooded centre as hundreds of nested curls turn inside out.",
+"mechanism": "Diffuse moisture along each fork and translate unequal expansion into a change in local curvature. Integrate successive turns to carry each leafy tip and use its velocity to launch the stone.",
+"form": "Integrate the change in tangent along 32 segments per stem. Carry a local normal into each fork so its inner face turns with the parent.",
+"surface": "Overlap small cupped scales along both sides. Let wetness bring up the green on the protected face and retain copper on the dry back.",
+"optics_and_light": "Rise above the centre to see the whole wave. Mirror a second camera across the pool and offset its reflection with the ripple normals.",
+"timing": "Use a diffusion coefficient of 0.37 per substep. Hold one outer curl through frame 110, then release it over seven frames.",
+"quality_check": "All but one branch should lie open. If every tip opens together, stagger the root supply and delay the outer half of one stem.",
+"cheaper_fallback": "Equal expansion on both faces",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Overhead",
+"movement": "Unfold",
+"light": "Daylight",
+"palette": [
+"#c15e36",
+"#639137",
+"#874129",
+"#5c6d5a",
+"#695847"
+],
+"tags": [
+"resurrection plant",
+"desert moss",
+"selaginella",
+"hydration",
+"hygroscopic motion",
+"diffusion",
+"water reflection",
+"rosette",
+"sandstone",
+"agate",
+"time lapse"
+]
+}

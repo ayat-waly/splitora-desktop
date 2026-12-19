@@ -1,0 +1,35 @@
+{
+"id": "c6",
+"source": "cpp-3d-styles #6",
+"style": "Orbital backlight",
+"example": "A cratered moon hangs among chunks of ice in the pale rings of a striped planet.",
+"look": "A single shadow knits a rising moon to a sheet of tumbling ice.",
+"mechanism": "Trace the sightline through a sheet of grit onto the storm bands of the giant beyond. Cast one moving shadow across the sheet, the tumbling ice and the fine ejecta that rise from the point of impact.",
+"form": "Intersect the view with a thin radial sheet, then populate the near orbits with spinning irregular solids.",
+"surface": "Mix radial noise at 0.95 and 12 times radius, filter by pixel footprint and darken dust and grit in a band at radius 66.54 behind the breach.",
+"optics_and_light": "Test light visibility against the moon for each sheet sample, rock and plume particle using the same sun.",
+"timing": "Move the centre vertically from −1.16 to 2.32 so it crosses the plane one third through the shot.",
+"quality_check": "Look for daylight between the moon and its dark shadow. Verify that the shadow crosses the ice and the falling ejecta together.",
+"cheaper_fallback": "No moon shadow on rings or spray",
+"mood": "Awe",
+"scale": "Cosmic",
+"camera": "Follow",
+"movement": "Impact",
+"light": "Daylight",
+"palette": [
+"#0c1115",
+"#959ba1",
+"#4d5b6d",
+"#aa8660",
+"#70635b"
+],
+"tags": [
+"planet",
+"rings",
+"ice",
+"moon",
+"space",
+"craters",
+"shadow"
+]
+}

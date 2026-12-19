@@ -1,0 +1,38 @@
+{
+"id": "c106",
+"source": "cpp-3d-styles #106",
+"style": "Couture in negative space",
+"example": "Two white porcelain faces in flowered hats frame the shape of a black dress edged in red.",
+"look": "Two faces cut the waist and flare of an empty gown as a line of crimson light picks out its seams.",
+"mechanism": "Blend the jaw and nose profile into a smooth cheek ellipsoid. Align the pinch with the belt and wash only the neckline, flutes and hem in crimson before the wearer crosses the beam.",
+"form": "Shape the nose with a 0.184 unit projection. Blend the profile into broad cheeks with a 0.371 unit falloff narrowing to 0.208 at the bridge.",
+"surface": "Use a red cord of radius 0.025 along the sweetheart neckline. Give the hem its own red return over the final 5.6 percent of each flute.",
+"optics_and_light": "Set the central view 15.2 units back. Rake the outer flutes with red light while keeping skin at the backdrop value.",
+"timing": "Turn the profiles into register by frame 44 and light the dress by 50. Hold the face back until frame 74.",
+"quality_check": "Both noses must touch the belt visually, with the red neckline and hem enclosing a readable dress. Lower the belt if the pinched waist appears twice.",
+"cheaper_fallback": "Convex mannequin profiles",
+"mood": "Elegant",
+"scale": "Room",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Chiaroscuro",
+"palette": [
+"#af9a85",
+"#1a0e15",
+"#ebd6b8",
+"#775332",
+"#b71f23"
+],
+"tags": [
+"negative space",
+"figure and ground",
+"Rubin vase",
+"faces",
+"silhouette",
+"fashion",
+"dress",
+"porcelain",
+"hat",
+"millinery"
+]
+}

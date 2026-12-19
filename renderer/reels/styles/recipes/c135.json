@@ -1,0 +1,38 @@
+{
+"id": "c135",
+"source": "cpp-3d-styles #135",
+"style": "The comb of winter",
+"example": "Pale curls of wool cling to bare twigs against the shaggy brown coat of a musk ox calf.",
+"look": "Pale loops stretch against straight dark locks and inherit the recoil of a second moving surface.",
+"mechanism": "Comb long dark locks over a second layer of pale curls. Find the closest approach of each fork to the flank and stretch captured curls until they slip free of the animal.",
+"form": "Build straight gravity-combed locks over a second layer of 16-segment curls. Sample the nearest approach of each fork in body coordinates.",
+"surface": "Group the caught curls into 34 bundles with independent phases. Leave some of the darker guard hair over each root.",
+"optics_and_light": "Use warm low side light against blue snow. Let the fine rim of each pale loop carry a grazing highlight.",
+"timing": "Stagger the releases across frames 83 to 98. Return the free ends to the fork over eight frames as the wood springs back.",
+"quality_check": "Several pale fibres should span the receding gap while earlier bundles hang free. Check that only the curly layer leaves the animal.",
+"cheaper_fallback": "Guard hairs alone",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Release",
+"light": "Daylight",
+"palette": [
+"#c6dbe8",
+"#7489a1",
+"#56382d",
+"#f6e8c6",
+"#ac8d72"
+],
+"tags": [
+"musk ox",
+"calf",
+"qiviut",
+"wool",
+"shaggy",
+"guard hair",
+"fleece",
+"willow",
+"snow",
+"curly fur"
+]
+}

@@ -1,0 +1,39 @@
+{
+"id": "c387",
+"source": "cpp-3d-styles #387",
+"style": "The bark remembers fire",
+"example": "Charred black bark peels away from a pine trunk to reveal twisting bands of golden wood.",
+"look": "Nearly vertical coal flakes peel back against the sweep of a bright, twisting grain.",
+"mechanism": "Fit a deeply ridged shell around a second cylinder with its own helical grain. Integrate twist along each plate, peel from the lower seam and carry the released shape through a tumble.",
+"form": "Divide the shell into 24 crooked columns with staggered breaks. Give each scale a vaulted face, a backing and four ash lips.",
+"surface": "Run the inner grain through two cycles per turn plus 4.76 radians per unit height. Warp the bands around knots and incise dark seams.",
+"optics_and_light": "Collect plate coverage in a 192 square cylindrical map. Blur twice with different radii to shade tight cracks and the wider area under a lifted edge.",
+"timing": "Accumulate the difference in twist between the ends per unit length during a gust. Allow 9 to 17 frames for the peeling motion before release.",
+"quality_check": "Look under the high plates on the left for shadows tucked into the grain. Bright cracks and thin airborne strips indicate missing thickness or occlusion.",
+"cheaper_fallback": "Flat scales without occlusion",
+"mood": "Tense",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Rupture",
+"light": "Sunset",
+"palette": [
+"#251e26",
+"#5c3430",
+"#a0583c",
+"#da7a45",
+"#f0b46e"
+],
+"tags": [
+"bark",
+"wood",
+"pine",
+"charcoal",
+"ash",
+"forest fire",
+"spiral",
+"grain",
+"wind",
+"peeling",
+"occlusion"
+]
+}

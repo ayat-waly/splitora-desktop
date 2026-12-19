@@ -1,0 +1,38 @@
+{
+"id": "c221",
+"source": "cpp-3d-styles #221",
+"style": "Swell cut engraving",
+"example": "Eight gold and silver pipes with moustached faces sing above a pair of brown leather bellows.",
+"look": "Spindle cuts swell across rounded cheeks and gather into dark crossed stops beneath the lips.",
+"mechanism": "Wrap spindle cuts around the turning forms and let their bellies broaden in shadow. A second family crosses the first only in the deeper stops.",
+"form": "Sweep circumferences from the back of each turning form. Carry the same coordinates through extension, including the fifth crease of each moving bellows.",
+"surface": "Space cuts 2.35 units apart on pipes. Taper each 24 unit stroke to both ends, staggering its neighbours by 0.283 of a stroke.",
+"optics_and_light": "Rake light from high left. Thicken cuts with the shadow map and reserve a crossing family for shade above 0.47.",
+"timing": "Compress the last full bellows stroke over frames 81–97. Let all eight mouths open between 80 and 91, then vary their vowels.",
+"quality_check": "Trace a cut across the central pipe. If the spindle splits down the lit face, rotate the seam to the back.",
+"cheaper_fallback": "Fine parallel cuts alone",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Pull back",
+"movement": "Release",
+"light": "Chiaroscuro",
+"palette": [
+"#23222b",
+"#6a473f",
+"#c2b69c",
+"#696b65",
+"#a9885d"
+],
+"tags": [
+"engraving",
+"burin",
+"intaglio",
+"crosshatching",
+"organ",
+"bellows",
+"choir",
+"gilt",
+"music",
+"pipes"
+]
+}

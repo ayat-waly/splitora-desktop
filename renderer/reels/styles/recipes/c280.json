@@ -1,0 +1,37 @@
+{
+"id": "c280",
+"source": "cpp-3d-styles #280",
+"style": "Zebra deflectometry",
+"example": "Reflected black and white stripes twist around a red slide hammer fixed to a dented silver door.",
+"look": "Stationary inspection stripes buckle in the reflection as the metal springs through its original shape and straightens.",
+"mechanism": "Reflect the local normals of a buckled shell into a cylindrical inspection cove. Reverse the curvature for a few frames as the metal springs through its rest shape.",
+"form": "Model the stressed skin as a basin with a narrow reverse bend. On this door the joint rolls from radii 0.37 to 1.27.",
+"surface": "Intersect the reflected ray with a cylinder of radius 5 and stripe its unwrapped circumference at 1.13 cycles per unit.",
+"optics_and_light": "Incline the lights across the surface. Intersect nearby tools separately so their reflections kink and spread with the stripes.",
+"timing": "Drive the striker into its stop on frames 24, 59 and 88. Let the panel overshoot with a damped oscillation after the last impact.",
+"quality_check": "Look for a tight fold beside the red seal. If the control still has stripes, check the cove before adding tool reflections.",
+"cheaper_fallback": "Uniform inspection light",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Release",
+"light": "Reflected",
+"palette": [
+"#2f3b4a",
+"#c9dae1",
+"#7a8892",
+"#c44226",
+"#7d3d3d"
+],
+"tags": [
+"reflection",
+"zebra stripes",
+"sheet metal",
+"inspection light",
+"dent",
+"car",
+"slide hammer",
+"silver",
+"curvature"
+]
+}

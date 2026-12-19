@@ -1,0 +1,40 @@
+{
+"id": "c134",
+"source": "cpp-3d-styles #134",
+"style": "Swiss International Typographic Style",
+"example": "A red train emerges from a giant black six beside an eight and a nine on a white platform.",
+"look": "The train emerges through a counter and finishes a red rule in an asymmetric grid of black figures.",
+"mechanism": "Cut the counters through deep grotesque numerals and share one baseline and horizontal module with the station. Pull back until the train completes the left margin of the grid.",
+"form": "Draw closed Bézier bowls with a 48 mm baseline overshoot on 6.3 m figures. Pair crossings at every vertex height before extruding the contours 1.31 m.",
+"surface": "Use near-black faces with softer graphite returns. Reserve a single signal red for rolling stock, stop lines, buffer bars and the second hand.",
+"optics_and_light": "Start 44 degrees off axis and pull to a frontal view. Let winter sun throw the deep bowls onto the white recess.",
+"timing": "Ease the train over 10.352 m to a stop at frame 101. Pitch its shell 0.084 radians on the bogie five frames earlier.",
+"quality_check": "Trace the left edge of the six down to the red nose. Adjust stopping distance if perspective carries the train outside that margin.",
+"cheaper_fallback": "Arched tunnels with number plates",
+"mood": "Elegant",
+"scale": "Monumental",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#d9e0e2",
+"#101418",
+"#f7fefe",
+"#676b6d",
+"#cd2d28"
+],
+"tags": [
+"Swiss Style",
+"International Typographic Style",
+"grotesque numerals",
+"baseline grid",
+"typography",
+"negative space",
+"express train",
+"railway clock",
+"snow",
+"red and black",
+"typography in motion",
+"kinetic typography"
+]
+}

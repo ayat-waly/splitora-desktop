@@ -1,0 +1,37 @@
+{
+"id": "c147",
+"source": "cpp-3d-styles #147",
+"style": "Confocal terraces",
+"example": "A grey rabbit in a bow tie holds a top hat and wand between purple stage curtains.",
+"look": "A slanted luminous section finds the inside of objects first and leaves thin fluorescent contours over their moving surfaces.",
+"mechanism": "Clip triangles against a moving oblique focus plane, keeping earlier optical sections as lavender terraces. Sample the current pose for every depth so the performers leave no trails.",
+"form": "Clip the actual scenery and performer triangles against the current plane. Interpolate the normals at each new edge to keep the curved sections continuous.",
+"surface": "Place narrow dye peaks every 0.073 units in depth and dim earlier sections gradually. Re-evaluate the deformed mesh before every exposure.",
+"optics_and_light": "Use depth plus 0.184 times the lateral coordinate minus 0.17 times height to tilt the section through the folds of a curtain.",
+"timing": "Advance the optical plane 0.049 units per frame, then 0.008 after frame 92. Open the trap at frame 90 as the sweep clears the stage.",
+"quality_check": "The front boards should glow at the cut and the face should retain curved rings. Check section spacing on the ears if the contours vanish.",
+"cheaper_fallback": "All depths continuously visible",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "False colour",
+"palette": [
+"#110a19",
+"#331d41",
+"#50397b",
+"#775b5a",
+"#a380c9"
+],
+"tags": [
+"confocal microscopy",
+"optical sections",
+"fluorescence",
+"depth scan",
+"magician",
+"theatre",
+"rabbit",
+"top hat",
+"trapdoor"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c304",
+"source": "cpp-3d-styles #304",
+"style": "Stratified age",
+"example": "A potter steadies a cracked turquoise vase with fine gold decoration beside a glowing kiln.",
+"look": "The foot still gives under pressure as fractures in the fired shoulder close and leave fine gold seams.",
+"mechanism": "Warp a split turning profile around shared seams. Use height to blend the wet foot into aged glaze and move the two sides of each fracture back to the same coordinates.",
+"form": "Split one hollow turning into 11 angular sectors and five height bands. Distort their common boundaries before separating the shards.",
+"surface": "Use the turning coordinates for slip ridges, crazing and gold inlay. Fade from wet clay into glaze across heights 0.279 to 0.514.",
+"optics_and_light": "Catch a cool barred window in the shoulder and balance it with a warm kiln behind the hand. Let the lip interrupt both reflections.",
+"timing": "Brake the wheel into thumb contact. From 38% to 81% of the shot, lower the repair front down the existing seam graph.",
+"quality_check": "The lip has rejoined above open cracks. If gold floats over a hole, give the light and shard displacement the same repair coordinate.",
+"cheaper_fallback": "One wet age throughout",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Transformation",
+"light": "Chiaroscuro",
+"palette": [
+"#1b2c2e",
+"#4f2b1c",
+"#b35d2b",
+"#52adc4",
+"#8fd1c4"
+],
+"tags": [
+"pottery",
+"ceramics",
+"clay",
+"kintsugi",
+"wheel",
+"glaze",
+"age",
+"repair",
+"cracks",
+"hand"
+]
+}

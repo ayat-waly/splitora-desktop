@@ -1,0 +1,38 @@
+{
+"id": "c469",
+"source": "cpp-3d-styles #469",
+"style": "Soap-film saddle",
+"example": "A shimmering film of soap narrows between two copper hoops, its surface striped with rainbow colours.",
+"look": "A rainbow catches in a shrinking waist and flies apart into two rippling mirrors.",
+"mechanism": "Relax a catenoid against surface area, pinch the thinning waist and separate it into two membranes with pinned boundaries. Light each face through a draining film at six wavelengths.",
+"form": "Join two hoops with 96 stations per half. Relax the meridian against frustum areas for 260 iterations with the rim and waist pinned.",
+"surface": "Carry a swirling thickness field with the material. Compute the double pass at refractive index 1.334 and mix two wavelengths per colour channel.",
+"optics_and_light": "Shade the rear face first and catch a strip light in the front. Swing off axis after rupture to reveal both discs.",
+"timing": "Close the waist from frames 72 to 99. Give each released centre 11 frames to cross its hoop and ring down.",
+"quality_check": "The dark wedges above and below the waist should grow together. A straight tube here suggests the middle stations still follow the rim.",
+"cheaper_fallback": "Straight sleeve until the break",
+"mood": "Elegant",
+"scale": "Macro",
+"camera": "Orbit",
+"movement": "Rupture",
+"light": "Reflected",
+"palette": [
+"#131e24",
+"#998569",
+"#4b7d5e",
+"#485678",
+"#763d77"
+],
+"tags": [
+"soap bubbles",
+"catenoid",
+"minimal surface",
+"thin film",
+"interference",
+"iridescent",
+"rainbow",
+"copper",
+"surface tension",
+"soap film"
+]
+}

@@ -1,0 +1,37 @@
+{
+"id": "c110",
+"source": "cpp-3d-styles #110",
+"style": "Flash wall acrobatics",
+"example": "An acrobat in blue leaps clear of her partner while their shadows balance hand to hand on green tiles.",
+"look": "A bright wall holds the silhouette of a pose long after the performers have separated.",
+"mechanism": "Project two sculpted bodies from a low side lamp into a depth map at release. Let the tiles retain a fading negative as the real performers dismount.",
+"form": "Drive both wrists from one contact. Model the display as three solid panels with the returns turned in by 0.52 radians.",
+"surface": "Break the stored light with grout on a 32 cm pitch and vary each tile’s gain in local coordinates.",
+"optics_and_light": "Project from a low off-axis source into a 2096 pixel depth map. Place it far enough sideways to separate the cast and their negative.",
+"timing": "Expose frame 46 and hold the palm contact until 62. Decay the image exponentially at 0.0034 per frame.",
+"quality_check": "Look for one connected shadow beside two separated bodies. If the wrists break apart, move the shared contact within both arm spans.",
+"cheaper_fallback": "Zero phosphor afterglow",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Track",
+"movement": "Balance",
+"light": "Emissive",
+"palette": [
+"#34966f",
+"#73d89b",
+"#2e454d",
+"#6c2e29",
+"#cab685"
+],
+"tags": [
+"circus",
+"phosphor",
+"shadow",
+"flash",
+"handstand",
+"acrobatics",
+"silhouette",
+"afterglow",
+"green"
+]
+}

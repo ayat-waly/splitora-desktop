@@ -1,0 +1,38 @@
+{
+"id": "c197",
+"source": "cpp-3d-styles #197",
+"style": "Variable width race numerals",
+"example": "A large white eight fills the back of a cyclist’s scarlet jersey above a wooden track.",
+"look": "A racing numeral takes the rider’s effort into its strokes, swelling and pitching forward with every twist.",
+"mechanism": "Wrap two independently weighted loops around a twisting back. Couple their widths and slant to the opposing shoulder and hip angles while the track and cranks share a distance clock.",
+"form": "Loft the jersey between hip and shoulder sections rotating in opposition. Carry the angle and the fraction along the spine as print coordinates.",
+"surface": "Union two outer quartic loops and cut elliptical counters. Increase the lower loop’s stroke width from 0.082 to 0.121 as the effort builds.",
+"optics_and_light": "Sweep from a 3.399 unit side view into a 1.302 unit overhead close-up and keep the rib weave visible through the white ink.",
+"timing": "Ramp effort from frame 35 to 59 and lift the eight by 0.12 of the back length. Modulate the slant with crank phase.",
+"quality_check": "Both counters must remain open with a red margin below the collar. If the top loop crosses the piping, reduce the phase-dependent shear.",
+"cheaper_fallback": "Fixed eight on moving fabric",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Transformation",
+"light": "Studio",
+"palette": [
+"#845838",
+"#348b9f",
+"#dd271b",
+"#e6e1d1",
+"#1a2237"
+],
+"tags": [
+"cycling",
+"typography",
+"variable font",
+"sports",
+"race numbers",
+"italic",
+"jersey",
+"velodrome",
+"knit",
+"bicycle"
+]
+}

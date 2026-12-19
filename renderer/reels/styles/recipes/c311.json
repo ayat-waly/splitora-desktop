@@ -1,0 +1,37 @@
+{
+"id": "c311",
+"source": "cpp-3d-styles #311",
+"style": "Hinged water mirrors",
+"example": "A blue rhino clings to the edge of a tilted sheet of water that reflects its face.",
+"look": "The reflected horns push against the water and one edge of the pool lifts like a lid.",
+"mechanism": "Transform a second camera through the hinge and the water plane. Bend the reflected horns up to the underside and let streams fall from the elevated edge until it slaps shut.",
+"form": "Reflect a second camera through a bounded surface 5.03 units wide. Invert the hinge rotation before flipping the local vertical.",
+"surface": "Project the twin scene inside the moving perimeter. Keep the raised lip crisp and disturb the interior with two scales of travelling ripples.",
+"optics_and_light": "Leave room above the far edge for the animal’s reaction. A bright sky catches the edge as the pool tilts through 0.383 radians.",
+"timing": "Separate the poses between frames 35 and 58. Pin the lower horn tips to local height 0.005 before accelerating the hinge.",
+"quality_check": "At frame 94 both noses and the spill should remain visible. Raise the eye if the near edge trims the reflected face.",
+"cheaper_fallback": "Level water and matching poses",
+"mood": "Mischievous",
+"scale": "Landscape",
+"camera": "Pull back",
+"movement": "Balance",
+"light": "Sunset",
+"palette": [
+"#93b7a5",
+"#ce7f4f",
+"#67583a",
+"#366164",
+"#cdbc71"
+],
+"tags": [
+"rhinoceros",
+"rhino",
+"waterhole",
+"reflection",
+"mirror",
+"trapdoor",
+"hinge",
+"waterfall",
+"savanna"
+]
+}

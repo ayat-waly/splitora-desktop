@@ -1,0 +1,38 @@
+{
+"id": "c91",
+"source": "cpp-3d-styles #91",
+"style": "Light in flight",
+"example": "A beam from a round mirror lights the front half of a rocking horse with red reins.",
+"look": "A bright point races down a folded light path and peels the dark from a curved subject in luminous slivers.",
+"mechanism": "Add the distance travelled through the relay to the last leg back to the camera. Open a narrow exposure around each pulse and retain some light in the paint.",
+"form": "Aim each mirror along the bisector of its incoming and outgoing sightlines. Spread the final beam beyond a mechanical aperture.",
+"surface": "Record fluorescence in carved ridges, reins and tassels by comparing the full optical distance at each shaded surface to the pulse clock.",
+"optics_and_light": "Find the closest approach of each lens ray to each beam segment. Stop against opaque depth and widen the dust profile after the shutter.",
+"timing": "Separate the replicas by 1.54 and 3.29 distance units. Start the rocker at frame 86 as the first pulse touches the muzzle.",
+"quality_check": "The head should be amber while the haunch is still blue. Narrow the 0.265 surface gate if both brighten together.",
+"cheaper_fallback": "Full optical path exposed",
+"mood": "Dreamlike",
+"scale": "Room",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Emissive",
+"palette": [
+"#14141a",
+"#232c48",
+"#663f39",
+"#dac299",
+"#5c89a6"
+],
+"tags": [
+"light in flight",
+"time of flight",
+"pulse",
+"laser",
+"mirrors",
+"shutter",
+"rocking horse",
+"toy",
+"phosphorescence",
+"optical bench"
+]
+}

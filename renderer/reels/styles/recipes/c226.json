@@ -1,0 +1,38 @@
+{
+"id": "c226",
+"source": "cpp-3d-styles #226",
+"style": "Tendril springs",
+"example": "A hairy green tendril coils around a thorn on a red stem beside a leaf dotted with water.",
+"look": "A hook gains purchase and two opposing spirals turn a long strand into a short load-bearing spring.",
+"mechanism": "Pin the tendril to the thorn, introduce opposite turns on either side of the midpoint, then solve for span at constant centreline length. Transport a ribbed cross-section through the turns.",
+"form": "Keep the first contact pinned. Reverse angular travel smoothly at the midpoint and ease the radius back to zero at both ends.",
+"surface": "Transport the section along 317 intervals. Run eleven ridges around it and give each hair and droplet a fixed local address.",
+"optics_and_light": "Move towards the stem axis late in the shot to separate the overlapping loops against dark foliage.",
+"timing": "Use 13 bisection steps to recover a 4.389-unit centreline at each frame. Let the load hang from the resulting free endpoint.",
+"quality_check": "Find the small reversal between the two sets of turns. If the spring looks painted onto a sine curve, move closer to its axis.",
+"cheaper_fallback": "Tip attached without coils",
+"mood": "Elegant",
+"scale": "Macro",
+"camera": "Orbit",
+"movement": "Growth",
+"light": "Backlit",
+"palette": [
+"#0d302b",
+"#659c1b",
+"#386e28",
+"#5a1e22",
+"#a6302a"
+],
+"tags": [
+"vine",
+"spring",
+"tendril",
+"helix",
+"perversion",
+"botanical",
+"dew",
+"thorn",
+"coiling",
+"time lapse"
+]
+}

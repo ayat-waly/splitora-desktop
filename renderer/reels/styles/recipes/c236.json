@@ -1,0 +1,38 @@
+{
+"id": "c236",
+"source": "cpp-3d-styles #236",
+"style": "Bottling foam",
+"example": "A frothy orange jet bounces off the lip of a tilted green bottle into its neighbour.",
+"look": "Foam breaks into moving clumps on a rising amber jet that stays attached to two moving mouths.",
+"mechanism": "Track the moving mouths at departure and arrival. Grow bubbles around the jet, pin a second population to each rim and bend the view of the rising fill through a separate glass pass.",
+"form": "Tip the first vessel by 0.195 radians. Aim each parcel from the struck lip at launch to the receiving mouth at touchdown.",
+"surface": "Advect 821 bubbles around the amber core. Vary their density and size by launch time to leave gaps, then pin separate clusters to each rim.",
+"optics_and_light": "Render glass last. Use the visible shell normal to displace the transmitted image and strengthen its tint at rolled edges.",
+"timing": "Allow 16.5 frames in flight and eight more down the second neck. Vary launch height around 4.81 cm and break the closing stream into droplets.",
+"quality_check": "Trace amber between the white clumps and look for foam descending behind the second rim. Compare the clear trajectory with bubbles removed.",
+"cheaper_fallback": "Clear soda without foam",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Follow",
+"movement": "Flow",
+"light": "Transmitted",
+"palette": [
+"#395f49",
+"#243731",
+"#91aa8f",
+"#4da263",
+"#cba35f"
+],
+"tags": [
+"bottles",
+"foam",
+"bubbles",
+"fizzy drink",
+"soda",
+"refraction",
+"green glass",
+"liquid",
+"factory",
+"carousel"
+]
+}

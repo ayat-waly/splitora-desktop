@@ -1,0 +1,39 @@
+{
+"id": "c467",
+"source": "cpp-3d-styles #467",
+"style": "Quick change",
+"example": "A singer raises both arms beneath arches of golden bulbs, her red skirt spread in sharp pleats.",
+"look": "Three loose panels crumple in the dressers’ hands while the singer’s turn opens a wheel of red satin.",
+"mechanism": "Pin each bias-cut panel between one dresser’s grip and a row of releasing waist snaps. Simulate the falling cloth over a rotating accordion of scarlet satin whose hem opens after the final release.",
+"form": "Tie each of three 37 by 31 cloth grids to a moving grip and ten snaps. Build the underskirt with eight divisions per pleat.",
+"surface": "Run gold trim along 48 ridges. Vary the brightness of adjoining satin faces with their normals and carry the border around every fold.",
+"optics_and_light": "Light the folds from above and left. Reflect the entire company from a second camera below the polished floor.",
+"timing": "Start unfastening at frames 36, 42 and 48. Release each row over 13 frames and let the hem lag the waist as it opens.",
+"quality_check": "Look for a low spiral on one side and the pivot foot through the raised hem. Compare the same turn with the pleats held together.",
+"cheaper_fallback": "Bind the red pleats shut",
+"mood": "Elegant",
+"scale": "Room",
+"camera": "Pull back",
+"movement": "Transformation",
+"light": "Studio",
+"palette": [
+"#2a2939",
+"#3f5d8e",
+"#7f6c52",
+"#cf2c34",
+"#74242c"
+],
+"tags": [
+"quick change",
+"stage magic",
+"costume change",
+"accordion pleats",
+"scarlet satin",
+"cloth simulation",
+"opera",
+"singer",
+"overskirt",
+"theatre",
+"dressers"
+]
+}

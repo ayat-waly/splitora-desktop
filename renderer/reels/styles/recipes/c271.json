@@ -1,0 +1,37 @@
+{
+"id": "c271",
+"source": "cpp-3d-styles #271",
+"style": "Tilt-shift miniatures",
+"example": "Seen from above, cyclists ride past a person crouching beside scattered oranges on a zebra crossing.",
+"look": "Focus runs through the tyres and fruit while the awnings ahead and behind turn to soft candy stripes.",
+"mechanism": "Gather a disk of defocused light on a tilted plane through the crossing. Keep the sharp slice on the moving tyre before carrying it down to the orange and raised foot.",
+"form": "Build the whole street, including the foreground roof. Bind wheel rotation to travel divided by a 340 mm tyre radius and knees to opposite pedals.",
+"surface": "Alternate stripes across bowed awning panels. Break the road surface with two scales of grain and use high chroma on helmets, jerseys and fruit.",
+"optics_and_light": "Use 32 disk samples and signed distance to a tilted plane. Offset focus depth by 0.59 times height and 0.084 times lateral position.",
+"timing": "Brake the bicycle from frame 74 to 116. Bring the shoe off its crank nine frames before the stop and plant it near frame 126.",
+"quality_check": "The rear rows and closest awnings should soften while the crossing stays readable. Compare the fully focused lane to check the effect follows depth.",
+"cheaper_fallback": "Deep focus across the market",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Follow",
+"movement": "Pursuit",
+"light": "Daylight",
+"palette": [
+"#686151",
+"#a99165",
+"#9a4d25",
+"#e8692c",
+"#679363"
+],
+"tags": [
+"tilt-shift",
+"miniature faking",
+"model village effect",
+"diorama",
+"street market",
+"oranges",
+"bicycles",
+"focus plane",
+"macro lens"
+]
+}

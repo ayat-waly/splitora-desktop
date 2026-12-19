@@ -1,0 +1,38 @@
+{
+"id": "c344",
+"source": "cpp-3d-styles #344",
+"style": "Streamline Moderne",
+"example": "A domed silver dish cover rests on a turquoise counter with an ocean liner visible through the window.",
+"look": "The same long curves run round a café, across a polished dome and along the ship outside.",
+"mechanism": "Bend fluted chrome strips and ribbon glazing around one bullnose. Carry those curves through the dome by intersecting reflected rays with the circular window wall.",
+"form": "Use concentric sweeps for the cornice, glazing and counter. Set the moving rail at 4.24 units inside a window radius of 6.78.",
+"surface": "Intersect reflected rays with the cylindrical wall. Repeat the transom, hull and porthole intervals on the dome and mirror the service above the counter.",
+"optics_and_light": "Track near counter height. Begin behind the load to see the bend and draw alongside to compare silhouettes through the glass.",
+"timing": "Let the dish settle by frame 102, close the jaws by 108 and lift from 110 to 132. Hold the visual rhyme.",
+"quality_check": "At the bend, two bright bands should run through the curved chrome. Check the cylinder intersection if they stay pinned to the dome.",
+"cheaper_fallback": "Upright bays and stepped edges",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#69a4ac",
+"#c2d0c7",
+"#374e57",
+"#57b1a2",
+"#713023"
+],
+"tags": [
+"Streamline Moderne",
+"Paquebot",
+"ocean liner",
+"Art Moderne",
+"diner",
+"chrome",
+"bullnose",
+"ribbon windows",
+"cloche",
+"cake"
+]
+}

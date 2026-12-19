@@ -1,0 +1,37 @@
+{
+"id": "c131",
+"source": "cpp-3d-styles #131",
+"style": "Laundry negative",
+"example": "An ornate brass key lies below a rusty brown key print on a cream jacket pocket.",
+"look": "A sharp rust impression stays in the weave while the raised outline beneath it slides away.",
+"mechanism": "Rasterise the toothed metal against the weave. Let the weight move under the cloth while the pigment stays attached to the pocket, seeping further along the warp.",
+"form": "Rasterise the object from above at four samples per millimetre. Use the same height field once fixed in cloth coordinates and once following the solid.",
+"surface": "Displace the oxide lookup by thread and stain noise. Bleed it 2.1 mm along the warp and just 0.8 mm across.",
+"optics_and_light": "Light from the front left and a slight pull back to keep the departing object and the retained mark together.",
+"timing": "Start the slide on frame 62. Lift the pocket binding over the metal, then give the bow a half turn after 93.",
+"quality_check": "The ring should show twice. If the upper impression travels, keep the pigment lookup in the original cloth coordinates.",
+"cheaper_fallback": "Pressure without pigment",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Release",
+"light": "Daylight",
+"palette": [
+"#e6d9ac",
+"#beab87",
+"#6b6253",
+"#a0764a",
+"#6f3418"
+],
+"tags": [
+"iron",
+"jacket",
+"rust",
+"key",
+"pocket",
+"oxide",
+"transfer print",
+"weave",
+"laundry"
+]
+}

@@ -1,0 +1,40 @@
+{
+"id": "c530",
+"source": "cpp-3d-styles #530",
+"style": "Retro mecha anime",
+"example": "A rescue robot powers up on its launch tower, swings its folded wings out and climbs past the gantry on four blue jets.",
+"look": "Break a bold three-colour silhouette into mitred armour, black intake fields and tight chrome highlights. Interrupt a steady camera retreat with short hydraulic movements and a final bank.",
+"mechanism": "Break a bold three-colour silhouette into mitred armour, black intake fields and tight chrome highlights. Interrupt a steady camera retreat with short hydraulic movements and a final bank.",
+"form": "Build the primary castings from eight-sided bevelled profiles. Nest each secondary joint in the hinge that carries it, then add thin piston sleeves, hatches and cooling fins at a much smaller scale.",
+"surface": "Cut the enamel into three light levels and reserve the brightest cyan for the moving visor and engines. Ink occlusion edges and let the wide facets meet without an extra line.",
+"optics_and_light": "Start just below collar level and drift around the nearer shoulder. Keep the wings in focus as the tower slides out of shot and roll the lens into the climb.",
+"timing": "Start the visor scan at frame 9 and delay the head lift until 17. Stagger the wing rotation and pod realignment between 36 and 84. Compress the torso just before the tower falls away.",
+"quality_check": "Cover the jets during deployment. Each intake should still turn from its stowed angle to face forward and each engine should hang clear of its arm before ignition.",
+"cheaper_fallback": "Round shells with smooth gradients and fixed wings",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Pull back",
+"movement": "Unfold",
+"light": "Daylight",
+"palette": [
+"#394664",
+"#6a93aa",
+"#e8ebe4",
+"#3574a3",
+"#ce473a"
+],
+"tags": [
+"mecha",
+"anime",
+"giant robot",
+"cel shading",
+"armour",
+"mechanical animation",
+"launch",
+"thrusters",
+"gantry",
+"pistons",
+"airfoil",
+"retro"
+]
+}

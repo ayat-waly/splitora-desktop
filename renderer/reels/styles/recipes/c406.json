@@ -1,0 +1,38 @@
+{
+"id": "c406",
+"source": "cpp-3d-styles #406",
+"style": "Gravity histogram",
+"example": "Brass washers tumble past a striped bar on a green pegboard and pile up in narrow channels.",
+"look": "One striped obstruction turns a broad mound into two banks of individually countable brass rings.",
+"mechanism": "Resolve gravity, staggered peg collisions and washer contacts in a shallow case. Assign a bin at the throat, then turn each washer onto its collecting rod and raise the stack by its thickness.",
+"form": "Space pegs 0.254 units apart with alternating half steps. At the bin throat, assign each arrival the next free stack index.",
+"surface": "Turn the stamped face onto the collecting rod over 3.6 frames. Each ring occupies 0.048 units with a bright bevel at its edge.",
+"optics_and_light": "Start close enough to see individual collisions. Pull out to include the diverter and its bins, then move in to read the totals.",
+"timing": "Use seven collision substeps per frame. Extend the sloped diverter across frames 26–34 while keeping the same 100 releases for comparison.",
+"quality_check": "The printed case has 22 and 21 washers on the two tall right rods. Set HIST=1 to check all 15 counts against the bypass.",
+"cheaper_fallback": "Deflector withdrawn",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Collision",
+"light": "Studio",
+"palette": [
+"#183f3a",
+"#221217",
+"#793733",
+"#ab9262",
+"#615b4b"
+],
+"tags": [
+"Galton board",
+"pegs",
+"histogram",
+"distribution",
+"gravity",
+"washers",
+"brass",
+"counting",
+"probability",
+"marble run"
+]
+}

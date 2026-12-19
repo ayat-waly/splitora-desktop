@@ -1,0 +1,39 @@
+{
+"id": "c412",
+"source": "cpp-3d-styles #412",
+"style": "Brazilian golden grass weaving",
+"example": "A woven straw mouse holds a trumpet that curls over its head into a broad, bell-shaped hat.",
+"look": "Parallel highlights run along fine golden stalks. Pale bindings duck into the gaps between successive turns.",
+"mechanism": "Wind flattened bundles of golden stalks around the players and bell, catching each turn with pale palm stitches. Slide the nested sections out in sequence and time the hats to the advancing rim.",
+"form": "Sweep one flattened bundle around the changing profile. Measure the local pitch in the tangent plane and set the half width to 59 percent of it.",
+"surface": "Wrap 22 turns around the bell with 16 rows of pale palm stitches. Vary the tint and narrow reflection across each constituent stalk.",
+"optics_and_light": "Pass a broad studio strip over the coil. Break up its reflection along the stalks and keep the cross stitches matte.",
+"timing": "Stagger six sliding joints by 4.08 frames each. Trigger each reaction where the moving rim reaches the corresponding hat.",
+"quality_check": "Find the fine horizontal strands under the vertical bindings. If the bell reads as brass, separate the reflections along the fibres and deepen the stitch valleys.",
+"cheaper_fallback": "Smooth brass coils without palm ties",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Track",
+"movement": "Collision",
+"light": "Studio",
+"palette": [
+"#0d373e",
+"#1c1410",
+"#541512",
+"#7b5424",
+"#bf8e38"
+],
+"tags": [
+"capim dourado",
+"Jalapão",
+"Brazilian golden grass",
+"grass coiling",
+"palm fibre",
+"basketry",
+"spiral",
+"mouse",
+"trumpet",
+"drums",
+"hat"
+]
+}

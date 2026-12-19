@@ -1,0 +1,36 @@
+{
+"id": "c223",
+"source": "cpp-3d-styles #223",
+"style": "Eccentric wheel throwing",
+"example": "A potter presses a thumb against the ridged neck of a shiny terracotta pot.",
+"look": "Soft window reflections break into bright stair steps around the grooves left by a moving pad.",
+"mechanism": "Track tool contact on a polar grid that rotates with the foot and lags at the rim. Press a furrow between two displaced shoulders and keep the beads attached to the turning wall.",
+"form": "Use 152 angular divisions and 182 intervals from foot to lip. Build an inner wall 0.081 units back and join the edges with a rounded roll.",
+"surface": "Accumulate a narrow subtraction and two positive shoulders in rotating coordinates. Retain the pressure history as the wheel slows.",
+"optics_and_light": "Shape the reflection with a broken window and a narrow vertical strip. Let the raised edges interrupt both.",
+"timing": "Lag the rim by 0.378 radians, ease out of the spin over 45 frames and delay the spray until the opening faces us.",
+"quality_check": "Look below the thumb for broken reflections and little beads. In the smooth control the same light should flow uninterrupted past the waist.",
+"cheaper_fallback": "Smooth wall without tool marks",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Transformation",
+"light": "Studio",
+"palette": [
+"#1f3234",
+"#d88456",
+"#342722",
+"#8d573a",
+"#f4d19c"
+],
+"tags": [
+"wet clay",
+"pottery",
+"throwing wheel",
+"finger ridges",
+"ceramic slip",
+"potter",
+"thumb",
+"spout"
+]
+}

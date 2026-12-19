@@ -1,0 +1,35 @@
+{
+"id": "c37",
+"source": "cpp-3d-styles #37",
+"style": "Sheared mohair marionettes",
+"example": "A dog in a striped barber’s cape looks up at the shaved patch between its long brown ears.",
+"look": "A moving comb exchanges long curling fibre bundles for prickly dots.",
+"mechanism": "Sweep curly locks and individual filaments from a rounded scalp. Shorten each lock at the travelling comb, release curled clippings under gravity and expose the stubble beneath.",
+"form": "Sweep locks along sampled centrelines and trim the central group as the blade passes.",
+"surface": "Bind filaments to each curved bundle. Test 605 root positions and retain stubble inside the blade path.",
+"optics_and_light": "Frame symmetrically with soft circular mirror lights behind sharp backlit flyaways.",
+"timing": "Move the comb over frames 40–67. Let the cable swing towards the arm as the housing lifts clear of the eyes.",
+"quality_check": "Inspect the fresh roots beside the comb, the cord over the right brow and the contrast between the bald stripe and uncut locks.",
+"cheaper_fallback": "Smooth locks and bare scalp",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#22383f",
+"#ba8355",
+"#625949",
+"#6d3424",
+"#d5d1b3"
+],
+"tags": [
+"dog",
+"mohair",
+"fur",
+"barber",
+"clippers",
+"haircut",
+"puppet"
+]
+}

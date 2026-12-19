@@ -1,0 +1,38 @@
+{
+"id": "c420",
+"source": "cpp-3d-styles #420",
+"style": "Stylus topography",
+"example": "A pointed blue diamond hangs above glossy black record grooves beside a tangle of golden fibres.",
+"look": "A calibrated section rises above a curved track and preserves the moment a probe loses contact.",
+"mechanism": "Sample the sprung diamond along a curved groove and suspend the resulting ruled surface on depth gauges five frames later. Cut to a low optical view for the flight, then expose the jump in the measurement.",
+"form": "Bend the tracks onto a 7.91 unit radius. Sample the tip eight times per frame and suspend a ruled profile five frames behind it.",
+"surface": "Keep striations in disc coordinates. Drop a gauge from every second frame of the ruled profile to the untouched surface below.",
+"optics_and_light": "Set the lens just 1.38 units above its target for the flight. Show the measurement again in the wide view after landing.",
+"timing": "Lift the tip on a 23 frame parabola at frame 40, land it one pitch away and bring the same obstruction back after 76 frames.",
+"quality_check": "Check the air gap at frame 52, then the detached peak spanning two lanes at 71. Keep the lens down through the rebound.",
+"cheaper_fallback": "Unfiltered vinyl groove",
+"mood": "Kinetic",
+"scale": "Microscopic",
+"camera": "Follow",
+"movement": "Impact",
+"light": "Reflected",
+"palette": [
+"#152530",
+"#4b3a28",
+"#a06b34",
+"#692625",
+"#7bb1c6"
+],
+"tags": [
+"vinyl",
+"record player",
+"diamond",
+"stylus",
+"surface profile",
+"groove",
+"waveform",
+"copper",
+"dust",
+"contact probe"
+]
+}

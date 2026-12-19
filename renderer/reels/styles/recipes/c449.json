@@ -1,0 +1,39 @@
+{
+"id": "c449",
+"source": "cpp-3d-styles #449",
+"style": "Editorial halftone",
+"example": "A girl in a red beret holds an umbrella and points right from her father's shoulders.",
+"look": "A coarse screen opens a view through a canopy onto finer dots describing two faces.",
+"mechanism": "Give ten bowed gores a continuous screen. Shrink its ink dots with the light and composite the exposed depth samples over finer impressions of the figures and courthouse.",
+"form": "Bend ten panels between radial ribs. Store the canopy in a second depth buffer so each hole can uncover a moving detail.",
+"surface": "Carry a 14 mm rotated grid across panel seams. Vary positive and reverse dot area with local incidence and the tilt cue.",
+"optics_and_light": "Use a 3.19 pixel screen on faces. Average foreshortened cells towards their coverage before the four-sample resolve.",
+"timing": "Begin opening the screen at frame 12. Uncurl the lower fingers in three-frame succession under the last opaque fold.",
+"quality_check": "Watch the fingers to the left of the shaft between dark dots. If they disappear, advance the coverage change ahead of the lift.",
+"cheaper_fallback": "Continuous tone and mean opacity",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#eeeadb",
+"#9d9a97",
+"#323642",
+"#903934",
+"#e0402e"
+],
+"tags": [
+"editorial",
+"halftone",
+"umbrella",
+"screen dots",
+"ink",
+"courthouse",
+"father",
+"daughter",
+"vermilion",
+"newspaper",
+"illustration"
+]
+}

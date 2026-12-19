@@ -1,0 +1,27 @@
+{
+"id": "e-engineering-force-diagram",
+"source": "explainer-video/engineering-force-diagram",
+"style": "Engineering Force Diagram",
+"tagline": "Follow a streamline through a narrowing pipe as section cuts, pressure forces and equations explain the flow.",
+"best_for": [
+"Fluid mechanics and hydraulics",
+"Free-body diagrams and force balances",
+"Worked engineering examples"
+],
+"palette": [
+"#073782",
+"#080F28",
+"#900037",
+"#49DEFF",
+"#FFD458",
+"#FAFCFF"
+],
+"techniques": [
+"Three.js orthographic projection",
+"Canvas 2D",
+"Variable-area flow",
+"Pressure vectors",
+"Section plots"
+],
+"art_direction": "# Engineering Force Diagram · 工程受力图解\n\nThe Efficient Engineer’s Bernoulli thumbnail sets the visual hierarchy. A white streamline crosses a luminous blue pipe between two numbered stations. Brushed silver couplings carry the pipe out of frame. A mottled cobalt and wine background leaves deep shadows behind the equation.\n\n- Lock the orthographic view. Straighten the pipe for the level comparison, then move closer to expose both section faces. Keep the inlet on the left throughout.\n- Set a small yellow lead-in above heavy white sans-serif type. Use italic serif variables, upright units and thin extension lines. Tie each measurement to the physical point it describes.\n- Use cyan for water and velocity, gold for pressure and coral for elevation. On each cut face, draw pressure arrows into the enclosed fluid. Arrow length shows pressure. The force on a uniform section is pressure times area.\n- Compose the vertical shot independently. Steepen the bend, move the equation below it and reserve a separate lower band for the plot or conclusion. Keep the narration calm and the sound cues sparse.\n\n## 24-second example\n\n| Seconds | Diagram |\n| --- | --- |\n| 0–4 | Trace one streamline between stations 1 and 2. |\n| 4–9 | Level the pipe. Halving the area doubles the speed from 2 to 4 m/s. |\n| 9–14.5 | Show the end forces and trace the static pressure through the contraction. |\n| 14.5–19.5 | Raise the outlet one metre and dimension the rise. |\n| 19.5–24 | Combine the velocity and elevation terms to recover the pressure drop. |\n\nThe comparison uses steady, incompressible water flow with uniform section velocities, negligible losses and no shaft work. With ρ = 1,000 kg/m³ and g = 9.81 m/s², the two contributions are 6.00 and 9.81 kPa. Intermediate pipe positions illustrate a change of example geometry. They do not model a transient."
+}

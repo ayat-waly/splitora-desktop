@@ -1,0 +1,38 @@
+{
+"id": "c85",
+"source": "cpp-3d-styles #85",
+"style": "Anamorphic freight graphics",
+"example": "Seen from above, a white arrow crosses two blue vans and a crate, pointing towards an orange forklift.",
+"look": "A camera rising over ribbed roofs makes fragments of road paint snap together as a single traffic sign.",
+"mechanism": "Project one arrow from a fixed high camera onto the roofs, the crate and the road in the delivered pose. Subtract crate motion before projection to keep the white cuts attached.",
+"form": "Give the moving part two independent offsets. The load travels 2.45 units sideways and drops 1.43 between two stationary roofs.",
+"surface": "Undo both offsets before projecting the arrow onto the crate. Let the cream ink inherit rib shadows and omit the hidden patch of pavement.",
+"optics_and_light": "Aim the projection from 15 units above the road and 7.65 back. Return the live lens to those coordinates with a quintic ease.",
+"timing": "Lower the load through frame 76, lock the view at 83 and let the tines retreat another 3.04 units.",
+"quality_check": "The point should clear both forks and the van tyre. Move the axle or widen the travel if the white fails to join.",
+"cheaper_fallback": "Parallel fleet stripes",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Overhead",
+"movement": "Assembly",
+"light": "Daylight",
+"palette": [
+"#174ac1",
+"#122e6d",
+"#e7eae6",
+"#896027",
+"#578ccb"
+],
+"tags": [
+"anamorphosis",
+"perspective",
+"forced perspective",
+"fleet graphics",
+"forklift",
+"arrow",
+"truck",
+"delivery",
+"optical illusion",
+"cobalt"
+]
+}

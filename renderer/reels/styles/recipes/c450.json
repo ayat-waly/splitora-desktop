@@ -1,0 +1,37 @@
+{
+"id": "c450",
+"source": "cpp-3d-styles #450",
+"style": "A lake keeps the stars",
+"example": "Circular star trails shine above snowy mountains as ripples break up their reflections near a lakeside cabin.",
+"look": "A long shutter turns a steady sky into arcs and a disturbed reflection into short rungs.",
+"mechanism": "Turn a spherical star catalogue through a finite shutter. Reflect every interval through the evolving splash slopes, with a separate brief exposure for falling snow.",
+"form": "Place 4,309 emitters on a spherical cap and rotate about one tilted pole. Mirror the landscape using a second camera below the water plane.",
+"surface": "Propagate a damped ring at 15.52 length units per shot. Resolve its radial slope at every water sample.",
+"optics_and_light": "Accumulate 16 successive intervals of starlight. Reflect each interval through its own surface normal and keep the shoreline sharp.",
+"timing": "Expose 16.3 percent of the shot per frame. Let the load accelerate to impact before disturbing any of the accumulated reflection.",
+"quality_check": "Look for bright rungs across the lower left. Continuous wavy lines mean the same normal sampled the entire exposure.",
+"cheaper_fallback": "One frozen slope per exposure",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Locked",
+"movement": "Impact",
+"light": "Night",
+"palette": [
+"#162642",
+"#354971",
+"#64749f",
+"#a9a4c0",
+"#384d63"
+],
+"tags": [
+"stars",
+"star trails",
+"long exposure",
+"water reflection",
+"snow",
+"alpine lake",
+"pine",
+"ripples",
+"specular reflection"
+]
+}

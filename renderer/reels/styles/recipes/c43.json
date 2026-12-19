@@ -1,0 +1,35 @@
+{
+"id": "c43",
+"source": "cpp-3d-styles #43",
+"style": "Fluted moon silk",
+"example": "A passionflower has pale ribbed petals and a dense violet fringe around five golden stamens.",
+"look": "Cool light runs along pleats as successive whorls turn towards the lens.",
+"mechanism": "Roll each fluted sheet along a changing arc and wrap its edges around the bud. Let cool light bleed into the long veins under the cast shadows, then uncoil the finer rings on separate clocks.",
+"form": "Wrap sheet edges around a bud and bend the midline on a changing arc.",
+"surface": "Blend midrib, vein, hair and fine thread in weights of 50, 23, 17 and 10 percent.",
+"optics_and_light": "Raise transmission from 0.38 by half the reversed light cosine. Attenuate overlapping white tips with the shadow and ambient occlusion before compressing highlights.",
+"timing": "Start fringe release at 24 percent and hold the central pollen lift until 43 percent.",
+"quality_check": "Follow a white petal from base to point. If only folds survive, restore the phase stripes in transmitted light.",
+"cheaper_fallback": "Pleats without luminous veins",
+"mood": "Dreamlike",
+"scale": "Macro",
+"camera": "Orbit",
+"movement": "Unfold",
+"light": "Transmitted",
+"palette": [
+"#091c25",
+"#8a8fb2",
+"#2a6260",
+"#7660ad",
+"#c9cab4"
+],
+"tags": [
+"passionflower",
+"flower",
+"bloom",
+"time lapse",
+"petal",
+"botany",
+"filament"
+]
+}

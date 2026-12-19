@@ -1,0 +1,38 @@
+{
+"id": "c315",
+"source": "cpp-3d-styles #315",
+"style": "Ruled brass throat",
+"example": "A diagonal red rod crosses the golden ribs of an hourglass-shaped cooling tower above a city at dusk.",
+"look": "A straight scarlet member appears to trace a curved shell because every glint is a real crossing with another straight rib.",
+"mechanism": "Join two offset circles with straight ribs and reverse the angular offset for the moving member. Solve the crossing height on each rib to launch a travelling weld.",
+"form": "Space 100 generators on equal circles, offsetting their ends by ±1.1263 radians. Reverse those signs on the travelling rod.",
+"surface": "Give the brass a blue edge reflection and a broad warm lobe. Shade far ribs darker so front crossings read distinctly.",
+"optics_and_light": "Rise from the waist past the rim and look through the hollow core. Integrate distant architecture along 0.369 frame of projected motion.",
+"timing": "Advance 0.0346 radians per frame. For wrapped angle difference d and offset a, use height fraction ½ + tan(d/2)/(2 tan a).",
+"quality_check": "The hot band should sit on the straight rod. Test agreement of both generators at each spark birth and discard heights outside [0, 1].",
+"cheaper_fallback": "Rings and moving rod alone",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Orbit",
+"movement": "Turn",
+"light": "Sunset",
+"palette": [
+"#2d3148",
+"#814d5a",
+"#6e5f55",
+"#d86e5c",
+"#af8954"
+],
+"tags": [
+"hyperboloid",
+"ruled surface",
+"cooling tower",
+"brass",
+"sparks",
+"geometry",
+"city",
+"aerial",
+"industrial",
+"generator"
+]
+}

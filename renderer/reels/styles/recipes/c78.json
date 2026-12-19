@@ -1,0 +1,35 @@
+{
+"id": "c78",
+"source": "cpp-3d-styles #78",
+"style": "Combustion microscopy",
+"example": "A wooden match bursts into yellow flame, scattering sparks across the rough red strip on a matchbox.",
+"look": "A granular red head ignites and remains legible as glowing cracks beneath smoke.",
+"mechanism": "Run a burning front over the granular head and along faster and slower wood fibres. Trace a volume with a blue flame edge and a yellow core. As the flame lifts away, let smoke rise from the ember on its own path.",
+"form": "Move a rough head across a grit slab and lift it while contact sparks still trail behind.",
+"surface": "Vary the char front with the grain of individual wood fibres and expose glowing fissures in the granular shell as ash builds.",
+"optics_and_light": "Integrate emission and absorption through the flame so a blue edge survives beside the white core.",
+"timing": "Begin the gust at 71.8% and ramp extinction from 77.7% to 86.4%. Start a slower, separate trail of smoke on the ember as the gust carries the flame away.",
+"quality_check": "Look for orange under the cooling blue trail. Separate gas emission from fog if both disappear together.",
+"cheaper_fallback": "Single colour gas emission",
+"mood": "Quiet",
+"scale": "Macro",
+"camera": "Follow",
+"movement": "Transformation",
+"light": "Firelight",
+"palette": [
+"#1a1e28",
+"#74543b",
+"#772c1d",
+"#d7ba95",
+"#ebbc53"
+],
+"tags": [
+"match",
+"ignition",
+"combustion",
+"ember",
+"smoke",
+"flame",
+"ash"
+]
+}

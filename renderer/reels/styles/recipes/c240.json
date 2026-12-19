@@ -1,0 +1,38 @@
+{
+"id": "c240",
+"source": "cpp-3d-styles #240",
+"style": "Bamboo shedding its armour",
+"example": "Speckled brown sheaths curl away from a tall purple shoot against a blurred green forest.",
+"look": "A stack of pointed wrappers springs open in succession, separating a glossy growing core from its dry curled skin.",
+"mechanism": "Lengthen six internodes in sequence. Let circumferential strain release each conical sleeve, bend along the fibres and fit the last falling piece to the irregular rim.",
+"form": "Fit an open arc to each tapered section. Increase its radius as strain grows, then integrate a separate bend along each long fibre.",
+"surface": "Anchor dark freckles and two scales of fine streaks in the sleeve coordinates. Taper the edge fibres into individual threads.",
+"optics_and_light": "Keep the key high behind the left edge. Follow the falling piece with an 11-frame weighted average so lens motion glides through its impact.",
+"timing": "Start each section 11 frames after its neighbour. Release from zero through 31 percent strain and give the falling wrapper a 43-frame descent.",
+"quality_check": "Find the free lower edge crossing a bare joint. If it merges with the next wrapper, turn that one towards the rear.",
+"cheaper_fallback": "Sleeves bonded to the stalk",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Follow",
+"movement": "Rupture",
+"light": "Backlit",
+"palette": [
+"#5a8a5e",
+"#254832",
+"#9b5928",
+"#8d365a",
+"#5a2b4f"
+],
+"tags": [
+"bamboo",
+"growth",
+"sheath",
+"forest",
+"peeling",
+"plant",
+"fibres",
+"time lapse",
+"curling",
+"bark"
+]
+}

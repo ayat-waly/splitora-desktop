@@ -1,0 +1,38 @@
+{
+"id": "c310",
+"source": "cpp-3d-styles #310",
+"style": "Liquid armour on sea kale",
+"example": "A clear water droplet ringed with golden grains hangs above the ridges of a blue-green leaf.",
+"look": "A silver edge sweeps the leaf and returns to the air as a belt of gold.",
+"mechanism": "Integrate a rippled radial sheet to hold liquid volume as the rim thickens. Attach grit at the advancing edge and refract the leaf and meadow through the curving surfaces.",
+"form": "Integrate each radial profile over 256 annuli and correct for the corrugated perimeter. Increase the radius from 0.426 to 1.188 while conserving volume.",
+"surface": "Keep grit fixed to the ribbed blade until the advancing rim meets it. Transfer the azimuth to both sheets and preserve it through recoil.",
+"optics_and_light": "Use 0.751 and 1.331 for the two refractive ratios. Approximate the exit with an ellipsoid in flight and the blade normal when flat.",
+"timing": "Reach impact at frame 31. Pause the spread near frame 56 and narrow the returning rim before the jump at 92.",
+"quality_check": "Look for inverted yellow flowers below the grit and a dry gap beneath the drop. A broken necklace means the particles lost their azimuth.",
+"cheaper_fallback": "Pinned rim after impact",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Follow",
+"movement": "Impact",
+"light": "Transmitted",
+"palette": [
+"#4f6e46",
+"#52a89d",
+"#946f24",
+"#356d65",
+"#d39828"
+],
+"tags": [
+"water",
+"raindrop",
+"rebound",
+"lamella",
+"superhydrophobic",
+"sea kale",
+"leaf",
+"refraction",
+"pollen",
+"surface tension"
+]
+}

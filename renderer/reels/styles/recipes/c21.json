@@ -1,0 +1,35 @@
+{
+"id": "c21",
+"source": "cpp-3d-styles #21",
+"style": "Solarised silver",
+"example": "A cyclist with a basket of flowers rides ahead of a motorcyclist against a blurred grey background.",
+"look": "Reversed highlights draw a silver edge around a deadpan overtake.",
+"mechanism": "Track two moving vehicles and reverse the brightest silver values in the chrome, leather and skin. Two radii of diffusion leave opposed light and dark lines on the riders while the track smears with distance.",
+"form": "Stage two complete vehicles on parallel paths and solve the riders’ limbs to their moving controls.",
+"surface": "Expose leather, chrome and cloth separately before reversing high values and recovering fine edges from two diffusion scales.",
+"optics_and_light": "Use blur radii of 0.17% and 0.63% of image width and streak the distant track.",
+"timing": "Pull back over frames 18–99. Let the basket enter first, then rise 2.63 m over 55–79 to keep the helmet above the passing hat.",
+"quality_check": "At frame 48 the goggle rim needs paired light and dark edges. At 82 check for a clear gap between his chin and the brim.",
+"cheaper_fallback": "Direct exposure without streaks",
+"mood": "Mischievous",
+"scale": "Street",
+"camera": "Pull back",
+"movement": "Pursuit",
+"light": "Reflected",
+"palette": [
+"#516365",
+"#718583",
+"#1d252c",
+"#354147",
+"#b8c4b6"
+],
+"tags": [
+"silver",
+"solarisation",
+"monochrome",
+"bicycle",
+"motorcycle",
+"race",
+"photography"
+]
+}

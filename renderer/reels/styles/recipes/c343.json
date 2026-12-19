@@ -1,0 +1,37 @@
+{
+"id": "c343",
+"source": "cpp-3d-styles #343",
+"style": "Magnetic compass carpet",
+"example": "Two toy engines face each other on a railway track surrounded by hundreds of red and white compass needles.",
+"look": "Rigid little arrows turn a moving field into two legible whorls that suddenly become one.",
+"mechanism": "Evaluate two softened dipole fields at each compass pivot. Integrate a damped turn towards their vector sum and keep every needle above its own etched bearing.",
+"form": "Set faceted double-ended needles on spaced pivots. Each half extends 0.122 units on a grid pitched at 0.267.",
+"surface": "Give the north tip and its matching coupler the same red lacquer. Expose the pivot over a dim engraved circle.",
+"optics_and_light": "Climb above the turning table to separate the poles. Lower the lens at contact so wheel travel remains visible.",
+"timing": "Turn the carriage through half a revolution across frames 54–87. Keep 71.2 percent of each needle’s angular velocity per frame.",
+"quality_check": "The right whorl should lag the reversing vehicle. If every tip snaps at once, integrate torque from prior frames before rendering.",
+"cheaper_fallback": "Field disconnected",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Overhead",
+"movement": "Turn",
+"light": "Studio",
+"palette": [
+"#284147",
+"#625348",
+"#a55244",
+"#c5c3b3",
+"#b79767"
+],
+"tags": [
+"magnetism",
+"dipoles",
+"compass needles",
+"field lines",
+"toy train",
+"turntable",
+"attraction",
+"repulsion",
+"brass"
+]
+}

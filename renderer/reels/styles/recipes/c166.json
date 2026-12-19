@@ -1,0 +1,36 @@
+{
+"id": "c166",
+"source": "cpp-3d-styles #166",
+"style": "Corner shop hemisphere",
+"example": "An oval shop mirror reflects a grocer reaching between stacked tins and a leaning tower of toilet rolls.",
+"look": "A whole shop bends into one oval so a gesture at the far edge can save the day.",
+"mechanism": "Solve the normal that bisects the viewer and each point of both aisles on a spherical cap. Project the contact into its oval frame before applying abrasion to the silver.",
+"form": "Subdivide the counter before projection. Wrap finger pads round a 6.2 cm radius and clear the wrist behind the stack before lowering the elbow.",
+"surface": "Keep missing silver near the rim in mirror coordinates. The reflected goods should slide under the marks as they move.",
+"optics_and_light": "Use a 106 cm sphere with the eye 162 cm from its centre. Relax the surface normal towards the angle bisector six times per vertex.",
+"timing": "Stagger the rows from frames 20, 28 and 33. Release the tin on frame 51 and yield to the slipping roll through frame 70.",
+"quality_check": "Both hands should separate clearly from the new tin as the catch lands. Check the arm meshes against every lid before reflection.",
+"cheaper_fallback": "Plane tangent to the mirror",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Push in",
+"movement": "Balance",
+"light": "Reflected",
+"palette": [
+"#5f483e",
+"#bb8c4e",
+"#21433c",
+"#979280",
+"#9f3528"
+],
+"tags": [
+"security mirror",
+"convex",
+"spherical reflection",
+"shop",
+"grocer",
+"tins",
+"toilet rolls",
+"slapstick"
+]
+}

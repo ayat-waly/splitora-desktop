@@ -1,0 +1,37 @@
+{
+"id": "c145",
+"source": "cpp-3d-styles #145",
+"style": "Balloon cathedral",
+"example": "Two figures hold open a striped balloon as a burner shoots a yellow flame between them.",
+"look": "Slack stripes deepen where folds overlap, then separate into luminous vaults as the air takes the load.",
+"mechanism": "Unfold twenty-four sewn gores from the mouth towards the vent. Sum the dye at every cloth crossing, then light the growing chamber with a turbulent burner and the shadows of the crew.",
+"form": "Sew 24 radial gores to a common vent. Displace the slack surface both along and across the axis so folds actually overlap.",
+"surface": "Accumulate dye before the depth test at each cloth crossing, including the overlapping hems. Attenuate red, green and blue with exponents 0.82, 1.07 and 1.16.",
+"optics_and_light": "Cast the crew silhouettes from behind the nozzle. Integrate the glowing plume in 18 steps along its axis, stopping at the nearest solid.",
+"timing": "Ignite on frame 15. Start tightening at the mouth on 29 and delay the crown by 47 frames. Release the left grip on 37 and the right on 53, with each boot planted.",
+"quality_check": "The warm folds should glow through one another with darker overlaps. If the seams disappear, add a second narrow strip across the join.",
+"cheaper_fallback": "Opaque first layer",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Push in",
+"movement": "Unfold",
+"light": "Transmitted",
+"palette": [
+"#221d1b",
+"#773823",
+"#e1ce5e",
+"#d84428",
+"#d57934"
+],
+"tags": [
+"ripstop",
+"hot air balloon",
+"translucent fabric",
+"transmission",
+"sewing",
+"shadow",
+"burner",
+"inflation",
+"silk"
+]
+}

@@ -1,0 +1,39 @@
+{
+"id": "c563",
+"source": "cpp-3d-styles #563",
+"style": "Force-directed network",
+"example": "Two clusters pull their bridge apart, reconnect through a different pair of nodes and send an orange pulse across.",
+"look": "Two airy clusters on ivory move under the pull of their links. The bridge recoils when it breaks and the arriving pulse changes a whole community from grey to orange.",
+"mechanism": "Two airy clusters on ivory move under the pull of their links. The bridge recoils when it breaks and the arriving pulse changes a whole community from grey to orange.",
+"form": "Use an illustrative graph of two unequal branch patterns. Relax its springs under pairwise repulsion, pull on the hubs and reconnect the nearest available pair after the original link fails.",
+"surface": "Scale the spheres by their role, keep the secondary ties slender and use colour to mark reachability. Expand each vertex briefly as the signal arrives.",
+"optics_and_light": "Move the orthographic lens across the centre while allowing the clusters to shift in depth. Give front nodes enough body to hide links that run behind them.",
+"timing": "Break the strained bridge about a quarter of the way through. Extend the replacement from both ends and calculate the earliest arrival times along the new graph so the far branches light last.",
+"quality_check": "Identify the orange endpoints as the first bridge breaks. They should drop out of the way, and the second crossing should use a different pair of vertices.",
+"cheaper_fallback": "Fixed graph with simultaneous colour changes",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Rupture",
+"light": "Studio",
+"palette": [
+"#f3f2ec",
+"#a8bbdb",
+"#ebc6ab",
+"#ec8a3b",
+"#2a4fb3"
+],
+"tags": [
+"network",
+"graph",
+"nodes",
+"links",
+"springs",
+"repulsion",
+"data visualisation",
+"connected components",
+"force layout",
+"signal propagation",
+"blue and orange"
+]
+}

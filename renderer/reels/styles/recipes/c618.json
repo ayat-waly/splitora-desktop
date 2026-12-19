@@ -1,0 +1,38 @@
+{
+"id": "c618",
+"source": "cpp-3d-styles #618",
+"style": "Levitating food photography",
+"example": "Six floating layers of a cheeseburger drop together in order. The cheddar drapes over the patty and the sesame bun bounces once.",
+"look": "A full sandwich hangs in the air in six distinct bands. The space between them closes from the bottom up.",
+"mechanism": "A full sandwich hangs in the air in six distinct bands. The space between them closes from the bottom up.",
+"form": "Stack each ingredient in its own moving frame. A lower landing carries every layer above it, with a separate squash for bread and a changing bend for the corners of the cheese.",
+"surface": "Wrap tiny tilted sesame seeds around the tangent plane of the crown. Let the lettuce edge flutter while the grilled crust stays rough.",
+"optics_and_light": "Orbit at bun level with just enough elevation to catch the tomato flesh. Keep the amber sweep clear and tighten the lens as the stack shortens.",
+"timing": "Open out by frame 40, close each gap about half a second after the last and give the lid ten frames to rebound.",
+"quality_check": "Watch the two slices above the patty. Their outlines must stay separate until the cheese falls and its corners fold over the meat.",
+"cheaper_fallback": "Assemble all layers at once without air gaps",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Assembly",
+"light": "Studio",
+"palette": [
+"#fdc752",
+"#d9883c",
+"#703e1d",
+"#709829",
+"#ef401e"
+],
+"tags": [
+"food photography",
+"burger",
+"levitation",
+"food advertising",
+"ingredients",
+"exploded view",
+"floating layers",
+"cheese",
+"sesame",
+"tabletop"
+]
+}

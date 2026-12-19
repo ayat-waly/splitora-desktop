@@ -1,0 +1,37 @@
+{
+"id": "c168",
+"source": "cpp-3d-styles #168",
+"style": "Frustrated reflection",
+"example": "A gecko with an amber eye spreads its green toes, four of them glowing along fine ridges.",
+"look": "A fan of brilliant ribs goes dark one contact at a time, leaving the lifted pads fully visible.",
+"mechanism": "Compare each curved lamella to the glass at the internal bounce and attenuate escaped light exponentially with gap. Gather a wider halo around individual toes from their summed ridge contacts.",
+"form": "Loft the animal around a bent spine. Put 12 separate low ridges under each toe, keeping the supporting skin behind their contact plane.",
+"surface": "Keep scaly skin and amber irises independent of the glass. Set ridge emission to exp(−399 × gap) and pool the leakage around each toe.",
+"optics_and_light": "Trace the sight line to the pane and offset a second bounce along an oblique internal ray. Use the bounce position to tint the leak.",
+"timing": "Stagger adjacent peels by 7 frames. Keep the final ridge touching until the returning foot finishes its six-frame descent.",
+"quality_check": "Several pads should blaze while the uppermost fan loses its bars. If the lit ribs split at the centre, sink the toe skin farther.",
+"cheaper_fallback": "Clear glass transmission",
+"mood": "Tense",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Release",
+"light": "Transmitted",
+"palette": [
+"#0c393b",
+"#236347",
+"#428a4a",
+"#82d5c5",
+"#a58344"
+],
+"tags": [
+"frustrated total internal reflection",
+"contact",
+"gecko",
+"toe pads",
+"glass",
+"lamellae",
+"light leak",
+"reptile",
+"adhesion"
+]
+}

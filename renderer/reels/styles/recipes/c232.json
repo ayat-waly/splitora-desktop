@@ -1,0 +1,40 @@
+{
+"id": "c232",
+"source": "cpp-3d-styles #232",
+"style": "Vienna Secession",
+"example": "A golden owl with glossy black eyes spreads leafy wings above a clock in a chequered case.",
+"look": "Curving branches carry the clock’s checks into the air. A border of black and white squares closes around an openwork laurel canopy.",
+"mechanism": "Mount five branching plates on each shoulder axle. Pierce almond openings in the leaves and arrange enamel squares along the edges so they align with the case at full spread.",
+"form": "Design the open silhouette on the case’s 0.12-unit grid. Divide it into five curved branches per wing, spaced 0.071 apart along a common axle.",
+"surface": "Raise a crease along solid leaves. Cut almond openings through alternate leaves, modelling the return walls so they catch light as the plates turn.",
+"optics_and_light": "Against a deep green recess, bring the camera from the left into symmetry. Let the milk glass shine through a second wreath on its bezel.",
+"timing": "Delay successive branches by 1.72 frames. Seat their checks by frame 80, raise the moon fully on 81 and let the shutters close independently.",
+"quality_check": "Trace a checker border from the case towards each wingtip. If the ornament reads as rays, bend the stems and open more space between leaves.",
+"cheaper_fallback": "Ivory feathers and plain enamel",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Unfold",
+"light": "Studio",
+"palette": [
+"#0e2427",
+"#5a5c4c",
+"#857744",
+"#c9cabe",
+"#c3b05a"
+],
+"tags": [
+"Vienna Secession",
+"Wiener Secession",
+"Jugendstil",
+"gilded laurel",
+"pierced gold",
+"checkerboard",
+"enamel",
+"clockwork",
+"owl",
+"moon",
+"milk glass",
+"automaton"
+]
+}

@@ -1,0 +1,35 @@
+{
+"id": "c14",
+"source": "cpp-3d-styles #14",
+"style": "Flock sculpture",
+"example": "Above green treetops, tiny birds form the shape of a scarlet macaw with blue and yellow wings.",
+"look": "Hundreds of quick wingbeats describe one slow wingbeat.",
+"mechanism": "Fly individual birds towards points on a second, much larger wing rig. Give each small pair of wings a different beat and pull back far enough to see one slow downstroke.",
+"form": "Assign small flying rigs to coloured points on a second articulated bird and vary individual beat phases.",
+"surface": "Colour by destination, reserving cream and ink silhouettes for facial features and cobalt for the outer wing.",
+"optics_and_light": "Reduce distant blur from 0.4% of frame width as the view widens to resolve the flock.",
+"timing": "Advance the eye and catchlight by 14 frames and the cheek by five. The lead birds begin joining at frame 42. On the deep downstroke, lift the tail from its root to clear the blue wing.",
+"quality_check": "Check for an eye and hooked beak within the swarm. Restore target coordinates if the head disperses.",
+"cheaper_fallback": "Scattered flock targets",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Pull back",
+"movement": "Assembly",
+"light": "Daylight",
+"palette": [
+"#528471",
+"#b9cfbf",
+"#64afc1",
+"#b84f33",
+"#2a5692"
+],
+"tags": [
+"parrot",
+"macaw",
+"flock",
+"birds",
+"murmuration",
+"swarm",
+"recursion"
+]
+}

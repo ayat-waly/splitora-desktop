@@ -1,0 +1,37 @@
+{
+"id": "c187",
+"source": "cpp-3d-styles #187",
+"style": "City on a sling",
+"example": "Two workers in harnesses steady a suspended pane of glass that reflects skyscrapers in golden light.",
+"look": "The horizon twists between four moving points and straightens as the last corner seats.",
+"mechanism": "Trace the same model city through the normal of each pane. Bow the loose laminate between four independently seating corners and add a weaker displaced return.",
+"form": "Interpolate a 53 by 33 mesh between independently settling corners. Attach the suction cups and sling eyes to points on the same mesh.",
+"surface": "Trace the city from each normal. Add a second return at 17 percent strength with a small horizontal offset through the laminate.",
+"optics_and_light": "Reflect the same towers in the neighbours. Place the low sun just beyond the tallest roof to illuminate the instant of alignment.",
+"timing": "Seat the four corners on frames 76, 89, 104 and 117. Let the wind bow decay before the last fixing.",
+"quality_check": "The central tower should kink across the moving panel while its neighbours stay straight. Check the roofline rejoins the façade after frame 117.",
+"cheaper_fallback": "Reflection parallel to façade",
+"mood": "Tense",
+"scale": "Monumental",
+"camera": "Track",
+"movement": "Assembly",
+"light": "Sunset",
+"palette": [
+"#314257",
+"#595c63",
+"#837469",
+"#c08a61",
+"#ced5da"
+],
+"tags": [
+"skyscraper",
+"glass",
+"glaziers",
+"harness",
+"skyline",
+"wind",
+"reflection",
+"laminated glass",
+"construction"
+]
+}

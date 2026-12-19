@@ -1,0 +1,39 @@
+{
+"id": "c582",
+"source": "cpp-3d-styles #582",
+"style": "Anamorphic focus pull",
+"example": "A brass key swings across a ring of amber ovals. The ovals sharpen into the lights of a turning Ferris wheel.",
+"look": "A short slide and a single change of focus trade a ring of upright ovals for the spokes and cabins of a ride. One hard lamp leaves a fine horizontal blue streak.",
+"mechanism": "A short slide and a single change of focus trade a ring of upright ovals for the spokes and cabins of a ride. One hard lamp leaves a fine horizontal blue streak.",
+"form": "Repeat a large, legible circle at two depths. Leave open spaces in the near object so the far lights can shine through.",
+"surface": "Turn warm highlights across chased brass and pick out the distant wheel with point sources brighter than the surrounding paint.",
+"optics_and_light": "Integrate the colour and coverage of each depth plane through an aperture almost twice as high as it is wide. Drive both blur radii from the same focus distance and let the lens breathe slightly.",
+"timing": "Give the near subject two seconds to settle. Pull through the middle distance in one smooth motion, then hold while the distant subject turns.",
+"quality_check": "Pause halfway through the pull. Both depths should be soft, with vertical ovals on the ride, the chain still translucent at its edges and the flare level with its lamp.",
+"cheaper_fallback": "Deep focus through a spherical lens",
+"mood": "Dreamlike",
+"scale": "Intimate",
+"camera": "Change focus",
+"movement": "Reveal",
+"light": "Night",
+"palette": [
+"#17213b",
+"#553736",
+"#ce813f",
+"#a05e45",
+"#86a7c1"
+],
+"tags": [
+"anamorphic",
+"focus pull",
+"bokeh",
+"lens flare",
+"oval highlights",
+"brass",
+"night",
+"Ferris wheel",
+"key",
+"fairground",
+"pendulum"
+]
+}

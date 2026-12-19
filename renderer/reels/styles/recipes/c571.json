@@ -1,0 +1,38 @@
+{
+"id": "c571",
+"source": "cpp-3d-styles #571",
+"style": "Pushed black-and-white 35 mm",
+"example": "A stick hits a wet snare. A crown of spray breaks into silver beads that hang in the stage light and fall back.",
+"look": "A hard lamp picks out a bead of water or a chrome edge against a deep, grainy black. The mid-tones climb steeply into those silver highlights.",
+"mechanism": "A hard lamp picks out a bead of water or a chrome edge against a deep, grainy black. The mid-tones climb steeply into those silver highlights.",
+"form": "Stretch a deformable skin inside open metal hoops. Drive its depression, radiating wave, splash sheet and families of ballistic beads from one contact time.",
+"surface": "Balance a matte membrane against narrow reflected strips on the hardware. Let the variance of the monochrome grain peak in middle densities and ease off in the brightest reflections.",
+"optics_and_light": "Stay close to the plane of contact and drift sideways. Hold the tip in focus while the near rim and the small practical lamps behind it dissolve.",
+"timing": "Give the stroke a short upward preparation, then compress the strike around 1.72 seconds. Catch the first rebound among the droplets and wait for the surface to quieten.",
+"quality_check": "Step through the strike. The bead must meet the dipping skin and its shadow at once, and individual droplets should remain distinguishable from fresh grain in the following frames.",
+"cheaper_fallback": "Clean low-contrast digital monochrome",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Handheld",
+"movement": "Impact",
+"light": "Chiaroscuro",
+"palette": [
+"#0e0e0e",
+"#9b9b9b",
+"#2c2c2c",
+"#5d5d5d",
+"#cccccc"
+],
+"tags": [
+"35 mm",
+"pushed film",
+"black and white",
+"grain",
+"snare drum",
+"concert",
+"spray",
+"slow motion",
+"high contrast",
+"stage lighting"
+]
+}

@@ -1,0 +1,40 @@
+{
+"id": "c493",
+"source": "cpp-3d-styles #493",
+"style": "Imprints in living grass",
+"example": "Red petals scatter across a glowing opening shaped like a leaping hare in a flowering hedge.",
+"look": "A scrap of sunset takes the shape of a running animal wherever the stems bend aside.",
+"mechanism": "Sweep the depth of a running rig through standing grass and hanging briars. Fold each leaf along its escape direction, then rebound through four delayed samples.",
+"form": "Sweep an articulated volume through 504 upright and hanging briars. Record front and back depths and find the nearest escape direction on a 362 by 362 grid.",
+"surface": "Bend the stems first, then fold projecting leaf tips back to the contact surface. Let loose petals tumble forwards through the gap.",
+"optics_and_light": "Track alongside the leap. Widen the view from 4.107 to 5.831 units, keeping the low sun behind the moving opening and the brambles in focus.",
+"timing": "Lift the body 1.376 units at frame 78. After contact, combine deflections from 3, 7, 12 and 19 frames earlier, reversing the third for rebound.",
+"quality_check": "Check that all four feet open to sunlight. If twigs form bars across them, fold long triangles around their midpoints as well as their tips.",
+"cheaper_fallback": "Wind alone in the hedge",
+"mood": "Dreamlike",
+"scale": "Landscape",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Sunset",
+"palette": [
+"#234232",
+"#eee49c",
+"#6e3c2b",
+"#c98857",
+"#fdfcf4"
+],
+"tags": [
+"hare",
+"rabbit",
+"grass",
+"rose",
+"hedge",
+"petals",
+"sunset",
+"invisibility",
+"negative space",
+"foliage",
+"springback",
+"silhouette"
+]
+}

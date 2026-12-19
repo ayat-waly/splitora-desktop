@@ -1,0 +1,43 @@
+{
+"id": "c349",
+"source": "cpp-3d-styles #349",
+"style": "Vietnamese lacquer painting",
+"example": "Two red combs decorated with white lotus flowers flank a glossy curl of dark hair.",
+"look": "Pale fields of cracked eggshell emerge through red lacquer under a wet reflection that travels unbroken over the joins.",
+"mechanism": "Carve broad lotus petals into cinnabar lacquer. Set broken eggshell and torn gold leaf beneath a varnish reflection that crosses every join.",
+"form": "Overlap ten pointed petals on a curved panel. Lift the carved silhouette by 0.019 units and raise the inner edges another 0.004.",
+"surface": "Set ivory fragments in a warped 10.49 by 29.41 cell field. Fracture 47 percent again, then expose red lacquer along the sanded edges.",
+"optics_and_light": "Bind the eggshell and torn foil to each panel in a 512 by 1280 map. Reflect two studio strips across the varnish above it.",
+"timing": "Bend two locks around 13 tooth tips apiece. Hold full pressure for six frames, then fling the combs apart as a loose spiral uncoils.",
+"quality_check": "Check that the tines dent the locks and one wet highlight crosses many shell fragments. If they glitter separately, share the relief normal across joins.",
+"cheaper_fallback": "Flat opaque paint on the relief",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#291210",
+"#723b27",
+"#c5a284",
+"#c79851",
+"#c14522"
+],
+"tags": [
+"Vietnamese lacquer",
+"sơn mài",
+"son mai",
+"eggshell mosaic",
+"gold leaf",
+"lacquer finish",
+"strip lights",
+"polished varnish",
+"studio reflections",
+"cinnabar",
+"combs",
+"hair",
+"chignon",
+"varnish",
+"lotus"
+]
+}

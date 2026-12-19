@@ -1,0 +1,35 @@
+{
+"id": "c10",
+"source": "cpp-3d-styles #10",
+"style": "Cable-knit relief",
+"example": "A gold zip opens between mountains of rippled blue fabric to reveal bright orange satin.",
+"look": "A working zip opens a valley of pleated fabric.",
+"mechanism": "Pin rows of V stitches to the cloth coordinates of a displacing terrain. At the seam, model the interlocking teeth and cable loops individually, then lift a second pleated surface in the wake of the slider.",
+"form": "Place interlocking teeth along two seam curves and reveal a second folded mesh in the slider’s wake.",
+"surface": "Carry rows of knit relief in cloth coordinates across the terrain and build thicker cable loops along the opening.",
+"optics_and_light": "Start almost level with the gold teeth so their highlights lead into soft blue ridges.",
+"timing": "Lift the pull between 2.6% and 12.8%, then raise the view through 87% to reveal the changed scale.",
+"quality_check": "Trace a stitch row from foreground into the hills. If it shimmers, anchor spacing to the cloth before displacement.",
+"cheaper_fallback": "Bare terrain without knit or cables",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#88b0ce",
+"#41658b",
+"#cab29b",
+"#d36f33",
+"#6c4432"
+],
+"tags": [
+"zipper",
+"knitting",
+"wool",
+"zip",
+"mountains",
+"lining",
+"brass"
+]
+}

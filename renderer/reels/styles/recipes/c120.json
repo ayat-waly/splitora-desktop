@@ -1,0 +1,38 @@
+{
+"id": "c120",
+"source": "cpp-3d-styles #120",
+"style": "De Stijl",
+"example": "A green-eyed black and white cat stands on a yellow shelf between bold red and blue panels.",
+"look": "A colour plane becomes the floor under four paws as the black lines keep running through the open corner.",
+"mechanism": "Extend black rails beyond planes of white plaster and independent primary colours. Run a red wall and a retreating sill on perpendicular tracks, then drive the rescue shelf from a blue cabinet.",
+"form": "Keep beams, slabs and walls independent. On a shelf 1.651 units wide, project the front rail an extra 0.456 units across both ends.",
+"surface": "Give painted planes more bounce than the black rails. Reserve warm white for plaster and cool white for the moving subject.",
+"optics_and_light": "Track from a 19 degree view through frontal alignment and round the other side of the corner. Cast hard oblique shadows across the planes.",
+"timing": "Pull the sill back for 20 frames. Brake the new support on frame 52 between forepaw and hindpaw contact, then carry all four together.",
+"quality_check": "Trace the black beam past both ends of the yellow shelf. If it reads as edging, project it further and expose its short return.",
+"cheaper_fallback": "Flush cabinets and enclosed walls",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Track",
+"movement": "Flight",
+"light": "Daylight",
+"palette": [
+"#909fa1",
+"#1d1f27",
+"#c31f12",
+"#d4be14",
+"#0e3690"
+],
+"tags": [
+"De Stijl",
+"Neoplasticism",
+"asymmetric composition",
+"black rails",
+"primary colours",
+"sliding walls",
+"cantilever",
+"tuxedo cat",
+"window",
+"shelf"
+]
+}

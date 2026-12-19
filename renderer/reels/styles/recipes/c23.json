@@ -1,0 +1,35 @@
+{
+"id": "c23",
+"source": "cpp-3d-styles #23",
+"style": "Monumental letterpress",
+"example": "A large red letter O leans against a toppling black pedestal bearing a gold letter A.",
+"look": "Printed letterforms become heavy moving architecture.",
+"mechanism": "Build a city out of bevelled metal sorts, down to the chase and worn brass rules. Solve the rolling counter and compound letter collisions at 240 Hz, then track the chain reaction through moving patches of sunlight.",
+"form": "Assemble glyphs from collision bars and stack raised sorts on tall plinths over a deep lattice.",
+"surface": "Shade the lower stacks under a broad overhead shadow. Let fresh brass printing faces catch the reflected light and keep their oxidised sides darker as they topple.",
+"optics_and_light": "Turn closer to face-on for the first impacts. Let shafts cross the calibrated runway and add 4.24 units to the camera distance from frames 99 to 143.",
+"timing": "Resolve compound contacts at 240 Hz while tracking the cascade from frames 31–109.",
+"quality_check": "Look through the runway for receding letter shapes. Rebuild the lower city if the chase reads as a tabletop.",
+"cheaper_fallback": "Type city removed",
+"mood": "Kinetic",
+"scale": "Monumental",
+"camera": "Track",
+"movement": "Collision",
+"light": "Backlit",
+"palette": [
+"#604f3d",
+"#af9069",
+"#252221",
+"#ecb86a",
+"#911912"
+],
+"tags": [
+"letterpress",
+"typography",
+"dominoes",
+"metal",
+"type",
+"rolling",
+"city"
+]
+}

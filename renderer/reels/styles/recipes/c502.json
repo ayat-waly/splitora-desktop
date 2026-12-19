@@ -1,0 +1,39 @@
+{
+"id": "c502",
+"source": "cpp-3d-styles #502",
+"style": "Minimalist character animation",
+"example": "A pear-shaped creature bumps its crest on a low bar, bows its way under and springs back up with a look of delight.",
+"look": "A single satin silhouette carries an entire reaction. The soft tip follows the belly into a bump and curls forward into a deep bow.",
+"mechanism": "A single satin silhouette carries an entire reaction. The soft tip follows the belly into a bump and curls forward into a deep bow.",
+"form": "Loft circular sections along a bending spine. Keep the bottom rings level, turn the high rings with the tangent and widen the belly as the height falls.",
+"surface": "Sink two glossy ovals into a continuous ivory surface. Curve their openings into crescents on the smile and let the nearby obstacle tint the surface at contact.",
+"optics_and_light": "Hold a shallow three-quarter angle. A broad key rolls over the crest and its floor shadow spreads as the body lifts.",
+"timing": "Land the bump at frame 24. Delay the doubtful look until the recoil, then bow below the obstacle and cross in two short surges before springing up.",
+"quality_check": "Cover the eyes and check that the first impact, second attempt and recovery read in silhouette. Inspect the tip against the rod at the bump and through the lower pass.",
+"cheaper_fallback": "A rigid body gliding past a fixed obstacle",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Locked",
+"movement": "Gesture",
+"light": "Studio",
+"palette": [
+"#246168",
+"#3e8b8b",
+"#e4d7c1",
+"#857f78",
+"#a73d2a"
+],
+"tags": [
+"minimalism",
+"whole body acting",
+"simple shapes",
+"pear",
+"squash and stretch",
+"silent comedy",
+"soft light",
+"pantomime",
+"creature",
+"bow",
+"jump"
+]
+}

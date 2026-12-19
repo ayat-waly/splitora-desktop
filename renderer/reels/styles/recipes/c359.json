@@ -1,0 +1,37 @@
+{
+"id": "c359",
+"source": "cpp-3d-styles #359",
+"style": "The spiral room",
+"example": "The rippled pink opening of a shell frames an orange crab with striped legs and raised claws.",
+"look": "Peach light carries around the shell’s ridges while a narrow window onto the reef starts to roll.",
+"mechanism": "Place the camera inside a ribbed spiral tube with a rolled lip. Transport warmth into the interior by turn, cast the visitor’s shadows from the mouth and rotate the outside reef as the shell rises.",
+"form": "Seat the eye inside a tapered curved tube. Turn the lip back with a half circle and offset the opening asymmetrically.",
+"surface": "Keep growth bands tied to angle and distance along the tube. Modulate the cooler sheen by the surface’s angle to the viewer.",
+"optics_and_light": "Propagate light from the opening through 144 sections with a 0.989 maximum carry factor. Return 15.7 percent from the deeper neighbour.",
+"timing": "Bring the visitor back tail first. Wait until the final fifth to lift and roll the reef while the room stays fixed.",
+"quality_check": "Check both walls for warm ridges during the inspection. They should fall nearly black in the bypass while the crab remains lit.",
+"cheaper_fallback": "Direct light alone",
+"mood": "Mischievous",
+"scale": "Macro",
+"camera": "Locked",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#774d3d",
+"#c07b60",
+"#7f6760",
+"#61bcb5",
+"#baa470"
+],
+"tags": [
+"spiral shell",
+"conch",
+"hermit crab",
+"nacre",
+"bounce light",
+"interior",
+"reef",
+"point of view",
+"seashell"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c511",
+"source": "cpp-3d-styles #511",
+"style": "Black ink stippling",
+"example": "A sleepy hedgehog noses a pear off balance and bristles when it rocks back.",
+"look": "Small black dots scatter across the lit skin and crowd into the turning edge. White paper shines between the quills.",
+"mechanism": "Small black dots scatter across the lit skin and crowd into the turning edge. White paper shines between the quills.",
+"form": "Build tapered spines in rows on a rounded back. Reserve a clear patch for each ear and solve the pear’s lowest point at every tilt before placing the nose.",
+"surface": "Seed ranks inside each triangle so the same dot rides a moving cheek. Raise the proportion of marks on the dark side, allowing a little more ink to collect at each point.",
+"optics_and_light": "Use a separate depth pass to reject hidden marks. Thin the supply on surfaces seen edge on, preserving a denser outer rim around a pale face.",
+"timing": "Lift the nose out of sleep and sniff twice. Settle into a push, recoil as the pear rights itself and let the quills stand up in a quick wave.",
+"quality_check": "Freeze on the push. Look for paper between the dots on the pear and a single point of contact at the nose. Step forward and watch for dots slipping across the cheek.",
+"cheaper_fallback": "Solid grey shading without individual ink dots",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Gesture",
+"light": "Studio",
+"palette": [
+"#fefefe",
+"#8f8f8f",
+"#646464",
+"#c4c4c4",
+"#363636"
+],
+"tags": [
+"ink stipple",
+"pen and ink",
+"black and white",
+"dots",
+"scientific illustration",
+"hedgehog",
+"pear",
+"natural history",
+"white paper",
+"monochrome"
+]
+}

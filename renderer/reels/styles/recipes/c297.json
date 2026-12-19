@@ -1,0 +1,38 @@
+{
+"id": "c297",
+"source": "cpp-3d-styles #297",
+"style": "Suspended cascade",
+"example": "Eight patterned blue and white plates form a diagonal line in mid-air between open green swing doors.",
+"look": "The room keeps moving around a suspended cascade and the falling objects find their places as the doors return.",
+"mechanism": "Assign each plate a slower interval between door opening and closure. Integrate its own clock for the fall and spin, then seat it in the corresponding slot of the moving brass rack.",
+"form": "Turn a scalloped dish with a raised foot and a thickened lip. Lay out one catcher per dish at 0.246 metre intervals.",
+"surface": "Bind cobalt rosettes and gilt lines to angular and radial coordinates. Vary the glaze between neighbours to make their separate rotations visible.",
+"optics_and_light": "Frame the pale cascade against dark swinging doors. Move across the suspended objects before following the last one down.",
+"timing": "Integrate the entry and exit ramps separately for each dish. Advance at 0.8% speed between gates and ease into a slot after 82.2% of flight.",
+"quality_check": "Both rims and rack should be visible with air between them. If dishes already touch brass, shorten the distance travelled before suspension.",
+"cheaper_fallback": "Uninterrupted fall",
+"mood": "Elegant",
+"scale": "Room",
+"camera": "Track",
+"movement": "Release",
+"light": "Chiaroscuro",
+"palette": [
+"#1c1a1f",
+"#5a2f21",
+"#92623b",
+"#435956",
+"#d9cea8"
+],
+"tags": [
+"suspended time",
+"slow motion",
+"china",
+"porcelain",
+"hotel",
+"doorway",
+"plates",
+"serving trolley",
+"cobalt",
+"gilding"
+]
+}

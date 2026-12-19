@@ -1,0 +1,38 @@
+{
+"id": "c305",
+"source": "cpp-3d-styles #305",
+"style": "Ukiyo-e woodblock printing",
+"example": "A boatman in blue tips rainwater from a wide red umbrella over the side of his wooden ferry.",
+"look": "Diagonal rain cuts through graded indigo water as the red canopy turns to show the black fan of ribs inside.",
+"mechanism": "Build a rigid paper canopy between bamboo ribs and grade its red through indigo at both edges. Cut tapered keylines at turns in depth and offset separate impressions by a fraction of a brush width.",
+"form": "Bind 36 bent ribs to the same pivot as the handle. Parameterise the spaces between them by radius and angle for unbroken colour bands.",
+"surface": "Grade vermilion into indigo in the last 13% of the radius. Transfer separate red and blue impressions just inside a variable-width black keyline.",
+"optics_and_light": "Thin the distant cuts to 69% of the foreground width. Lower the lens after a cropped pier clears so the sky opens behind the catch.",
+"timing": "Reach before the shaft passes horizontal. Solve the two hands separately and emit rivulets from the lowest part of the moving rim.",
+"quality_check": "The underside should read as a red fan within a dark rim. If the centre clogs, exempt individual ribs from the second outline.",
+"cheaper_fallback": "Continuous colour without key block",
+"mood": "Playful",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Turn",
+"light": "Sunset",
+"palette": [
+"#6f9294",
+"#2f4c62",
+"#5a4139",
+"#ba9565",
+"#b35537"
+],
+"tags": [
+"Ukiyo-e",
+"nishiki-e",
+"Japanese woodblock",
+"bokashi",
+"rain",
+"umbrella",
+"wagasa",
+"ferry",
+"boatman",
+"river"
+]
+}

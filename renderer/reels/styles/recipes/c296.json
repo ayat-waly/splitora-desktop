@@ -1,0 +1,38 @@
+{
+"id": "c296",
+"source": "cpp-3d-styles #296",
+"style": "Hopper salt",
+"example": "Warm light catches the edges of square salt crystals with hollow centres and stepped sides.",
+"look": "Hollow square steps multiply the reflected horizon into alternating warm and cool stripes.",
+"mechanism": "Fold concentric square rims down into all six faces of each crystal. Catch alternate faces of the steps in opposite bands of cool and warm reflection.",
+"form": "Extrude inward from each face of an oriented cube. Use eight concentric bands for a hero crystal and a recess depth of 0.738 times radial travel.",
+"surface": "Separate tread, narrow bevel and riser. Grow small lattice neighbours directly on the parent edges and keep their orientations close.",
+"optics_and_light": "Project lit facets across the brine plane and blur the reflection twice. Move focus towards the upper ledges while lowering the camera.",
+"timing": "Time nucleation by distance from the retreating liquid. Give the last crystal three quarters of the shot to overtake its neighbour.",
+"quality_check": "Look for two nested squares on the large crystal. If the cavity reads as stripes on a plane, check the depth of each riser.",
+"cheaper_fallback": "Solid flat faces",
+"mood": "Elegant",
+"scale": "Microscopic",
+"camera": "Push in",
+"movement": "Growth",
+"light": "Reflected",
+"palette": [
+"#6e696d",
+"#988278",
+"#79849a",
+"#3b3b41",
+"#d0a585"
+],
+"tags": [
+"salt",
+"halite",
+"hopper crystal",
+"brine",
+"staircase",
+"crystallisation",
+"cubic crystal",
+"specular",
+"evaporation",
+"micrograph"
+]
+}

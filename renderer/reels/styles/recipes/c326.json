@@ -1,0 +1,38 @@
+{
+"id": "c326",
+"source": "cpp-3d-styles #326",
+"style": "Brazilian cordel woodcut",
+"example": "Two wrestlers in stripes grapple above a wide-eyed referee, all in black and cream.",
+"look": "A dense block of ink opens at the hip, revealing the referee between broad white gouges and the arc of a boot.",
+"mechanism": "Wrap scoop cuts along tapered muscle surfaces and bite deeper where the ring lights catch. Keep ink over the shadow planes and leave paper beside the foreground figures.",
+"form": "Build a separate chart for each muscle, running the long axis from joint to joint. Anchor the grasp to the other fighter’s belt.",
+"surface": "Carve eight or nine tapering scoops around each limb. Widen the white bite on lit surfaces, protecting a rim of solid ink at grazing angles.",
+"optics_and_light": "Turn below the shoulders to look through the lift. Clear about seven pixels of paper at 1024 wide wherever the audience crowds the silhouette.",
+"timing": "The referee crouches before the rear foot rises. Separate the ankles during rotation and tuck the head before the shoulder rolls onto the mat.",
+"quality_check": "The referee’s spectacles and open mouth should read inside the arch. If the faces merge with the crowd, clear more paper around the fighters.",
+"cheaper_fallback": "Uncut continuous ink tones",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Orbit",
+"movement": "Release",
+"light": "Night",
+"palette": [
+"#f3dea8",
+"#1b1618",
+"#bfaf88",
+"#4d453a",
+"#897c63"
+],
+"tags": [
+"Brazilian cordel woodcut",
+"xilogravura de cordel",
+"Brazilian woodcut",
+"cordel printmaking",
+"gouge",
+"wrestling",
+"throw",
+"fairground",
+"referee",
+"pennants"
+]
+}

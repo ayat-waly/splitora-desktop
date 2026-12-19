@@ -1,0 +1,38 @@
+{
+"id": "c438",
+"source": "cpp-3d-styles #438",
+"style": "Expanding penumbra wash",
+"example": "A puppet leans over a glowing globe as the shadow of a huge hand stretches across the rooftops.",
+"look": "Each finger grows a series of widening indigo tidelines as the palm nears the globe.",
+"mechanism": "Project the puppet from a disc inside the globe onto a folded town. Map partial visibility to five indigo washes with a darker line where each dries.",
+"form": "Fold the sky into bays 1.46 m wide. Keep the head to one side of the lamp axis and reach across it.",
+"surface": "Use five occlusion thresholds from 0.091 to 0.89. Set a darker drying line 0.018 inside each one.",
+"optics_and_light": "Sample 21 projection centres over a 10.3 mm luminous disc. Average visibility across the folds before thresholding.",
+"timing": "Start lifting at 37% of the shot. End with the wrist 207 mm behind the source and the fingers still shifting.",
+"quality_check": "Look for four separate fingertips between the towers and clear sky to the right. Shift the walking line sideways if the head merges.",
+"cheaper_fallback": "Point source and one hard shadow",
+"mood": "Dreamlike",
+"scale": "Room",
+"camera": "Push in",
+"movement": "Growth",
+"light": "Emissive",
+"palette": [
+"#362e3c",
+"#e4ca91",
+"#a6a78b",
+"#647d79",
+"#90523c"
+],
+"tags": [
+"penumbra",
+"watercolour",
+"wash",
+"marionette",
+"puppet",
+"shadow play",
+"village",
+"oil lamp",
+"pigment",
+"wood"
+]
+}

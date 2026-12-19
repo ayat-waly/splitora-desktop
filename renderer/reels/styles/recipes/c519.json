@@ -1,0 +1,40 @@
+{
+"id": "c519",
+"source": "cpp-3d-styles #519",
+"style": "Golden age animal cel animation",
+"example": "A dormouse lands under a maple leaf and takes a bow. The next gust whisks it straight back up.",
+"look": "A clean ink contour swells under the jaw and thins over the brow. A springy silhouette with two tones of paint plays against soft woodland brushwork.",
+"mechanism": "A clean ink contour swells under the jaw and thins over the brow. A springy silhouette with two tones of paint plays against soft woodland brushwork.",
+"form": "Shape the snout and cheek pads on one curved head and give the eyes real depth. Compress the torso over the planted toes, keeping the wrist on the shaft through each changing pose.",
+"surface": "Detect occlusions on the supersampled cel and use neighbouring depths to turn the nib around the silhouette. Reserve brighter ink for the tail and veins, with separate tapered strokes for the brows and whiskers.",
+"optics_and_light": "Follow with a long lens and let painted trunks, flower heads and distant foliage shift in depth. The paws and canopy share a pool of ground shadow.",
+"timing": "Float in on alternating kicks, strike a low squash and let the tail settle late. Hold the formal bow until the scattered leaves lift and the eyes dart back up.",
+"quality_check": "Watch the wrist, nose and far eye as the head tips up. Avoid an empty eye, a loose stalk or an outline that fattens in beads along the leaf edge.",
+"cheaper_fallback": "A single thin ink width on every occlusion",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Daylight",
+"palette": [
+"#8f8863",
+"#614a3f",
+"#caa76a",
+"#596e5a",
+"#cd5936"
+],
+"tags": [
+"coloured outlines",
+"cel shading",
+"gouache",
+"multiplane",
+"squash and stretch",
+"tail",
+"gesture",
+"autumn",
+"mouse",
+"character acting",
+"maple leaf",
+"forest"
+]
+}

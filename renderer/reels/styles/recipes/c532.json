@@ -1,0 +1,40 @@
+{
+"id": "c532",
+"source": "cpp-3d-styles #532",
+"style": "Gothic stop-motion puppetry",
+"example": "A monocled toymaker winds a box until a tiny skull in a matching top hat springs out and sets his own teeth chattering.",
+"look": "Pair an impossibly long silhouette with an exact little mechanical joke. Stage both in a skewed miniature room and hold the main puppet on twos while springs, teeth and flame move on ones.",
+"mechanism": "Pair an impossibly long silhouette with an exact little mechanical joke. Stage both in a skewed miniature room and hold the main puppet on twos while springs, teeth and flame move on ones.",
+"form": "Wrap two independently hinged eyelids over mismatched glass spheres. Drive the winding hand from the crank and rotate the elbow around the shoulder to wrist axis until the sleeve clears the table.",
+"surface": "Keep mottled silicone warm at the cheek and nose. Break the broadcloth with fine crossed threads, give the monocle a sharp brass edge and repeat its circle inside the box.",
+"optics_and_light": "Backlight the puppet with a crooked blue window and let one tall candle warm the opposite side. Retreat just far enough for the bouncing hat before closing in on the paired jaws.",
+"timing": "Wind through frame 49, snap the latch and flip the lid before the spring extends at 57. Delay the hat by five frames, damp the skull bounce and pass its jaw rhythm back to the maker.",
+"quality_check": "Step through the hand leaving the crank. The fingertips must uncurl without stretching, the elbow must clear the desk and the toy must stay attached to the top coil through its overshoot.",
+"cheaper_fallback": "Smooth motion and polished plastic throughout",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Firelight",
+"palette": [
+"#2c1b1c",
+"#522e22",
+"#893320",
+"#325c7d",
+"#ce9a66"
+],
+"tags": [
+"gothic",
+"stop motion",
+"puppet",
+"top hat",
+"glass eyes",
+"clockwork",
+"jack in the box",
+"spring",
+"skull",
+"candlelight",
+"miniature",
+"tweed"
+]
+}

@@ -1,0 +1,37 @@
+{
+"id": "c96",
+"source": "cpp-3d-styles #96",
+"style": "Burning back projection",
+"example": "A moustached driver grips the wheel of a yellow taxi as an orange flare lights the rear window.",
+"look": "A travelling street sticks, blisters and floods the painted bonnet with light while the driver carries on.",
+"mechanism": "Photograph a second three-dimensional set onto a bowed screen. Arrest that camera, let blisters eat through its emulsion and reflect the evolving light in the chrome and bonnet.",
+"form": "Build the cab and street as separate sets. Photograph the street at three quarters of output width and map it onto a concave screen.",
+"surface": "Displace three expanding blister fronts with noise fixed to the film. Lead each clear hole with red reduction and a charred curl.",
+"optics_and_light": "Read the same changing projection through the windows and along reflected view vectors on chrome. Average twelve screen samples for coloured rim light.",
+"timing": "Stop travel at frame 62. Leave ten frames of still projection before the first blister and keep both hands turning the wheel throughout.",
+"quality_check": "The red fringe should surround a clear hole behind the pillar and its light should run across the bonnet. Check that both sample the same gate.",
+"cheaper_fallback": "Continuous film transport",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Locked",
+"movement": "Rupture",
+"light": "Backlit",
+"palette": [
+"#363a44",
+"#d59231",
+"#875b4a",
+"#d2c8b7",
+"#c23e27"
+],
+"tags": [
+"rear projection",
+"burning film",
+"film gate",
+"taxi",
+"driver",
+"neon",
+"chrome",
+"emulsion",
+"cinema"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c537",
+"source": "cpp-3d-styles #537",
+"style": "Soft 3D app icon",
+"example": "An envelope flips open and a red notification pops out, bobbing into the corner of the blue tile.",
+"look": "A pictogram in soft satin relief performs a small trick on its own tile. One bright badge carries the whole change of state.",
+"mechanism": "A pictogram in soft satin relief performs a small trick on its own tile. One bright badge carries the whole change of state.",
+"form": "Build the pictogram from rounded convex panels over a thick square with 76-unit corners. Model the badge and its number separately so the raised stroke catches light on landing.",
+"surface": "Use nearly white folds over a two-stop cobalt tile. Roll the highlights off gently and allow a little red light from the badge to colour nearby surfaces.",
+"optics_and_light": "Keep an orthographic view while rocking the tile through a shallow arc. Use a broad area shadow under the relief and a longer blue penumbra behind the tile.",
+"timing": "Lift the flap between frames 15 and 40. Launch the badge six frames later, let it swell as it clears the pocket and close the flap before the badge lands.",
+"quality_check": "Stop as the disc emerges. The near fold must hide its lower edge and the open lid must remain behind it. Check the numeral stays legible through the bank.",
+"cheaper_fallback": "Remove bevels and contact shadows",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Locked",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#efe3db",
+"#56b6ee",
+"#334ee5",
+"#406cd8",
+"#eb3b57"
+],
+"tags": [
+"app icon",
+"silicone",
+"notification",
+"envelope",
+"soft bevel",
+"unread mail",
+"satin",
+"rounded tile",
+"extruded numeral",
+"microinteraction"
+]
+}

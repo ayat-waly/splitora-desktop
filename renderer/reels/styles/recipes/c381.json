@@ -1,0 +1,39 @@
+{
+"id": "c381",
+"source": "cpp-3d-styles #381",
+"style": "Negative tailoring",
+"example": "An empty, translucent dinner suit with a blue bow tie stands inside a giant red jelly.",
+"look": "A moving pocket of air has the cut of a dinner jacket, right down to its lapels.",
+"mechanism": "Rasterise the entry and exit of each closed garment into the jelly. Merge overlapping air intervals, subtract their lengths, then refract the dining room through each cut.",
+"form": "Close the jacket, shoes, sleeves and trousers separately. Keep up to four disjoint depth intervals per ray and merge them before subtraction.",
+"surface": "Use an eighth-power rounded block. Attenuate red, green and blue by 0.173, 1.482 and 1.388 per remaining unit of jelly.",
+"optics_and_light": "At four samples per pixel, refract through the red foreground at index 1.343. Use both cavity normals to bend the room behind it.",
+"timing": "Begin sitting on frame 94. Delay the yielding surface until frame 99, then compress its centre from about 2.30 to 1.36 units.",
+"quality_check": "The lifted cuff should approach the floating bow. If the sleeve becomes opaque at the chest, merge overlapping depths before computing transmission.",
+"cheaper_fallback": "Solid jelly around the buttons",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Transformation",
+"light": "Transmitted",
+"palette": [
+"#ec2217",
+"#547562",
+"#c24f3b",
+"#e5d8b7",
+"#d49a6a"
+],
+"tags": [
+"jelly",
+"air bubble",
+"negative space",
+"tuxedo",
+"suit",
+"bow tie",
+"refraction",
+"dessert",
+"subtraction",
+"glass",
+"buttons"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c361",
+"source": "cpp-3d-styles #361",
+"style": "Cubism",
+"example": "An accordion player’s moustached face splits into angular fragments above the orange and black bellows.",
+"look": "A single moustache joins the frontal eye to a profile while the keys turn through the plane of the café floor.",
+"mechanism": "Reproject the same posed room through three cameras. Anchor shared edges at the nose and the two endplates so each opening fold can carry a new view of the fingers into the forehead.",
+"form": "Pose the full room once. Project joint anchors through three lenses and offset each secondary view until a chosen anchor coincides with its frontal position.",
+"surface": "Combine 63% facet normal with 37% smooth normal. Split local ochre and slate values along oblique planes that continue between objects.",
+"optics_and_light": "Aim a side lens across the nose at about 69 degrees. Register a steep downward view to the keyboard end of the instrument.",
+"timing": "Use the width between the moving endplates to open a fan of viewing angles. Close the profile wedge during the squeeze.",
+"quality_check": "Check for two distinct eye directions on either side of the nose. If the moustache splits in half, realign the side lens at the nose.",
+"cheaper_fallback": "One viewpoint across all planes",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Unfold",
+"light": "Daylight",
+"palette": [
+"#3f403d",
+"#7c7d6f",
+"#7b5d42",
+"#b39e73",
+"#bd844e"
+],
+"tags": [
+"Cubism",
+"Analytic Cubism",
+"Analytical Cubism",
+"Cubist painting",
+"multiple viewpoints",
+"ochre",
+"slate",
+"accordion",
+"café",
+"dance"
+]
+}

@@ -1,0 +1,37 @@
+{
+"id": "c100",
+"source": "cpp-3d-styles #100",
+"style": "Diving bell silver",
+"example": "A brown spider clings to a green reed with a silvery air bubble over its abdomen.",
+"look": "A mirrored coat separates from the animal and keeps its shine as it inflates the roof.",
+"mechanism": "Trace a smooth union of two moving air pockets. Transfer their volume during contact, refract the centre onto the spider and reflect the reed bed around the rim.",
+"form": "Anchor each claw to the reed through the stance. Build the bell from 37 sagging silk rays and shorter arcs on a flexible ellipsoid.",
+"surface": "Give the surrounding water bright overhead gaps and dark reeds. Let the pocket normal move them across the silver rim.",
+"optics_and_light": "March up to 28 steps on the joined surfaces, refracting into the moving body image below the critical angle and reflecting beyond it.",
+"timing": "Between 63.9 and 79.3 percent, transfer ellipsoid volume by scaling the radii with a cube root. Let the net oscillate on release.",
+"quality_check": "A bright neck connects the two pockets and the stripes start to emerge. If the neck disappears early, extend the overlap before shrinking the source.",
+"cheaper_fallback": "Air matched to water",
+"mood": "Tender",
+"scale": "Macro",
+"camera": "Follow",
+"movement": "Release",
+"light": "Underwater",
+"palette": [
+"#27493b",
+"#5f8e73",
+"#36681d",
+"#583e24",
+"#a47539"
+],
+"tags": [
+"diving bell",
+"water spider",
+"silver",
+"air bubble",
+"total internal reflection",
+"silk",
+"refraction",
+"reed",
+"underwater macro"
+]
+}

@@ -1,0 +1,35 @@
+{
+"id": "c33",
+"source": "cpp-3d-styles #33",
+"style": "Echo contours",
+"example": "Two figures drawn in turquoise and peach lines press their palms to opposite sides of a train window.",
+"look": "A pulse disturbs the contour spacing of two figures and leaves a coloured trace.",
+"mechanism": "Run dotted contours through the changing depth of the faces and hands. Send a pulse from the point of contact across the pane and both bodies, then let one set of fingertips retain the other colour.",
+"form": "Articulate separate finger chains on opposite sides of a moving pane. Align the palms and stagger the finger lengths to expose both colours.",
+"surface": "Slice world positions with a tilted periodic field including 0.36 times depth so rows bend visibly across cheeks.",
+"optics_and_light": "Keep a low rim on each face, turn closer to an edge view at contact and preserve both fingertip hues through the first pulse.",
+"timing": "Raise one hand over frames 35–64 and its partner over 46–73. Launch the wave at frame 72 at 10.9 units per frame.",
+"quality_check": "Check the rows near the wrist against those on the shoulder. If both flare together, delay the pulse by distance from contact.",
+"cheaper_fallback": "Plain figures without transfer",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Gesture",
+"light": "Emissive",
+"palette": [
+"#15243a",
+"#7f625f",
+"#285b5c",
+"#254459",
+"#5e918e"
+],
+"tags": [
+"contours",
+"scan lines",
+"train",
+"window",
+"hands",
+"colour transfer",
+"light pulse"
+]
+}

@@ -1,0 +1,39 @@
+{
+"id": "c430",
+"source": "cpp-3d-styles #430",
+"style": "A skyline with a bite",
+"example": "Giant neon pink lips grin above a buckled roadway between skyscrapers with brightly lit windows.",
+"look": "Paired blocks close like teeth, flashing through rows of windows on impact. One gold crown on each scale makes the correspondence readable.",
+"mechanism": "Match six pairs of towers to the tooth rows. At contact, buckle the road up along the lane markings in successive bays and throw off the severed slabs.",
+"form": "Match six moving pieces per side. Convert each closing fraction to a rotation around the foot, using a 4.04 unit lever to solve clearance.",
+"surface": "Bevel the crowns, keep the panes in tower coordinates and light each window by an integer hash of row, column and building.",
+"optics_and_light": "Raise the handheld view by 0.94 units before contact. Keep road markings and illuminated curbs in view above the white roofs.",
+"timing": "Close over frames 39–58 with a 3.2 frame lag per bay from the centre. Fold each pair of road halves for eight frames.",
+"quality_check": "Two lane markings should meet at an elevated seam while the outer towers still approach. Raise the deck or the camera if roofs hide that seam.",
+"cheaper_fallback": "Rigid towers and intact road",
+"mood": "Mischievous",
+"scale": "Street",
+"camera": "Handheld",
+"movement": "Collision",
+"light": "Night",
+"palette": [
+"#21283c",
+"#563a6b",
+"#beacbb",
+"#dd2351",
+"#9d764e"
+],
+"tags": [
+"towers",
+"teeth",
+"neon",
+"lips",
+"road",
+"grin",
+"articulated buildings",
+"bridge",
+"city",
+"office lights",
+"demolition"
+]
+}

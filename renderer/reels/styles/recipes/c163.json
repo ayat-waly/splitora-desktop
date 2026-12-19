@@ -1,0 +1,38 @@
+{
+"id": "c163",
+"source": "cpp-3d-styles #163",
+"style": "Sunlight through moving lace",
+"example": "Shafts of golden sunlight illuminate a bend in a river winding between tall red canyon walls.",
+"look": "Bands of gold cross the valley floor and catch the same ripples that shimmer beneath the illuminated dust.",
+"mechanism": "Project the gaps in a moving cloud along the solar direction, then sample each opening across a finite disc. Use the resulting light for suspended dust, sunlit cliffs and glare on water.",
+"form": "Sweep a height field along the sunlight direction to cache terrain visibility. Project moving openings into a separate plane perpendicular to gravity.",
+"surface": "Cut the surface into hard beds and softer fluted slopes. Use the same projected openings on rock and rippled water.",
+"optics_and_light": "Spread seven taps across the projected solar disc. Integrate dust every 6.21 metres, interpolating cumulative light to the visible depth.",
+"timing": "Drift the pattern 47 metres across the shot. Widen the central breach between 24% and 80% of the move.",
+"quality_check": "At frame 73 the river glitters under a split beam. If foreground towers glow too, sample cumulative light at their front faces.",
+"cheaper_fallback": "Mean cloud transmission",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Sunset",
+"palette": [
+"#3e2632",
+"#4b3f56",
+"#5c373d",
+"#be9675",
+"#8c635b"
+],
+"tags": [
+"crepuscular rays",
+"god rays",
+"light shafts",
+"dust",
+"cloud shadows",
+"desert mesas",
+"river",
+"canyon",
+"sunbeams",
+"glare"
+]
+}

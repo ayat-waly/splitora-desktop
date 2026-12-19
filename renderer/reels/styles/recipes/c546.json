@@ -1,0 +1,37 @@
+{
+"id": "c546",
+"source": "cpp-3d-styles #546",
+"style": "Sculpted cartoon caricature",
+"example": "A man inflates his cheeks to blow out one birthday candle. It relights before his whiskers have settled.",
+"look": "Hard wedges over tiny eyes give way to ballooning cheeks. The moustache overshoots the face on each change of direction.",
+"mechanism": "Hard wedges over tiny eyes give way to ballooning cheeks. The moustache overshoots the face on each change of direction.",
+"form": "Widen a tapered jaw at the cheek line and ride a pair of hooked whiskers over the moving volumes. Shear the entire head and hat together across the snap.",
+"surface": "Keep the skin warm and matte. Put lacquer highlights on the cherry trim and the satin bow tie.",
+"optics_and_light": "Separate the silhouette from a diagonal field of cool light and bend the glow along with its flame.",
+"timing": "Inflate the cheeks over 27 frames. Snap the head forward in eight, then delay the eyebrows behind the returning light.",
+"quality_check": "Check the hat against the moving skull in the smear and follow each pupil from the wick to the viewer.",
+"cheaper_fallback": "Rigid jaw with whiskers fixed to the face",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Gesture",
+"light": "Studio",
+"palette": [
+"#39acb3",
+"#237685",
+"#522a2f",
+"#d29870",
+"#de524a"
+],
+"tags": [
+"caricature",
+"sculpted cartoon",
+"birthday",
+"candle",
+"cake",
+"moustache",
+"exaggerated pose",
+"smear",
+"puffed cheeks"
+]
+}

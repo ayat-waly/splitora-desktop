@@ -1,0 +1,38 @@
+{
+"id": "c388",
+"source": "cpp-3d-styles #388",
+"style": "Dry cavities in motion",
+"example": "A man pinches his nose in midair beside a rectangular hole in the water of a crowded swimming pool.",
+"look": "An opening glides through the pool while the tiles and drain stay fixed at the bottom.",
+"mechanism": "Join a moving superellipse to the pool edge with a rippled annulus. Grow the inner wall down to the dry tiled floor and carry its raised lip over the drain.",
+"form": "Loft a sixth-power superellipse with radii 1.364 and 1.091 into the water. Carry a separate inner wall down to the floor at −1.314.",
+"surface": "Raise a 0.148-unit lip above the local chop. Shade the inner wall from deep blue to turquoise and reveal the dry mosaic inside it.",
+"optics_and_light": "Draw the bath before the water. Distort submerged parts by their distance behind the surface, keeping the exposed tiles sharp.",
+"timing": "Advance the hole by 0.0341 units per frame. Release the board on frame 91 and let the tucked jumper catch the water around frame 113.",
+"quality_check": "The brass drain should emerge beneath the raised rim. If the mosaic follows the hole, anchor its coordinates to the bath floor.",
+"cheaper_fallback": "Continuous pool surface",
+"mood": "Tense",
+"scale": "Room",
+"camera": "Track",
+"movement": "Pursuit",
+"light": "Daylight",
+"palette": [
+"#34a6ab",
+"#e0ba74",
+"#336a6a",
+"#aab09b",
+"#b4553d"
+],
+"tags": [
+"bathtub",
+"swimming pool",
+"diver",
+"springboard",
+"water",
+"negative space",
+"mosaic",
+"meniscus",
+"cannonball",
+"splash"
+]
+}

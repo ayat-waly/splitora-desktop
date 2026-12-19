@@ -1,0 +1,36 @@
+{
+"id": "c195",
+"source": "cpp-3d-styles #195",
+"style": "Steam-bent café furniture",
+"example": "A hand grips a folded red umbrella beside a bentwood café chair suspended above chequered tiles.",
+"look": "The coiled chair frame stretches into a tug and springs across the floor in three diminishing hops.",
+"mechanism": "Sweep ash hoops around a woven seat and coil the front rail around a moving umbrella shaft. Bend the upper frame while the feet stay planted, then release into three decreasing parabolas.",
+"form": "Sweep each arm as a tilted oval and the front end as an open helix. Turn the helix from 0.61 to 1.97 times pi.",
+"surface": "Run the grain along rail length and around its section. Use a brass cap to make the moving end legible.",
+"optics_and_light": "Track from a low oblique angle against bright café windows. Read rail openings and floor shadows through the jump.",
+"timing": "Pin the first five units of each foot. Release at frames 41, 70 and 95 with peak lifts of 67, 44 and 24 units.",
+"quality_check": "Look through the backrest to the windows. If the loops crowd together, change the viewing angle so the two arms separate.",
+"cheaper_fallback": "Filled timber loops",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Track",
+"movement": "Release",
+"light": "Backlit",
+"palette": [
+"#3d3e35",
+"#7d6848",
+"#eade99",
+"#6e3e25",
+"#bd9b68"
+],
+"tags": [
+"bentwood",
+"steam bending",
+"café",
+"chair",
+"umbrella",
+"ash",
+"turned wood",
+"loops"
+]
+}

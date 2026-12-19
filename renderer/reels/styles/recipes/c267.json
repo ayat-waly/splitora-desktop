@@ -1,0 +1,38 @@
+{
+"id": "c267",
+"source": "cpp-3d-styles #267",
+"style": "Streamlining by light pipe",
+"example": "An amber light traces the curves of a silver three-wheeler on a wet road lined with striped pillars.",
+"look": "A luminous contour follows the moving suspension and breaks into two broad hooks as the machine rights itself.",
+"mechanism": "Sweep translucent light guides in dark sleeves over linked mudguards. Reflect the moving geometry below the wet floor and blur the return with an anchored roughness map.",
+"form": "Join spline sections at shell, guard and axle stations. Register both inward tips just 0.046 units apart in the folded pose.",
+"surface": "Increase the emitter radius from 0.027 to 0.043 over the rear curve. Offset the opaque sleeve inward by 0.057.",
+"optics_and_light": "Mirror the entire mechanism through the floor plane. Broaden the reflection with nine taps spread by radial road roughness.",
+"timing": "Unbank first. From frames 61 to 101 spread each axle from 0.371 to about 1 unit, then settle the overshoot.",
+"quality_check": "Trace unbroken amber around the near guard and across the centre. If it disappears above the axle, recess the dark sleeve.",
+"cheaper_fallback": "Concentrated end lamps",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Follow",
+"movement": "Unfold",
+"light": "Emissive",
+"palette": [
+"#152026",
+"#375560",
+"#5c4b3e",
+"#f5ad24",
+"#9d672f"
+],
+"tags": [
+"light guide",
+"fibre optics",
+"neon",
+"braking",
+"tricycle",
+"electric vehicle",
+"wet asphalt",
+"reflection",
+"suspension",
+"garage"
+]
+}

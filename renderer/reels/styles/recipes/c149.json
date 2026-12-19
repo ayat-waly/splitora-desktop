@@ -1,0 +1,38 @@
+{
+"id": "c149",
+"source": "cpp-3d-styles #149",
+"style": "Brocken spectre",
+"example": "A white goat leaps across a rocky gap, its dark shadow touching rainbow rings in the mist.",
+"look": "A second animal moves through a coloured glory cast on the cloud beyond the cliff.",
+"mechanism": "Project the goat’s silhouette along the sunlight onto five depths of a moving cloud bank. Add three bands of droplet backscatter about the antisolar direction and soften the shadow for the finite sun.",
+"form": "Articulate the hooves in world space and close the knee chains before building the fleece. Project this same mesh along the sun direction.",
+"surface": "Start shaggy tufts on the deformed coat. Incline a bank of turbulent cloud through five sample planes spaced 0.064 units along each ray.",
+"optics_and_light": "Blur the solar silhouette twice over a two-pixel radius. Centre droplet bands at angular chord lengths of 0.096, 0.127 and 0.161.",
+"timing": "Lift the body on a parabolic arc between frames 54 and 87. Thin the cloud only once the rear hooves approach the landing.",
+"quality_check": "Look for daylight between the horns and the projected legs at the apex. Move the cloud farther back if the silhouettes touch.",
+"cheaper_fallback": "Unshadowed fog with the same glory",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Flight",
+"light": "Backlit",
+"palette": [
+"#8f9ca0",
+"#c7bdb2",
+"#2b435f",
+"#5f7381",
+"#514025"
+],
+"tags": [
+"glory",
+"Brocken spectre",
+"mountain goat",
+"fog",
+"shadow",
+"cloud",
+"leap",
+"rainbow",
+"alpine",
+"gorge"
+]
+}

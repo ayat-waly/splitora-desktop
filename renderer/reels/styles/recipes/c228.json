@@ -1,0 +1,38 @@
+{
+"id": "c228",
+"source": "cpp-3d-styles #228",
+"style": "Drypoint burr",
+"example": "A brown hare leaps over the curved silver blade of a scythe in a wheat field.",
+"look": "Soft black ink gathers on one side of a hairline scratch and gives the turning fur its velvet edge.",
+"mechanism": "Curve short scratches along the coat and stems. Gather an uneven bank of ink on one side of every cut, thickening the burr in the shadow of a fold.",
+"form": "Loft each muscle in its growth direction. Anchor fine tapered hairs along the spine and carry the hidden paws through the same gait.",
+"surface": "Hook scratches over 8 to 12 units. Keep a narrow needle cut and spread a rough bank on its trailing side with pressure.",
+"optics_and_light": "Backlight the fur against a pale sky and sun disc. Soften distant stalks by depth while the cutting edge stays sharp.",
+"timing": "Start a 43 frame parabolic leap on frame 49. Sweep the blade to its furthest point on 72, then leave the grass flattened.",
+"quality_check": "Look along the flank above the blade. If the fur reads as evenly spaced hairlines, widen the dark bank independently of the needle cut.",
+"cheaper_fallback": "Clean scratches without burr",
+"mood": "Tense",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Flight",
+"light": "Sunset",
+"palette": [
+"#f9e9c0",
+"#cbae87",
+"#987351",
+"#694130",
+"#f1c35a"
+],
+"tags": [
+"drypoint",
+"burr",
+"intaglio",
+"engraving",
+"ink",
+"hare",
+"rabbit",
+"scythe",
+"wheat",
+"sun"
+]
+}

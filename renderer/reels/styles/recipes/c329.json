@@ -1,0 +1,38 @@
+{
+"id": "c329",
+"source": "cpp-3d-styles #329",
+"style": "Dissection by shadow",
+"example": "From above, triangular red roofs cover part of a courtyard pool between two rows of fountains.",
+"look": "The dark space between solid tiled roofs changes from one tilted square to two smaller squares of the same combined area.",
+"mechanism": "Translate four congruent right triangles between two exact tilings. Extend the pavilion walls to a dark cistern so the exposed area reads as a deep shaft of shade.",
+"form": "Use four right triangles with legs 2.381 and 3.939 in a 6.32 square. The open area at either end is 21.184882 square units.",
+"surface": "Trim barrel tile rows to the hypotenuse and keep their orientation fixed to each pavilion. Sink arcaded walls 1.429 units below grade.",
+"optics_and_light": "Rake sunlight across the terracotta, shade the exposed pool with blue depth falloff and rise towards plan view for the final comparison.",
+"timing": "Raise the crossing pavilion 2.105 units before sending it above the sliding pair. Lower it once the destination clears at frame 98.",
+"quality_check": "The moving pavilion should reveal its arcade and cast a shadow into the pool. Check that its underside clears every neighbouring finial.",
+"cheaper_fallback": "Paving brought up to grade",
+"mood": "Elegant",
+"scale": "Street",
+"camera": "Overhead",
+"movement": "Transformation",
+"light": "Daylight",
+"palette": [
+"#cf9e61",
+"#2d3a3b",
+"#397560",
+"#877b5b",
+"#983a17"
+],
+"tags": [
+"dissection",
+"Pythagoras",
+"geometry",
+"negative space",
+"roof tiles",
+"Mediterranean",
+"courtyard",
+"fountains",
+"cistern",
+"shadow"
+]
+}

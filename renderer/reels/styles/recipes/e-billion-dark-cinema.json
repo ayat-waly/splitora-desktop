@@ -1,0 +1,25 @@
+{
+"id": "e-billion-dark-cinema",
+"source": "explainer-video/billion-dark-cinema",
+"style": "Dark Minimalist Wealth Essay",
+"tagline": "A gold pawn advances, sand falls and a staircase climbs out of black marble.",
+"best_for": [
+"Short essays on saving and patience",
+"Visual explanations of compound growth",
+"Motivational stories about everyday habits"
+],
+"palette": [
+"#08090B",
+"#222329",
+"#895024",
+"#E7B665",
+"#FFF3D9"
+],
+"techniques": [
+"Three.js turned brass and fluted obsidian",
+"Procedural studio reflections and grazing light",
+"Animated glass and granular sand",
+"Perspective camera shifts and registered serif titles"
+],
+"art_direction": "# Wealth in Chiaroscuro · 暗黑财富叙事电影\n\n*Quiet Discipline: The Silent Wealth Curve* runs for 24 seconds at 30 fps. Each shot lasts one 4.8-second bar of `docu_drone`. The small crown above the type returns as a coin die, then the opening king reappears at the summit.\n\n| Seconds | Camera and action | Idea |\n| --- | --- | --- |\n| 0–4.8 | Push toward a fluted gold king between two black pawns. | Quiet discipline |\n| 4.8–9.6 | Track a single pawn as it moves one square. | Set aside $1. |\n| 9.6–14.4 | Orbit the hourglass as sand empties through the neck. | Imagine a doubling. |\n| 14.4–19.2 | Turn the minted crown into the light as two stacks rise. | Both dollars can earn. |\n| 19.2–24 | Pull back as five columns rise and a fine gold curve catches up. | Four doublings take $1 to $16. |\n\nThe five finished heights follow **1, 2, 4, 8, 16**. Each step represents a hypothetical doubling. No rate or calendar interval is implied.\n\n## Art direction\n\nBorrow the bold serif emphasis and immediately readable silhouettes of [@BillionInspire](https://www.youtube.com/@billioninspire/shorts). Give the stressed word the same antique gold as the object. Keep the first line ivory and the supporting thought in italic. Use a narrow reflected strip to pick out the metalwork against charcoal, with the city softened behind it.\n\nIn landscape, alternate the object and type across the frame. In portrait, shift the lens down the canvas and keep the title above the action. Set copy in `shots`. Keep each title to two short lines and check both crops after editing. The sky, geometry, materials, dust and type are all generated locally."
+}

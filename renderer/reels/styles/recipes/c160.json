@@ -1,0 +1,39 @@
+{
+"id": "c160",
+"source": "cpp-3d-styles #160",
+"style": "Elastic mould over plaster",
+"example": "Blue gloves hold a yellow face mould beside a wide-eyed man with a curled moustache and red nose.",
+"look": "A soft jacket turns inside out and carries away the expression of its rigid original.",
+"mechanism": "Build plaster relief and its rubber jacket from the same height field. Roll the free lip around a moving semicircle, invert the relief and pull apart the two corner grips.",
+"form": "Use the cast height field twice. Keep the attached skin 1.2 units above the cast and recess the released face by 70% of the relief.",
+"surface": "Keep the warm rubber grain in sheet coordinates. Darken recessed details selectively so brow, pupil and mouth impressions read through the fold.",
+"optics_and_light": "Light the rolling edge from above left. Pull back as the two faces separate and hold focus between the surfaces.",
+"timing": "Map free length around a semicircle of radius 21. Move down the reverse side after half a turn and derive each pinch from the same corner.",
+"quality_check": "Compare the upside-down moustache and eyes with the plaster. If the nose punctures the roll, constrain its front depth against the current cast height.",
+"cheaper_fallback": "Smooth rubber inside the peeled sheet",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#421a37",
+"#743234",
+"#b87a23",
+"#666f6a",
+"#104c8e"
+],
+"tags": [
+"elastic mould inversion",
+"latex",
+"plaster",
+"mould",
+"negative",
+"peeling",
+"gloves",
+"comedian",
+"rubber",
+"face",
+"casting"
+]
+}

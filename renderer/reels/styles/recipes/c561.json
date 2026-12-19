@@ -1,0 +1,40 @@
+{
+"id": "c561",
+"source": "cpp-3d-styles #561",
+"style": "Micro-CT slice stack",
+"example": "A scan reaches the centre of a chambered shell and its brightest section swings out of the stack.",
+"look": "Grey sections accumulate into a translucent volume. A bright cutting plane travels from the outer wall to the spiral centre and turns face on to expose the chambers.",
+"mechanism": "Grey sections accumulate into a translucent volume. A bright cutting plane travels from the outer wall to the spiral centre and turns face on to expose the chambers.",
+"form": "This illustrative scan uses a synthetic shell. Sample a logarithmic coil with an elliptical bore and bowed septa on parallel planes. Keep the rear slices fixed in specimen space as the front one advances.",
+"surface": "Give air almost no density and put the strongest signal in the mineral wall, then reduce the septa slightly. Tie the fine mottling to sample columns so it holds during the turn.",
+"optics_and_light": "Project the tomograms through an orthographic lens. Fan out their depth spacing, let the central section turn towards the eye and preserve a thin edge around each plate.",
+"timing": "Spend the first three seconds cutting inwards. As the centre resolves, pull the live slice towards the lens and slide it clear of its neighbours.",
+"quality_check": "Follow one chamber wall from the moving edge into the extracted section. Adjacent grey cuts should show different widths and a smaller section as they recede.",
+"cheaper_fallback": "An opaque shell seen from outside",
+"mood": "Awe",
+"scale": "Macro",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Transmitted",
+"palette": [
+"#070c0f",
+"#161c20",
+"#575c5e",
+"#353a3d",
+"#8d9091"
+],
+"tags": [
+"micro CT",
+"tomography",
+"density",
+"cross section",
+"slice stack",
+"volume rendering",
+"greyscale",
+"nautilus",
+"shell",
+"spiral",
+"calcite",
+"chambers"
+]
+}

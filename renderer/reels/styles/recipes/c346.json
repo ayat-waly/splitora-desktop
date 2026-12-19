@@ -1,0 +1,38 @@
+{
+"id": "c346",
+"source": "cpp-3d-styles #346",
+"style": "Expanding airshaft",
+"example": "Two hands hold coffee cups over opposite sides of a deep lift shaft lined with glowing windows.",
+"look": "Two nearby windows open onto a deep city shaft and a tiny domestic gesture takes on the scale of a street.",
+"mechanism": "Delay the lateral expansion with depth while holding each inhabited bay rigid. Match the returning rims at one frame and drive the liquid sheets, foam and flying drops from the same impact.",
+"form": "Translate each bay and its occupant as one piece. Delay expansion by depth across 23 storeys and bridge the widening interval with bowed lamp cables.",
+"surface": "Keep the hands, handles and knit cuffs in a shared frame. On impact disturb the foam and raise thin curved sheets from opposite sides of the rims.",
+"optics_and_light": "Pull up above the opening. Retain both cup silhouettes against low blue light while warm windows and the lift recede through haze.",
+"timing": "Move each side by up to 2.273 metres. Lock rim contact at frame 117 and let the rebound carry liquid over the lip.",
+"quality_check": "Cups should hold opposite edges of the frame. If they retreat into a central cluster, apply the bay transform before positioning each hand.",
+"cheaper_fallback": "Narrow shaft and no recoil",
+"mood": "Awe",
+"scale": "Room",
+"camera": "Overhead",
+"movement": "Collision",
+"light": "Night",
+"palette": [
+"#232c49",
+"#315b83",
+"#784b3b",
+"#496c63",
+"#cd814e"
+],
+"tags": [
+"vertigo",
+"elevator",
+"lift",
+"coffee",
+"toast",
+"windows",
+"balconies",
+"shaft",
+"city lights",
+"splash"
+]
+}

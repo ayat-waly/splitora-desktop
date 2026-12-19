@@ -1,0 +1,40 @@
+{
+"id": "c116",
+"source": "cpp-3d-styles #116",
+"style": "Palette knife swipes",
+"example": "Seen from above, a skater in yellow leans into a blue bend, trailing streaks of red and gold paint.",
+"look": "The moving blade lays down thick ribbons of colour and slices an earlier one open.",
+"mechanism": "Loft opaque ridges over earlier shin and blade positions along a circular track. Slice the older triangles with the newer skate and raise a lip of cream paint along the cut.",
+"form": "Loft three ridged strips between poses in the track frame. Vary the far edge with several sine waves for ragged ends.",
+"surface": "Project the cutting blade at half-frame intervals. Clip intersecting triangles and lift the surviving edge by up to 34 mm.",
+"optics_and_light": "Rise from 0.41 to 1.12 radians above horizontal. Rake bright strokes across the figure and keep the ice dark.",
+"timing": "Use a 42-frame stride cycle. Trail the shin for 9.2 frames and the lower edge for 13 before tapering each strip.",
+"quality_check": "The gold stroke crosses a wedge cut from the red one. A floating hole means the cutter and paint used different track transforms.",
+"cheaper_fallback": "Skates without swept paint",
+"mood": "Kinetic",
+"scale": "Room",
+"camera": "Overhead",
+"movement": "Flow",
+"light": "Studio",
+"palette": [
+"#284770",
+"#9a6f60",
+"#d0cd9d",
+"#df5138",
+"#e9bb42"
+],
+"tags": [
+"palette knife",
+"impasto",
+"oil paint",
+"speed skating",
+"ice",
+"skates",
+"crossover",
+"motion trail",
+"indigo",
+"scarlet",
+"thick oil",
+"wet oils"
+]
+}

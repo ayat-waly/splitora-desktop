@@ -1,0 +1,38 @@
+{
+"id": "c351",
+"source": "cpp-3d-styles #351",
+"style": "International Style glass architecture",
+"example": "A woman in a yellow coat and red scarf waves at her reflection in a glass wall.",
+"look": "A thin grid holds the reflected street and the lit interior in one uninterrupted plane.",
+"mechanism": "Separate the fine curtain wall from the inner steel frame. Render the plaza and the exterior walker from a mirrored camera and transmit the stair through the same panes.",
+"form": "Stand the loadbearing columns behind a 1.76 unit mullion grid. Cantilever the slabs and hang individual open stair treads from thin ties.",
+"surface": "Reflect the outside performance in a second camera and keep its mask. Increase the reflection weight along the whole moving silhouette, including dark gloves.",
+"optics_and_light": "Track obliquely towards the corner with a higher colour temperature outdoors. Give the plaza floor its own reflected view.",
+"timing": "Cross the two coats on an 11 frame step. Drop the greeting, then raise the glove again from frame 117 once the stranger has climbed past.",
+"quality_check": "The two raised gloves should return the same cautious gesture on either side of a mullion. Keep the climbing figure clear of both hands.",
+"cheaper_fallback": "Recessed masonry windows",
+"mood": "Tender",
+"scale": "Street",
+"camera": "Track",
+"movement": "Gesture",
+"light": "Reflected",
+"palette": [
+"#5b4f44",
+"#28323c",
+"#bca47c",
+"#d8d7cc",
+"#d49220"
+],
+"tags": [
+"International Style",
+"glass box modernism",
+"curtain wall",
+"mullions",
+"lobby",
+"modern architecture",
+"reflection",
+"raincoat",
+"staircase",
+"dusk"
+]
+}

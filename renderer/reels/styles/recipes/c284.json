@@ -1,0 +1,38 @@
+{
+"id": "c284",
+"source": "cpp-3d-styles #284",
+"style": "Blind embossed white",
+"example": "A shaggy white terrier peers at a fly on its nose above two embossed paw prints.",
+"look": "The paper takes two sharp impressions from the same pads that reached up for the fly.",
+"mechanism": "Keep the high planes nearly white. Press the pad volumes into the sheet with a raised rim around each impression and use raking light to draw the forms.",
+"form": "Build each paw around four angled toe pads and one lobed cushion. Share their centres and radii with the deformation of the paper mesh.",
+"surface": "Keep the cotton field uninked. Recess the sheet at 0.95 pad radii and raise a narrow collar at 1.19 radii.",
+"optics_and_light": "Rake light across the screen from high left. Let the compressed rims catch a cool shadow while shallow planes remain near white.",
+"timing": "Bring the paws down four frames apart. Let each ripple last 26 frames and hold the embossing after both paws withdraw.",
+"quality_check": "Count four distinct toes above either heel. If the collars join, narrow the ridges or increase the distance between pads.",
+"cheaper_fallback": "Sheet recoil without pad relief",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Impact",
+"light": "Studio",
+"palette": [
+"#e8e8e1",
+"#f9f9f4",
+"#cbcdca",
+"#9da2a5",
+"#394248"
+],
+"tags": [
+"blind embossing",
+"white on white",
+"deboss",
+"terrier",
+"dog",
+"pawprints",
+"fly",
+"pressed paper",
+"raking light",
+"dry embossing"
+]
+}

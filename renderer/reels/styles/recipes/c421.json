@@ -1,0 +1,38 @@
+{
+"id": "c421",
+"source": "cpp-3d-styles #421",
+"style": "Culinary colour sections",
+"example": "Two dark sandwich halves show matching rows of egg yolks alongside wavy green and purple layers.",
+"look": "The dark crusts part to reveal almost mirrored colour bands, with a single pale bead breaking the symmetry.",
+"mechanism": "Compress the loaf locally under the cutting edge. Evaluate both sections of the folded cabbage, carrot, egg and avocado from shared coordinates before tipping them apart.",
+"form": "Use one set of cut coordinates for both halves. Let the moving blade indent the nearest 25 mm of bread by up to 17 percent.",
+"surface": "Build the purple stripe from thirteen wrinkled laminae with pale edges. Extend the stain two millimetres into the porous crumb.",
+"optics_and_light": "Tilt from 32 to 70 degrees above the board while widening to admit the two sections. Keep the main light raking from the left.",
+"timing": "Offset the falls by four frames. Release the onion at frame 89 to carry the eye across the exposed bands.",
+"quality_check": "Check corresponding yolks and leaf folds across the gap. If the two sides differ, sample irregularities before separating the halves.",
+"cheaper_fallback": "Four even slabs",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Tilt",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#1d6259",
+"#563235",
+"#e7871f",
+"#edcaa0",
+"#98ac50"
+],
+"tags": [
+"food styling",
+"cross section",
+"sandwich",
+"black bread",
+"nori",
+"pickled onion",
+"egg",
+"avocado",
+"purple cabbage",
+"carrot"
+]
+}

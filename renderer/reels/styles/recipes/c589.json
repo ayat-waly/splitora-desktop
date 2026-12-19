@@ -1,0 +1,37 @@
+{
+"id": "c589",
+"source": "cpp-3d-styles #589",
+"style": "Dappled daylight",
+"example": "Leaf shadows drift across a terracotta jug and a lone poppy nods into a pool of sun.",
+"look": "A pattern of leaves bends over a rounded jug, opens into a pool of light and softens on the plaster behind it. One stem moves with the same breeze.",
+"mechanism": "A pattern of leaves bends over a rounded jug, opens into a pool of light and softens on the plaster behind it. One stem moves with the same breeze.",
+"form": "Turn a hollow clay profile, roll the lip and join a single thick loop to the shoulder. Curl six corrugated petals around a head on a flexible stem.",
+"surface": "Break the ochre clay with fine ridges and iron specks. Keep the wall pale and chalky, with a cool fill from the open sky.",
+"optics_and_light": "Project six swaying branches from the sun onto the whole set. Interpolate between two penumbra widths using surface depth and test the cast shadow of the jug separately.",
+"timing": "Stagger the branches so shafts of light cross at different speeds. Give the poppy a deeper nod around frame 50 and let the stem recover in the second gust.",
+"quality_check": "Follow one leaf shadow across the shoulder. It must change shape with the curved receiver and soften over the distant plaster. Keep the handle physically joined at both ends.",
+"cheaper_fallback": "Remove the moving canopy from the light path",
+"mood": "Quiet",
+"scale": "Intimate",
+"camera": "Locked",
+"movement": "Flow",
+"light": "Daylight",
+"palette": [
+"#e5d1a6",
+"#b4ac93",
+"#777d74",
+"#d76235",
+"#6d3b24"
+],
+"tags": [
+"dappled sunlight",
+"leaf shadows",
+"warm daylight",
+"terracotta",
+"poppy",
+"still life",
+"soft penumbra",
+"ceramics",
+"natural lighting"
+]
+}

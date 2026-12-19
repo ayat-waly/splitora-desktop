@@ -1,0 +1,38 @@
+{
+"id": "c547",
+"source": "cpp-3d-styles #547",
+"style": "Anthropomorphic feature comedy",
+"example": "A rabbit doorman tries to stand to attention until his ears launch his cap and catch it on the way down.",
+"look": "A formal coat stays almost perfectly still as two unruly ears launch and catch the hat.",
+"mechanism": "A formal coat stays almost perfectly still as two unruly ears launch and catch the hat.",
+"form": "Shape a broad muzzle around two projecting teeth, then sweep long cupped ears from the crown. Balance the brim on a line between their moving tips.",
+"surface": "Comb short guard hairs around the face. Light the pink ear folds, velvet band and brass buttons differently under the same key.",
+"optics_and_light": "Frame the figure between two soft lamps. Pull back as the ears lift so the hat has room for its free flight.",
+"timing": "Let a single ear twitch under the cap before the doorman bows. Release both ears over ten frames, recoil on the catch and finish with a tidy nod.",
+"quality_check": "Track both tips through lift and catch. The hat must separate visibly in flight, then settle on both tips as the head turns.",
+"cheaper_fallback": "A hat attached to the skull for the entire shot",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Gesture",
+"light": "Studio",
+"palette": [
+"#284a44",
+"#132c2c",
+"#806742",
+"#e1b570",
+"#a5413f"
+],
+"tags": [
+"anthropomorphic",
+"rabbit",
+"doorman",
+"uniform",
+"hat",
+"flying",
+"character comedy",
+"ears",
+"whiskers",
+"groomed fur"
+]
+}

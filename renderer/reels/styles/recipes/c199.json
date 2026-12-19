@@ -1,0 +1,37 @@
+{
+"id": "c199",
+"source": "cpp-3d-styles #199",
+"style": "Migratory camouflage",
+"example": "A pale tiger with a striped tail steps between two tree trunks marked with black stripes.",
+"look": "Black stripes peel from a passing flank and wind themselves around two trees while the pale undercoat keeps walking.",
+"mechanism": "Fit tapered meshes to the moving flanks and reassign their vertices from the first snag outwards. Wind the same meshes round the trunk profiles and fade the exposed undercoat.",
+"form": "Sweep a variable elliptical torso. Fit eleven tapering patches per side to its actual radius, splitting every third patch into a fork.",
+"surface": "Use six cells across each mark and 31 down its length. Reuse their coordinates on the bark and offset them above the grooves.",
+"optics_and_light": "Track alongside the contact, keeping the foreground trunk sharp. Separate black markings from warm bark with pale fur and cooler distant foliage.",
+"timing": "Start the pull near 58 percent of each mark. Let the endpoints lag, then move the detached pattern another 49 units up the bark.",
+"quality_check": "The exposed shoulder should be bare while stripes curl around both trunks. If they vanish inside, interpolate cylinder angles before converting to positions.",
+"cheaper_fallback": "Stripes stay on the coat",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Follow",
+"movement": "Transformation",
+"light": "Daylight",
+"palette": [
+"#3c5637",
+"#6f4f2c",
+"#9dac73",
+"#d68a33",
+"#21261a"
+],
+"tags": [
+"tiger",
+"stripes",
+"fur",
+"forest",
+"cat",
+"camouflage",
+"pattern transfer",
+"bark",
+"jungle"
+]
+}

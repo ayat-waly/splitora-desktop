@@ -1,0 +1,38 @@
+{
+"id": "c342",
+"source": "cpp-3d-styles #342",
+"style": "Korean inlaid celadon",
+"example": "Water drips from a cream fish with wavy black stripes above a pale green bowl decorated with flowers.",
+"look": "A white figure with iron-dark details lifts out of blue-green glaze, revealing its own deeper green impression.",
+"mechanism": "Cut the fish profile into the turned body and seat white slip with dark iron details inside it. Unroll the same marks over the lifting fish and deepen the pooled glaze in its hollow.",
+"form": "Use one longitudinal profile for the white slip and the negative cut. Sink the body 0.068 to 0.089 units below the turned surface.",
+"surface": "Outline the white inlay in iron slip and carry the dark details around each section. Tint recesses more deeply beneath a fine crackle.",
+"optics_and_light": "Run a narrow reflected window across the glaze as the lens dips towards the rim. Keep water highlights weaker than the ceramic highlights.",
+"timing": "Build relief between frames 24 and 69 before pitching the cross sections into flight. Return above the vessel to reveal the empty channel.",
+"quality_check": "Look for a dark hollow beneath the leaping fish, with highlights on its bevel. A pale flat patch means the cut has lost depth.",
+"cheaper_fallback": "Flush paint under an even finish",
+"mood": "Dreamlike",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Release",
+"light": "Reflected",
+"palette": [
+"#6d8779",
+"#3c554a",
+"#72b399",
+"#3d3128",
+"#b2caad"
+],
+"tags": [
+"Goryeo celadon",
+"sanggam",
+"Korean inlay",
+"cheongja",
+"slip",
+"ceramics",
+"crackle glaze",
+"fish",
+"rain",
+"incision"
+]
+}

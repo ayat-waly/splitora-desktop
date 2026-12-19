@@ -1,0 +1,35 @@
+{
+"id": "c20",
+"source": "cpp-3d-styles #20",
+"style": "Gilded civic relief",
+"example": "A dark blue liner approaches between the raised halves of a white and gold bridge beneath a yellow sun.",
+"look": "Pairs of gilded trusses part to frame a growing bow.",
+"mechanism": "Cut directional light into three limestone planes and use neighbouring depths to gild the exposed bevels and deepen the cobalt recesses. Turn exhaust and breaking water into fluted ridges whose sections spread with the wind and hull.",
+"form": "Pivot separate truss leaves at layered cylindrical medallions and carry the ship along the centreline.",
+"surface": "Alternate raised chalk and gold over cobalt. Cut 16 spokes in each hinge, 64 rays around the sun and a blue underside along each gold lifting cable.",
+"optics_and_light": "Keep the camera near wave height so gold lines silhouette against the sky.",
+"timing": "Ease both leaves to 73.5 degrees by 74.7% while advancing the bow uniformly through 22.63 units.",
+"quality_check": "Check the left lattice stays legible over the sun. Deepen the shaded faces if the bars dissolve.",
+"cheaper_fallback": "Plain lighting and sky",
+"mood": "Elegant",
+"scale": "Monumental",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#366480",
+"#688e9b",
+"#bfbda5",
+"#13305b",
+"#d6b262"
+],
+"tags": [
+"art deco",
+"liner",
+"bridge",
+"gold",
+"relief",
+"ocean",
+"travel poster"
+]
+}

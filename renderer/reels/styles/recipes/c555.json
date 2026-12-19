@@ -1,0 +1,39 @@
+{
+"id": "c555",
+"source": "cpp-3d-styles #555",
+"style": "Circuit board macro",
+"example": "A red switch clicks down. A pulse crosses a chip's silver feet and lights four amber indicators in turn.",
+"look": "A narrow plane of focus travels over green solder mask. Reflections slip around tiny bent pins while plated holes, component markings and gold bond wires give the board its scale.",
+"mechanism": "A narrow plane of focus travels over green solder mask. Reflections slip around tiny bent pins while plated holes, component markings and gold bond wires give the board its scale.",
+"form": "Stamp forty gull-wing leads around a moulded package. Sweep a concave solder fillet along each foot, drill the vias and fan out four raised tracks to individual lamp housings.",
+"surface": "Give the plastic a fine grain and the metal broad strip reflections. Carry the moving glow down the centre of the exposed track and let it spill over the nearby metal.",
+"optics_and_light": "Track at component height. Scatter defocused samples through a circular aperture, keeping foreground coverage separate so the nearest blurred parts can overlap sharp edges.",
+"timing": "Sink the plunger before the first pulse leaves the switch. Chase the front pins, then stagger the four outputs by about nine frames and hold on the lit row.",
+"quality_check": "Look through an unlit amber dome for the bond wire. Check that each pulse stays on its own track through both bends and reaches the correct lamp before the next one lights.",
+"cheaper_fallback": "A uniformly sharp board with flat painted tracks",
+"mood": "Elegant",
+"scale": "Macro",
+"camera": "Track",
+"movement": "Flow",
+"light": "Studio",
+"palette": [
+"#0c372a",
+"#171f20",
+"#4a5759",
+"#5d4224",
+"#c9b69a"
+],
+"tags": [
+"circuit board",
+"PCB",
+"macro cinematography",
+"electronics",
+"microchip",
+"copper traces",
+"silver solder",
+"LEDs",
+"shallow focus",
+"product photography",
+"signal flow"
+]
+}

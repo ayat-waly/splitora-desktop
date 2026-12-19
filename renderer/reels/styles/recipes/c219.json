@@ -1,0 +1,37 @@
+{
+"id": "c219",
+"source": "cpp-3d-styles #219",
+"style": "The red bank peels",
+"example": "Exposed roots dangle above the green leaves sliding from a bank of red earth into muddy water.",
+"look": "One bronze shoot traces the fall of a clay bank as the rim tears from left to right and a web of roots catches it twice.",
+"mechanism": "Wash out the heel of a clay bank. Couple eleven sections with torsional springs and let the upper rim creep open before roots take the load.",
+"form": "Cut a ledge with a scalloped rim and a tapered heel from one solid. Couple eleven sections with torsional springs and give each a buried anchor.",
+"surface": "Shade the clay bands in their original coordinates. Attach each plant to a single patch so the stem travels with the folding ground.",
+"optics_and_light": "Raise the camera from 2.79 to 3.33 metres to reveal the opening seam. Descend with the plants, keeping the pale roots against dark soil.",
+"timing": "Pry each section loose over 23 frames. Integrate tension at 240 Hz and release more root length after the first rebound to permit a second drop.",
+"quality_check": "At frame 115 taut roots hold the greenery at the waterline. If the bank disappears under water, reduce slack or increase restoring torque.",
+"cheaper_fallback": "Sever the supporting roots",
+"mood": "Tense",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Rupture",
+"light": "Daylight",
+"palette": [
+"#4a2416",
+"#384526",
+"#241f12",
+"#866a46",
+"#863b21"
+],
+"tags": [
+"mangrove",
+"erosion",
+"root tension",
+"soil layers",
+"landslide",
+"tidal creek",
+"clay",
+"water",
+"root fibres"
+]
+}

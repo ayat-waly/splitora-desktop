@@ -1,0 +1,36 @@
+{
+"id": "c167",
+"source": "cpp-3d-styles #167",
+"style": "Replacement faces in powder paint",
+"example": "A judge peers over round spectacles at a mouse with a curly white wig slipping off one ear.",
+"look": "Powdery cheek inserts change independently. One side of the face tries a smile several frames before the other joins in.",
+"mechanism": "Fit separate chalky cheek, muzzle and eyelid castings around glass eyes. Exchange left and right poses on twos and let each new part catch a narrow shadow at its rim.",
+"form": "Seat separate cheek shells on a pear-shaped head. Curl each lid around a glass sphere of radius 0.186 with 0.011 clearance at the lash.",
+"surface": "Work dust at 118 and 283 cycles per local unit into the cast colour. Bevel the removable plates with a thin dark rim.",
+"optics_and_light": "Light across the cheek edges and leave small catchlights on the eyeballs. Keep the accused in focus until the wig falls free.",
+"timing": "Sample every two frames and clamp each cheek to six positions. Delay the left smile until the right has already tried to retreat.",
+"quality_check": "The corners should rise by different amounts and the cheek joins should still catch shadow. Compare the smooth control to check how much the steps contribute.",
+"cheaper_fallback": "Continuous face without plate rims",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Gesture",
+"light": "Studio",
+"palette": [
+"#51221b",
+"#e2cdac",
+"#925037",
+"#c8944b",
+"#325e5e"
+],
+"tags": [
+"replacement animation",
+"stop motion",
+"powder paint",
+"cheek plates",
+"wig",
+"courtroom",
+"mouse",
+"glass eyes"
+]
+}

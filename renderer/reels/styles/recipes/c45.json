@@ -1,0 +1,35 @@
+{
+"id": "c45",
+"source": "cpp-3d-styles #45",
+"style": "Tooled saddle leather",
+"example": "A stitched brown leather horseshoe hangs in mid-air in front of striped tents and a Ferris wheel.",
+"look": "Waxed stitches and brass eyelets turn a tossed horseshoe into saddlework.",
+"mechanism": "Fold waxed stitches into a bevelled leather channel and roll brass eyelets around each socket. Cut the rosette into a height field so the punch leaves a dark furrow beside a burnished edge.",
+"form": "Sweep a bevelled U section with a 0.073 bend radius and seat raised metal rims around the holes.",
+"surface": "Place stitches along the curved channel and derive adjacent dark and bright edges from the stamped ground relief.",
+"optics_and_light": "Let the cast shadow lead the landing and bring the camera overhead to expose the stamped rosette.",
+"timing": "Skip at frames 64 and 81, catch the peg at 89 and pivot through 0.69 radians over 11 frames. Ease out of the final push by 131.",
+"quality_check": "Inspect the near rim for separate stitch and shadow lines. Recess the stitches if they float above the bevel.",
+"cheaper_fallback": "Bare shoe and unstamped ground",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Impact",
+"light": "Daylight",
+"palette": [
+"#538478",
+"#5f3925",
+"#854028",
+"#bfa876",
+"#d86d45"
+],
+"tags": [
+"leather",
+"tooling",
+"stitching",
+"horseshoe",
+"brass",
+"fairground",
+"embossing"
+]
+}

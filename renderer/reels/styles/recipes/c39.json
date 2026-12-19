@@ -1,0 +1,35 @@
+{
+"id": "c39",
+"source": "cpp-3d-styles #39",
+"style": "Gilded flower porcelain",
+"example": "A white swan wearing the lid of a turquoise sugar bowl holds a pink cube in its beak.",
+"look": "A lid carries its reflected window light from vessel to headdress.",
+"mechanism": "Turn the fluted vessel and fit the swan’s neck with a gilt and turquoise socket. Apply curled porcelain roses, reflect the windows in the glaze and draw the service again from below the marble.",
+"form": "Turn fluted vessel profiles and apply petals along the rim. Nest the swan’s neck in a gilt-edged turquoise socket at the bend, with a spherical cap beneath the upper section.",
+"surface": "Wrap gold piping around fired edges and keep small relief flowers proud of the glaze.",
+"optics_and_light": "Render a mirrored view into the marble top with a depth fade reaching a 22.4% blend.",
+"timing": "Lift at 20.7–43.4% and begin reaching at 42.1%. Lock the cube to the turning bill at 71.4% so the pinch holds through the return.",
+"quality_check": "Check the bright window shapes across the curved bowl and the softer inverted base below. Restore the mirror pass if it floats.",
+"cheaper_fallback": "Plain finish without roses or reflection",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#cac4b7",
+"#9c9082",
+"#599488",
+"#965754",
+"#beae83"
+],
+"tags": [
+"porcelain",
+"gilding",
+"china",
+"tea service",
+"swan",
+"sugar",
+"glaze"
+]
+}

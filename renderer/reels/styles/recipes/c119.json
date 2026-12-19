@@ -1,0 +1,38 @@
+{
+"id": "c119",
+"source": "cpp-3d-styles #119",
+"style": "Chronophotographic ranks",
+"example": "A pole vaulter hangs from a bending yellow pole, with three white running figures behind her under floodlights.",
+"look": "Sunlit casts hold each stride at its original spot, opening a clear stretch of air for the jumper.",
+"mechanism": "Pose a second athlete at nine-frame intervals along the run. Retain full three-dimensional plaster poses in the sun pass while the live jumper rides a pole bent to a circular arc of constant length.",
+"form": "Rebuild the runner at fixed sample times with the same joint solver. Give knees, calves and shoulders separate elliptical sections.",
+"surface": "Replace live clothing and skin colours with warm plaster. Retain the hair, shoe soles and seams so the pose survives at long range.",
+"optics_and_light": "Include each cast in the shared directional shadow map. Pull away from the track past 26 frames to show the full pole bend.",
+"timing": "Sample every 9 frames against a 20-frame stride cycle. The uneven phase shows a different stage of push-off on each cast.",
+"quality_check": "Three distinct strides should lead towards a single red torso in the air. Stop sampling at take-off if the silhouettes crowd the jump.",
+"cheaper_fallback": "Live athlete alone",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Track",
+"movement": "Flight",
+"light": "Sunset",
+"palette": [
+"#1a2532",
+"#573438",
+"#5f6c71",
+"#b6aea0",
+"#a05232"
+],
+"tags": [
+"chronophotography",
+"multiple exposure",
+"plaster",
+"pole vault",
+"stadium",
+"athlete",
+"sports",
+"motion study",
+"sprint",
+"sculpture"
+]
+}

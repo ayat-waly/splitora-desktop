@@ -1,0 +1,39 @@
+{
+"id": "c260",
+"source": "cpp-3d-styles #260",
+"style": "Split chevron camouflage",
+"example": "Two blue vans with striped fronts veer around a small puffin in a peaked cap.",
+"look": "An orange chevron disguises two vans as one wide truck. Only the right van keeps the point when they part.",
+"mechanism": "Cut a single rounded front and windscreen in half. Paint an off-centre chevron in the joined pose so its long arm breaks across the gap as the vans peel apart.",
+"form": "Cut a rounded front and visor flush down the middle. Keep lights at the outside corners and store the joined vertex positions as paint coordinates.",
+"surface": "Place the tip 0.565 units right of centre. Rise 0.359 per unit left and 0.775 per unit right, nesting an orange stripe 0.19 high inside black.",
+"optics_and_light": "Track head-on and hold the lens on the seam. Drop 1.9 units as the blue and orange sides come into view.",
+"timing": "Synchronise the suspension through frame 46. Open the seam on 47 and stagger the outward rolls by 2.3 frames to give each half its own weight.",
+"quality_check": "Trace one straight orange edge across the centre. A second tip means the paint coordinates restarted on each half. Save them before shifting the pivots.",
+"cheaper_fallback": "One centred chevron per van",
+"mood": "Mischievous",
+"scale": "Street",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#c9a478",
+"#e3b05c",
+"#32322d",
+"#3e829f",
+"#dd5d1b"
+],
+"tags": [
+"Dazzle freight livery",
+"camouflage",
+"chevrons",
+"false contour",
+"striping",
+"delivery vans",
+"traffic police",
+"puffin",
+"canyon",
+"optical illusion",
+"registration"
+]
+}

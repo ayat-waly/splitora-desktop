@@ -1,0 +1,40 @@
+{
+"id": "c543",
+"source": "cpp-3d-styles #543",
+"style": "American Tonalism",
+"example": "A lone rower crosses a violet marsh at dusk. Two strokes break the reflected treeline and leave gold rings behind the boat.",
+"look": "Umbers and violets draw distant banks into the same soft air. One narrow passage of warm light and its broken reflection carry the eye.",
+"mechanism": "Umbers and violets draw distant banks into the same soft air. One narrow passage of warm light and its broken reflection carry the eye.",
+"form": "Build overlapping shelves of ground, loose tree crowns and a low boat between banks of reeds. Pivot the oar on the near rail and solve both arms to its moving handle.",
+"surface": "Temper successive banks with a common mauve glaze. Scatter short touches of colour around the treeline and blend their edges into the sky.",
+"optics_and_light": "Render a second view mirrored in the water. Break its surface with expanding rings centred where each blade stroke meets the pond.",
+"timing": "Follow the punt just enough to see parallax in the reeds. Give the two strokes a long recovery and let the last rings widen as the bow reaches the bank.",
+"quality_check": "Look away from the boat and follow a trunk to the water. Its reflection should begin directly under it and briefly lose its edges as a ring crosses.",
+"cheaper_fallback": "Sharp local colour without the shared dusk glaze",
+"mood": "Quiet",
+"scale": "Landscape",
+"camera": "Push in",
+"movement": "Flow",
+"light": "Sunset",
+"palette": [
+"#3a302f",
+"#564742",
+"#786a6c",
+"#a18a7c",
+"#ddbe95"
+],
+"tags": [
+"American Tonalism",
+"tonalist",
+"landscape",
+"twilight",
+"atmosphere",
+"scumbling",
+"pond",
+"reeds",
+"rowboat",
+"mist",
+"dusk",
+"reflection"
+]
+}

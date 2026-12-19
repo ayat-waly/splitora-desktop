@@ -1,0 +1,38 @@
+{
+"id": "c432",
+"source": "cpp-3d-styles #432",
+"style": "Natural-light social documentary",
+"example": "A woman in a spotted headscarf closes her eyes as droplets scatter across the washing line.",
+"look": "A smile starts before the washing hides it. The operator sidesteps and catches the laugh off-centre in reflected pool light.",
+"mechanism": "Keep the fingers curled around the moving line as the shoulders recoil. Scatter fine spray across the sunlit veranda. Sidestep behind a second towel and let it steal focus before finding her laugh.",
+"form": "Bend each finger around the local slope of the line and tuck the thumb beneath it. Solve the elbow from the wrist and shoulder, then drape the sleeve over the upper arm.",
+"surface": "Trace sunlight off four travelling waves into a 612 × 420 map. Follow ballistic drops through the shutter and scatter diffuse skylight through the finer spray.",
+"optics_and_light": "Keep the light fixed to the veranda as the camera sidesteps. Shift focus to the nearer towel and back to the worker over frames 84–124.",
+"timing": "Move the eyes before the head turns. Start the splash after frame 54. Wait until frame 72 to sidestep, then recover the laugh as the worker lifts her head.",
+"quality_check": "Her eyes should be shut against the spray while the hand still grips the line. Flatten the waves and compare the light on her knuckles, cheek and the shutters.",
+"cheaper_fallback": "Still water for reflected sunlight",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Handheld",
+"movement": "Gesture",
+"light": "Reflected",
+"palette": [
+"#c2e3d1",
+"#275250",
+"#739a8b",
+"#7b563b",
+"#bd9c70"
+],
+"tags": [
+"available light documentary",
+"social realism",
+"direct cinema",
+"observational documentary",
+"pool caustics",
+"open-air baths",
+"laundry",
+"handheld",
+"splash",
+"laughter"
+]
+}

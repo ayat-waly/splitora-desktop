@@ -1,0 +1,38 @@
+{
+"id": "c155",
+"source": "cpp-3d-styles #155",
+"style": "Tear strip illustration",
+"example": "Two red boxing gloves on springs touch knuckles above an open blue box inside a boxing ring.",
+"look": "Two fist prints reverse direction as their ribbon folds back and live gloves take over the gesture.",
+"mechanism": "Wrap a graphic around a rounded carton by arc length and carry both sides of the artwork through the moving return folds. Throw the lid panels open and repeat the fist bump in leather on sprung plungers.",
+"form": "Parameterise each half perimeter by length. After the 0.106 corner radius, keep the same tangent and continue the art across the side.",
+"surface": "Mirror the fist around the central tab. Print both faces of the released strip and leave the perforation marks on the box.",
+"optics_and_light": "Start close enough to count four knuckles. Open the field from 4.893 to 8.466 units to catch the widening flaps.",
+"timing": "Integrate 321 steps outward from each moving fold with a 0.103 bend radius. Let the real gloves collide on frame 111.",
+"quality_check": "Both prints should fold back with their fingers leading away from centre. If the stars slide, separate the stationary stock coordinates from the tape.",
+"cheaper_fallback": "Fists on the carton",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Rupture",
+"light": "Studio",
+"palette": [
+"#11318a",
+"#1f2141",
+"#d02725",
+"#96949d",
+"#873f3e"
+],
+"tags": [
+"tear strip",
+"perforation",
+"packaging",
+"boxing gloves",
+"fist bump",
+"parcel",
+"ribbon",
+"paper",
+"boxing ring",
+"spring"
+]
+}

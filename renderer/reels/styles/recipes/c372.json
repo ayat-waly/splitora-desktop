@@ -1,0 +1,39 @@
+{
+"id": "c372",
+"source": "cpp-3d-styles #372",
+"style": "Racquet string graphics",
+"example": "A white feathered shuttlecock strikes the centre of a pink target on the black strings of a badminton racket.",
+"look": "A hot pink target caves in one string at a time and snaps back into rings.",
+"mechanism": "Weave two banks of round strings and store their lengths at rest. Paint concentric arcs in these coordinates, then deflect the surface around the cork and send a ripple out through the rings.",
+"form": "Alternate the crimp by one cord radius at each crossing. Move both banks along the same deflected surface normal.",
+"surface": "Integrate the length of each woven strand before impact. Recover its position from that distance to mask bright rings across both banks.",
+"optics_and_light": "Begin at 27 degrees of camera yaw and swing towards 57 degrees. Watch the frame edge so the point of contact remains visible.",
+"timing": "Push the centre back 0.578 units against a 1.351 unit rim radius. Start the half turn at frame 86 with extra lag at each feather tip.",
+"quality_check": "A pink arc should buckle around the cork without leaving the strings. If its border swims, sample the resting length before bending.",
+"cheaper_fallback": "One colour per string",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Collision",
+"light": "Studio",
+"palette": [
+"#115a7e",
+"#182236",
+"#969c8a",
+"#c42466",
+"#72315f"
+],
+"tags": [
+"badminton",
+"racquet",
+"racket",
+"shuttlecock",
+"bullseye",
+"weave",
+"string tension",
+"feathers",
+"cork",
+"sports graphics",
+"pink"
+]
+}

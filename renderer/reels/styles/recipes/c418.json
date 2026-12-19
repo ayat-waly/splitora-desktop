@@ -1,0 +1,37 @@
+{
+"id": "c418",
+"source": "cpp-3d-styles #418",
+"style": "Camera obscura",
+"example": "An upside-down parade of red uniforms stretches across the face of a man lying on his side.",
+"look": "An upside-down world folds over the features of a second scene and vanishes in direct sun.",
+"mechanism": "Render a marching band from the aperture and project the inverted image onto the room using receiver depth and visibility from that same hole. Spread the shutter light across the folds as the cord drops.",
+"form": "Model the exterior in a separate perspective pass. Build the receiving scene with deep folds and a projecting profile to break the image.",
+"surface": "Sample the exterior at reversed aperture coordinates on each visible surface. Multiply squared radiance by incident cosine and inverse squared receiver distance.",
+"optics_and_light": "Align the pinhole with a 1232-pixel shadow map. Soften the 1410-pixel source by one texel before sampling to simulate a finite aperture.",
+"timing": "Track one outside subject across the room. Open the eye over frames 59–72 and spread shutter light over frames 106–132.",
+"quality_check": "The horn should cross the nose while one eye opens. If the player floats over the profile, check occlusion from the aperture.",
+"cheaper_fallback": "Pinhole sealed",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Pan",
+"movement": "Reveal",
+"light": "Transmitted",
+"palette": [
+"#31302b",
+"#74482f",
+"#7e9579",
+"#bb5f35",
+"#e8b868"
+],
+"tags": [
+"pinhole projection",
+"pinhole camera",
+"dark chamber",
+"camera obscura",
+"inverted image",
+"marching band",
+"linen",
+"shutters",
+"bedroom"
+]
+}

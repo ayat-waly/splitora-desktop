@@ -1,0 +1,38 @@
+{
+"id": "c454",
+"source": "cpp-3d-styles #454",
+"style": "Two-way louvre carving",
+"example": "A tiny dentist holds a round mirror by the open mouth of a crowned face painted on wooden boards.",
+"look": "The smile breaks into carved vertical slices before a second expression locks into place.",
+"mechanism": "Solve two carved reliefs together on opposing sides of every wooden wedge. A sideways camera move hides one set of cuts and brings the other into view.",
+"form": "Cut 21 wedges at 0.419 spacing. Solve the sum and difference of opposed relief heights for depth and lateral displacement on each panel.",
+"surface": "Sample pigment in the carved position. Run narrow grain along the stock and expose bare wood in small chips across the paint.",
+"optics_and_light": "Orbit from −0.841 to +0.840 radians with a long lens. Rake the cuts from above so each bevel carries its own shadow.",
+"timing": "Begin the traverse on frame 18. Reveal a smaller moving figure in the gap when both expressions become visible together.",
+"quality_check": "Look for catches of light over the nose and dark cuts above the teeth. Flattening the relief should remove those shadows while preserving the fear.",
+"cheaper_fallback": "Painted wedges without carving",
+"mood": "Mischievous",
+"scale": "Street",
+"camera": "Orbit",
+"movement": "Transformation",
+"light": "Daylight",
+"palette": [
+"#1d4447",
+"#b57137",
+"#5c322a",
+"#938763",
+"#ae4038"
+],
+"tags": [
+"lenticular",
+"louvre",
+"two-way picture",
+"corrugated portrait",
+"wood carving",
+"dentist",
+"king",
+"giant",
+"fairground",
+"forceps"
+]
+}

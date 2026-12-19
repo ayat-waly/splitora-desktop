@@ -1,0 +1,35 @@
+{
+"id": "c74",
+"source": "cpp-3d-styles #74",
+"style": "Sunblasted fresco",
+"example": "A telescope points through an open white dome as an orange dust cloud rises behind the observatory.",
+"look": "Ochre dust consumes a white building in stages while blue shadows still describe its shape.",
+"mechanism": "Anchor broken strokes of mineral colour to curved plaster and metal under sharply cast blue shadows. Advect a bank of ochre through the light, letting it stain each surface before thicker airborne pigment hides it.",
+"form": "Nest moving shutters on a 5.74 unit dome. Give the sunward lip a raised weather strip so its cast shadow closes over the opposite seal. Stagger two smaller domes behind it.",
+"surface": "Anchor broken pigment to surface position and tint the plaster before dense airborne sand obscures it.",
+"optics_and_light": "Keep hard blue shadows across the cylinder and integrate dust to the visible surface depth.",
+"timing": "Retract the instrument at 7.8–41.6% and close the shutters at 32.2–70.1%. Raise the pilot current under the last beacon pulse as the near rail disappears.",
+"quality_check": "Check that the left dome fades first while the near railing stays dark. Limit extinction by surface distance.",
+"cheaper_fallback": "Remove dust, grit and surface stains",
+"mood": "Tense",
+"scale": "Landscape",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#9e9489",
+"#2480ac",
+"#323962",
+"#d99257",
+"#ecd8b2"
+],
+"tags": [
+"fresco",
+"observatory",
+"dust storm",
+"desert",
+"plaster",
+"telescope",
+"haboob"
+]
+}

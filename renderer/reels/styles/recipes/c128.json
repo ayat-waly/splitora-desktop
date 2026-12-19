@@ -1,0 +1,38 @@
+{
+"id": "c128",
+"source": "cpp-3d-styles #128",
+"style": "Amber flight membranes",
+"example": "Sunlight shines through the outstretched skin of a brown flying squirrel gliding between tall tree trunks.",
+"look": "Thin patches flare amber between the dark folds as the animal opens into a glider.",
+"mechanism": "Span the limbs with a wrinkled surface whose local area sets transmission. Shadow it from above with the same furry limbs that tension the leading edges.",
+"form": "Join two quadratic limb curves with a ruled patch. Use the same four endpoints for claws, wrist fur and membrane.",
+"surface": "Measure area from two tangents sampled 0.006 apart. Ramp transmission across stretch ratios of 0.34 to 1.37, attenuating the creases.",
+"optics_and_light": "Move the lens below the traveller. Project a local shadow map through the fur and let transmitted light peak between the limbs.",
+"timing": "Release the paws from frame 20 through 48. Load each wrist asymmetrically as the bank approaches 0.81 radians.",
+"quality_check": "Look for bright scallops bounded by dark wrist shadows. If the whole patch is brown, keep distant trees out of the local shadow map.",
+"cheaper_fallback": "Uniform membrane thickness",
+"mood": "Awe",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Backlit",
+"palette": [
+"#462c20",
+"#bbaa7e",
+"#77684b",
+"#f7edb9",
+"#a05c28"
+],
+"tags": [
+"flying squirrel",
+"patagium",
+"gliding",
+"stretch",
+"membrane",
+"backlight",
+"fur",
+"cedar",
+"forest",
+"sunlight"
+]
+}

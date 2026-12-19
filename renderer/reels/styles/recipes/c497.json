@@ -1,0 +1,39 @@
+{
+"id": "c497",
+"source": "cpp-3d-styles #497",
+"style": "Binocular salvage",
+"example": "Above rusty gears, a mechanical claw holds a turquoise teapot with white daisies by its gold handle.",
+"look": "Red and blue contours converge into a broken shell of triangular facets, with a second scan bringing the handle within reach.",
+"mechanism": "Match patches along rectified scanlines and turn the disparities into a faceted surface. Once the second eye clears a foreground fitting, the new range reading sets the depth of the grip.",
+"form": "Match 7 × 5 pixel patches along each scanline. Refine the best disparity with a parabola and lift the samples into triangles. Only matches on the handle studs, identified by the STUD material, vote on the grip depth.",
+"surface": "Use mottled metal for correspondence. Fuse oblique views, drop isolated islands and break edges longer than 0.135 units across the scrap.",
+"optics_and_light": "Separate the lenses by 0.51 units, then 1.47. Show a compressed red and cyan pair during each acquisition and orbit to expose the range error.",
+"timing": "Close on the median measured range at frame 41. Update it between frames 58 and 82. When the second estimate falls within 0.065 units of the target, trigger the keyed lift on frames 109–141.",
+"quality_check": "The grip should split into red and cyan edges. Clearing the fitting from the second sightline cut the measured range error from 2.114 to 0.012 units.",
+"cheaper_fallback": "Original surfaces at exact depth",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Reveal",
+"light": "False colour",
+"palette": [
+"#261f31",
+"#7b514f",
+"#3aa5a4",
+"#8b723f",
+"#d9b94f"
+],
+"tags": [
+"stereo vision",
+"disparity",
+"depth map",
+"anaglyph",
+"photogrammetry",
+"triangulation",
+"robot claw",
+"teapot",
+"scrap metal",
+"salvage",
+"machine vision"
+]
+}

@@ -1,0 +1,37 @@
+{
+"id": "c394",
+"source": "cpp-3d-styles #394",
+"style": "Cold fire in the bow wave",
+"example": "Viewed from above, a dolphin leaves a bright blue wake curling through nearly black water.",
+"look": "A few bright arcs at the fins linger and curl into a second image of the animal’s path.",
+"mechanism": "Release excited water along a curved spine at the bow, fins and flukes. Rotate the packets around paired trailing vortices and decay their light with age before applying surface refraction.",
+"form": "Sample the moving spine at three longitudinal stations. Release matched packets to either side using the local bank angle and tail beat.",
+"surface": "Keep the birth coordinates fixed. Widen each pair with age and rotate the inner parcels faster than the outer ones.",
+"optics_and_light": "Scatter a broad halo from a quarter resolution copy. Attenuate the direct wake over the animal so the silhouette stays readable.",
+"timing": "Use 1080 release times across six seconds. Decay brightness exponentially at 3.18 per shot and retain the trail after the animal leaves.",
+"quality_check": "The old blue track should survive under the fresh cyan loop. If it blinks at crossings, check each parcel’s birth seed and age.",
+"cheaper_fallback": "Instantaneous shear alone",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Overhead",
+"movement": "Turn",
+"light": "Emissive",
+"palette": [
+"#091420",
+"#0e2244",
+"#183d7f",
+"#184665",
+"#3299d4"
+],
+"tags": [
+"dolphin",
+"wake",
+"bioluminescence",
+"plankton",
+"vortex",
+"night sea",
+"blue light",
+"afterglow",
+"bank"
+]
+}

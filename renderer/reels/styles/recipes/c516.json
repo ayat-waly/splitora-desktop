@@ -1,0 +1,39 @@
+{
+"id": "c516",
+"source": "cpp-3d-styles #516",
+"style": "Japanese gyotaku fish printing",
+"example": "A damp sheet turns back over a sea bream, revealing a reversed impression from snout to forked tail. One brush dab completes the eye.",
+"look": "The object and its reversed imprint meet at a rolling crease. Broad fields of black ink break into the fine repeated grain of scales and rays.",
+"mechanism": "The object and its reversed imprint meet at a rolling crease. Broad fields of black ink break into the fine repeated grain of scales and rays.",
+"form": "Loft a solid flank around transverse sections. Flute the fan webs between spreading spines, then sample the same relief to seat the paper and record the impression.",
+"surface": "Deposit more ink on high ridges, less in crevices. Vary the transfer with dry patches and paper tooth, reserving a pale socket for the brush.",
+"optics_and_light": "Track the fold from slightly above the bench. Let the silver specimen and its black mirror share the frame as the damp sheet turns through half a circle.",
+"timing": "Peel past the eye first and the tail last. Settle the sheet on the table, then compress the brush tip in the blank socket and lift it away.",
+"quality_check": "Pause at the gill. The corresponding ridges should meet in reverse order across the fold, and dark ink must remain attached to the paper as it settles.",
+"cheaper_fallback": "Lift a blank sheet without transferring the relief",
+"mood": "Quiet",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#442618",
+"#eee6ce",
+"#9e9c90",
+"#636e6f",
+"#3c4344"
+],
+"tags": [
+"gyotaku",
+"Japan",
+"direct print",
+"fish rubbing",
+"sea bream",
+"ink",
+"washi",
+"contact printing",
+"fin rays",
+"scales",
+"brush"
+]
+}

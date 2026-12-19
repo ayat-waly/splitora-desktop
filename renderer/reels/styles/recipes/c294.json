@@ -1,0 +1,37 @@
+{
+"id": "c294",
+"source": "cpp-3d-styles #294",
+"style": "Shadow moiré",
+"example": "Dark concentric rings trace a bulge in orange fabric beside a taut braided cord.",
+"look": "The view through fine wires turns a small height change into broad terraces of light.",
+"mechanism": "Project an overhead wire screen along the eye ray and an offset lamp ray for every point on the inflation mesh. Integrate the two openings over a pitch while preserving the visible weave.",
+"form": "Pin a deformable mesh by its perimeter and soften the two pressure lobes into a common valley. Keep the highest point below the grating.",
+"surface": "Intersect the eye and light rays with the grating at height 1.144. Divide both intercepts by the same wire pitch of 0.0215.",
+"optics_and_light": "Use the overlap of half-pitch openings for broad bands. Lower the lens to silhouette the cord as the surface rises.",
+"timing": "Release the central constraint on frame 72 and swing the loose ends clear over 16 frames. Exchange pressure over the next 42 frames.",
+"quality_check": "The two ends should separate over a plain central seam. If the control still shows broad bands, remove the projected lamp mask.",
+"cheaper_fallback": "Wires without their shadows",
+"mood": "Tense",
+"scale": "Intimate",
+"camera": "Tilt",
+"movement": "Rupture",
+"light": "Studio",
+"palette": [
+"#121d27",
+"#264f79",
+"#7e4b35",
+"#cf6d3b",
+"#d4b175"
+],
+"tags": [
+"moiré",
+"contour map",
+"grating",
+"projected shadows",
+"pressure",
+"fabric",
+"diaphragm",
+"optical metrology",
+"cord"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c398",
+"source": "cpp-3d-styles #398",
+"style": "Chulucanas pottery",
+"example": "A black clay pelican with orange swirls watches a little black fish tumble above a matching plate.",
+"look": "A brittle grey skin breaks away to expose warm clay bands inside smoke black pottery. The same soft glint crosses both colours.",
+"mechanism": "Set thin masks over curved terracotta reserves and smoke the exposed body black. Lift the masks in flakes, keeping the same burnished reflection across the exposed clay and the black slip.",
+"form": "Shape generous rounded volumes. Map a tapered spiral through 1.327 turns on a wing and bend four reserve bands around the swelling pouch.",
+"surface": "Use the same curved coordinates for a terracotta reserve and its dry cover. Place them 0.004 and 0.029 units above the black body respectively.",
+"optics_and_light": "Move a broad strip reflection over both clays. Keep the cover rough and matte so the burnish becomes visible as it falls.",
+"timing": "Scatter the release times by up to ten frames. Freeze each flake at its own release pose before applying spin and gravity.",
+"quality_check": "Watch the exposed spiral cross a warm reflection while loose grey chips fall. If the chips follow the next shake, freeze their coordinates sooner.",
+"cheaper_fallback": "Smoke penetrates every reserve",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Chiaroscuro",
+"palette": [
+"#442517",
+"#231612",
+"#8d5232",
+"#ddc178",
+"#d27e4a"
+],
+"tags": [
+"Chulucanas",
+"cerámica de Chulucanas",
+"Peruvian negative pottery",
+"burnished clay",
+"smoke firing",
+"terracotta",
+"reserve",
+"pelican",
+"fish",
+"kiln"
+]
+}

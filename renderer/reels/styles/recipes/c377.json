@@ -1,0 +1,38 @@
+{
+"id": "c377",
+"source": "cpp-3d-styles #377",
+"style": "Stop-motion puppetry",
+"example": "Red beans hang in the air between a toy drummer’s raised mallets and a gleaming brass tuba.",
+"look": "Mallets strike in little held poses while folded sleeves and feather plumes settle behind the armatures.",
+"mechanism": "Pose wooden armatures on twos around the contacts of the mallets, twisting the loose sleeve folds one pose late. Let the horn and its player sink together when the beans arrive.",
+"form": "Solve each elbow between the shoulder and glove with links of 0.61 and 0.653 units. Plant the shoes before lowering the pelvis.",
+"surface": "Cut a faceted wooden head, wrap glossy eyes in rotating half lids and gather the fabric sleeves into folds beside the elbow pins.",
+"optics_and_light": "Track close to drum height. Use a warm frontal key and a cool rim to separate the braid and brass reflections from the dark curtain.",
+"timing": "Hold the whole puppet for two exposures. Offset cuff compression by two frames and crowd the last two strokes onto frames 78 and 84.",
+"quality_check": "Compare frames 6 and 7. The front mallet should hold its raised angle across both, while the smooth control descends before contact at frame 8.",
+"cheaper_fallback": "Fresh pose on every exposure",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Track",
+"movement": "Impact",
+"light": "Studio",
+"palette": [
+"#183132",
+"#703e26",
+"#e2b754",
+"#bfa578",
+"#a43b2a"
+],
+"tags": [
+"puppet animation",
+"armature puppets",
+"handmade puppets",
+"puppet stop motion",
+"on twos",
+"brass band",
+"tuba",
+"drum",
+"beans",
+"stitched cuffs"
+]
+}

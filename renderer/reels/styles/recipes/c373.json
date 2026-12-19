@@ -1,0 +1,39 @@
+{
+"id": "c373",
+"source": "cpp-3d-styles #373",
+"style": "A hillside turns silver",
+"example": "A swathe of silver leaves parts around a cluster of dark blue firs in a green forest.",
+"look": "Hundreds of pale leaf backs turn together and make the path of the wind visible.",
+"mechanism": "Bend the crown, then turn each folded leaf about its stalk as a wind front passes. Route the front around a sheltered pocket and preserve the fraction of pale undersides in distant branches.",
+"form": "Give every branch its own seed. Fold four or six facets over a midrib raised by 0.158 of the half length.",
+"surface": "Shade the pale and green faces separately. Between 17 and 34 units away, blend towards the local proportion of turned leaves.",
+"optics_and_light": "Sample twice along each image axis. Use sunlit crown envelopes for branch shadows and cool the distant foliage with mist.",
+"timing": "Advance a front by 41.83 units in six seconds. Delay it by up to 5.43 near the obstruction and turn stalks through 2.891 radians.",
+"quality_check": "Look for silver on both sides of a dark island. If the change looks painted on, check for narrow edge views during the turn.",
+"cheaper_fallback": "Branch sway without stalk twist",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Flow",
+"light": "Daylight",
+"palette": [
+"#a0b6b8",
+"#2f4c33",
+"#59713e",
+"#5e7a6e",
+"#234c53"
+],
+"tags": [
+"aspens",
+"forest",
+"wind",
+"silver",
+"foliage",
+"wave",
+"gust",
+"fir trees",
+"mountains",
+"petiole",
+"autumn"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c81",
+"source": "cpp-3d-styles #81",
+"style": "Split brush ink",
+"example": "A shaggy black bison kicks up flecks of scarlet paint at the edge of a cliff.",
+"look": "Deep banks of black ink break into individual hairs at the end of each stroke.",
+"mechanism": "Part a wet brush into six unequal paths as each stroke leaves the articulated muscle. Let the raised beard trail the turn, then catch up with the cheek.",
+"form": "Place cubic guides on successive rib sections. Carry the strands down past the silhouette so their tips can travel independently.",
+"surface": "Split a typical brush into six strands. Stagger starts by up to 10.5% and spread their offsets quadratically as the ink thins.",
+"optics_and_light": "Keep a low camera close to the line of travel. Use warm paper behind the frayed edges and keep the cliffs much lighter.",
+"timing": "Slow the root over 22 frames and swing the loose ends past it. Reverse the beard drift 16 frames after its peak.",
+"quality_check": "Paper should show between the beard tips as the head turns. If the edge looks blunt, increase the final spread and taper pressure.",
+"cheaper_fallback": "Uniform rounded ribbons",
+"mood": "Tense",
+"scale": "Landscape",
+"camera": "Follow",
+"movement": "Turn",
+"light": "Overcast",
+"palette": [
+"#efeddf",
+"#a7a9a6",
+"#1f2023",
+"#bd3f2d",
+"#575655"
+],
+"tags": [
+"ink",
+"dry brush",
+"Chinese ink",
+"calligraphy",
+"buffalo",
+"bison",
+"ravine",
+"bristles",
+"gallop",
+"red sun"
+]
+}

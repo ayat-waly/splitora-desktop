@@ -1,0 +1,38 @@
+{
+"id": "c178",
+"source": "cpp-3d-styles #178",
+"style": "Rooftop scale breach",
+"example": "Two tiny penguins in swimming goggles bob in a spoonful of blue water beside slices of bread.",
+"look": "A scoop of pool water keeps its swimmers and carries them straight through a ceiling that becomes a table.",
+"mechanism": "Fracture the shared surface of the ceiling and tabletop around one moving spoon. Transfer a shallow cap of water and both swimmers to the spoon’s frame as the basin drains.",
+"form": "Use a single 53-section fracture for both surfaces. Widen the opening along the near edge to clear the travelling camera.",
+"surface": "Build a second water mesh at 91 percent of the spoon radius. Fade wave height towards the silver lip and add falling beads under it.",
+"optics_and_light": "Start at water height against cool tiled arches. Rise into warm window light while keeping both the arches and the breakfast service visible.",
+"timing": "Transfer swimmer positions to the spoon on frames 59 to 74. Drain the basin from 68 to 87, then join the two flippers at 135.",
+"quality_check": "Trace the same silver rim between the little tiled arches below and the eggcup above. Keep both scales in view through the lift.",
+"cheaper_fallback": "Rock chamber above the rim",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Follow",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#eee2b4",
+"#ce8850",
+"#3b7d7a",
+"#2d4954",
+"#8ed6c1"
+],
+"tags": [
+"scale change",
+"fracture",
+"miniature world",
+"giant spoon",
+"teaspoon",
+"penguin",
+"pool",
+"breakfast",
+"water",
+"bathhouse"
+]
+}

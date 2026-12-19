@@ -1,0 +1,38 @@
+{
+"id": "c612",
+"source": "cpp-3d-styles #612",
+"style": "Tilt-shift time-lapse photography",
+"example": "A cyclist overtakes the red harbour tram just as a launch speeds past in the opposite direction.",
+"look": "A high oblique view and a sharply tilted plane of focus turn a whole waterfront into a working model. The traffic sorts itself into bands of different speeds.",
+"mechanism": "A high oblique view and a sharply tilted plane of focus turn a whole waterfront into a working model. The traffic sorts itself into bands of different speeds.",
+"form": "Give the vehicles full wheelsets, overhead lines and passengers. Stagger walking cycles along two lanes and pedal the cyclist past them in a third.",
+"surface": "Use saturated enamel, sun-bleached stone, striped café shades and tiny points of light on water. Cast the wires and pedestrians into the same hard sunlight.",
+"optics_and_light": "Intersect every viewing ray with a sloping focal plane through the tram. Blur by inverse range error so that the launch and the shopfronts fall out of focus on opposite sides.",
+"timing": "Track the tram more slowly than it travels. Allow the cyclist to catch it halfway along the quay while the launch draws its wake in the other direction.",
+"quality_check": "Pause on the passing cyclist. The tram windows should still resolve individual passengers while the road and launch soften. Check that the wheel rims stay on the paving.",
+"cheaper_fallback": "All three lanes return to deep focus",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Track",
+"movement": "Pursuit",
+"light": "Daylight",
+"palette": [
+"#766c5b",
+"#d5c18b",
+"#404743",
+"#379ba2",
+"#49622e"
+],
+"tags": [
+"lens tilt",
+"shallow focus",
+"miniature effect",
+"time-lapse",
+"tram",
+"bicycle",
+"launch",
+"pedestrians",
+"quay",
+"city"
+]
+}

@@ -1,0 +1,35 @@
+{
+"id": "c34",
+"source": "cpp-3d-styles #34",
+"style": "Salt mirror",
+"example": "A red and white parachute billows behind a sleek racing car reflected on a pink plain.",
+"look": "A mirror surface doubles the abrupt expansion of a drag chute.",
+"mechanism": "Track the chassis and render the car and inflating gores again from beneath the salt. Break this reflected view along wet striations and integrate the moving course markers and tyre spray across the exposure.",
+"form": "Skin the low body around separate wheels. Run a short riser from the tail ferrule to 18 suspension lines of two gauges. Pitch the taut bridle upward as the gores inflate so the hem clears the salt.",
+"surface": "Darken the lower cords against brine and catch the sunset along the upper ones. Stretch scratch noise along travelled distance and break up the reflection with tyre spray.",
+"optics_and_light": "Track low beside the car and scale blur by speed times 0.00538.",
+"timing": "Fill from 50.8% to 66.4% and start braking at 60.8% so the load visibly precedes deceleration.",
+"quality_check": "Check the open stripes repeat under the road line. Confine heavy reflection breakup to the tyre wake.",
+"cheaper_fallback": "No mirror, spray or extended marker streaks",
+"mood": "Kinetic",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Release",
+"light": "Sunset",
+"palette": [
+"#886272",
+"#d9a391",
+"#4f4169",
+"#a24041",
+"#db3e33"
+],
+"tags": [
+"salt flats",
+"car",
+"parachute",
+"reflection",
+"speed",
+"chrome",
+"racing"
+]
+}

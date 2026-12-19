@@ -1,0 +1,38 @@
+{
+"id": "c441",
+"source": "cpp-3d-styles #441",
+"style": "Stacked focal relief",
+"example": "A spring holds a brass fragment over a broken gear tooth, with red stripes marking both pieces.",
+"look": "The sharp region climbs through turning gears until both sides of a tiny break can be inspected and joined.",
+"mechanism": "Resolve the moving pieces in object coordinates and retain the smallest blur circle across a stepped focal sweep. Clip defocused silhouettes at depth changes and spread nearer highlights over the sharp layer.",
+"form": "Mesh the rack and pinion at 0.68 unit pitch. Share eight fracture samples between the stump and the piece held by the press.",
+"surface": "Brush the annuli with radius in local coordinates. Split the red witness mark over the fractured faces so their connection remains clear in motion.",
+"optics_and_light": "Register each visible point at its current depth and minimise the blur radius over 21 planes. Spread defocused foreground light separately across occlusions.",
+"timing": "Stop the rack at frame 77. Hold the fracture open by 0.113 units from frames 86 to 98 before closing the spring press.",
+"quality_check": "Check the gap between the matching red marks. Both fracture edges should stay sharp even after the shallow focal plane has passed them.",
+"cheaper_fallback": "Current focal plane only",
+"mood": "Elegant",
+"scale": "Microscopic",
+"camera": "Change focus",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#212a2d",
+"#664d2d",
+"#443520",
+"#6c787c",
+"#b69569"
+],
+"tags": [
+"focus stacking",
+"microscope",
+"depth of field",
+"gears",
+"watchmaking",
+"brass",
+"broken tooth",
+"rack",
+"ruby",
+"horology"
+]
+}

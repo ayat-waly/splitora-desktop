@@ -1,0 +1,38 @@
+{
+"id": "c245",
+"source": "cpp-3d-styles #245",
+"style": "Inside-out pipe drawing",
+"example": "A yellow and black rubber ring stands inside a copper pipe stained with specks of turquoise.",
+"look": "The wall peels into a floor, carrying its pits, lamps and raised weld with it.",
+"mechanism": "Cut a swept tube at the crown. Reduce the turning angle while increasing the sectional radius in inverse proportion, keeping the floor and the arc length of each section fixed.",
+"form": "Slit each section opposite the contact. Multiply its sweep by a factor falling from 1 to 0.006 and divide its radius by that factor.",
+"surface": "Find distance along the bend and invert the local curling angle at every pixel. Sample the oxide pattern in these two material coordinates.",
+"optics_and_light": "Follow the bend from inside. Raise the eye by 0.641 as the slit opens, keeping the camera inside the original tube.",
+"timing": "Open through frames 16–66. Delay one sector of the rubber ring at the ridge, then release the strain over frames 91–103.",
+"quality_check": "The yellow stripe should bend against the high side of the weld. If it sinks, sample the highest point under the rubber footprint.",
+"cheaper_fallback": "Closed copper elbow",
+"mood": "Tense",
+"scale": "Macro",
+"camera": "Follow",
+"movement": "Unfold",
+"light": "Reflected",
+"palette": [
+"#61442b",
+"#a47346",
+"#2c3231",
+"#dec76f",
+"#628c76"
+],
+"tags": [
+"pipe",
+"cutaway",
+"copper",
+"unrolling",
+"gasket",
+"elastic",
+"weld",
+"corrosion",
+"engineering drawing",
+"cross section"
+]
+}

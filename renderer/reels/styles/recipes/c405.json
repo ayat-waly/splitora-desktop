@@ -1,0 +1,38 @@
+{
+"id": "c405",
+"source": "cpp-3d-styles #405",
+"style": "Hawaiian quilting",
+"example": "A brown puppy with a white nose pokes out beneath a red and cream quilt.",
+"look": "Red appliqué opens into eight matching lobes. Rows of hand stitching cast successively wider echoes of every scallop in cream batting.",
+"mechanism": "Cut one connected red appliqué across eight folds of cream cotton. Depress parallel rows of stitches around each lobe, then fit the padded cloth to the moving ears and muzzle.",
+"form": "Fold a square into sixteen mirrored sectors. Draw half a canopy with a stem joining the centre, then unfold it as one connected cut.",
+"surface": "Measure the distance to the nearest cut in the flat cloth. Recess stitches every 0.101 units and lift the batting between them by 0.032.",
+"optics_and_light": "Rake sunlight across the channels from the left. Skim the crest before climbing overhead to read the whole repeat.",
+"timing": "Fit the cloth to the highest point on each part of the moving body. Delay the pulse by 9.21 frames per unit of radius.",
+"quality_check": "Follow the nested shadows above the top umbrella. If they slide during the shake, calculate distance before displacing the cloth.",
+"cheaper_fallback": "Flat cloth with the same appliqué",
+"mood": "Tender",
+"scale": "Room",
+"camera": "Overhead",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#877a6b",
+"#582a1b",
+"#283e36",
+"#d7c8a0",
+"#952a26"
+],
+"tags": [
+"Hawaiian quilt",
+"Hawaiian appliqué",
+"echo quilting",
+"cotton",
+"batting",
+"hand stitching",
+"eightfold symmetry",
+"puppy",
+"umbrella",
+"red and cream"
+]
+}

@@ -1,0 +1,40 @@
+{
+"id": "c527",
+"source": "cpp-3d-styles #527",
+"style": "Isometric architectural cutaway",
+"example": "A red car drives onto a turntable, rises a storey on a scissor lift and slips through a striped barrier.",
+"look": "An open corner exposes two working levels at once. Mint architecture and striped yellow machinery frame the single vermilion object that passes between them.",
+"mechanism": "An open corner exposes two working levels at once. Mint architecture and striped yellow machinery frame the single vermilion object that passes between them.",
+"form": "Cut the roof and two near walls away. Set two shortened wings at right angles so the empty corner makes room for a rotating lift, then repeat the road and kerb dimensions on both floors.",
+"surface": "Use flat pastel masonry, slim cream slab edges and a brighter enamel on the vehicle. Confine the strongest stripes to the mechanism and the barrier.",
+"optics_and_light": "Keep an orthographic lens on the equal XYZ diagonal and let it creep in less than two percent. Give the contact shadows short reach so the bay stays readable under the raised road.",
+"timing": "Roll to a stop in 39 frames. Open the scissors first, turn the table through 90 degrees during the rise, then lift the arm before the car moves again.",
+"quality_check": "Follow one yellow marking on the turntable. It should turn with the car while the square platform keeps its alignment and the wheels stay on the disc.",
+"cheaper_fallback": "Enclosed exterior with perspective convergence",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Push in",
+"movement": "Turn",
+"light": "Daylight",
+"palette": [
+"#f2f0df",
+"#91aca2",
+"#518e82",
+"#365758",
+"#b16b37"
+],
+"tags": [
+"isometric",
+"orthographic",
+"cutaway",
+"pastel",
+"model",
+"scissor lift",
+"car park",
+"parking garage",
+"turntable",
+"section drawing",
+"miniature",
+"barrier"
+]
+}

@@ -1,0 +1,37 @@
+{
+"id": "c118",
+"source": "cpp-3d-styles #118",
+"style": "Two-faced spangle cloth",
+"example": "White sequins form a running hare on a black sleeve with an ornate gold cuff.",
+"look": "A running animal appears in the ivory backs of thousands of rocking sequins.",
+"mechanism": "Lay overlapping discs on a rippling sleeve and articulate a running silhouette in its surface coordinates. Tip each disc around the diameter between two stitch marks to expose its ivory reverse.",
+"form": "Stagger rows by 0.028 units. Tip each shallow dish around the axis between its two stitch marks, tangent to the curved surface.",
+"surface": "Sample articulated shapes in unfolded cloth coordinates. Map signed distance from +0.048 to −0.046 across a half turn at each hinge.",
+"optics_and_light": "Use two soft reflected strips on black and ivory. Leave enough contrast for the silhouette to survive the specular band.",
+"timing": "The hare advances 1.96 units per stride. Compress the ears at the lip, then release the folds as the head emerges.",
+"quality_check": "Compare the bright ear gap and dark eye with the black control. Increase the feature width above one disc if an eye disappears.",
+"cheaper_fallback": "Both faces black",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#2f2b2f",
+"#4c1028",
+"#9f6844",
+"#e7e0c6",
+"#e6bd6b"
+],
+"tags": [
+"sequins",
+"paillettes",
+"reversible fabric",
+"spangles",
+"sleeve",
+"rabbit",
+"magic trick",
+"hare",
+"embroidery"
+]
+}

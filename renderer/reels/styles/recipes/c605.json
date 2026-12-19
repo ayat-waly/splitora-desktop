@@ -1,0 +1,38 @@
+{
+"id": "c605",
+"source": "cpp-3d-styles #605",
+"style": "Glossy eco-futurism",
+"example": "A clear bubble lifts out of a lagoon and sheds a drop. Two fresh leaves unfold above a tiny lawn inside it.",
+"look": "A clear glossy sphere magnifies an immaculate piece of nature. Lime foliage, cyan water and rounded white technology share the same bright sky and curved reflections.",
+"mechanism": "A clear glossy sphere magnifies an immaculate piece of nature. Lime foliage, cyan water and rounded white technology share the same bright sky and curved reflections.",
+"form": "Place a miniature garden inside a hollow sphere. Unfold two bowed leaves from a curved stem and carry the raised veins and beads of dew with them.",
+"surface": "Refract through both walls of the sphere and reflect the sky at grazing angles. Keep a broad white arc above the leaves and a cool crescent just inside the lower rim.",
+"optics_and_light": "Move sideways to separate the island, glass and distant skyline. Render a second view from below the lagoon and reflect it across the travelling ripples.",
+"timing": "Stretch a narrow neck of water as the bubble rises. Release one bead into the pool before the leaves reach their full span and the train glides over the hill.",
+"quality_check": "Look for the droplet falling clear of the sphere and the rings it sends out. The foliage should stay readable under the white glint and its dew should move with the veins.",
+"cheaper_fallback": "A matte seedling against a grey skyline",
+"mood": "Dreamlike",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Growth",
+"light": "Daylight",
+"palette": [
+"#42b1e3",
+"#78cf1c",
+"#45b779",
+"#afecf1",
+"#1585e5"
+],
+"tags": [
+"eco-futurism",
+"2000s design",
+"glossy 3D",
+"bubble glass",
+"water droplets",
+"wind turbines",
+"green technology",
+"blue sky",
+"desktop wallpaper",
+"sprout"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c286",
+"source": "cpp-3d-styles #286",
+"style": "Mexican papel picado",
+"example": "A lime nestles in a sling of bright pink paper cut into intricate curls and diamonds.",
+"look": "The lace travelling over the peel matches the punched silhouettes of the fluttering tissue.",
+"mechanism": "Cut pears, leaves, flowers and scalloped hems in material coordinates. Apply the same holes to the light pass so the perforations travel over the rind and the street below.",
+"form": "Lay out three repeating fruit motifs across a sheet. Reserve small bridges between the rosettes, diamonds and scalloped border so each panel hangs together.",
+"surface": "Evaluate the punches once in a 1296 by 704 stencil. Use perspective-correct cloth coordinates to discard fragments from both camera and shadow maps.",
+"optics_and_light": "Put a second sheet high on the sunward side. Move below it so its patterned shadow crosses a curved receiver in focus.",
+"timing": "Drive the catch over frames 77 to 88. Delay the sag by 3.1 frames per unit across the short axis to keep the edges loose.",
+"quality_check": "Look for rings of light slipping over the rind. A solid stripe with visible holes above means the light pass still sees uncut tissue.",
+"cheaper_fallback": "Unpunched tissue and solid shadows",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Impact",
+"light": "Daylight",
+"palette": [
+"#d72f56",
+"#d19c68",
+"#796562",
+"#44917f",
+"#6b8214"
+],
+"tags": [
+"papel picado",
+"Mexican punched paper",
+"tissue",
+"perforation",
+"cut paper",
+"lime",
+"market",
+"fruit",
+"cast shadow",
+"bunting"
+]
+}

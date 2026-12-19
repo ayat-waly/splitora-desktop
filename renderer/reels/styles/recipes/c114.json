@@ -1,0 +1,38 @@
+{
+"id": "c114",
+"source": "cpp-3d-styles #114",
+"style": "Breathing mosaic skin",
+"example": "An orange and turquoise striped cuttlefish stretches its tentacles towards a tiny shrimp above the rocky seabed.",
+"look": "A whole animal changes its pattern while tiny dark pores stay pinned to the folds.",
+"mechanism": "Swell staggered pigment sacs in mantle coordinates over bands of pale reflector cells. Send an independent contraction through warted geometry and a faster wave round the fin.",
+"form": "Build the skin over a smooth rest mesh. Give its rim a separate undulating strip and displace the surface along its normals.",
+"surface": "Stagger 37 by 39 sacs per unit, jitter their centres and vary their radius from 0.17 to 0.84 of the pitch.",
+"optics_and_light": "Separate the moving silhouettes with a turquoise backlight and let a broad reflection cross the amber iris.",
+"timing": "Propagate the pressure front at 0.068 units per frame from frame 44. Collapse the physical bumps on a separate clock.",
+"quality_check": "A navy band should divide the stones from the bright flank. Freeze the sacs and check that the bumps still subside.",
+"cheaper_fallback": "Resting pigment sacs",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Transformation",
+"light": "Underwater",
+"palette": [
+"#225d6d",
+"#5f4b46",
+"#82927c",
+"#9ad0c4",
+"#c8633e"
+],
+"tags": [
+"cuttlefish",
+"shrimp",
+"chromatophores",
+"camouflage",
+"reef",
+"mosaic",
+"pigment",
+"tentacles",
+"papillae",
+"iridescence"
+]
+}

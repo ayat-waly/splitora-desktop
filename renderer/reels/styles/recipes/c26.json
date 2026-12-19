@@ -1,0 +1,35 @@
+{
+"id": "c26",
+"source": "cpp-3d-styles #26",
+"style": "Marble tesserae",
+"example": "A ginger tabby and a chained black dog run in opposite directions across a patterned mosaic.",
+"look": "A pavement picture lifts bodily from its own grout lines.",
+"mechanism": "Fit rows of chipped marble blocks to the moving contours of a high relief. Give each stone its own bevel and colour, then project the shadows of the figures and the linked chain onto the pavement.",
+"form": "Map rows of bevelled stones along each curved limb and give chain links separate silhouettes.",
+"surface": "Vary colour and chip edges per block so the pattern travels with each limb.",
+"optics_and_light": "Cast small relief shadows on a paler tiled ground and hold the border in view for depth reference.",
+"timing": "Compress the cat from 32.2% and leap at 39.9% for a 34.4% arc. Drop the dog’s tail below the returning chain as the tabby sails across it and curls its own tail clear.",
+"quality_check": "Check for short staggered joints around the arched back. Restore bevels if the contour resembles a continuous cutout.",
+"cheaper_fallback": "Continuous faces without stone joints",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Overhead",
+"movement": "Pursuit",
+"light": "Daylight",
+"palette": [
+"#c4a67f",
+"#322c29",
+"#7f6d56",
+"#642c1f",
+"#994b28"
+],
+"tags": [
+"mosaic",
+"tesserae",
+"marble",
+"relief",
+"dog",
+"cat",
+"chain"
+]
+}

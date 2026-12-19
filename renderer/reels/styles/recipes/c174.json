@@ -1,0 +1,37 @@
+{
+"id": "c174",
+"source": "cpp-3d-styles #174",
+"style": "Rod theatre in carved blackwood",
+"example": "Two wooden bird puppets cross curved swords in front of a red sun framed by bamboo.",
+"look": "Each blade pulls a brass rod and every carved plane catches the light at a different instant.",
+"mechanism": "Cut robes and beaks into angled planes and expose the brass pivots. Share a sliding point between the blades, derive the wrist rods from their hilts and solve the arms back to the shoulders.",
+"form": "Build tapered limbs with seven sides, then fit visible hinges at the elbows. Treat the hilts as endpoints for two-link arm solves.",
+"surface": "Blend 96.3 percent toward face normals on each cut. Keep the stain variation fixed to triangle order and grain in local coordinates.",
+"optics_and_light": "Place a bright sun disc behind the blade crossing. A warm rim picks out the dark facets beneath the gilded edges.",
+"timing": "Bring the blades onto a common curve point by frame 36. Plant the small fencer’s foot by 79 and lift the opponent over 32 frames.",
+"quality_check": "Compare the cheek on the right and the extended teal sleeve before the blades meet. Chisel planes should break up their reflections. Keep both heels clear on the lunge.",
+"cheaper_fallback": "Smoothly shaded blackwood",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Balance",
+"light": "Backlit",
+"palette": [
+"#e09958",
+"#d95629",
+"#9c5734",
+"#5d3b31",
+"#74887b"
+],
+"tags": [
+"rod puppet",
+"carved wood",
+"ebony",
+"stage",
+"brass joints",
+"fencing",
+"bird",
+"sabre",
+"facets"
+]
+}

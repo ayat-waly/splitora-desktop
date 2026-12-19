@@ -1,0 +1,40 @@
+{
+"id": "c143",
+"source": "cpp-3d-styles #143",
+"style": "Vertical surf",
+"example": "An elephant in a red patterned blanket sprays an arc of water towards a towering turquoise wave.",
+"look": "A jet stays attached to the rising trunk, pinches into beads and falls into the vertical sea as gravity turns.",
+"mechanism": "Rock the shoulders over planted feet and delay the curl along 48 trunk segments. Taper one spout into refracting droplets with distinct launch velocities and bend their paths sideways.",
+"form": "Curl the upper 19 percent of a vertical water mesh. Rock the chest over planted feet, delaying the recoil along a 48-segment trunk.",
+"surface": "Taper the spout to zero over 13.4 frames. Stretch drops along their trajectories and shed three smaller beads from each large drop.",
+"optics_and_light": "Refract a submerged colonnade in the wave. Sample the rendered background through each bead’s curved surface, keeping warm sky visible between drops.",
+"timing": "Pulse the shoulders at frames 61, 86 and 105. After three frames of flight, subtract 0.624 times the squared time since that turn from horizontal position.",
+"quality_check": "The spout should touch the nozzle and separate into beads before the apex. If a gap opens, launch from the interpolated tip position at birth.",
+"cheaper_fallback": "Level pool and downward gravity",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Pan",
+"movement": "Flow",
+"light": "Daylight",
+"palette": [
+"#47c9c7",
+"#b95845",
+"#e09355",
+"#e34735",
+"#65606b"
+],
+"tags": [
+"articulated water jets",
+"elephant",
+"wave",
+"sea",
+"sideways gravity",
+"water",
+"spray",
+"droplets",
+"palace",
+"refraction",
+"trunk",
+"recoil"
+]
+}

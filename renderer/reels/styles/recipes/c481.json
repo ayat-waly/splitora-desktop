@@ -1,0 +1,38 @@
+{
+"id": "c481",
+"source": "cpp-3d-styles #481",
+"style": "Analogue video art",
+"example": "A concierge in burgundy waves beside a monitor showing smaller and smaller copies of his raised hand.",
+"look": "A white glove keeps moving deeper into a spiral of blue-green television glass.",
+"mechanism": "Rebuild the lobby for every earlier pose visible inside the curved screens. A rolled security view feeds the next dimension of phosphor, line drift and delayed red.",
+"form": "Shape each faceplate as a rounded rectangle with a 42 mm crown. Rebuild the scene inside that screen from a second, rolled camera.",
+"surface": "Distort scan lines with a drifting return bar and offset red by 0.0048 screen widths. Give the nearby sleeve and buttons a cyan bounce.",
+"optics_and_light": "Use roughly 0.12 radians of roll and reduce each successive render to 68.6% width. Stop after five returns.",
+"timing": "Delay each return by nine frames. Give the subject time to watch the delayed gesture before attempting to touch it.",
+"quality_check": "The real glove and its first copy should lean different ways. If all the copies stack vertically, check camera roll and the prior pose index.",
+"cheaper_fallback": "Direct lobby feed",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Track",
+"movement": "Gesture",
+"light": "Emissive",
+"palette": [
+"#222020",
+"#2a4b49",
+"#44171e",
+"#795b34",
+"#439994"
+],
+"tags": [
+"analogue video art",
+"CRT feedback",
+"video feedback",
+"closed circuit video",
+"recursive video",
+"security monitor",
+"phosphor",
+"scanlines",
+"concierge",
+"hotel"
+]
+}

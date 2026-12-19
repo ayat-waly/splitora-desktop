@@ -1,0 +1,38 @@
+{
+"id": "c462",
+"source": "cpp-3d-styles #462",
+"style": "Viscous rope coiling",
+"example": "A glossy orange strand coils beneath a nozzle and trails in loose waves along a green conveyor belt.",
+"look": "A fixed feed makes the ribbon of hairpins pile vertically when the belt slows and spill over its divider as it speeds up.",
+"mechanism": "Freeze deposited material in belt coordinates and use a spatial hash to set the height of each new turn against earlier layers. Solve the remaining hanging curve and the deposited length against one fixed feed rate.",
+"form": "Sweep a rod of radius 0.136. Hash earlier turns in cells one diameter wide and smooth the height subject to support beneath each bend.",
+"surface": "Transport the section frame along the curve. Pin fine lengthwise grooves to material distance and flatten the cross section slightly at the belt.",
+"optics_and_light": "Reflect a narrow strip along the hanging strand and a softer box across the coils. Lower the view as the pile gains height.",
+"timing": "Feed 0.27765 units per frame. Drop the belt speed from 0.088 to 0.005 between frames 31 and 62 and accelerate again at 105.",
+"quality_check": "The top loop should lean over the divider with the earlier turns still touching. Disable self contact to see the pile collapse into intersecting loops.",
+"cheaper_fallback": "Strands pass through each other",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Tilt",
+"movement": "Flow",
+"light": "Studio",
+"palette": [
+"#275153",
+"#f7892c",
+"#dc5716",
+"#769891",
+"#c29152"
+],
+"tags": [
+"silicone",
+"viscous rope",
+"coiling",
+"buckling",
+"self contact",
+"conveyor",
+"extrusion",
+"orange",
+"spatial hash",
+"liquid"
+]
+}

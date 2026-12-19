@@ -1,0 +1,36 @@
+{
+"id": "c44",
+"source": "cpp-3d-styles #44",
+"style": "Velvet weather",
+"example": "A blue tornado lifts a red farmhouse and a windmill above a miniature stage framed by velvet curtains.",
+"look": "A stage storm twists the theatre’s own fabric into a funnel.",
+"mechanism": "Twist a pleated velvet tube above a quilted stage and wind pearl cords along its folds. Pull the fence apart rail by rail into the spiral, then fly the buildings on crossing arcs at different depths.",
+"form": "Vary radius along a bent tube and spiral the pleats with height while carrying debris on separate orbits.",
+"surface": "Seat pearl strings on the displaced velvet so folds and ornament twist together.",
+"optics_and_light": "Retain the footlights and side curtains during the push to hold the scale of the miniature.",
+"timing": "Open curtains through 31.5% and delay the house lift until 66.7% so smaller debris establishes the wind first.",
+"quality_check": "Look for a bright string winding behind a dark fold. If it floats, evaluate beads on the displaced radius.",
+"cheaper_fallback": "Plain funnel without pearl strings",
+"mood": "Kinetic",
+"scale": "Room",
+"camera": "Push in",
+"movement": "Flight",
+"light": "Night",
+"palette": [
+"#5e534c",
+"#2e3151",
+"#4f1c1a",
+"#af6035",
+"#a9a464"
+],
+"tags": [
+"theatre",
+"tornado",
+"velvet",
+"windmill",
+"miniatures",
+"puppets",
+"curtains",
+"pearls"
+]
+}

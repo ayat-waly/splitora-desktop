@@ -1,0 +1,37 @@
+{
+"id": "c144",
+"source": "cpp-3d-styles #144",
+"style": "Radial street painting",
+"example": "A cyclist in a yellow helmet ducks under a baker’s long paddle on a sharply curved street.",
+"look": "An entire street rolls beneath the front wheel while the shopfronts open like a fan.",
+"mechanism": "Tessellate the shops and cobbles along a circular street. Convert each vertex to arclength from the rolling front wheel, then fan the local views around that rolling datum.",
+"form": "Model a circular road and position each shop along its arc. Divide a façade into 12 strips so adjacent walls share their projected edges.",
+"surface": "Paint alternating canvas stripes on the awnings, repeating their colours in the clothing. Reserve the darkest marks for spokes, pedals and glazing.",
+"optics_and_light": "Project the longitudinal coordinate as angle and the vertical as radius. Reduce the radius from 2.44 to 1.90 units at the tightest bend.",
+"timing": "Drive wheel angle from distance divided by 0.351. Duck over frames 67 to 75, then let the obstacle lift over frames 74 to 82.",
+"quality_check": "Look for the yellow blade above the helmet against dark glazing. If a tyre slides, project its contact through the same curve as the street.",
+"cheaper_fallback": "One following perspective camera",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Follow",
+"movement": "Pursuit",
+"light": "Daylight",
+"palette": [
+"#1a374f",
+"#d8c094",
+"#638575",
+"#dba532",
+"#bc3a2e"
+],
+"tags": [
+"radial perspective",
+"bicycle",
+"courier",
+"curved street",
+"bakery",
+"bread",
+"awning",
+"gouache",
+"tiny planet"
+]
+}

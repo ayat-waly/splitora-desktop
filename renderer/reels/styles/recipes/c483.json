@@ -1,0 +1,38 @@
+{
+"id": "c483",
+"source": "cpp-3d-styles #483",
+"style": "Event camera chase",
+"example": "From above, a red mechanical goalkeeper faces a spiral-patterned puck on a dark miniature hockey rink.",
+"look": "The spinning puck writes white and scarlet crescents, falls silent and leaves its blue reflection stranded under the open goal.",
+"mechanism": "Count positive and negative crossings of log irradiance across a shaded rink. A separate row of receivers tracks the puck silhouette, then coasts when only a dim ice reflection remains.",
+"form": "Set a straight blade against a round puck. Withdraw the blade 0.711 units after contact to expose the stationary disc.",
+"surface": "Shade four times per frame. Quantise log irradiance in steps of 0.146 and accumulate rising events in white and falling events in red.",
+"optics_and_light": "Keep a dim continuous exposure of the rink. Trace a reflection 0.137 units below the ice to preserve position through the pause.",
+"timing": "Stop spin and translation together at frame 58. Let a separate line sensor coast on its last velocity until the second tap at 94.",
+"quality_check": "Find the dim reflected spiral under the centre star while the red and white returns run right. Keep the blade clear of that reflection.",
+"cheaper_fallback": "Continuous illumination",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Overhead",
+"movement": "Pursuit",
+"light": "False colour",
+"palette": [
+"#0a1520",
+"#1f3545",
+"#3a1e24",
+"#8e858c",
+"#9c3c45"
+],
+"tags": [
+"event camera",
+"neuromorphic vision",
+"polarity",
+"motion sensor",
+"machine vision",
+"air hockey",
+"puck",
+"tracking",
+"robot",
+"red and white"
+]
+}

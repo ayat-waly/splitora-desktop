@@ -1,0 +1,36 @@
+{
+"id": "c13",
+"source": "cpp-3d-styles #13",
+"style": "Pelagic silver",
+"example": "A striped sailfish with a tall blue fin swims between two shoals of sardines in shafts of sunlight.",
+"look": "Rolling flanks light up a corridor as thousands of fish bank. The flash travels with the school itself.",
+"mechanism": "Roll each fish along a curved path and catch the sun on its turning flank. Bend the predator along a travelling wave, spreading its dorsal ribs as the nearest fish veer away.",
+"form": "Sweep rings along a bending hunter spine and fan dorsal ribs above it. Give each smaller swimmer a curved path.",
+"surface": "Bind stripes to body coordinates and roll each silver flank with its path tangent.",
+"optics_and_light": "Raise the clamped normal to light dot product to power 16 and add a secondary glint near normal height 0.75. Catch the grazing light across the bill as it pitches up.",
+"timing": "Open the sail from 19 percent to full between 21 and 47.5 percent of the shot. Return the sardines towards their original spiral as the tail leaves frame.",
+"quality_check": "Find isolated bright fish along the lower stream. A uniformly dark school needs the directional flank term.",
+"cheaper_fallback": "Sardines without flank flashes",
+"mood": "Kinetic",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Pursuit",
+"light": "Underwater",
+"palette": [
+"#0a3351",
+"#0e5780",
+"#167eac",
+"#34a5c6",
+"#65dee8"
+],
+"tags": [
+"banking silver shoal",
+"sailfish",
+"sardines",
+"bait ball",
+"school",
+"ocean",
+"underwater",
+"glints"
+]
+}

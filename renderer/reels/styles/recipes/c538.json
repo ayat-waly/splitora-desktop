@@ -1,0 +1,38 @@
+{
+"id": "c538",
+"source": "cpp-3d-styles #538",
+"style": "Frosted glass interface",
+"example": "A clear sliding lens samples three fruits, doubles back and clicks into place over a pair of cherries.",
+"look": "A clear lens travelling across a frosted pill brings each choice into focus. The lens casts a short shadow and the outer glass carries a longer one.",
+"mechanism": "A clear lens travelling across a frosted pill brings each choice into focus. The lens casts a short shadow and the outer glass carries a longer one.",
+"form": "Set three modelled objects on 257-unit centres under a capsule with 144-unit ends. Leave enough room inside the 122-unit window for each enlarged silhouette.",
+"surface": "Diffuse the lit objects through three passes of a box filter. Keep a sharp copy for the curved window and let narrow reflections travel around both bevels.",
+"optics_and_light": "Deflect the sampled image at the lip of each optic. Increase magnification when the lens slows over a choice, keeping the rim sharp throughout.",
+"timing": "Pause over the middle choice, inspect the far end and glide back. Spring the small check into the lower rim at frame 122.",
+"quality_check": "At the first pause the two stems should be clean through the window. During travel, details should vanish exactly behind the frosted rim.",
+"cheaper_fallback": "Replace the tray with clear, plane glass",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Locked",
+"movement": "Reveal",
+"light": "Transmitted",
+"palette": [
+"#aab0e9",
+"#7780dd",
+"#c1d1e4",
+"#d7bd83",
+"#d43043"
+],
+"tags": [
+"frosted glass",
+"selector",
+"user interface",
+"magnification",
+"cherries",
+"fruit",
+"refraction",
+"optical blur",
+"microinteraction",
+"check mark"
+]
+}

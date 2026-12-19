@@ -1,0 +1,37 @@
+{
+"id": "c138",
+"source": "cpp-3d-styles #138",
+"style": "Tin concertina",
+"example": "The upper rings of a silver grain silo buckle into waves between a red barn and a windmill.",
+"look": "Alternating bands of reflected sky and soil break into crooked glints as the shell crushes from the top.",
+"mechanism": "Compress nine separate ribbed bands in sequence. Stagger the depth and position of each crease around the circumference and throw the reflected horizon across the resulting folds.",
+"form": "Divide the shell into nine corrugated courses. Shift the crease within each course by 0.18 of its height around a six-lobed wave.",
+"surface": "Anchor seams and ladder rails to the same displaced coordinates. Darken inward grooves and shadow the neighbouring fold at contact.",
+"optics_and_light": "Trace a reflected view ray to the barn’s gable plane, then use separate ground and sky returns for rays that miss.",
+"timing": "Start adjacent collapses 7.15 frames apart and take 26 frames per course. Let the smaller hinged part settle after the shell.",
+"quality_check": "Look for crumpled reflections above still-circular ribs. If both halves look telescopic, increase the radial fold before shortening the travel.",
+"cheaper_fallback": "Circular sections through the descent",
+"mood": "Mischievous",
+"scale": "Landscape",
+"camera": "Push in",
+"movement": "Rupture",
+"light": "Daylight",
+"palette": [
+"#352a24",
+"#7c989d",
+"#babeb0",
+"#8c6e52",
+"#c68f49"
+],
+"tags": [
+"corrugated metal",
+"buckling",
+"concertina",
+"collapse",
+"silo",
+"steel",
+"folding",
+"farm",
+"mirror"
+]
+}

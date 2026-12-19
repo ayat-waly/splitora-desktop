@@ -1,0 +1,38 @@
+{
+"id": "c161",
+"source": "cpp-3d-styles #161",
+"style": "Ultrasonic pulse echoes",
+"example": "A metal press bends a blue rail above two rollers, exposing a jagged white crack.",
+"look": "A branching silver echo eats a black gap into the bright return from the bottom of a loaded beam.",
+"mechanism": "Steer neighbouring fans through the flexing web, weighting echoes by incidence. Accumulate their projected returns into a volume and reject the paths behind a rough slit.",
+"form": "Use one quadratic bend for contact surfaces and echo positions. Keep the bearings at the two zeros of the bend.",
+"surface": "Project 872 neighbouring fans with 81 depthwise paths each. Weight rough interfaces by incidence and suppress returns that cross the slit.",
+"optics_and_light": "Accumulate echo energy through four neighbouring pixels, stop at opaque machinery and mix a small blur into the resolved volume.",
+"timing": "Let the shoe settle over 15 frames. Grow the half span in three bursts, reaching 2.27 units before releasing the load.",
+"quality_check": "The bottom echo should vanish under the branch and stay bright on both sides. The control should restore a continuous lower band.",
+"cheaper_fallback": "Echoes pass through the flaw",
+"mood": "Tense",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Rupture",
+"light": "False colour",
+"palette": [
+"#0b141d",
+"#3f5e76",
+"#663d2b",
+"#b3b1a3",
+"#6fb7d2"
+],
+"tags": [
+"ultrasound",
+"pulse echo",
+"acoustic shadow",
+"inspection",
+"crack",
+"fracture",
+"steel rail",
+"hydraulic press",
+"sonogram",
+"volume rendering"
+]
+}

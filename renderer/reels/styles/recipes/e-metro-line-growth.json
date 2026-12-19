@@ -1,0 +1,27 @@
+{
+"id": "e-metro-line-growth",
+"source": "explainer-video/metro-line-growth",
+"style": "Metro Line Growth",
+"tagline": "Follow a waterfront railway across the river and out to the suburbs, one station at a time.",
+"best_for": [
+"Metro histories",
+"Rail expansion plans",
+"Urban growth timelines"
+],
+"palette": [
+"#ACCCDF",
+"#DEDEDC",
+"#EC1625",
+"#1244C7",
+"#008949",
+"#E7AA00",
+"#101216"
+],
+"techniques": [
+"Three.js centripetal route splines",
+"Seeded Canvas 2D street atlas",
+"Arc-length station openings and distance counter",
+"ExplainerStage dual-aspect camera"
+],
+"art_direction": "# 109 · Metro Line Growth / 地铁线路年代生长图\n\n**1900 to 2026: How One Rail Grid Rewired a Megacity** follows the fictional Bay City Metro. The coastline, opening dates and distances illustrate a possible network history. The geographic map and typography take their cues from [@MetroLiner](https://www.youtube.com/@MetroLiner).\n\n## The map\n\nKeep the camera overhead. Give each district its own street bearing and block size. White avenues, pale grey courtyards, muted parkland and blue water make the saturated routes easy to follow. The piers, bridges and twin runways help viewers recognise the same places as the map gets smaller.\n\nUse small white stops edged in the line colour. A second service turns the stop into a larger black ring and sends two pulses across the junction. Reserve the heaviest black type for the year. Set the city name, calendar scale and running totals directly over the bay.\n\n## The 24-second shot\n\n| Time | What changes |\n| --- | --- |\n| 0–4.6 s | Start on 12 working stations. The blue line crosses the red line at Central. |\n| 4.6–9 s | Follow the red tunnel to Eastport as the gold loop closes on the west bank. |\n| 9–13.6 s | Violet connects the east bank. The last station label fades as the map widens. |\n| 13.6–18 s | Pink crosses the inner loop and orange heads towards the airport. |\n| 18–24 s | The outer branches finish at 22.6 s. Hold 2026 on 10 lines, 298 stations and 367.7 km. |\n\n## Adapting the demo\n\n- Edit `SECTIONS` in the HTML. Each row gives a line colour, start and end in seconds, then the control points. Repeat a coordinate to create a shared stop. Multiple sections of one colour can grow in opposite directions.\n- Three.js splines supply the measured path for both the moving tip and the distance total. `KM_PER_UNIT` sets the survey scale. A transfer counts once in the station total.\n- Landscape places the year at lower left. Portrait turns the survey clockwise and places the year at upper left. Station names have independent screen offsets for each view.\n- Use the `editorial_pulse` bed at 30 fps. Keep the opening clicks sparse and let the final chime mark the completed network."
+}

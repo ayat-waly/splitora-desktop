@@ -1,0 +1,35 @@
+{
+"id": "c15",
+"source": "cpp-3d-styles #15",
+"style": "Gilt smalti",
+"example": "A queen made of tiny mosaic tiles stares at a single burning candle on a cake.",
+"look": "A candle switches hundreds of little cheek highlights off and on.",
+"mechanism": "Bend staggered rows of glass tesserae around the sockets and cheekbones of a moving face. Give each piece a bevel, a slightly different pitch and its own response to the light cast by the flame.",
+"form": "Shape the face and eyelids first and reserve continuous surfaces for the eyes, lashes and gems.",
+"surface": "Stagger cells in surface coordinates and shade a bevel and a slightly different normal per tile.",
+"optics_and_light": "Tie the warm local light to the bent flame position and retain a cool rim when it goes out.",
+"timing": "Fade the flame over frames 51–58. From 91 the ember spreads down the wick before the flame returns over 95–100.",
+"quality_check": "Check for broken sparks down the lit cheek. If it shines as a single patch, vary the tile pitch by cell.",
+"cheaper_fallback": "Smooth face without tiles or grout",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Locked",
+"movement": "Gesture",
+"light": "Firelight",
+"palette": [
+"#1b1923",
+"#463d3c",
+"#8f5f51",
+"#d6804f",
+"#dcc69a"
+],
+"tags": [
+"mosaic",
+"glass",
+"tesserae",
+"queen",
+"cake",
+"trick candle",
+"birthday"
+]
+}

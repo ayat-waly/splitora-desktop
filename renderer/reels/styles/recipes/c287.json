@@ -1,0 +1,38 @@
+{
+"id": "c287",
+"source": "cpp-3d-styles #287",
+"style": "Air-gap interference",
+"example": "Rainbow rings bend around the red tip of a brass probe touching a circular watch glass.",
+"look": "The slightest shift between two clear surfaces pulls a sequence of spectral rings out of round.",
+"mechanism": "Compute the two reflected paths in the air wedge between a loaded glass shell and its optical flat. Integrate three narrow spectral bands at the local viewing angle.",
+"form": "Support a curved shell above a polished plane. Combine a quadratic gap in micrometres with a local rise and a neighbouring depression.",
+"surface": "Scale the gap profile by 0.686 to widen the fringes. Reverse phase at one interface and use twice the gap times the incidence cosine.",
+"optics_and_light": "Sample bands at 642, 540 and 451 nanometres with neighbours offset by 2.75 percent. Keep front reflections separate.",
+"timing": "Lower the camera to the lead screw for frames 48–72. Let its crossbar turn 9.85 radians, then rise to reveal the pressure pattern.",
+"quality_check": "The second eye should touch the ruby. Compare the control for bare glass under the same fully visible screw.",
+"cheaper_fallback": "Incoherent reflections",
+"mood": "Elegant",
+"scale": "Macro",
+"camera": "Tilt",
+"movement": "Transformation",
+"light": "Reflected",
+"palette": [
+"#1c2f31",
+"#97784f",
+"#8fa5ad",
+"#a1dc87",
+"#b06ec8"
+],
+"tags": [
+"thin film",
+"Newton rings",
+"air wedge",
+"iridescence",
+"interference",
+"rainbow",
+"polished glass",
+"micrometer",
+"brass",
+"watch crystal"
+]
+}

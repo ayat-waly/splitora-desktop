@@ -1,0 +1,38 @@
+{
+"id": "c234",
+"source": "cpp-3d-styles #234",
+"style": "Voxel art animation",
+"example": "A blocky pigeon flies above a yellow postal van on a winding rooftop road.",
+"look": "Road, tyre, pigeon and chimney share the same square measure, even as separate parts rotate.",
+"mechanism": "Fill the road and towers on one cubic lattice. Rotate separate grids at each axle and wing, then plant the feet in the same frame as the rocking roof.",
+"form": "Fill a 34-cell radius helix with a drop of 4.94 cells per radian. Retain only exposed faces on the occupied grid.",
+"surface": "Shade concave corners from the three adjacent cells. Carry the vehicle and wings on their own grids at that same pitch.",
+"optics_and_light": "Widen from 63 to 126 cells from frame 8. Raise the sightline through the first wing beats and let the van gain across the frame.",
+"timing": "Test eight corners on each tyre against the steps. Average the supports and carry both feet in the chassis frame from 103 through 143.",
+"quality_check": "Each orange foot must sit flush against the cream roof despite the pitch of the cab. Look for discrete blocks in the folded wings.",
+"cheaper_fallback": "Surface nets through occupied cubes",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Daylight",
+"palette": [
+"#76cbd8",
+"#c4d0c1",
+"#43556d",
+"#b36d57",
+"#dca91f"
+],
+"tags": [
+"voxel animation",
+"voxel art",
+"3D pixel art",
+"voxel city",
+"rooftops",
+"spiral",
+"post van",
+"pigeons",
+"block world",
+"cubes"
+]
+}

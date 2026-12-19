@@ -1,0 +1,37 @@
+{
+"id": "c415",
+"source": "cpp-3d-styles #415",
+"style": "Sky cut from duckweed",
+"example": "Seen from underwater, a brown capybara paddles beneath small green leaves floating on the surface.",
+"look": "Paddle strokes tear windows in a roof of leaves. Each gap briefly lights the water below.",
+"mechanism": "Pack floating rosettes with collision radii and a weak attraction between neighbours. Drive each wake from a moving foot and sample the changing gaps to project sunlight into the water.",
+"form": "Give every floating centre three cupped leaves and a trailing root. Resolve overlapping collision radii twice per frame and attract near neighbours weakly.",
+"surface": "Turn each rosette with its lateral velocity. Attach branched veins to leaf coordinates and let the roots trail behind the plant.",
+"optics_and_light": "Keep the camera below the swimmer. Project plant coverage onto a 224 by 161 grid and sample 16 points along each sight line.",
+"timing": "Offset the rear stroke by 2.29 radians. Push water sideways at each kick, then let the plants drift back to their resting centres.",
+"quality_check": "Look for a broad opening above the hind feet. If only a narrow slit appears, check that each paddle applies its own lateral impulse.",
+"cheaper_fallback": "No current from the feet",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Backlit",
+"palette": [
+"#2d6753",
+"#8a5f36",
+"#8daf3b",
+"#669248",
+"#c7e9e8"
+],
+"tags": [
+"capybara",
+"duckweed",
+"swimming",
+"floating plants",
+"rosettes",
+"roots",
+"surface current",
+"underwater",
+"backlight"
+]
+}

@@ -1,0 +1,41 @@
+{
+"id": "c607",
+"source": "cpp-3d-styles #607",
+"style": "İznik underglaze ceramics",
+"example": "Fifteen cobalt rosettes turn over in a wave. A single painted garden comes together as the last tile settles.",
+"look": "A sweeping serrated saz leaf gathers a loose spray of tulips and carnations. Fine dark contours separate cobalt, turquoise and raised red slip on a creamy white ground.",
+"mechanism": "A sweeping serrated saz leaf gathers a loose spray of tulips and carnations. Fine dark contours separate cobalt, turquoise and raised red slip on a creamy white ground.",
+"form": "Place an original bouquet across fifteen convex, bevelled tiles. Give the reverse of each its own repeating rosette and set a vertical axle through the tile.",
+"surface": "Deposit strokes of pigment and raised red slip in the coordinates of the complete panel. Divide them between the tiles and preserve small irregularities along each edge.",
+"optics_and_light": "Move a bright reflection over the transparent glaze. Let it bend at the corners, break over the red slip and leave the exposed body dull.",
+"timing": "Turn the tiles in a diagonal wave. Decelerate the camera close to a square view and leave enough time to trace the stems over the joins.",
+"quality_check": "Follow the large blue leaf across the middle seam. The painted details should align while the glaze catches a separate reflection on each tile.",
+"cheaper_fallback": "Independent decals on a uniformly glossy wall",
+"mood": "Elegant",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#0f2f3a",
+"#ecead9",
+"#6f9ba2",
+"#30558c",
+"#b25142"
+],
+"tags": [
+"İznik",
+"Turkey",
+"Ottoman",
+"fritware",
+"tilework",
+"ceramics",
+"underglaze",
+"bole red",
+"saz leaf",
+"cobalt",
+"tulips",
+"carnations",
+"rosettes"
+]
+}

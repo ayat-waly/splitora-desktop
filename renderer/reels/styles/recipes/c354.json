@@ -1,0 +1,38 @@
+{
+"id": "c354",
+"source": "cpp-3d-styles #354",
+"style": "Romanticism",
+"example": "Two climbers in red and yellow cloaks cross a rope bridge above a cloud of tumbling snow.",
+"look": "A glove becomes a fleck of red against successive depths of luminous snow and blue stone.",
+"mechanism": "Pull from the fist to a gulf framed by dark rock. Roll masses of broken white impasto through cold veils of airborne snow and let a breach of sunlight travel against them.",
+"form": "Bridge two dark rock spurs across four receding ridges. Give the foreground figures strong warm accents that survive at one twentieth of frame height.",
+"surface": "Break snow highlights along the local coordinates of each rolling bank. Drag two sizes of dry stroke over a cold glaze.",
+"optics_and_light": "Increase camera distance from 1190 to 27,550 units. Integrate the powder inside ellipsoids only as far as the first solid surface.",
+"timing": "Let the front of the fall accelerate quadratically. Lead the second figure’s recoil by eleven frames and lift the trailing cloth between frames 48 and 81.",
+"quality_check": "The red cape should separate from the plume and white strokes should break inside it. Thin the intervening haze if the whole gorge turns grey.",
+"cheaper_fallback": "Smooth snow and continuous mist",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Pull back",
+"movement": "Flow",
+"light": "Backlit",
+"palette": [
+"#222527",
+"#b4b5ae",
+"#63696b",
+"#c29468",
+"#f5d99e"
+],
+"tags": [
+"Romantic sublime",
+"Romantic landscape painting",
+"Alps",
+"avalanche",
+"snow",
+"mountains",
+"rope bridge",
+"impasto",
+"clouds",
+"aerial perspective"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c513",
+"source": "cpp-3d-styles #513",
+"style": "Volumetric LED sculpture",
+"example": "A blue kingfisher dives through a sheet of lit dots, catches a gold fish and lifts it clear of two widening rings.",
+"look": "An entire wingbeat travels through stationary rows of round lights. The same bulbs can become a feather, a splash and a patch of dark water.",
+"mechanism": "An entire wingbeat travels through stationary rows of round lights. The same bulbs can become a feather, a splash and a patch of dark water.",
+"form": "Place lenses on a fixed three-dimensional lattice. Sample the bird, fish and water between the lenses, sharing the emission among the eight nearest neighbours.",
+"surface": "Leave a dark pocket around the eye and divide its catchlight smoothly across cells. Separate cobalt shoulders from the orange breast with a white collar.",
+"optics_and_light": "Project each lit bulb as a convex lens with a hot centre and a small reflection. Let an orbit reveal gaps between the rows and keep the glow narrower than the gaps.",
+"timing": "Delay the primary tips behind the shoulders, fold both wings for the plunge and lock the fish to the bill at the catch. Release a second expanding ring on the ascent.",
+"quality_check": "Step through the catch. Track one lamp near the waterline as its colour changes. The lamp must stay in its row and the fish must remain in the bill as the bird rises.",
+"cheaper_fallback": "Continuous luminous surfaces without separate bulbs",
+"mood": "Dreamlike",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Flight",
+"light": "Emissive",
+"palette": [
+"#020409",
+"#061d3b",
+"#0d468d",
+"#95471d",
+"#275076"
+],
+"tags": [
+"LED dots",
+"volume display",
+"light sculpture",
+"blue kingfisher",
+"fish",
+"dive",
+"light installation",
+"fixed grid",
+"bulbs",
+"ripples"
+]
+}

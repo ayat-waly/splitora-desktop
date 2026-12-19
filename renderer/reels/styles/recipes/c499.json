@@ -1,0 +1,38 @@
+{
+"id": "c499",
+"source": "cpp-3d-styles #499",
+"style": "A roof of scarlet",
+"example": "Sunlight filters through scarlet and orange maple leaves on dark branches seen from below.",
+"look": "The same red leaves make a roof twice, first in transmitted sunlight and then against broken reflections.",
+"mechanism": "Schedule autumn colour by branch ancestry and carry individual folded leaves into flight. After impact the current draws them into overlapping rafts around moving eddies.",
+"form": "Flare the trunk into roots buried in the bank. Attach 1,632 folded leaves to the branches and release each from its windblown pose.",
+"surface": "Stagger pigment loss by branch. Carry colour and veins through the tumble and curl the wet tips just above the ripples.",
+"optics_and_light": "Tilt from backlit leaves to a mirrored view of the banks. Distort it with rings centred on the actual impacts.",
+"timing": "After 67.4% of each fall, turn towards a fixed landing orientation. The 12 raft centres begin drifting after frame 88.",
+"quality_check": "Water should open between two dense rafts. If loose leaves fill that gap, check the attraction to the eddies against the free drift control.",
+"cheaper_fallback": "Leaves drift independently",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Tilt",
+"movement": "Release",
+"light": "Backlit",
+"palette": [
+"#972d20",
+"#3d2426",
+"#6a6552",
+"#cbb9a5",
+"#648092"
+],
+"tags": [
+"maple",
+"leaves",
+"autumn",
+"season",
+"rain shower",
+"current",
+"eddies",
+"reflection",
+"leaf litter",
+"rafts"
+]
+}

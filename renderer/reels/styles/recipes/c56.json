@@ -1,0 +1,35 @@
+{
+"id": "c56",
+"source": "cpp-3d-styles #56",
+"style": "Sugar and flame",
+"example": "A blue blowtorch flame browns the ridged peaks of white meringue on a golden tart.",
+"look": "A travelling flame leaves a permanent brown trail on twisted ridges.",
+"mechanism": "Ray march the gas cone, brief sugar flames and rising smoke around spiralling ridges of foam. Integrate the jet’s exposure across a three-dimensional grid so the peaks shrink and brown before their sheltered folds.",
+"form": "Vary the wrist turn and lean as each fluted peak tapers. Bend the upper 49% of the foam briefly under the gas jet.",
+"surface": "Accumulate jet exposure at the surface and take the colour through gold and brown into char.",
+"optics_and_light": "Let blue light wash ahead of the permanent colour and keep foreground crust slightly soft.",
+"timing": "Slow over the tallest kiss near 52.7% and hurry off the darkening tip. Lift the torch from 78% and fade the blue flame from 84% to 97.1%.",
+"quality_check": "Compare the newest pink peak with the dark left ridge. Retain accumulated dose if the gold follows the flame away.",
+"cheaper_fallback": "Heat staining and setting disabled",
+"mood": "Tender",
+"scale": "Macro",
+"camera": "Track",
+"movement": "Transformation",
+"light": "Firelight",
+"palette": [
+"#ab9890",
+"#864618",
+"#1b2a3e",
+"#5d3a28",
+"#c07d21"
+],
+"tags": [
+"meringue",
+"torch",
+"heat",
+"browning",
+"pastry",
+"cream",
+"flame"
+]
+}

@@ -1,0 +1,35 @@
+{
+"id": "c38",
+"source": "cpp-3d-styles #38",
+"style": "Airbrushed railway poster",
+"example": "Fields and villages curve overhead as red and yellow trains meet on a viaduct beside a blue river.",
+"look": "A familiar railway opens onto fields that climb the inside of a drum.",
+"mechanism": "Wrap fields, villages and rails around the inside of one cylinder. Project the shadows before bending the land, then spray a warm haze over the distant end of the drum and keep both streamlined trains sharp against it.",
+"form": "Lay track and buildings in flat coordinates and bend every vertex onto the inside of a radius 194 cylinder.",
+"surface": "Vary ridge pitch, tile colour and hipped ends between neighbouring cottages. Project roof and tree shadows before wrapping.",
+"optics_and_light": "Haze the farms toward a bright spoked opening. Drift inward over the near rail as the trains meet and ease back out as the yellow coaches pass.",
+"timing": "Run the opposing nose from 343 to 101 along the track to bring the eye back from the vanishing point.",
+"quality_check": "Follow the village uphill to the left. If houses stay vertical, apply the bend to their roof vertices too.",
+"cheaper_fallback": "Flat valley and straight horizon",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Backlit",
+"palette": [
+"#789d8e",
+"#4b736d",
+"#7ca065",
+"#c1caa6",
+"#d7b559"
+],
+"tags": [
+"cylinder",
+"habitat",
+"train",
+"viaduct",
+"forest",
+"miniature",
+"railway"
+]
+}

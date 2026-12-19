@@ -1,0 +1,39 @@
+{
+"id": "c592",
+"source": "cpp-3d-styles #592",
+"style": "Chibi anime",
+"example": "A tiny gardener heaves a daikon out of the earth, lands on her seat and holds up a smiling prize.",
+"look": "Put great weight in the head and almost none in the torso. Huge jewel eyes fold into a pair of brush curves on effort, impact and delight.",
+"mechanism": "Put great weight in the head and almost none in the torso. Huge jewel eyes fold into a pair of brush curves on effort, impact and delight.",
+"form": "Fit the jaw and sprouting hair around an oversized cranium. Sweep eyelids, irises and mouth over the moving cheek surface, then work a short pair of legs between planted boots and movable hips.",
+"surface": "Use a narrow plum line, bands of colour on the locks and a field of fine radial strokes in each iris under two bright reflections.",
+"optics_and_light": "Follow the brief flight with a slight lift and a wider field. Keep both boots visible and let the distant fence fall out of focus.",
+"timing": "Give the first tug a false start. Break the root free on the second, let both feet clear the soil and stagger the return of the hips, head and smile.",
+"quality_check": "Compare the planted boots with the seated soles after release. A floating torso, rigid fringe or unchanging stare would spoil the sense of weight.",
+"cheaper_fallback": "An upright figure with static doll eyes",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Release",
+"light": "Daylight",
+"palette": [
+"#91be44",
+"#70bcab",
+"#edd4aa",
+"#5d47a3",
+"#a56358"
+],
+"tags": [
+"chibi",
+"super deformed",
+"anime",
+"cel shading",
+"daikon",
+"gardener",
+"kawaii",
+"facial acting",
+"oversized eyes",
+"recoil",
+"squash and stretch"
+]
+}

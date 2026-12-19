@@ -1,0 +1,39 @@
+{
+"id": "c458",
+"source": "cpp-3d-styles #458",
+"style": "Sleepy masonry",
+"example": "A red milk lorry emerges from one of two stone tunnels with entrances shaped like eyelids.",
+"look": "Coursed masonry closes like a lid over a row of diminishing tunnel lamps and cuts off their wet reflections.",
+"mechanism": "Slide stone courses from above and below along an elliptical bore, leaving a curved seam. Mirror all moving geometry beneath wet asphalt and break its reflection with passing ripples.",
+"form": "Map five upper and three lower courses between an elliptical barrel and a curved seam. Support a separate hinge line for the bottom courses.",
+"surface": "Round each moving stone in its own coordinates. Run a continuous cornice around the aperture to keep the opening intact between blocks.",
+"optics_and_light": "Reflect the set across the asphalt. Distort that image along the road with low ripples and attenuate the headlamp pool by the aperture.",
+"timing": "Bounce the horn at frames 52, 59 and 65. Retract the lower courses below 0.68 closure so the wheels clear a half-open arch.",
+"quality_check": "One bore stays shut while three bulbs peer over the lorry. Check for a clear road at tyre height and a reflection of the tail lamps.",
+"cheaper_fallback": "Both bores stay open",
+"mood": "Quiet",
+"scale": "Street",
+"camera": "Track",
+"movement": "Gesture",
+"light": "Backlit",
+"palette": [
+"#473e37",
+"#815d40",
+"#be7c47",
+"#b7ac86",
+"#f9f7e9"
+],
+"tags": [
+"tunnel",
+"eyes",
+"blinking",
+"masonry",
+"sunrise",
+"truck",
+"milk",
+"wet road",
+"reflection",
+"arch",
+"stone"
+]
+}

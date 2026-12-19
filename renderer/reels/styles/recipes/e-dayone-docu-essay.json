@@ -1,0 +1,27 @@
+{
+"id": "e-dayone-docu-essay",
+"source": "explainer-video/dayone-docu-essay",
+"style": "Monochrome Ink & Crimson Essay",
+"tagline": "A shadow offers one more minute. A bedside clock keeps the receipt.",
+"best_for": [
+"Personal essays about attention and sleep",
+"Visual investigations of hidden costs",
+"Short psychological parables"
+],
+"palette": [
+"#0C0C0C",
+"#040404",
+"#2B2C3E",
+"#646470",
+"#DFDECD",
+"#EEE9D5",
+"#CF2D32"
+],
+"techniques": [
+"Canvas ink silhouettes and articulated character poses",
+"Three.js Bézier paths for charge transfer and marker strokes",
+"Hand-lettered captions and seven-segment clock",
+"Seeded grain, localized light and dual-aspect camera blocking"
+],
+"art_direction": "# Monochrome Ink & Crimson Essay / 冷灰线条与单点猩红视觉随笔\n\n[Day One Films](https://www.youtube.com/@dayonefilmsofficial) · [YOUR BRAIN IS FRIED](https://www.youtube.com/watch?v=URwzQvDxKCQ)\n\nIn *The Night Is Yours* (夜晚属于你), a shadow takes the last of a tired viewer’s energy while his phone keeps glowing. At 2:07 he reaches across the pillow and turns it face down.\n\n## Ink and light\n\nDraw the room in side elevation. Run one fine floor line beneath the feet and furniture. Give the bedside drawer a single knob, the window four panes and the quilt one long, uneven fold. Let the room disappear into the wall between those marks. Keep the back of the boy’s head visible in the mirror.\n\n| Ink | Use |\n| --- | --- |\n| `#0C0C0C` and `#040404` | Matte wall and the visitor’s solid silhouette |\n| `#646470` and `#2B2C3E` | Fine cool-gray edges and the dark quilt |\n| `#DFDECD` and `#EEE9D5` | The boy, uncoated tag stock and the recovered charge |\n| `#CF2D32` | Marker ink, with lighter crimson on the eyes, digits and charge lead |\n\nKeep the red halo close to the black figure. A much smaller pool of cool light belongs to the phone. Let it vanish halfway through the flip. At dawn, raise the value of the window and battery to ivory. The only saturated hue is crimson. A fixed, seeded grain tile gives the black a faint tooth.\n\nThe visitor has sloping bars for eyes. The boy has dot pupils, heavy brows and a tiny mouth. Move his gaze before his hand. Keep the mouth still until the phone goes dark.\n\n## Five shots in 24 seconds\n\n| Time | Framing and action |\n| --- | --- |\n| 0–5 s | Start wide. Push toward the bed as the shadow leans in. The charge drops to 7% beneath the whispered line “the night is yours.” |\n| 5–10 s | Cut to the mirror. Follow five small lights up the slack lead. The shadow reaches 100% as the boy reaches zero. Hold “He wasn’t lazy.” beneath the floor. |\n| 10–14.5 s | Cut close on a hanging tag. Cross out $20 and write FREE. Let the nib lift between strokes and settle near the lower corner. |\n| 14.5–19.5 s | Cut back to the 2:07 clock. Follow the reach, turn the phone over and let the eyelids close. |\n| 19.5–24 s | Pull back at 6:59. Reveal the bright window, restored charge and small smile. |\n\n## Staging and playback\n\n- Use native 1920×1080 and 1080×1920 buffers at 30 fps. In landscape, spread the action along the floor. In portrait, raise the window, tighten the bedside grouping and run the charge lead vertically. Keep the tag’s eyelet and string above the lettering.\n- Draw one short caption at a time with a rounded pen and a slightly irregular baseline. The clock uses seven segments. Register transformed lettering bounds with the stage for both aspect ratios. `?nocap=1` hides the editorial lines while leaving the props legible.\n- The stage supplies the camera, cut times and seek clock. Local Three.js curves align light travel and pen contact with the ink. The demo exposes `docu_drone`, Foley cues and optional English narration as metadata for the film builder."
+}

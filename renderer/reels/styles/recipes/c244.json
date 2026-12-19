@@ -1,0 +1,38 @@
+{
+"id": "c244",
+"source": "cpp-3d-styles #244",
+"style": "Combed slipware breakers",
+"example": "A marbled wave of turquoise, white and navy curls over a tiny beach hut with a yellow roof.",
+"look": "A comb pulls stripes into feathered points that stay attached as the wet surface rolls past vertical.",
+"mechanism": "Pull alternating slip colours into cusps between the teeth. Loft two matched surfaces past vertical and carry the combed pattern around the inside of the curl.",
+"form": "Pair the rising face with a return curve under the crest. Sample each on a 244 by 164 grid and squeeze both into a shared rounded edge.",
+"surface": "Space nine teeth 0.362 units apart. Pull the stripe coordinates towards each groove with a cosine and its fourth power, keeping the original coordinates per vertex.",
+"optics_and_light": "Track the comb from above, then lower the eye to see through the curl. Keep the jars soft and put narrow window reflections across the glaze.",
+"timing": "Start lifting at frame 51 and delay forward travel by ten frames. Raise the lip first to leave a clear passage beneath it.",
+"quality_check": "Look for a cream chevron bending under the crest. Straight stripes at the top of the arch indicate that the pigment is still projected from the platter.",
+"cheaper_fallback": "Stripes fixed to the platter",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Track",
+"movement": "Flow",
+"light": "Studio",
+"palette": [
+"#c99e6d",
+"#dee0c4",
+"#4b8483",
+"#6cccd3",
+"#1e5162"
+],
+"tags": [
+"slipware",
+"feathered slip",
+"combing",
+"ceramics",
+"wave",
+"beach hut",
+"marbling",
+"glaze",
+"pottery",
+"surf"
+]
+}

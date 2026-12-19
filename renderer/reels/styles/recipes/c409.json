@@ -1,0 +1,39 @@
+{
+"id": "c409",
+"source": "cpp-3d-styles #409",
+"style": "Recursive floodwater",
+"example": "A yellow boot splashes above two smaller boots in a circular courtyard with blue and white tiles.",
+"look": "Each splash clears to show the same boot striking the next square through a sheet of moving water.",
+"mechanism": "Nest circular arcades under three displaced water meshes. Drive each crown from a local sole impact and resolve refraction from the deepest pool upwards.",
+"form": "Scale each terrace by 0.613, rotate it 2.702 radians and lower it 2.747 local units. Give each pool its own meniscus.",
+"surface": "Send elliptical waves from the sole, raise a fluted crown with a round rim and release droplets along short ballistic arcs.",
+"optics_and_light": "Crane over the near toe. Refract deepest first and cap ordinary surface shifts at 0.9% of frame width so the next court stays clear.",
+"timing": "Start each stamp 24 frames after its parent. Send the upward crests back 12 frames apart, lifting each boot as its crest arrives.",
+"quality_check": "Look for three yellow toes at three sizes. Reduce the horizontal displacement if bright tiles run across a submerged toe.",
+"cheaper_fallback": "One stamp over shallow tiles",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Overhead",
+"movement": "Impact",
+"light": "Underwater",
+"palette": [
+"#428796",
+"#475658",
+"#a4d5d3",
+"#987a2e",
+"#f6e039"
+],
+"tags": [
+"water refraction",
+"puddle",
+"recursive architecture",
+"wellies",
+"rain boots",
+"splash",
+"ripples",
+"courtyard",
+"umbrella",
+"caustics",
+"arcade"
+]
+}

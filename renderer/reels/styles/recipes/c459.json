@@ -1,0 +1,37 @@
+{
+"id": "c459",
+"source": "cpp-3d-styles #459",
+"style": "Suprematism",
+"example": "A red square rests on the raised end of a black beam above a shattered white wall.",
+"look": "The white ground breaks apart beneath a long black diagonal and releases a square of vermilion.",
+"mechanism": "Lock the uneven beam to an oblique blue pier. Keep each colour a single plane, reserving cool flat facets for the edge of the white wall and the new surfaces exposed as it splits.",
+"form": "Place a hidden pivot 1.53 units from the short end of a 4.80 unit beam. Cross it with a steeper blue support.",
+"surface": "Fill the white wedges with ivory against warmer paper. Reserve slate and dove grey for the cut faces of the 0.595 unit wall.",
+"optics_and_light": "Track sideways with a long lens. Bring the light near the viewing axis so compact cast shadows separate the forms without changing their pigment.",
+"timing": "Begin the break as the lower corner hits the sill at frame 59. Spread the fracture over 1.8 frames and release the red block at 50.4%.",
+"quality_check": "The black heel should enter a fan of white triangles with visible cool facets. If they vanish, enable casting on the wall and check its thickness.",
+"cheaper_fallback": "Full tonal modelling and shadows",
+"mood": "Elegant",
+"scale": "Room",
+"camera": "Track",
+"movement": "Balance",
+"light": "Studio",
+"palette": [
+"#eeecdc",
+"#aba9a5",
+"#1d2020",
+"#d35628",
+"#1a4777"
+],
+"tags": [
+"suprematist painting",
+"Suprematist abstraction",
+"nonobjective art",
+"white on white",
+"diagonal",
+"counterweight",
+"balance",
+"red square",
+"geometric painting"
+]
+}

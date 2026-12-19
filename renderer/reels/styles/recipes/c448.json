@@ -1,0 +1,38 @@
+{
+"id": "c448",
+"source": "cpp-3d-styles #448",
+"style": "Capillary staircase",
+"example": "Red dye rises highest in the narrowest of eight glass tubes and stains the folded paper above it.",
+"look": "A row of curved red surfaces climbs together, settles into distinct levels and triggers a stain at the very last mouth.",
+"mechanism": "Advance a damped liquid level towards a head set by the reciprocal bore radius. Refract the background through concentric walls, colour the liquid chord and spread a stain through the fibres only after contact.",
+"form": "Space the eight bores from 0.288 to 0.08 units in radius. Add 0.048 units of wall thickness and roll both lips.",
+"surface": "Use the refracted chord for dye absorption. Turn up each meniscus at the wall and darken the liquid just beneath it.",
+"optics_and_light": "Refract through glass at index 1.516 into air or dye at 1.34. Keep a frosted background visible through every empty bore.",
+"timing": "Drive the vertical head towards 0.296 divided by radius. Start the wick only on contact and let the stain follow the folds for 66 frames.",
+"quality_check": "Check that the paper is beginning to stain while the next tube still has an air gap. Equal heads should leave the wick dry.",
+"cheaper_fallback": "Equal capillary heads",
+"mood": "Elegant",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Growth",
+"light": "Transmitted",
+"palette": [
+"#84a2a5",
+"#c4d6d1",
+"#bb2625",
+"#3b4b50",
+"#904748"
+],
+"tags": [
+"capillary action",
+"meniscus",
+"glass tubes",
+"absorption",
+"dye",
+"wick",
+"paper",
+"fluid",
+"refraction",
+"laboratory"
+]
+}

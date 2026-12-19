@@ -1,0 +1,40 @@
+{
+"id": "c609",
+"source": "cpp-3d-styles #609",
+"style": "Ayacucho retablo",
+"example": "Painted doors swing open on a dancer, a drummer and a string player. Two alpacas nod above them as the dancer sends her skirt spinning.",
+"look": "A pair of flowered shutters frames a crowded little world in two registers. Bright bands of colour recur on the shelf edges, the skirts and the animals’ blankets.",
+"mechanism": "A pair of flowered shutters frames a crowded little world in two registers. Bright bands of colour recur on the shelf edges, the skirts and the animals’ blankets.",
+"form": "Build a deep wooden box under a scalloped gable. Set moulded figures on the lower shelf and give the animals a shallower register above.",
+"surface": "Model the figures in irregular painted paste. Leave fine wood grain in the panels and apply small daubs of colour to both sides of each door.",
+"optics_and_light": "Let the light reach further into the box as the shutters open. Keep enough light in the recesses to hold the features of the tiny faces.",
+"timing": "Open the doors a little out of step. As the drummer strikes, flare the pleated skirt through a full turn and let the two animals answer in succession.",
+"quality_check": "Watch a painted flower as the door passes edge-on. Its reverse should give way to a different flower while the hinge stays fixed.",
+"cheaper_fallback": "Remove the hinged box and the stacked registers",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Unfold",
+"light": "Daylight",
+"palette": [
+"#173e40",
+"#c7c492",
+"#ce3b2c",
+"#693443",
+"#cb8a34"
+],
+"tags": [
+"Ayacucho",
+"Peru",
+"retablo",
+"Andes",
+"paste figures",
+"painted wood",
+"box",
+"miniature",
+"alpacas",
+"dance",
+"musicians",
+"floral doors"
+]
+}

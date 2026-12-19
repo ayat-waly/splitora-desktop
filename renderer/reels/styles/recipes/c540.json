@@ -1,0 +1,39 @@
+{
+"id": "c540",
+"source": "cpp-3d-styles #540",
+"style": "Responsive modular layout",
+"example": "A three-car train runs into a square tile, pushing its neighbours aside as the route marker reaches the last stop.",
+"look": "Rounded compartments trade space across fixed gutters. Each miniature responds to its new proportions by revealing more scenery, changing arrangement or redrawing its route.",
+"mechanism": "Rounded compartments trade space across fixed gutters. Each miniature responds to its new proportions by revealing more scenery, changing arrangement or redrawing its route.",
+"form": "Subdivide an 840 by 440 tray into two rows with 16-unit gaps. Mask the miniature scenery inside each rounded aperture and give every moving piece real depth.",
+"surface": "Give each section one pastel ground. Repeat dark enamel, warm white and vermilion across the train, clock, case and pin to link the five scenes.",
+"optics_and_light": "Lock the camera square to the grid. Use a short offset shadow behind each tray and a tighter contact shadow under the contents.",
+"timing": "Start the train into the narrow panel, expand its track from frame 14 and delay the lower row by 12 frames. Settle the pin as the row heights rebalance.",
+"quality_check": "Freeze at maximum compression. The clock face should remain round, the sun rays and pin should clear their rims and all five gutters should match.",
+"cheaper_fallback": "Hold the five panel boundaries fixed",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Locked",
+"movement": "Transformation",
+"light": "Studio",
+"palette": [
+"#d3e6dc",
+"#49797b",
+"#e46a4f",
+"#f2c554",
+"#b8acf3"
+],
+"tags": [
+"bento grid",
+"responsive design",
+"widgets",
+"travel",
+"train",
+"route map",
+"miniatures",
+"interface motion",
+"layout animation",
+"soft shadows",
+"icon design"
+]
+}

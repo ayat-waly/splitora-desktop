@@ -1,0 +1,38 @@
+{
+"id": "c456",
+"source": "cpp-3d-styles #456",
+"style": "Pop Art",
+"example": "A blue and silver sardine hangs above two open tins against rows of brightly coloured fish labels.",
+"look": "The same fish repeats in four colours until a silver one leaps free of the pattern.",
+"mechanism": "Separate the same fish drawing into four sets of flat inks and stamp the corrugated tins in ranks. Use the printed contour as the profile for a silver fish with a flexing tail.",
+"form": "Share a 99 mm flank profile between the label mask and elliptical body sections. Keep the eye, gill and fork in register.",
+"surface": "Alternate four sets of solid inks over corrugated tins. Offset the keyline up to a millimetre from the colour plates.",
+"optics_and_light": "Step each shelf back 134 mm and up 97 mm. Trap the free silhouette with a dark contour and thin ivory outer edge.",
+"timing": "Curl the lids around a 34 mm bend. Ease tail flex to zero at the apex to recover the printed silhouette.",
+"quality_check": "Compare the airborne gill and fin to the two labels below. A curved spine at the apex breaks the match.",
+"cheaper_fallback": "Bare brushed tins",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Track",
+"movement": "Flight",
+"light": "Studio",
+"palette": [
+"#352c47",
+"#62a1a4",
+"#d32a4b",
+"#2a3caf",
+"#dbbe1a"
+],
+"tags": [
+"pop art",
+"screenprint",
+"serial repetition",
+"supermarket",
+"tins",
+"sardine",
+"fish",
+"commodity",
+"packaging",
+"flat colour"
+]
+}

@@ -1,0 +1,37 @@
+{
+"id": "c253",
+"source": "cpp-3d-styles #253",
+"style": "Zebra reflection studio",
+"example": "A glossy black sports car with a raised rear wing passes beneath arches of bright white lights.",
+"look": "The car moves through a fixed ladder of light. White bands travel over the bodywork until the air brake lifts a whole rung away.",
+"mechanism": "Carry a continuous spline across the wheel cuts and intersect reflection vectors with a cylindrical light vault. Widen the stripe filter with curvature, path length and shutter travel.",
+"form": "Loft 13 transverse control points at each station. Carry the outer shoulder across the wheel cut and vary only the lower edge there.",
+"surface": "Interpolate normals on one shell through the glazing and paint. Vary the reflection strength at the window seal in section coordinates.",
+"optics_and_light": "Intersect each reflected ray with a vault of radius 4.3. Filter the bands using neighbouring normals to stabilise steep curves.",
+"timing": "Drop road speed from 15.3 to 0.85 over frames 64–94. Pitch the body 0.072 radians and integrate wheel rotation at 17 shutter times.",
+"quality_check": "Watch the stripes sweep over the glazing and wing. Give the spokes 0.79 frames of exposure to keep them turning against the road.",
+"cheaper_fallback": "Uniform reflected vault",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Track",
+"movement": "Unfold",
+"light": "Reflected",
+"palette": [
+"#384051",
+"#231b21",
+"#65738d",
+"#bd4c50",
+"#d9e1ec"
+],
+"tags": [
+"automotive",
+"zebra stripes",
+"specular reflection",
+"car design",
+"air brake",
+"sports car",
+"tunnel",
+"black paint",
+"strip lights"
+]
+}

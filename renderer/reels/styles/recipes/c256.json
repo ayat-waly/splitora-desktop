@@ -1,0 +1,37 @@
+{
+"id": "c256",
+"source": "cpp-3d-styles #256",
+"style": "Pointillism",
+"example": "A woman in a wide hat reclines by the water, her face dappled with tiny dots of colour.",
+"look": "The afternoon sun leaves a face one orange touch at a time.",
+"mechanism": "Measure the arc lengths of each surface grid and place staggered touches of madder, blue and yellow across it. Let the cast shadow alter the fraction of warm dots around the nose.",
+"form": "Chart each patch by edge length before projection. Use a finer spacing at brows and lips so the expression survives the pull into shade.",
+"surface": "Stagger rows by 0.47 cells and jitter centres by about 0.22. Threshold each mark against the fraction of warm pigment at its location.",
+"optics_and_light": "Carry 6.3 mm spacing across the skin and 9.4 mm across the brim. Sample twice per axis to preserve the round edges.",
+"timing": "Delay the encroaching shadow until the head has settled. Project the awning along the same sun vector used for the cast shadows.",
+"quality_check": "Look for orange islands on the lit cheek and violet ones above. Reduce spacing if individual specks erase the eyelid.",
+"cheaper_fallback": "Continuous tones",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Gesture",
+"light": "Daylight",
+"palette": [
+"#5f4d67",
+"#789589",
+"#749ab3",
+"#bc725c",
+"#eab671"
+],
+"tags": [
+"Pointillism",
+"Neo-Impressionism",
+"divisionism",
+"complementary colours",
+"dots",
+"sunbather",
+"deckchair",
+"straw hat",
+"awning"
+]
+}

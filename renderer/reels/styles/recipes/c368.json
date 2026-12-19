@@ -1,0 +1,39 @@
+{
+"id": "c368",
+"source": "cpp-3d-styles #368",
+"style": "Dada",
+"example": "An official in a hat marked 13 raises a stamp among giant cogs and scraps of newspaper.",
+"look": "A tiny engraved man wraps his boss’s sleeve and a whole boot serves as a lapel beneath an enormous gear monocle.",
+"mechanism": "Print a portrait, a boot and a gear train through independent cameras. Tear the impressions over moving curved meshes, give a boot the scale of a lapel and let a clock serve as a monocle.",
+"form": "Render three separate 544-square printing plates from the original solids. Reuse the boot at a new scale and place a watch movement over one eye.",
+"surface": "Tear the mesh boundary. Lift the coat scraps by 3 mm plus the edge weight times 24 mm times (1 + 2 × kick). Vary the edge by another 4 mm.",
+"optics_and_light": "Keep the pivot visible beneath the envelope. Rake shadows across the torn backing and turn the portrait’s halftone screen against the stripes of the machinery.",
+"timing": "Launch the rosette from the moving tabletop at 47.2% and pin it to the head at 70.6%. Give the ribbons a slower follow-through.",
+"quality_check": "Look for a printed face on the upper arm and a boot across the coat. If either floats, recalibrate the wrap radius at the sleeve.",
+"cheaper_fallback": "Continuous surfaces and ordinary suit",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Push in",
+"movement": "Impact",
+"light": "Studio",
+"palette": [
+"#d8cbaa",
+"#958c77",
+"#3d3932",
+"#48747a",
+"#df4729"
+],
+"tags": [
+"Dada",
+"Dada photomontage",
+"Dada collage",
+"Dadaism",
+"halftone",
+"torn paper",
+"rubber stamp",
+"clockwork",
+"rosette",
+"bureaucrat",
+"boot"
+]
+}

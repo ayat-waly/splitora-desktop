@@ -1,0 +1,37 @@
+{
+"id": "c303",
+"source": "cpp-3d-styles #303",
+"style": "The icicle beneath the ice",
+"example": "Feathery frost spreads from a tube of ice across a rock beside an orange starfish.",
+"look": "The pale lip stays bright while the seafloor shows through an almost transparent shaft.",
+"mechanism": "Accumulate front and rear intersections for two irregular tube walls and subtract the core before integrating scattering. Spread a second mesh along the local height field on contact.",
+"form": "Sweep two correlated noisy surfaces with 84 points around each ring. Thin the walls from 0.038 to 0.017 units near the growing tip.",
+"surface": "Keep a shared radial disturbance on both walls. Vary the inner offset independently and roughen the open edge along the growth axis.",
+"optics_and_light": "Subtract the inner chord from the outer chord before applying exponential attenuation with coefficient 5.17. Clamp both distances to the visible foreground.",
+"timing": "End the downward sweep near frame 85. Start the radial growth there and sample the same bed height for the crust and its spreading branches.",
+"quality_check": "Look for the blue central channel between two white rails. A solid shaft usually means the inner intersections were lost.",
+"cheaper_fallback": "Ice filling the core",
+"mood": "Eerie",
+"scale": "Intimate",
+"camera": "Tilt",
+"movement": "Growth",
+"light": "Underwater",
+"palette": [
+"#1d323f",
+"#455050",
+"#6891a2",
+"#84bcce",
+"#d69143"
+],
+"tags": [
+"brinicle",
+"sea ice",
+"starfish",
+"sea star",
+"transmission",
+"hollow shell",
+"ice tube",
+"underwater",
+"polar"
+]
+}

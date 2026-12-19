@@ -1,0 +1,39 @@
+{
+"id": "c403",
+"source": "cpp-3d-styles #403",
+"style": "Pre-Raphaelite",
+"example": "Among white blossoms, a woman in red holds scissors around her copper plait above an armoured hand.",
+"look": "The veins of the hawthorn and the loose ends of the cut plait each catch light through a fine layer of colour.",
+"mechanism": "Work a bright ground under fine glazes of vermilion and emerald. Pick out the veins and toothed edges of the leaves as intently as the goldwork on the cuff and the strands of the cut braid.",
+"form": "Weave three locks around a chain of 24 links. Use a second harmonic in depth so each lock alternates over and under.",
+"surface": "Blend nine parts pigment with one part chalk for the lit ground. Trace leaf veins and woven gold in the mesh coordinates.",
+"optics_and_light": "Push the lens from 1.216 to 1.297 image widths. Hold focus across the hedge, letting the bars behind it break the green.",
+"timing": "Release the upper end at frame 62. Solve four steps per frame, coupling the loose chain to the sinking palm over frames 64–71.",
+"quality_check": "Follow the copper strands through the blades and the veins to the serrations. If these merge, reduce the final softening and separate the glazes.",
+"cheaper_fallback": "Opaque local colour",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Release",
+"light": "Daylight",
+"palette": [
+"#464737",
+"#4d6a38",
+"#6e211d",
+"#b3a388",
+"#bf4e38"
+],
+"tags": [
+"Pre-Raphaelite",
+"jewel colour",
+"white ground",
+"glazing",
+"embroidery",
+"braid",
+"copper hair",
+"scissors",
+"hawthorn",
+"chain mail",
+"medieval"
+]
+}

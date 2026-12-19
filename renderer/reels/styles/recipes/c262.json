@@ -1,0 +1,38 @@
+{
+"id": "c262",
+"source": "cpp-3d-styles #262",
+"style": "Harmonic brickwork",
+"example": "Red brick chimneys bend beneath a brass mechanism against a sunlit skyline of rooftops and a clock tower.",
+"look": "Tapering brick chimneys curl into different notes while their mortar gaps fan open.",
+"mechanism": "Integrate a damped combination of bending modes up a fixed chain of 31 courses. Rotate each row of bricks intact and expose the dark flue as neighbouring rows diverge.",
+"form": "Integrate tangent direction in 31 fixed steps from the footing. Place staggered courses in those frames around an inset dark core.",
+"surface": "Keep brick faces rigid. Reduce their visible height by up to 31 percent where adjoining tangents turn sharply, exposing wedges of soot.",
+"optics_and_light": "Place a low sun just behind the music box. Preserve contrast through the depth of the row before adding coloured haze.",
+"timing": "Release successive towers 13 frames apart. Add higher modes at 1.66 and 2.21 times the fundamental and decay them together.",
+"quality_check": "At frame 55 the first three flues should bend both ways. If each leans in one direction, increase the second mode near mid-height.",
+"cheaper_fallback": "Rigid stacks pivot at the roof",
+"mood": "Playful",
+"scale": "Street",
+"camera": "Follow",
+"movement": "Release",
+"light": "Sunset",
+"palette": [
+"#6f4528",
+"#46564b",
+"#e9d778",
+"#be8346",
+"#bbcfb5"
+],
+"tags": [
+"chimney",
+"bricks",
+"masonry",
+"standing waves",
+"organ pipes",
+"soot",
+"smoke",
+"brass",
+"roofs",
+"industrial"
+]
+}

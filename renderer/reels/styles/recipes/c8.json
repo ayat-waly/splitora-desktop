@@ -1,0 +1,37 @@
+{
+"id": "c8",
+"source": "cpp-3d-styles #8",
+"style": "Sunlit impasto",
+"example": "A ladybird spreads its spotted red wing cases on a sunflower against broad blue brushstrokes.",
+"look": "Raised oil ridges stay crisp under the flicker of translucent wings.",
+"mechanism": "Sculpt each petal into a tapered curl of oil and rake light across its broken pigment ridges. Integrate twenty poses of veined membrane against the sharply painted shell.",
+"form": "Curl each petal as a tapered patch and split the spotted wing cases along a central seam.",
+"surface": "Displace the ridge by local width and break the furrows with noise sampled at 6 by 14 in patch coordinates.",
+"optics_and_light": "Skim the ridges with a side light. Resolve the nearest vein or membrane in each of twenty poses over 0.807 of a frame before blending with the dry flower.",
+"timing": "Open the cases at 27.8 percent, spread the wings at 36.5 and delay lift until 51.8. Launch pollen from the moving flower at each grain’s release time.",
+"quality_check": "Check the gold petal ridges under the near wing. If they blur too, integrate just the membranes.",
+"cheaper_fallback": "Smooth petals without bristle relief",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Daylight",
+"palette": [
+"#d8a93a",
+"#a05434",
+"#355278",
+"#5ea9b7",
+"#5a7860"
+],
+"tags": [
+"impasto",
+"oil paint",
+"ladybird",
+"beetle",
+"sunflower",
+"wings",
+"garden",
+"brushstroke",
+"thick paint"
+]
+}

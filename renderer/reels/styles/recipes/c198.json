@@ -1,0 +1,38 @@
+{
+"id": "c198",
+"source": "cpp-3d-styles #198",
+"style": "A hanging slab of blue snow",
+"example": "Blocks of snow and ice lie beneath a vivid blue ice wall, with jagged mountains in the distance.",
+"look": "A white slope tears open in stages and leaves turquoise layers suspended above the rubble.",
+"mechanism": "Cut the snowpack into matching irregular solids above a weak layer. Delay each release across the slope and colour the exposed ice by depth below its original snow surface.",
+"form": "Share the boundaries of 18 columns and five rows of warped blocks. Tilt the weak layer 0.46 metres per metre of run.",
+"surface": "Carry original coordinates through each rigid motion. Evaluate the white skin and buried veins at a fixed fractional depth in the slab.",
+"optics_and_light": "Place the brightest blue 19% below the skin. Use an exponential falloff of 2.67 per full thickness and darken sheltered contacts.",
+"timing": "Start each successive downhill row 7.11 frames earlier. Drive the blocks downhill quadratically while the crack propagates upslope.",
+"quality_check": "At frame 121 the stationary crown and moving blocks should share the same blue band. Sliding texture means the shading coordinates changed.",
+"cheaper_fallback": "Windblown snow on broken faces",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Rupture",
+"light": "Daylight",
+"palette": [
+"#50789e",
+"#2b547a",
+"#c5cbd4",
+"#859db7",
+"#47acc7"
+],
+"tags": [
+"avalanche",
+"slab fracture",
+"blue ice",
+"wind slab",
+"crown crack",
+"snow",
+"subsurface scattering",
+"mountain",
+"alpine",
+"powder"
+]
+}

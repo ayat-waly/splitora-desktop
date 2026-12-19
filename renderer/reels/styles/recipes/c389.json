@@ -1,0 +1,38 @@
+{
+"id": "c389",
+"source": "cpp-3d-styles #389",
+"style": "Northern Renaissance",
+"example": "A bearded tailor sews red velvet while a round mirror reveals a ginger kitten tugging the thread.",
+"look": "A second view in polished brass rewards the same close scrutiny as the glint at the eye of the needle.",
+"mechanism": "Project a reverse view of the working room into a convex brass pan. Glaze the crimson cloth over a pale ground and cut small casement lights into distant metal, hair and thread.",
+"form": "Build both sides of the room. Reflect the viewing ray at each point on a spherical cap of radius 2010 and diameter 524.",
+"surface": "Mix red lake with a pale ground through the half-tones. Pick out separate threads, fur tips and small window lights on polished edges.",
+"optics_and_light": "Render the reverse room from the brass pole. Match each reflected ray to this view at the hidden subject’s depth and filter between adjacent samples.",
+"timing": "Tighten both halves of the stitch together on frames 55 and 76. Lead the head turn with the eyes at frame 77.",
+"quality_check": "The reflected kitten and near thread should remain legible together. If the animal slides sideways, calibrate the reverse projection at its muzzle.",
+"cheaper_fallback": "Broad opaque modelling",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#5a2b18",
+"#a96a35",
+"#303121",
+"#b22b26",
+"#74836a"
+],
+"tags": [
+"Flemish Renaissance",
+"Early Netherlandish painting",
+"convex mirror",
+"red lake",
+"brass",
+"kitten",
+"tailor",
+"sewing",
+"leaded window",
+"velvet"
+]
+}

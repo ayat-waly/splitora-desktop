@@ -1,0 +1,38 @@
+{
+"id": "c352",
+"source": "cpp-3d-styles #352",
+"style": "Wing leather at dawn",
+"example": "Two furry bats hang upside down together, sunlight glowing through the larger bat’s outstretched orange wing.",
+"look": "Warm light passes through stretched skin but the stacked folds cast wine-red bands on one another.",
+"mechanism": "Stretch pleats between moving finger rays and track distinct crossings in a light-space depth list. Multiply transmission through each fold before shading the mottled membrane.",
+"form": "Span each pair of finger curves with 34 by 49 quads. Push the folds back across the light as the fingers gather.",
+"surface": "Anchor grain and veins in the fabric coordinates. Keep the dark ribs separate so they hold a hard edge as the skin flattens.",
+"optics_and_light": "Store up to nine depths per light ray. Count distinct crossings before the visible point and attenuate each colour channel exponentially.",
+"timing": "Allow almost two seconds to spread the wing. Time the pup’s yawn to the pause before the fingers gather again.",
+"quality_check": "Look for a dark triangular shadow across the right wing. If the whole membrane stays orange, count earlier folds in light space.",
+"cheaper_fallback": "Single layer transmission",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Unfold",
+"light": "Transmitted",
+"palette": [
+"#3c1f16",
+"#80482e",
+"#cc5a2e",
+"#e7b066",
+"#f9f3be"
+],
+"tags": [
+"bat",
+"pup",
+"yawn",
+"membrane",
+"translucency",
+"wing",
+"pleats",
+"transmission",
+"dawn",
+"backlight"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c542",
+"source": "cpp-3d-styles #542",
+"style": "Grisaille illusion painting",
+"example": "A butterfly alights on a stone swan. The panel turns nearly edge-on and the swan’s deep niche proves to be a painting.",
+"look": "A carved niche, a pale bird and their deep shadows all share a thin painted surface. A live visitor casts the one shadow that can leave the picture.",
+"mechanism": "A carved niche, a pale bird and their deep shadows all share a thin painted surface. A live visitor casts the one shadow that can leave the picture.",
+"form": "Model the subject in a concave niche with a raised lip. Light that full relief once and keep its luminance in the surface coordinates of a thin wooden panel.",
+"surface": "Paint the values between warm black and ivory with a slight dry grain. Add a skim of varnish that catches the moving light independently of the painted relief.",
+"optics_and_light": "Light the panel and the butterfly in a second pass. Turn the board almost edge-on so that the insect projects beyond the plane of the painted beak.",
+"timing": "Bring the insect to rest before the panel turns. Release it at the narrowest view and let it return across the painting as the board swings back.",
+"quality_check": "Track the dark shape under the curved neck. It should stay fixed to the painted oval as the separate wing shadow passes over the rim and onto the curtain.",
+"cheaper_fallback": "Turn the entire sculpted niche as a solid",
+"mood": "Elegant",
+"scale": "Room",
+"camera": "Pull back",
+"movement": "Turn",
+"light": "Studio",
+"palette": [
+"#a1988a",
+"#665f56",
+"#5a3237",
+"#362527",
+"#b48041"
+],
+"tags": [
+"grisaille",
+"monochrome",
+"trompe l'oeil",
+"stone",
+"swan",
+"butterfly",
+"panel",
+"varnish",
+"carving",
+"illusion"
+]
+}

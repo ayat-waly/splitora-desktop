@@ -1,0 +1,38 @@
+{
+"id": "c614",
+"source": "cpp-3d-styles #614",
+"style": "Backlit beverage photography",
+"example": "Condensation runs down a citrus spritz while bubbles rise around turning ice.",
+"look": "The brightest light comes through the drink, revealing its colour and clarity. A cold rim of light separates the outside beads from the rising bubbles.",
+"mechanism": "The brightest light comes through the drink, revealing its colour and clarity. A cold rim of light separates the outside beads from the rising bubbles.",
+"form": "Build a hollow cylinder with separate inner and outer radii, a rolled lip and a heavy base. Place rounded ice, a wheel of citrus and curled mint leaves at different depths.",
+"surface": "Vary the size of bubbles and attach separate beads of water to the outer wall. Leave a narrow wet trail after each running drop.",
+"optics_and_light": "Refract through both glass boundaries and attenuate the transmitted light by liquid path length. Keep the garden out of focus and let the glass concentrate a warm streak on the pale stone.",
+"timing": "Bring the camera a little closer while three droplets descend at different rates. Give the rising bubbles a slight sideways drift and turn the floating ice slowly.",
+"quality_check": "Follow one drop as it crosses a bubble. The drop should distort the surface beneath it while the bubble stays behind the glass. Inspect the ice for flat white patches.",
+"cheaper_fallback": "The liquid becomes opaque and flat",
+"mood": "Elegant",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Flow",
+"light": "Backlit",
+"palette": [
+"#a29775",
+"#cfbf7f",
+"#63775b",
+"#dd7235",
+"#224f49"
+],
+"tags": [
+"beverage",
+"condensation",
+"bubbles",
+"glass",
+"ice",
+"citrus",
+"mint",
+"bokeh",
+"backlight",
+"transmission"
+]
+}

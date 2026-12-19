@@ -1,0 +1,38 @@
+{
+"id": "c521",
+"source": "cpp-3d-styles #521",
+"style": "Variable-width kinetic typography",
+"example": "WIDE draws itself taller and tighter, then a ripple opens each letter until the word spans the blue field.",
+"look": "A heavy sans headline changes proportion from one end to the other. Three thin bands run around the dark edges and show the depth of the bend.",
+"mechanism": "A heavy sans headline changes proportion from one end to the other. Three thin bands run around the dark edges and show the depth of the bend.",
+"form": "Set each corner in units of cap height, advance and stem weight. Rebuild the bowls and spacing at every height, then carry the solids through a travelling bend.",
+"surface": "Use a nearly solid citron face against ultramarine. Inlay three narrow citron strips along the thickness, including inside the bowls.",
+"optics_and_light": "Orbit through the normal of the face so the edges trade sides. Cast a soft blue shadow onto the field and sample the fastest bends at three instants per exposure.",
+"timing": "Store tension in a tall condensed setting for one second. Open the W first, carry the bend across the other three capitals and let the last corner settle into the expanded setting.",
+"quality_check": "Can you still separate the I from its neighbours in the deepest bend? Follow the inner contour of the D to check that both the counter and the edge stripes survive the squeeze.",
+"cheaper_fallback": "A headline stretched as a single flat rectangle",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Unfold",
+"light": "Studio",
+"palette": [
+"#1f24e4",
+"#e0f519",
+"#505b25",
+"#2d3535",
+"#2b318f"
+],
+"tags": [
+"kinetic type",
+"variable width",
+"grotesk",
+"lettering",
+"bold headline",
+"electric blue",
+"acid yellow",
+"striped edges",
+"extrusion",
+"motion design"
+]
+}

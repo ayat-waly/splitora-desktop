@@ -1,0 +1,38 @@
+{
+"id": "c210",
+"source": "cpp-3d-styles #210",
+"style": "Contours of sunlight",
+"example": "A strip of sunlight falls between two grey towers and across a brass sundial in a courtyard.",
+"look": "Terraces of blue and amber on the stone show where a building will cost the square its winter light.",
+"mechanism": "Combine fifteen shadow maps along a fixed sun arc with ray tests against the changing tower. Step the lit fraction into lapis and honey bands on the stone.",
+"form": "Split the obstruction into three bays. Cache shadow maps for the permanent buildings and intersect fresh rays against the moving bays.",
+"surface": "Count lit directions on each stone surface. Quantise the fraction in sixths, feather each transition and draw a thin darker seam beside it.",
+"optics_and_light": "Use 15 positions on a fixed solar arc and a separate moving key light. Offset receiver points 0.026 units along the normal.",
+"timing": "Raise the obstruction over 51 frames. Allow the shadow to settle before dropping the central bay 2.648 units between frames 78 and 113.",
+"quality_check": "Blue bands should fan beyond the instantaneous shadow on the stairs. If they move with the key light, keep the sampling arc fixed.",
+"cheaper_fallback": "Instantaneous shadow only",
+"mood": "Elegant",
+"scale": "Street",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#f4e1a0",
+"#2f2f3c",
+"#585e65",
+"#c5a275",
+"#7a6550"
+],
+"tags": [
+"solar study",
+"sun exposure",
+"shadow map",
+"architecture",
+"alabaster",
+"winter",
+"sundial",
+"sunlight",
+"contours",
+"miniature"
+]
+}

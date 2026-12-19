@@ -1,0 +1,39 @@
+{
+"id": "c370",
+"source": "cpp-3d-styles #370",
+"style": "Claymation",
+"example": "A moustached circus strongman looks up at a tiny red fez perched on his enormous upper arm.",
+"look": "A bulge travels through a clay figure in lumps, catching the light on a newly pressed edge with every shove.",
+"mechanism": "Roll overlapping waxy slabs onto an articulated arm and skew their creases as the mass changes sides. Lift each moustache curl when the travelling lump passes underneath.",
+"form": "Roll three overlapping slabs round an upper arm. Stagger their centres and rotate the outside pair in opposite directions as the elbow rises.",
+"surface": "Truncate the top 4.4 percent of each signed-power profile above its centre. Embed paired scrapes across the lip and use a waxy broad highlight.",
+"optics_and_light": "Aim through the dressing mirror frame. Raise the lens target by 0.87 units towards the roof so the compressed hat stays visible.",
+"timing": "Transfer the lump across the face on twos from frames 43 to 80. Lead the swelling arm with the eyes and delay the cap until frame 92.",
+"quality_check": "Look for three flattened ridges bearing the cap. A single bright patch means the slabs have merged, so stagger their depths before polishing.",
+"cheaper_fallback": "One elastic muscle",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Tilt",
+"movement": "Transformation",
+"light": "Studio",
+"palette": [
+"#6f3935",
+"#201d2d",
+"#e6914c",
+"#ad5233",
+"#ecd890"
+],
+"tags": [
+"travelling volume",
+"clay animation",
+"plasticine animation",
+"clay stop motion",
+"circus",
+"strongman",
+"moustache",
+"fez",
+"plasticine",
+"fingerprints",
+"comedy"
+]
+}

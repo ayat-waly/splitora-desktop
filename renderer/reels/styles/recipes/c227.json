@@ -1,0 +1,39 @@
+{
+"id": "c227",
+"source": "cpp-3d-styles #227",
+"style": "Handcrafted low poly animation",
+"example": "A giant fork holds a roast bird above a banquet table as a chef raises two cleavers.",
+"look": "Long reflections jump between broad silver planes while tiny angular knuckles keep a firm grip on the handle.",
+"mechanism": "Arrange broad planes around the brow, haunch and silver bevels. Light each modelling quad with one normal derived from both diagonals and keep narrow faces for bent fingers.",
+"form": "Choose rings around anatomical landmarks. Use thirteen planes around a broad haunch and seven around a finger, reserving narrow cuts for nails.",
+"surface": "Compute one normal by crossing both diagonals of each quad. Give both raster triangles the same value to suppress accidental seams.",
+"optics_and_light": "Start close to the long axis, then arc sideways by frame 76. Use four warm lights against a cool silver reflection.",
+"timing": "Lift on frame 31 and let the load oscillate after frame 44. Stagger guests by nine frames, raising their hands before dropping each 0.923 units.",
+"quality_check": "The fourth guest braces while three heads sink beneath the fork. The near tine and knuckles should catch light in broad planes.",
+"cheaper_fallback": "Subdivided cages and smooth normals",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Reveal",
+"light": "Firelight",
+"palette": [
+"#89282d",
+"#3a1c28",
+"#c97936",
+"#30634a",
+"#b49d8c"
+],
+"tags": [
+"low poly",
+"faceted 3D",
+"polygon art",
+"flat shading",
+"banquet",
+"fork",
+"roast",
+"candlelight",
+"geometry",
+"silver",
+"knuckles"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c442",
+"source": "cpp-3d-styles #442",
+"style": "Staggered shear in pastry",
+"example": "A white fork touches the chocolate glaze atop a leaning stack of golden pastry and cream.",
+"look": "Pastry slabs slide one after another. Cream stretches into tilted columns, still attached to the glossy layers above and below.",
+"mechanism": "Fold each amber pastry edge into nine thin returns. Pass the sideways impulse down through the piping and shed fragments where the slabs lose support.",
+"form": "Alternate six pastry decks with piped cushions. Bind each cushion to both neighbours and interpolate the offset smoothly from base to tip.",
+"surface": "Give each 7.4 mm edge nine separate curled lips. Vary their return depth with three scales of noise and darken the folds.",
+"optics_and_light": "Rake the key from upper left against an espresso ground. Orbit across the face and lift the camera to find the fork.",
+"timing": "Release each deck eleven frames after the previous one. Overshoot its 14.9 mm translation by 2.71 mm before settling.",
+"quality_check": "Three levels should have yielded while the lowest piping still stands upright. Look for actual gaps of shadow in the exposed pastry.",
+"cheaper_fallback": "Smooth solid wafers",
+"mood": "Mischievous",
+"scale": "Macro",
+"camera": "Orbit",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#401f15",
+"#1f110f",
+"#ad6627",
+"#956f4c",
+"#e4c897"
+],
+"tags": [
+"still life",
+"millefeuille",
+"puff pastry",
+"dessert",
+"porcelain fork",
+"flaking",
+"gloss",
+"custard",
+"glaze",
+"crumbs"
+]
+}

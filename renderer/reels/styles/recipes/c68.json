@@ -1,0 +1,35 @@
+{
+"id": "c68",
+"source": "cpp-3d-styles #68",
+"style": "Crossed polarisers",
+"example": "Rainbow bands ripple around the holes in a clear disc split between two steel plates.",
+"look": "Stress bands crowd around holes and vanish when the load releases.",
+"mechanism": "Solve a planar spring network around nine bores and integrate its stress tensor along refracted rays. Use white light interference to colour the plate. Compress the highest fringe orders and increase spectral sampling where the bands crowd together.",
+"form": "Build a perforated disc with a planar spring network around nine bores and split along the loaded diameter.",
+"surface": "Integrate the stress tensor along refracted paths. Scale the principal difference by 9.21, compress orders above 2.93 and sample the spectrum more densely where the retardation gradient is steep.",
+"optics_and_light": "Frame the specimen against a dark field with narrow bright metal reflections defining the load axis.",
+"timing": "Add the main 0.715 load increment from 20.4% to 61%. Open the seam between 51.3% and 65.7% with the upper crack leading the lower one.",
+"quality_check": "Check for curved bands hugging the bores. Increase samples near the contact points if they collapse into grey.",
+"cheaper_fallback": "Constant optical delay",
+"mood": "Tense",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Rupture",
+"light": "Transmitted",
+"palette": [
+"#1d2538",
+"#7998ad",
+"#9ca163",
+"#924479",
+"#3b3eb6"
+],
+"tags": [
+"photoelasticity",
+"stress",
+"polarisation",
+"fracture",
+"plastic",
+"press",
+"rainbow"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c322",
+"source": "cpp-3d-styles #322",
+"style": "Constant-width road",
+"example": "A bright green iced drink with a striped straw sits on a bar supported by three triangular rollers.",
+"look": "Three triangular hubs bob in counterpoint beneath the straight, level brass line of a loaded tray.",
+"mechanism": "Sweep three arcs of equal radius about the opposite vertices. Advance the middle roller by sixty degrees and integrate each axle from its own lower support distance.",
+"form": "Sweep a 60-degree arc of radius 1.325 about each vertex of an equilateral triangle with that same side length.",
+"surface": "Keep a triangular inlay, asymmetric pointer and brass hub locked to the material coordinates. Give the running face a darker wood grain.",
+"optics_and_light": "Track at the height of the tray with zero camera roll. Use a slim bright rail under the glass as a straight reference.",
+"timing": "Roll clockwise by 0.03619 radians per frame with the middle wheel 60 degrees ahead. Integrate both support distances separately for each axle.",
+"quality_check": "The middle hub rises about 0.205 units above its neighbours. Verify tray height stays within 0.000001 of 1.325 across all 144 frames.",
+"cheaper_fallback": "Ordinary filleted triangle rollers",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Balance",
+"light": "Studio",
+"palette": [
+"#2d3029",
+"#6c4026",
+"#c58b47",
+"#3f8760",
+"#80cc7c"
+],
+"tags": [
+"Reuleaux triangle",
+"constant width",
+"rolling",
+"geometry",
+"wheels",
+"mint fizz",
+"cocktail",
+"tray",
+"brass",
+"mechanics"
+]
+}

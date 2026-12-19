@@ -1,0 +1,38 @@
+{
+"id": "c523",
+"source": "cpp-3d-styles #523",
+"style": "Y2K liquid chrome lettering",
+"example": "A drop of silver pulls free from the f in fizz, bounces into place above the i and sends a ripple through both z’s.",
+"look": "Round italic strokes carry a dark horizon between broad white softboxes. Pink and blue kicks bend back through the joins as the letters turn.",
+"mechanism": "Round italic strokes carry a dark horizon between broad white softboxes. Pink and blue kicks bend back through the joins as the letters turn.",
+"form": "Weld tapered capsules onto a quarter torus at the hook. Shear all four solids together, then bow the arms and warp the depth slightly to keep the chrome moving across long strokes.",
+"surface": "Use the same polished silver for both the body and the drop. Trace a second, softer reflection in the neighbouring letters and let the sharpest lamp flare through a four-point star filter.",
+"optics_and_light": "Swing a long lens a few degrees about the baseline and widen gently to admit the arc of the bead. Keep the sky sweep lighter than the bands in the metal.",
+"timing": "Let the bead strain against the hook until frame 44. Flatten it over the i at 78, send the recoil rightwards and leave the last second clear for the word.",
+"quality_check": "Can you see air between the hook and the dot after the bounce? Check each narrow gap at thumbnail size and make sure the star glints ride the silver.",
+"cheaper_fallback": "Plain grey balloon type with static highlights",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Orbit",
+"movement": "Release",
+"light": "Reflected",
+"palette": [
+"#d7f7fd",
+"#b9d9f5",
+"#97c8fb",
+"#778ab4",
+"#263965"
+],
+"tags": [
+"typography",
+"Y2K",
+"logo",
+"chrome",
+"sky blue",
+"bubble letters",
+"reflection cards",
+"italic",
+"glints",
+"metal droplet"
+]
+}

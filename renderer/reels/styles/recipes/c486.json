@@ -1,0 +1,39 @@
+{
+"id": "c486",
+"source": "cpp-3d-styles #486",
+"style": "Invisible rain shelter",
+"example": "Rain streams off the fingertips of a giant transparent hand sheltering a watchman in a yellow raincoat.",
+"look": "A patch of dry cobbles travels between five waterfalls until a rising camera reveals the fingers they spill from.",
+"mechanism": "Intercept rain with a hidden palm in an overhead depth pass. Refract the street through moving rivulets and let nine streams spill from each fingertip.",
+"form": "Pose four tapered fingers and an opposing thumb around a curved palm. Stop each falling drop at the highest point in a vertical depth map.",
+"surface": "Advect noise along the receiving surface by 0.017 units per frame. Gather the sheet into nine uneven streams near each tip.",
+"optics_and_light": "Refract a second view of the street using surface normals and ripple offsets. Keep warm reflections among the cold highlights to preserve transparency.",
+"timing": "Lift the camera 4.72 units over frames 12 to 96. Begin draining the sheet at frame 115 as the rain slackens.",
+"quality_check": "All five fingertips should read around the watchman’s salute. If streams merge across his face, fan the thumb farther out before raising the camera.",
+"cheaper_fallback": "Rain falls uninterrupted",
+"mood": "Tender",
+"scale": "Street",
+"camera": "Tilt",
+"movement": "Reveal",
+"light": "Night",
+"palette": [
+"#274253",
+"#699caf",
+"#515755",
+"#a8784d",
+"#f2d738"
+],
+"tags": [
+"rain",
+"shelter",
+"waterfall",
+"watchman",
+"glass",
+"refraction",
+"invisible",
+"hand",
+"lantern",
+"puddles",
+"water"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c419",
+"source": "cpp-3d-styles #419",
+"style": "Needle-felt stop motion",
+"example": "A fuzzy badger in round spectacles plays the violin on a stool of unravelling red wool.",
+"look": "A thin halo catches on the ear and the same red fleece travels from the stool to the bow.",
+"mechanism": "Plant bent filaments at fixed barycentric roots in sculpted wool. Roll the yarn onto the bow and squash the loose pile with the collapsing stool.",
+"form": "Round the compacted forms and press uneven dents into them. Run a separate curling loft between moving contact points to pull wool free.",
+"surface": "Scatter 4,020 bent fibres per square unit on the surface at full resolution. Give loose wool 0.058 units of reach and coat cloth 0.022.",
+"optics_and_light": "Depth test individual strands before the lens gather. Use warm grazing light on pale flyaways and leave dark fibres in the face.",
+"timing": "Expose the puppet on twos. A 28-frame stroke winds three coils before the seat drops between frames 87 and 100.",
+"quality_check": "Look for wisps along the ears and a red thread thicker than the bow. Shorten the nap on the paws if it hides claws.",
+"cheaper_fallback": "Smooth compacted forms",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Rupture",
+"light": "Backlit",
+"palette": [
+"#2d243f",
+"#a55b35",
+"#6e1824",
+"#55524f",
+"#ccbca5"
+],
+"tags": [
+"needle felting",
+"felt animation",
+"wool stop motion",
+"woolly puppets",
+"violin",
+"badger",
+"fibres",
+"yarn",
+"theatre",
+"glasses"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c439",
+"source": "cpp-3d-styles #439",
+"style": "German Expressionist cinema",
+"example": "A watchman's lantern casts an enormous shadow of a cat arching its back on a wooden crate.",
+"look": "A black silhouette breaks into impossible limbs across a forest of leaning doors.",
+"mechanism": "Taper deep loading bays toward conflicting vanishing points. Project the arching cat from the swinging lantern, folding the silhouette over oblique ribs and a white wedge of wall before closing in on the two faces.",
+"form": "Build each bay with separate jambs, ribs and a recessed wall. Shear alternate bays by 0.23 times their height, tapering the sides inward.",
+"surface": "Scratch rough plaster and score the timber. Keep one light wedge behind the largest shadow so a profile and one paw read together.",
+"optics_and_light": "Cast just the animal into a 1536-pixel perspective depth map from a swinging lantern. Cut off oblique illumination sharply on the wall.",
+"timing": "Recoil on frames 23–36 as the spine rises. Ease the lantern out along the viewing axis and truck in low to meet the smaller culprit.",
+"quality_check": "One long foreleg should descend across a wedge of white. If the silhouette dissolves into the jamb, shift the lantern laterally.",
+"cheaper_fallback": "Vertical loading bays",
+"mood": "Eerie",
+"scale": "Street",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Night",
+"palette": [
+"#131312",
+"#34342f",
+"#5c5c55",
+"#8c8c83",
+"#cdcdc2"
+],
+"tags": [
+"German Expressionism",
+"silent expressionism",
+"expressionist horror",
+"chiaroscuro",
+"cat",
+"watchman",
+"lantern",
+"warehouse",
+"distorted perspective",
+"silent cinema"
+]
+}

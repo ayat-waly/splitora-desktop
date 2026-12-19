@@ -1,0 +1,37 @@
+{
+"id": "c630",
+"source": "cpp-3d-styles #630",
+"style": "Liquid motion graphics",
+"example": "Two orange drops merge, stretch a thread between them and leave a tiny third drop hanging in the gap.",
+"look": "Use one uninterrupted glossy surface against an empty pale field. Let two large curves stretch a thin neck and give that neck a small shape of its own.",
+"mechanism": "Use one uninterrupted glossy surface against an empty pale field. Let two large curves stretch a thin neck and give that neck a small shape of its own.",
+"form": "Join circular cross sections with a smooth implicit envelope. Integrate the cross sections on every frame and adjust the large lobes to keep their combined volume fixed.",
+"surface": "Carry a single broad highlight across warm orange lacquer. Bring light back under the drop with a honey-coloured rim and one soft pool of shadow.",
+"optics_and_light": "Look straight across the joining axis. Drift closer as the drops become one, then widen the frame just enough to catch both recoils.",
+"timing": "Fuse on frame 32 and stretch the neck over the next two seconds. Break one end four frames before the other so the smallest drop springs free.",
+"quality_check": "Step through the break in single frames. Both ends of the thread should narrow before parting, and the new bead should take its volume from the two outer drops.",
+"cheaper_fallback": "Overlapping balls with a third popping into view",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Rupture",
+"light": "Studio",
+"palette": [
+"#faf0df",
+"#fd6316",
+"#fe9327",
+"#f7dfc2",
+"#fac06b"
+],
+"tags": [
+"liquid animation",
+"metaballs",
+"pinch-off",
+"droplets",
+"viscosity",
+"morphing",
+"surface tension",
+"fluid motion",
+"volume conservation"
+]
+}

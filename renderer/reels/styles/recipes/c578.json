@@ -1,0 +1,37 @@
+{
+"id": "c578",
+"source": "cpp-3d-styles #578",
+"style": "Haitian cut iron sculpture",
+"example": "A crested bird pecks a fruit on a wrought branch. The stem bows under its bill and springs back through the openwork leaves.",
+"look": "Dark pierced foliage holds a raised metal bird. Bright punched marks catch the light directly while the open slots leave a second, softer pattern on the plaster.",
+"mechanism": "Dark pierced foliage holds a raised metal bird. Bright punched marks catch the light directly while the open slots leave a second, softer pattern on the plaster.",
+"form": "Camber the sheet, cut two rows of slanted openings on either side of each rib and give the cut edges thickness. Hammer the breast and fruit forward and join the branch with curled stems.",
+"surface": "Break up the blackened steel with shallow hammer facets, warm patches of oxide and brighter metal where the chisel or punch has worked the edge.",
+"optics_and_light": "Pass from one side of the breast to the other under high oblique light. Leave enough air behind the iron to show the change in spacing between a leaf and its shadow.",
+"timing": "Lift the head, bend the neck and ease the fruit away at first contact. Fan the stamped wing as the bill withdraws, then let the stem return in smaller arcs.",
+"quality_check": "Look through a leaf as the camera turns. Can you see the wall, both sides of the cut edge and a moving shadow? Watch the fruit give under the beak before it rebounds.",
+"cheaper_fallback": "A black silhouette with painted-on openings",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Gesture",
+"light": "Daylight",
+"palette": [
+"#f2ebcf",
+"#c6c0a8",
+"#373631",
+"#968e7a",
+"#635d51"
+],
+"tags": [
+"Haiti",
+"cut iron",
+"openwork",
+"repoussé",
+"hammered steel",
+"chisel marks",
+"crested bird",
+"foliage",
+"plaster wall"
+]
+}

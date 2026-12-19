@@ -1,0 +1,38 @@
+{
+"id": "c323",
+"source": "cpp-3d-styles #323",
+"style": "Inlaid manicure",
+"example": "A bright blue butterfly edged in gold spreads its wings across two glossy navy fingernails.",
+"look": "Two curved lacquer panels become a single iridescent insect when their foiled edges touch.",
+"mechanism": "Fit each half of a raised wing to a convex lacquer shell. Project the rolling pad onto the receiver, move the transfer front with it and peel a refracting carrier over a cylindrical bend.",
+"form": "Fit two scalloped lobes to each convex shell in physical coordinates. Raise their ribs and bring both roots back to the inner margin.",
+"surface": "Fan eight cells across each lobe. Use the reflected direction for the blue to turquoise shift and gild the boundaries.",
+"optics_and_light": "Peel the clear carrier over a radius of 0.152. Refract the finished shell through the carrier normals and light the moving edge separately.",
+"timing": "Drive the transfer front with pad travel through frame 56. Register the roots before lifting the upper wings by 0.671 radians near frame 131.",
+"quality_check": "The paired gold beads should outline one abdomen and the eyespots should balance across the join. Adjust the physical root offsets first.",
+"cheaper_fallback": "Repeated flat stripes",
+"mood": "Elegant",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#2a5d73",
+"#46a1d0",
+"#c87b5d",
+"#21346e",
+"#857569"
+],
+"tags": [
+"nail art",
+"manicure",
+"butterfly",
+"inlay",
+"transfer film",
+"foil",
+"blue lacquer",
+"fingernails",
+"iridescence",
+"gold"
+]
+}

@@ -1,0 +1,35 @@
+{
+"id": "c16",
+"source": "cpp-3d-styles #16",
+"style": "Hammered sunlight",
+"example": "Red helmet crests peek between the hammered gold shields of a packed army.",
+"look": "Over a thousand raised metal discs resolve into a single sunburst.",
+"mechanism": "Trace spherical caps and raised bosses above the grips of 1,453 guards. Disturb the reflection with dents and chased grooves, then tip rows of polished bronze into the sun at different times.",
+"form": "Arrange the guards in rings. Solve each pair of elbows back from fixed crossbars on the concave side of a bronze cap.",
+"surface": "Disturb each cap with chased radial grooves and let green patina collect between polished bands.",
+"optics_and_light": "Reflect the sky and sun from tilted caps and reduce groove detail as their projected radius shrinks.",
+"timing": "Delay the lift by 0.0265 of the shot per radial unit plus up to 0.039 of individual variation.",
+"quality_check": "Look for different glints across adjacent raised shields. If all discs match, restore individual tilt before evaluating reflections.",
+"cheaper_fallback": "Diffuse armour without sky reflections",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Pull back",
+"movement": "Assembly",
+"light": "Reflected",
+"palette": [
+"#6b4e24",
+"#b38e3e",
+"#926224",
+"#321f0f",
+"#7c2013"
+],
+"tags": [
+"army",
+"shield",
+"bronze",
+"formation",
+"sunburst",
+"mosaic",
+"armour"
+]
+}

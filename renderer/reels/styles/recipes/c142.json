@@ -1,0 +1,40 @@
+{
+"id": "c142",
+"source": "cpp-3d-styles #142",
+"style": "Diamond dust sundog",
+"example": "A rainbow arc and a second bright spot glow to the right of the sun above snowy peaks.",
+"look": "An arc with a red inner edge catches fire only where suspended ice passes through the right line of sight.",
+"mechanism": "Tabulate the deflection of a ray crossing two facets of an ice prism for three wavelengths. Accumulate that angular response through moving powder, broadening the vertical spread as the plates tumble.",
+"form": "Raise a windward crest in front of a distant ridge. Carry a packet of ice over it and sample the packet at 22 depths.",
+"surface": "Build a separate low plume from nine curtains tied to the local crest. Give its crystals short exposures along the wind.",
+"optics_and_light": "Tabulate 312 incidence angles through a 60 degree prism at three indices near 1.31. Keep the narrow peak near 22 degrees.",
+"timing": "Move the packet 17.49 units in six seconds. After 57 percent, broaden the vertical acceptance and let the narrow core die away.",
+"quality_check": "The red edge should hold its angle to the sun while gaps in the plume interrupt the light. If the whole arc follows the wind, anchor deviation to solar azimuth.",
+"cheaper_fallback": "Diffuse response from tumbling ice",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Backlit",
+"palette": [
+"#3f4d70",
+"#626075",
+"#8d7578",
+"#b19388",
+"#ddc4a5"
+],
+"tags": [
+"fixed angular deviation",
+"sundog",
+"parhelion",
+"diamond dust",
+"ice prism",
+"ice crystals",
+"halo",
+"arctic",
+"snow",
+"mountain",
+"spindrift",
+"sunrise"
+]
+}

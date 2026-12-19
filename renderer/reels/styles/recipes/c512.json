@@ -1,0 +1,38 @@
+{
+"id": "c512",
+"source": "cpp-3d-styles #512",
+"style": "LiDAR point cloud",
+"example": "A red tram clears the crossing and a parcel cyclist swings across the rails into the next sweep of blue light.",
+"look": "Curved rows of bright returns pick out the kerb, windows and spokes. Moving to one side exposes dark gaps where the scanner could not see.",
+"mechanism": "Curved rows of bright returns pick out the kerb, windows and spokes. Moving to one side exposes dark gaps where the scanner could not see.",
+"form": "Build an entire street around two crossing trajectories. Use a depth buffer at the scanner to find the first hit along each beam at fixed angular intervals.",
+"surface": "Place an individual point at every successful measurement. Combine coloured reflectance with height and range, dropping more returns from distant surfaces.",
+"optics_and_light": "Separate the taking lens from the scanner. Keep the two close enough to recognise the subject and far enough apart to see the blind patch move behind each wheel.",
+"timing": "Let the tram accelerate through the first sweep. Shift attention to the rider as the last door clears, then descend beside the front wheel.",
+"quality_check": "Look between the spokes and below the kerb. The rings must open out along the road and the empty wedges must move relative to the objects that cast them.",
+"cheaper_fallback": "Solid street seen directly through the taking lens",
+"mood": "Kinetic",
+"scale": "Street",
+"camera": "Follow",
+"movement": "Reveal",
+"light": "False colour",
+"palette": [
+"#07111e",
+"#27536b",
+"#153023",
+"#71482b",
+"#938949"
+],
+"tags": [
+"laser scanning",
+"LiDAR",
+"3D point cloud",
+"range sensing",
+"tram",
+"street",
+"cyclist",
+"scan rings",
+"parcel delivery",
+"urban survey"
+]
+}

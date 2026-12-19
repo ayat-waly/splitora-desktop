@@ -1,0 +1,37 @@
+{
+"id": "c576",
+"source": "cpp-3d-styles #576",
+"style": "Reduction linocut",
+"example": "Two more pulls of the same block turn an ochre impression into a lighthouse throwing a yellow beam across dark waves.",
+"look": "The printable surface shrinks as the image gains colour. A moon, a narrow beam and a line of surf survive because the block loses those areas before the darker passes.",
+"mechanism": "The printable surface shrinks as the image gains colour. A moon, a narrow beam and a line of surf survive because the block loses those areas before the darker passes.",
+"form": "Make one raised plate with sloping cuts. Swing the slab about a fixed hinge onto a pinned sheet so the raised image and the paper impression read in opposite directions.",
+"surface": "Let the tool chatter along the cuts and vary the contact over the paper fibres. Reserve the highest ridges for the darkest ink and leave the block visible beside the finished impression.",
+"optics_and_light": "Stay close to overhead to preserve the mirror relationship. Give the open plate raking light and sample the fast middle of each swing across the shutter interval.",
+"timing": "Start on the ochre impression. Run turquoise onto the reduced plate, press and lift, then repeat in deep blue and leave the two final surfaces side by side.",
+"quality_check": "Follow the moon on both sides of the hinge. Does the cut on the left preserve the yellow on the right, and do the white lighthouse and wave cuts stay clear through both pulls?",
+"cheaper_fallback": "A crossfade between three coloured images",
+"mood": "Quiet",
+"scale": "Intimate",
+"camera": "Overhead",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#4f3626",
+"#2b3a3d",
+"#a46e3b",
+"#417879",
+"#cac4a4"
+],
+"tags": [
+"linocut",
+"reduction printing",
+"registered colour",
+"roller",
+"relief block",
+"lighthouse",
+"gouge marks",
+"ochre",
+"turquoise"
+]
+}

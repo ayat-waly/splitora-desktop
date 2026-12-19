@@ -1,0 +1,38 @@
+{
+"id": "c237",
+"source": "cpp-3d-styles #237",
+"style": "Coil-built stairwell",
+"example": "A mason in blue trousers carries a thick orange coil of clay around the rim of a well.",
+"look": "Each turn leaves a rounded lip hanging above a crease that darkens with depth.",
+"mechanism": "Extrude a long roll with an uneven inside lip and a broad tread that takes a heel print. Raise the free end to the shoulder and widen it again as it comes to rest.",
+"form": "Extrude a soft rectangular section. Raise each turn 0.493 units against a thickness of 0.536 so the inner beads squeeze together.",
+"surface": "Anchor pores by unwrapped angle and section angle. Distort the lip with three frequencies and depress the tread beneath each heel.",
+"optics_and_light": "Begin above the shaft, dip towards the load and rise again. Keep deep turns in coloured shade so the near ridges catch the eye.",
+"timing": "From frames 74 to 102 lower the free end and widen its half section from 0.146 to 0.282 units as the grip releases.",
+"quality_check": "Compare the far wall with the control. You should count separate rolls by their silhouettes and shadows even where the pigment stays uniform.",
+"cheaper_fallback": "Continuous smooth inner wall",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Overhead",
+"movement": "Assembly",
+"light": "Daylight",
+"palette": [
+"#d4733c",
+"#9d4729",
+"#ab7a4b",
+"#55342b",
+"#37665f"
+],
+"tags": [
+"terracotta",
+"coil pottery",
+"clay",
+"coiling",
+"well",
+"spiral staircase",
+"mason",
+"hand building",
+"architecture",
+"footprints"
+]
+}

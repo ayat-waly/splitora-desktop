@@ -1,0 +1,37 @@
+{
+"id": "c362",
+"source": "cpp-3d-styles #362",
+"style": "Rotor curtain",
+"example": "A yellow rescue helicopter hovers beside two red flags in a thick cloud of sunlit sand.",
+"look": "A toroidal sand cloud swallows the aircraft but briefly leaves the nearer signal flags clear.",
+"mechanism": "Seed dust where downwash reaches the sand. Roll a noisy torus around the approach axis and integrate warm light through that moving density up to the first solid.",
+"form": "Sweep the fuselage from changing elliptic sections. Move a noisy dust ring out from a 3.62 m radius as the aircraft settles.",
+"surface": "Rotate the density coordinates in a radial and vertical cross section. Seed separate grit near the surface to show flow direction.",
+"optics_and_light": "Accumulate transmittance and warm scatter through 77 depth slices. Sample at the measured surface depth so foreground poles break through the bank.",
+"timing": "Build the torus through frame 67 and carry it past the lens. Lower the machine onto two rockered skids near frame 124.",
+"quality_check": "The windows should vanish while the near flag still moves in silhouette. If the same veil covers both, check the depth lookup before increasing density.",
+"cheaper_fallback": "Ground dust without recirculation",
+"mood": "Tense",
+"scale": "Landscape",
+"camera": "Tilt",
+"movement": "Reveal",
+"light": "Backlit",
+"palette": [
+"#c6aa7d",
+"#e7c077",
+"#cb8a4f",
+"#8f8f78",
+"#7e6444"
+],
+"tags": [
+"helicopter",
+"dust",
+"brownout",
+"rotor wash",
+"sand",
+"volumetric lighting",
+"desert",
+"landing",
+"turbulence"
+]
+}

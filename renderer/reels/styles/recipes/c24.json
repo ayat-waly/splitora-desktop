@@ -1,0 +1,35 @@
+{
+"id": "c24",
+"source": "cpp-3d-styles #24",
+"style": "Fore-edge surfing",
+"example": "The pages of an open atlas curl into a wave beside a red paper boat with a yellow flag.",
+"look": "A printed coastline climbs the inside of a breaking wave.",
+"mechanism": "Integrate each leaf from its binding at fixed arc length and give successive leaves less curvature. Ink the map in page coordinates and seat the hull on two samples of the rising right page.",
+"form": "Integrate a 72 by 14 sheet grid from the spine, giving 24 followers progressively less bend.",
+"surface": "Evaluate the chart in page coordinates so its grid wraps around the crest without sliding.",
+"optics_and_light": "Frame the curl against a bright window and bias focus towards the projected boat by 61 percent.",
+"timing": "Carry the keel from about 0.23 to 0.74 along the right sheet, surging ahead 0.078 at the break. Pitch the hull from two sheet samples.",
+"quality_check": "Count several stepped edges around the opening. A single tube needs decreasing curvature on successive leaves.",
+"cheaper_fallback": "Printed sheets alone",
+"mood": "Awe",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Transformation",
+"light": "Backlit",
+"palette": [
+"#537376",
+"#1c2629",
+"#7e8676",
+"#d5d8b2",
+"#8a2820"
+],
+"tags": [
+"atlas",
+"wave",
+"origami",
+"boat",
+"map",
+"book",
+"pages"
+]
+}

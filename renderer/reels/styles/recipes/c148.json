@@ -1,0 +1,38 @@
+{
+"id": "c148",
+"source": "cpp-3d-styles #148",
+"style": "Vacuum-formed theatre",
+"example": "A set of wind-up teeth with glossy red gums and a gold key sits open on a turquoise card.",
+"look": "A bright streak runs around the exact outline of a trapped toy and snaps backwards when the mould inverts.",
+"mechanism": "Draw the blister over the two gum arches and key, pin a return flange to the card and let a travelling bend lift it. Invert the dome as the toy clears the adhesive.",
+"form": "Use an elliptical cover with an extra 0.517 units over the key. Ease that lobe into the dome and pinch the wall at the hinge.",
+"surface": "Keep a second depth pass beneath the transparent shell. Sample it along the projected surface normal and sharpen both edges of the flange.",
+"optics_and_light": "Break two strip lights across the mould. Shift transmitted rays by 0.22 percent of the image width, adding 0.39 percent at grazing angles.",
+"timing": "Peel over frames 23–76 and invert the crown over 52–73. Start the 16.8-frame hops at 59 while the seal is still lifting.",
+"quality_check": "Look for a separate blister bulge over the brass key. If the key reads outside the shell, delay the lobe taper.",
+"cheaper_fallback": "Rectangular clear hood",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#49bead",
+"#d5cebd",
+"#df324a",
+"#974d5d",
+"#3c343c"
+],
+"tags": [
+"blister pack",
+"clear plastic",
+"vacuum forming",
+"windup toy",
+"clockwork",
+"dentures",
+"teeth",
+"checkerboard",
+"packaging",
+"refraction"
+]
+}

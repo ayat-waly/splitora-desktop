@@ -1,0 +1,37 @@
+{
+"id": "c568",
+"source": "cpp-3d-styles #568",
+"style": "Single practical lighting",
+"example": "A chick shakes off its shell and turns to greet a glowing filament.",
+"look": "A visible source motivates each shadow, reflection and change of exposure. The face comes to life when it turns into the light.",
+"mechanism": "A visible source motivates each shadow, reflection and change of exposure. The face comes to life when it turns into the light.",
+"form": "Fit both halves of the shell to a single jagged seam and hinge the bill and eyelids to the skull. Build the lamp with a turned base, fine wire supports and a coiled filament.",
+"surface": "Separate the shell flecks, down fibres, polished eyes and thin glass by their responses to one source. Let a little light scatter through the shell and the down.",
+"optics_and_light": "Project a shadow map from the filament. Use distance falloff and warm light returned from the table, then compress the coil highlights so the bulb stays legible.",
+"timing": "Jiggle the egg before opening the seam. Let the cap wobble on the crown, tumble onto the wood and settle before the last chirp.",
+"quality_check": "Cover the lamp and follow the edge of the cap shadow on the chick. It should still be possible to point to the exact light position.",
+"cheaper_fallback": "Even fill erases the direction of the light",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Rupture",
+"light": "Chiaroscuro",
+"palette": [
+"#190e06",
+"#3b210f",
+"#562d14",
+"#87562d",
+"#cf8f49"
+],
+"tags": [
+"filament",
+"practical lighting",
+"incandescent lamp",
+"chiaroscuro",
+"shadow",
+"hatching",
+"down",
+"light falloff",
+"amber"
+]
+}

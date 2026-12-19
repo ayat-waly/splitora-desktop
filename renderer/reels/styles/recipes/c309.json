@@ -1,0 +1,38 @@
+{
+"id": "c309",
+"source": "cpp-3d-styles #309",
+"style": "Lipstick relief",
+"example": "A thin shaving curls from a pair of lips carved into the tip of a pink lipstick.",
+"look": "A dark print becomes a shallow velvet cavity with a real upturned edge.",
+"mechanism": "Turn cylindrical barrels into angled ellipses through a rounded fillet. Displace a pair of opposing lip profiles under pressure and curl the outer crest back on the receiving bevel.",
+"form": "Map a rectangular grid onto each oblique disk. Build a 0.122-high die with separate upper and lower lobes and a narrow untouched channel.",
+"surface": "Blend the original die with a copy offset by 0.023 across the recipient. Carry fine grooves and plum colour into the impression.",
+"optics_and_light": "Graze the touching bevels with a low lens. Then turn the receiver 0.813 radians towards the light to reveal the recessed walls.",
+"timing": "Store the impression between frames 48 and 65. Release the shaving from its anchored root as the donor withdraws.",
+"quality_check": "Find the pale ridge between the lobes and the separate shadow under the curl. Reduce fill if either merges into the pigment.",
+"cheaper_fallback": "Flat colour transfer",
+"mood": "Tender",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Impact",
+"light": "Studio",
+"palette": [
+"#f8f7f3",
+"#f55f7f",
+"#962c48",
+"#ddbfa0",
+"#735045"
+],
+"tags": [
+"lipstick",
+"cosmetics",
+"beauty",
+"wax",
+"embossing",
+"kiss",
+"lip print",
+"bevel",
+"product photography",
+"plum"
+]
+}

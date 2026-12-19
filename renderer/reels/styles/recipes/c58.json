@@ -1,0 +1,35 @@
+{
+"id": "c58",
+"source": "cpp-3d-styles #58",
+"style": "Transonic telephoto",
+"example": "A cone of white vapour surrounds the wings of a dark jet flying low over a runway.",
+"look": "A passing aircraft writes its bank into two thinning threads of moisture.",
+"mechanism": "Pan a long lens from a fixed eye at the airfield perimeter. March the sightline up to the airframe through a turbulent condensation shell, then let two thinner trails follow the previous positions of the wingtips.",
+"form": "Loft the fuselage through shaped rings and rotate tapered foils and vapour coordinates around a shared axis.",
+"surface": "Shade in inverse aircraft coordinates and reconstruct previous wingtip positions for the trailing filaments.",
+"optics_and_light": "Pan from a fixed long lens and integrate turbulent density only as far as the visible airframe.",
+"timing": "Raise condensation from 20.8–46.1% and fade over 54.4–76.3% to reveal the bank.",
+"quality_check": "Check that vapour partially veils the fin while the nose stays sharp. Clip the march at surface depth if the canopy clouds over.",
+"cheaper_fallback": "Dry air without cone or trails",
+"mood": "Kinetic",
+"scale": "Landscape",
+"camera": "Pan",
+"movement": "Flight",
+"light": "Backlit",
+"palette": [
+"#8e8b89",
+"#c9beb2",
+"#5e656b",
+"#72674b",
+"#282d36"
+],
+"tags": [
+"jet",
+"airfield",
+"condensation",
+"vapour",
+"aircraft",
+"telephoto",
+"wingtip"
+]
+}

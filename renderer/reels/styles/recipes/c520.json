@@ -1,0 +1,40 @@
+{
+"id": "c520",
+"source": "cpp-3d-styles #520",
+"style": "Layered plumage in feature animation",
+"example": "Two lake birds trade courtship bows. Their folded crests open in turn and they close their eyes as their bills meet.",
+"look": "The birds answer with their plumage. A travelling hinge motion opens a jeweled fan above each head, with smaller overlapping feathers following the bow down the neck.",
+"mechanism": "The birds answer with their plumage. A travelling hinge motion opens a jeweled fan above each head, with smaller overlapping feathers following the bow down the neck.",
+"form": "Sweep the neck from the breast to the moving skull. Lay short coverts over the shoulder and build each flight feather from a bent shaft and a pair of pitched vanes.",
+"surface": "Use the same coordinates for the eye spots, narrow ribs and broken fringe of each feather. Allow warm light through the edges and grade the covered roots into shadow.",
+"optics_and_light": "Frame paired profiles against a low sun and its reflection, keeping the bills on a shared focal plane. Let the crest tips catch the sun against the violet sky.",
+"timing": "Delay the second bow and the opening of its crest. Bring the bills to one moving point and stagger the closing lids so the second bird answers even in the hold.",
+"quality_check": "Step through the last second. Both bills should stay on the same point as the necks settle, the spots should stay attached to the rotating fans and the highest tips should clear the top edge.",
+"cheaper_fallback": "Folded crests without the fine feather fringe",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Unfold",
+"light": "Sunset",
+"palette": [
+"#553f6b",
+"#d98d6f",
+"#35848d",
+"#e5cca0",
+"#995b66"
+],
+"tags": [
+"feather vanes",
+"wing coverts",
+"crested birds",
+"courtship",
+"character animation",
+"duet",
+"eyes",
+"beaks",
+"bloom",
+"reflected light",
+"lake",
+"fan"
+]
+}

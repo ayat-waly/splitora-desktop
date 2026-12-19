@@ -1,0 +1,37 @@
+{
+"id": "c108",
+"source": "cpp-3d-styles #108",
+"style": "Liquid mirror harvest",
+"example": "A cleaner pushes a wide squeegee through a glowing sunset reflected on a tiled terrace with round brass drains.",
+"look": "The image in a wet floor piles up like liquid gold while the real tiles stay put.",
+"mechanism": "Render the inverted city from the terrace camera and sample that view with the original coordinates of a deforming floor mesh. Compress it against the blade in bright pleats, then wind it under the drain.",
+"form": "Move a 316 by 143 patch mesh with the blade. Compress the swept material into a 114-unit strip and displace its crests.",
+"surface": "Keep the original floor coordinates at each vertex. Reproject them into a reflected skyline, disturbing the lookup with travelling ripples.",
+"optics_and_light": "Use the identical lens for the inverted buildings. Light the ridges at grazing angles and keep the tile pattern in world coordinates.",
+"timing": "Sweep 525 units from frames 5 to 97. Begin a delayed spiral at frame 72 so the sheet starts draining before the blade stops.",
+"quality_check": "The sun and towers should remain legible beyond the ridge. If they follow the blade, restore the original material coordinates outside the gathered strip.",
+"cheaper_fallback": "Reflection pinned to the floor",
+"mood": "Dreamlike",
+"scale": "Street",
+"camera": "Track",
+"movement": "Flow",
+"light": "Reflected",
+"palette": [
+"#252f38",
+"#7a5435",
+"#7f2b42",
+"#d67a41",
+"#f6f1d8"
+],
+"tags": [
+"reflection",
+"mirror",
+"city",
+"palace",
+"water",
+"squeegee",
+"drain",
+"sunset",
+"pleats"
+]
+}

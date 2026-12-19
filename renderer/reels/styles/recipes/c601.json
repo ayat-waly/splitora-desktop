@@ -1,0 +1,37 @@
+{
+"id": "c601",
+"source": "cpp-3d-styles #601",
+"style": "Low-poly landscape",
+"example": "A white sail crosses a mountain lake as the stars fade, the snow turns coral and the water fills with turquoise light.",
+"look": "Large triangular planes carry a few decisive colours from the snow line down to the lake. Each plane holds a single shade while the light changes across the range.",
+"mechanism": "Large triangular planes carry a few decisive colours from the snow line down to the lake. Each plane holds a single shade while the light changes across the range.",
+"form": "Join four irregular rings of rock to each summit. Arrange the peaks in overlapping tiers around a gap for the sun, with a much smaller sail crossing the foreground.",
+"surface": "Light each triangle from its normal and use altitude to place the snow. Move the whole palette from indigo through coral to clear blue without changing the facets.",
+"optics_and_light": "Render the mountains and boat again below the waterline. Let the normal of each shallow water triangle direct the reflected view and widen the glint in the wake.",
+"timing": "Carry the boat at a steady pace while dawn accelerates. Bring the sun through the gap just before the sail reaches the centre, then let the boat cross its reflection.",
+"quality_check": "Track the main summit in both halves of the shot. Its shape should stay recognisable in the moving water and its triangular faces should keep their boundaries through sunrise.",
+"cheaper_fallback": "Smooth rounded hills above a flat blue lake",
+"mood": "Quiet",
+"scale": "Landscape",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#603967",
+"#8e4967",
+"#c5595f",
+"#c69792",
+"#f1d49b"
+],
+"tags": [
+"low poly",
+"faceted landscape",
+"flat shading",
+"alpine lake",
+"polygonal mountains",
+"sunrise",
+"time lapse",
+"sailboat",
+"water reflections"
+]
+}

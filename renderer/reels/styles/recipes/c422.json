@@ -1,0 +1,37 @@
+{
+"id": "c422",
+"source": "cpp-3d-styles #422",
+"style": "Sidewinder calligraphy",
+"example": "A brown and cream banded viper curves across rippled sand with its head near a forked root.",
+"look": "Cool grooves stay behind the slowest parts of a body that seems to move all at once.",
+"mechanism": "Integrate an unbending belly span into a travelling wave and cut its stationary track into a height field. Relax the raised rims first under a low cross light.",
+"form": "Integrate a constant speed tangent over a 4.55 unit wave. Translate by its planted tangent so the loaded skin holds still.",
+"surface": "Cut a hollow 0.075 units deep into the contact grid. Disturb each lip with local grain and let the downwind one slump faster.",
+"optics_and_light": "Cross light the pits with a low sun at direction (−0.93, 0.36, −0.47). Sample height on both sides for the normals.",
+"timing": "Ease the drive to zero by frame 103. Continue the wind clock after the performer stops so the evidence changes independently.",
+"quality_check": "Two narrow slashes should survive in the control and nearly close in the print. Keep fresh contact weighted until the belly lifts.",
+"cheaper_fallback": "Permanent furrows",
+"mood": "Tense",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Flow",
+"light": "Sunset",
+"palette": [
+"#c48c5a",
+"#d7a164",
+"#7b5860",
+"#502f2b",
+"#8b5f49"
+],
+"tags": [
+"sidewinding",
+"viper",
+"snake",
+"sand",
+"grazing light",
+"imprints",
+"height field",
+"scales",
+"dune"
+]
+}

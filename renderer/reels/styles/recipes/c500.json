@@ -1,0 +1,40 @@
+{
+"id": "c500",
+"source": "cpp-3d-styles #500",
+"style": "Electrical contact drawing",
+"example": "Blue sparks outline a whiskered seal beside an open washing machine in a dark laundrette.",
+"look": "A fork of light catches on wet whiskers and draws a smiling swimmer out of the dark.",
+"mechanism": "Branch arcs from the steel rim to a wet, flexing conductor. Trace its tangencies and moving channels in light, then reflect the strongest paths in metal.",
+"form": "Sweep a tapered body along a flexing spine. Select nearby contact points for three rim discharges, giving one of them a choice of 14 whisker tips.",
+"surface": "Interpolate normal crossings for the contour and drift 13 irregular paths along the coat. Share energy where short segments meet to avoid bright beads.",
+"optics_and_light": "Use the hidden mesh as a depth stop for distant strokes. Reflect the strongest arcs in steel by measuring distances from reflected rays to line segments.",
+"timing": "Dim the room over frames 11 to 23. Charge the face first and the body by frame 42, leaving time for a blink before the dive.",
+"quality_check": "Both eyes and the split smile should survive the glow. If the far whiskers disappear into the rim, turn the muzzle towards the lens earlier.",
+"cheaper_fallback": "Arcs cross the empty drum",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Push in",
+"movement": "Flight",
+"light": "Emissive",
+"palette": [
+"#0e111a",
+"#1b2b3f",
+"#4a6c8b",
+"#86b7d2",
+"#464f8b"
+],
+"tags": [
+"electricity",
+"lightning",
+"seal",
+"whiskers",
+"invisible",
+"laundrette",
+"washing machine",
+"chrome",
+"discharge",
+"arcs",
+"glow",
+"filaments"
+]
+}

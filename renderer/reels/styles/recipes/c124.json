@@ -1,0 +1,38 @@
+{
+"id": "c124",
+"source": "cpp-3d-styles #124",
+"style": "Steam graffiti",
+"example": "A porter in a burgundy cap looks down at a huge white moustache drawn in mist on the mirror.",
+"look": "The face moves inside the glass while a secret drawing in the mist stays put.",
+"mechanism": "Hold a soap pattern in glass coordinates while the reflected head moves. Vary the obscured reflection and bead highlights with the travelling front of breath, then clear an arc under the fingertip.",
+"form": "Place the reflected head behind a glass plane. Duplicate the moving glove across that plane and keep its real surface clear of the mist.",
+"surface": "Sweep a tapered soap mask over the glass. Scatter droplets on a warped grid and blur the reflection according to local condensation.",
+"optics_and_light": "Intersect each viewing ray with the mirror before sampling the pattern. Keep the eye lights sharp outside the breath.",
+"timing": "Wipe the glass first. Start the plume on frame 23 and expand 3.3 mm per frame before the fingertip gathers the wet edge through 1.78π radians.",
+"quality_check": "The dark glove should leave a clear arc with a ridge of droplets. Keep the accumulated wipe on the glass when the hand departs.",
+"cheaper_fallback": "Clean glass and ordinary breath",
+"mood": "Mischievous",
+"scale": "Intimate",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#5e4037",
+"#38545d",
+"#c3ccc6",
+"#8f693f",
+"#d3c085"
+],
+"tags": [
+"steam",
+"condensation",
+"mirror",
+"moustache",
+"porter",
+"water droplets",
+"breath",
+"hotel",
+"face",
+"soap"
+]
+}

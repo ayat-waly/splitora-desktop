@@ -1,0 +1,37 @@
+{
+"id": "c579",
+"source": "cpp-3d-styles #579",
+"style": "Historiated initial",
+"example": "A dragon leans over the gold lip of its D and spits a star into the margin. The star opens into a scarlet rose.",
+"look": "A miniature story lives inside the first capital of the word. Gilded relief catches the light as the action spills over the ruled page and into the floral margin.",
+"mechanism": "A miniature story lives inside the first capital of the word. Gilded relief catches the light as the action spills over the ruled page and into the floral margin.",
+"form": "Build the bowl and spine over a patterned lapis ground. Coil the creature inside the counter and let its claws grip the lower rim, then cut the smaller letters from strokes of a broad nib.",
+"surface": "Set opaque green and red pigments against ridges of burnished gold. Break up the gilding with tiny changes of reflection and leave a little tooth in the vellum.",
+"optics_and_light": "Keep the page close to square. Let a slight change of angle sweep across the raised gold and separate the creature, its shadow and the text.",
+"timing": "Raise the wing as the jaw opens. Send the star across the open strip below the word, pause at the calyx and unfurl the two rows of petals in succession.",
+"quality_check": "At tile size, can you read the large D as the first letter of Draco? Follow the star from mouth to stem and inspect the wing tips against the patterned ground.",
+"cheaper_fallback": "A decorated capital beside an unrelated creature",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Growth",
+"light": "Reflected",
+"palette": [
+"#dbc796",
+"#be472e",
+"#725a40",
+"#234283",
+"#3a8a64"
+],
+"tags": [
+"manuscript illumination",
+"gold leaf",
+"vellum",
+"blackletter",
+"lapis lazuli",
+"dragon",
+"rose",
+"floral border",
+"miniature painting"
+]
+}

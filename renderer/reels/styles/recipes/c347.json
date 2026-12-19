@@ -1,0 +1,38 @@
+{
+"id": "c347",
+"source": "cpp-3d-styles #347",
+"style": "Rococo",
+"example": "A violinist in a pink and blue dress balances a rippling page of music on her bow.",
+"look": "A shell opens into an S curve that passes through a floating sheet, the raised bow and a silk cuff.",
+"mechanism": "Let a shell scroll recur in the sweep of an arm and a folding sheet. Break the pearl highlights on silk into forked strokes and carry them up into the powdered trees.",
+"form": "Chase one curling rail with gold. Return its curve in a fluted shell of eleven ribs and the asymmetric sweep of the skirt.",
+"surface": "Lay a thin veil of rose over the diffuse colours. Split the white satin glint with two frequencies of bristle marks along the folds.",
+"optics_and_light": "Crane above the foreground rail while turning toward the player. Fade the far colonnade into a mix of ivory and sky.",
+"timing": "Time one full rotation to the ascent. Pin the page centre by frame 89 and let the sides sag another 53 units.",
+"quality_check": "Look for separate pearl streaks across the sleeve and cheek. If they join in a plastic band, increase breakup at the specular threshold.",
+"cheaper_fallback": "Smooth diffuse and satin",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Daylight",
+"palette": [
+"#626154",
+"#919682",
+"#e7dbc5",
+"#a9816e",
+"#e38067"
+],
+"tags": [
+"French Rococo",
+"rocaille",
+"fête galante",
+"silk",
+"shell scroll",
+"violin",
+"sheet music",
+"garden",
+"pearl",
+"powdered wig"
+]
+}

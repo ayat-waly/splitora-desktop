@@ -1,0 +1,40 @@
+{
+"id": "c130",
+"source": "cpp-3d-styles #130",
+"style": "Wet dragged portrait",
+"example": "A woman closes her eyes as her long auburn hair fans out across a patterned window.",
+"look": "The fast brush of hair pulls a slowly recovering kink into the painted room.",
+"mechanism": "Sweep the projected velocity of individual locks into a damp displacement grid on the curtains, upholstery and glazing. Drag their vertices and pigment together and let the ground slowly recover.",
+"form": "Keep free lock velocity for the wet paint. Constrain the returning fibres behind the neck until they pass below the jaw.",
+"surface": "Project nine locks onto a 79 by 55 grid. Average velocities locally before dragging the receiving vertices and darkening their paint.",
+"optics_and_light": "Backlight the curls against pale patterned glazing and keep a row of dark mullions visible above the hair.",
+"timing": "Delay the tips by 13 frames. Rebuild the previous 30 frames of wet motion in two-frame steps, retaining 82.1 percent each time.",
+"quality_check": "The windows bow above the left shoulder as the locks return beneath the chin. Lower the recoil if a curl touches the mouth.",
+"cheaper_fallback": "Static paint on the room",
+"mood": "Dreamlike",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Release",
+"light": "Backlit",
+"palette": [
+"#5f2c27",
+"#ada988",
+"#9f3325",
+"#383d3f",
+"#be8a56"
+],
+"tags": [
+"portrait",
+"wet paint",
+"dragged oil",
+"brushwork",
+"hair",
+"movement",
+"hairpin",
+"window",
+"jewellery",
+"auburn",
+"wet oils",
+"brush marks"
+]
+}

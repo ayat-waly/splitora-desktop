@@ -1,0 +1,37 @@
+{
+"id": "c231",
+"source": "cpp-3d-styles #231",
+"style": "Exploded axial drawing",
+"example": "The separated parts of a blue electric drill reveal an orange clutch and a spring against squared paper.",
+"look": "Components separate like a parts catalogue while the enlarged cam pair continues turning under load.",
+"mechanism": "Translate the casing, bearings and motor along the shaft while scaling the contacting pair together. Set separation from the relative tooth phase and draw dashed concentric guides through the openings.",
+"form": "Use one shaft axis for every subassembly. Move its sleeves apart and scale both working rings together to 1.336 times their size.",
+"surface": "Quantise diffuse shading, trace changes in depth and normal with navy ink, then hatch the darker planes against a pale drafting grid.",
+"optics_and_light": "Pull back through the opening stroke. Swing across the shaft and push in again so the gaps between teeth read clearly.",
+"timing": "Build matching triangular ramps. Lift the driving plate by twice tooth height times the absolute wrapped phase, then let the spring close it.",
+"quality_check": "The fixed side should hold while the orange plate rides over it. If teeth intersect, check that axial travel uses the enlarged tooth height.",
+"cheaper_fallback": "Assembled at working scale",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Push in",
+"movement": "Assembly",
+"light": "Studio",
+"palette": [
+"#eeecdb",
+"#27425a",
+"#466a86",
+"#9ba6aa",
+"#aa5833"
+],
+"tags": [
+"exploded view",
+"engineering drawing",
+"technical manual",
+"clutch",
+"hand drill",
+"motor",
+"cross hatching",
+"assembly",
+"gear teeth"
+]
+}

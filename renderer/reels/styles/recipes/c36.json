@@ -1,0 +1,35 @@
+{
+"id": "c36",
+"source": "cpp-3d-styles #36",
+"style": "Moonlit mezzotint",
+"example": "A black umbrella with a curved handle floats across a bright full moon above rain-streaked towers.",
+"look": "A silver canopy turns to black ink as the wind carries it beyond the lamps.",
+"mechanism": "Rock a fixed plate with two crossing rows of irregular pits, then burnish away the ink according to light on the moving meshes. Let the handle change from silver under the lamps to black against the moon.",
+"form": "Seat the inner curve of the hook against the round peg. Invert the ribs under tension and slide the hook clear along the peg before flight.",
+"surface": "Cross two patterns of pits on the plate. Burnish with mesh lighting, preserving a strip of ink under the silver shaft as it crosses the cloth.",
+"optics_and_light": "Tilt from twin lamp halos to a pale moon, adding distance mist from 5.8 to 21.6 units.",
+"timing": "Free the hook at 47.6 percent and fade the silver over the first fifth of flight.",
+"quality_check": "Look for broken grain across pale fabric and dark roofs. Smooth grey means the fixed plate pass is missing.",
+"cheaper_fallback": "Continuous greys",
+"mood": "Eerie",
+"scale": "Street",
+"camera": "Tilt",
+"movement": "Release",
+"light": "Night",
+"palette": [
+"#363f4c",
+"#535b6a",
+"#767f8a",
+"#ebe8d8",
+"#141923"
+],
+"tags": [
+"mezzotint",
+"umbrella",
+"moon",
+"rain",
+"engraving",
+"bridge",
+"storm"
+]
+}

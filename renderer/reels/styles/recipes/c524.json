@@ -1,0 +1,38 @@
+{
+"id": "c524",
+"source": "cpp-3d-styles #524",
+"style": "Hand-bent neon script",
+"example": "Warm light runs through the word Open. A turquoise underline catches a beat later and casts a second stroke across the polished counter.",
+"look": "A fine hot core sits inside a coloured glass rim. Cool reflections travel across the unlit lengths before the gas catches, then the same stroke appears in the glazed wall and polished counter.",
+"mechanism": "A fine hot core sits inside a coloured glass rim. Cool reflections travel across the unlit lengths before the gas catches, then the same stroke appears in the glazed wall and polished counter.",
+"form": "Sweep round tubes along original cursive centre lines. Raise one run where two strokes cross and fit separate sockets, porcelain insulators and little metal saddles behind each section.",
+"surface": "Keep the glass edge reflective even when the tube is dim. Integrate the light from the active lengths over the dark tile and break up their reflections in the glaze.",
+"optics_and_light": "Track from the side through a square view until the hardware appears on the other side of the strokes. Keep the counter low enough to catch the underline and the tail of the p.",
+"timing": "Begin on the lit O, run the warm current down the p and through the remaining loops, then wait half a second before the turquoise stroke catches.",
+"quality_check": "Can you trace the separate tubes through the crossing in the O? Follow the turquoise stroke on the counter to check that the reflection follows its ignition and slips with the camera.",
+"cheaper_fallback": "A glowing line with no glass or reflected light",
+"mood": "Elegant",
+"scale": "Room",
+"camera": "Track",
+"movement": "Reveal",
+"light": "Emissive",
+"palette": [
+"#27262a",
+"#552a2f",
+"#8e3335",
+"#4d7f8c",
+"#e3a18f"
+],
+"tags": [
+"neon",
+"cursive script",
+"glass tubing",
+"signwriting",
+"practical lighting",
+"glazed tile",
+"reflections",
+"halation",
+"coral",
+"turquoise"
+]
+}

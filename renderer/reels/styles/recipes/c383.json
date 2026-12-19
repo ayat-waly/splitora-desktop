@@ -1,0 +1,39 @@
+{
+"id": "c383",
+"source": "cpp-3d-styles #383",
+"style": "Extraction dusk",
+"example": "A carpenter’s bright blue eye peers through a round brass frame and a gap in swirling golden sawdust.",
+"look": "Amber dust heaps up in six glowing ridges around a clear tunnel, framing a single turquoise eye.",
+"mechanism": "Deform a grid of suspended fines toward six curved inlets. Trace light through the grid and carry coiled strips into the same slots as the pressure front reaches the far glass.",
+"form": "Space six intake slots on a 63 mm radius. Curve the solid ribbons into them and trace the finer suspended material upstream on a 3.22 mm grid.",
+"surface": "Taper each ribbon around a widening helix and shed fines near its centre. Compress the fines into a moving lip around each channel.",
+"optics_and_light": "Sweep the grid towards the lens to accumulate self-shadow. Integrate scatter to each solid and attenuate its contact shadows by the same transmission.",
+"timing": "Open the gates from frames 53 to 79. Delay the far edge of the clearing by 18 frames and let one curl lead the gaze.",
+"quality_check": "The shutters should open in both views. If the control also reveals the eye, check the optical depth and attenuate contact shadows through the dust.",
+"cheaper_fallback": "Gates open without suction",
+"mood": "Mischievous",
+"scale": "Macro",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Backlit",
+"palette": [
+"#162625",
+"#9c592a",
+"#d2762d",
+"#685336",
+"#a49e76"
+],
+"tags": [
+"sawdust",
+"carpenter",
+"eye",
+"wood shavings",
+"volumetric light",
+"dust extraction",
+"turbulence",
+"shutters",
+"workshop",
+"star",
+"suction"
+]
+}

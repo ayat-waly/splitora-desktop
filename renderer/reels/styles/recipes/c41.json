@@ -1,0 +1,35 @@
+{
+"id": "c41",
+"source": "cpp-3d-styles #41",
+"style": "Living pin screen",
+"example": "A silver face with a fine mesh texture looks cross-eyed at a red ladybird on its nose.",
+"look": "A continuous expression emerges from moving polished pin heads.",
+"mechanism": "Drive a hexagonal field of polished pins with the depth of a moving face. Recess the pupils, plant alternating tripods on specific pin heads and send one pressure wave through the board on the sneeze.",
+"form": "Sample facial depth on staggered rows at 0.0208 pitch with 0.866 pitch spacing. Anchor each tripod to the moving pins, then release the last footholds in the insect’s local frame to limit reach.",
+"surface": "Keep cap positions fixed laterally and let exposed shaft length draw the nostrils and lip edges.",
+"optics_and_light": "Separate pin caps from shafts with cool and warm side lights. Graze the ladybird’s legs with a warm strip before shifting focus to the insect.",
+"timing": "Squeeze the eyes over frames 66–88 and centre the jump pulse at frame 98. Send the ladybird to the right of the eyelid as it takes flight.",
+"quality_check": "Check for separate bright caps stepping down the cheek. Reinstate shafts if the nose reads as smooth metal.",
+"cheaper_fallback": "Continuous face without pins",
+"mood": "Playful",
+"scale": "Macro",
+"camera": "Pull back",
+"movement": "Release",
+"light": "Studio",
+"palette": [
+"#313a36",
+"#66513e",
+"#707f77",
+"#1d1d18",
+"#99bbb8"
+],
+"tags": [
+"pin art",
+"pins",
+"ladybird",
+"ladybug",
+"metal",
+"portrait",
+"sneeze"
+]
+}

@@ -1,0 +1,37 @@
+{
+"id": "c179",
+"source": "cpp-3d-styles #179",
+"style": "Combed floating ink",
+"example": "A brass rake draws tight zigzags through glossy rings of red, cream and green.",
+"look": "An offset return stroke forks each ring of floating colour into a feathered chevron.",
+"mechanism": "Each vertex traces the toothed wake backwards through both strokes. The paddle slips sideways by half a pitch before returning, pulling hooked points into chevrons.",
+"form": "Space nine teeth 23 units apart above a 295 by 253 liquid mesh. Raise the crest 25 units just ahead of them.",
+"surface": "Trace each surface point back through both strokes in reverse order. Sample fine turquoise and gold lines within a broader scarlet repeat.",
+"optics_and_light": "Circle the vat as the lens rises. Reflect the teeth across the moving normals and reserve the brightest shine for the crest.",
+"timing": "Rake forward on frames 15–61 and back on 64–119. Slip sideways 11.5 units at the turn so the two wakes interlock.",
+"quality_check": "The centre should hold sharp, paired hooks while the perimeter keeps its rings. If hooks unwind, check the half pitch slip.",
+"cheaper_fallback": "Broad current without tooth wakes",
+"mood": "Elegant",
+"scale": "Macro",
+"camera": "Orbit",
+"movement": "Flow",
+"light": "Reflected",
+"palette": [
+"#cc3839",
+"#decfb6",
+"#d5936d",
+"#768876",
+"#61392b"
+],
+"tags": [
+"marbling",
+"ebru",
+"floating ink",
+"comb",
+"scarlet",
+"herringbone",
+"brass",
+"waves",
+"paper marbling"
+]
+}

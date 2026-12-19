@@ -1,0 +1,39 @@
+{
+"id": "c302",
+"source": "cpp-3d-styles #302",
+"style": "Edge-lit acrylic annunciators",
+"example": "A golden nine glows on a blue glass lift indicator and reflects in the dark red wall.",
+"look": "A different edge catches amber on every floor and the selected stroke cuts through a forest of cold reflections.",
+"mechanism": "Refract the eye ray through spaced clear sheets and sample a V groove cut for each numeral. Energise one lower edge and trace the indicated floor again from each moving door leaf.",
+"form": "Stand six clear plates on 0.069 unit centres. Keep 0.035 units of solid depth for the polished return and cut one numeral per layer.",
+"surface": "Turn each stroke distance into a V groove. Modulate its two facets by the local slope and feed light from the bottom.",
+"optics_and_light": "Start oblique to separate the six edges. Trace the display again from each brass leaf with a short horizontal smear for the brushed reflection.",
+"timing": "Light ten from frame 64, return to nine at 82 and let the seam ease open from 94. Hold the split before accelerating the doors.",
+"quality_check": "The halves of the reflected nine should still flank the opening while the real stroke stays whole. Keep both doors on one reflection plane.",
+"cheaper_fallback": "One diffuse face",
+"mood": "Elegant",
+"scale": "Room",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Emissive",
+"palette": [
+"#36181c",
+"#38425e",
+"#72462e",
+"#d1cbb7",
+"#d1ae67"
+],
+"tags": [
+"edge lighting",
+"acrylic",
+"Perspex",
+"annunciator",
+"elevator",
+"lift",
+"engraving",
+"hotel",
+"reflection",
+"number",
+"parallax"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c617",
+"source": "cpp-3d-styles #617",
+"style": "Industrial design marker sketch",
+"example": "A cobalt cycling helmet turns towards profile. Its smoked visor lifts a fraction, sweeps down and clicks against its stops.",
+"look": "Black ellipses run past a cobalt shell while broad marker strokes break into white paper at its crown.",
+"mechanism": "Black ellipses run past a cobalt shell while broad marker strokes break into white paper at its crown.",
+"form": "Loft the shell towards a tapered tail. Draw tangents past the silhouette, keep the intake slits on the curved surface and build the visor about its working hinge.",
+"surface": "Set a handful of marker values by the surface direction. Break the bands with overlapping strokes in local coordinates and drag a white nib along each intake lip.",
+"optics_and_light": "Turn from the front quarter to a near profile, revealing the compass centre. Let two pale reflection streaks cross the shield as it lowers.",
+"timing": "Lift the lens slightly at frame 63, lower it by frame 90 and allow a brief rebound at the stop.",
+"quality_check": "Follow the front intake through the orbit. Each patch of marker grain must stay on the shell while the visor reflects the room.",
+"cheaper_fallback": "Replace the marker bands with smooth blue plastic",
+"mood": "Kinetic",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Turn",
+"light": "Studio",
+"palette": [
+"#f9f9ef",
+"#172e47",
+"#1668d3",
+"#82b8e7",
+"#727b84"
+],
+"tags": [
+"marker sketch",
+"industrial design",
+"product concept",
+"helmet",
+"sketchbook",
+"cycling",
+"blue marker",
+"perspective drawing",
+"visor",
+"construction lines"
+]
+}

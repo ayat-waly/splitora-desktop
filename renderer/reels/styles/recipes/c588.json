@@ -1,0 +1,37 @@
+{
+"id": "c588",
+"source": "cpp-3d-styles #588",
+"style": "Hard sunlight still life",
+"example": "A strip of shadow swings out from red sunglasses and opens into a second pair of dark, tinted lenses.",
+"look": "A low, hard key projects a second silhouette onto a field of yellow. The transparent lenses colour the light inside the sharp shadow of the frame.",
+"mechanism": "A low, hard key projects a second silhouette onto a field of yellow. The transparent lenses colour the light inside the sharp shadow of the frame.",
+"form": "Sweep an acetate section around two upswept rims, add curved temples and shape each lens as a shallow convex shell. Rest the lower rims and both tips on the same plane.",
+"surface": "Use a glossy tomato red frame, polished metal pins and dark teal lenses. Let the temple arms show through the tinted surface.",
+"optics_and_light": "Project opaque parts and light filters into separate depth maps. Move a narrow daylight source through an arc while keeping its elevation low enough to stretch the silhouette.",
+"timing": "Start almost edge-on to the cast shadow. Bring the two pools into view through the middle of the move and ease into a three-quarter view with both fully open.",
+"quality_check": "Look at each lower rim as the shadow turns. It should meet the rim on the table. The two coloured pools need to stay distinct from the surrounding dark projection.",
+"cheaper_fallback": "Trade the direct sun for diffuse skylight",
+"mood": "Playful",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#fdd866",
+"#84753f",
+"#702b2c",
+"#163332",
+"#b92a1e"
+],
+"tags": [
+"hard light",
+"graphic shadows",
+"summer",
+"sunglasses",
+"red acetate",
+"eyewear",
+"tinted lenses",
+"yellow background",
+"product photography"
+]
+}

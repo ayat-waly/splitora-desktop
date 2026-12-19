@@ -1,0 +1,38 @@
+{
+"id": "c152",
+"source": "cpp-3d-styles #152",
+"style": "Breakaway paper",
+"example": "A red star hangs across a unicyclist’s chest as birds scatter around the torn paper hoop.",
+"look": "A tightening shadow turns into two fists, then the printed centre goes away with the intruder.",
+"mechanism": "Stretch a polar grid over the approaching fists and handlebar. Split the grid by local strain and curl each radial tear away from a central patch that follows the rider.",
+"form": "Use 16 polar sectors with shared jagged boundaries and a detachable plug. Stretch the mesh against rounded contact fields on the incoming solids.",
+"surface": "Print the symbol in rest coordinates. Leave fibres on the torn boundaries and carry the detached patch on the body.",
+"optics_and_light": "Cast the approach from behind the skin. Tighten the shadow from 24 centimetres of blur to 14 millimetres as contact closes.",
+"timing": "Break radial springs at stretch ratios between 1.27 and 1.54. Delay separation towards the rim and curl the free tips towards the lens.",
+"quality_check": "The paper should peel into points still attached to the hoop. If it forms a solid wreath, narrow the tips as they move out.",
+"cheaper_fallback": "Independent hanging strips",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Rupture",
+"light": "Backlit",
+"palette": [
+"#926643",
+"#431b16",
+"#14191d",
+"#71281f",
+"#cf9a46"
+],
+"tags": [
+"paper tear",
+"breakaway",
+"circus",
+"unicycle",
+"ripping",
+"force",
+"fibre",
+"silhouette",
+"stunt",
+"star"
+]
+}

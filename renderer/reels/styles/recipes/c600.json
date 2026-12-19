@@ -1,0 +1,37 @@
+{
+"id": "c600",
+"source": "cpp-3d-styles #600",
+"style": "White architectural model photography",
+"example": "Nine white roof blades fold back to reveal a spiral stair, then spread out and close over the court.",
+"look": "The whole building sits on the exposed edge of a layered board. Card thickness, a fine handrail and the tree crowns establish its scale before the mechanism moves.",
+"mechanism": "The whole building sits on the exposed edge of a layered board. Card thickness, a fine handrail and the tree crowns establish its scale before the mechanism moves.",
+"form": "Cut the gallery into two solid wings with one void between them. Hang the movable blades on parallel rails above a separate inner stair.",
+"surface": "Keep white stock on the trees and structure. Reveal the joins with narrow gaps and let the glazed recesses read as a darker grade of the same card.",
+"optics_and_light": "Orbit just above the eaves with the steps in focus. Let a grazing rear lamp pick out the stair treads and use a broad front source to hold the shaded façades.",
+"timing": "Turn the blades one after another, slide the bank to the back and pause over the open court. Extend the bank again before flattening each blade.",
+"quality_check": "Check both end views for the nearest corner of the base. The pencil-thin rails, visible sheet edges and tree shadows should survive even when the roofs are at their brightest.",
+"cheaper_fallback": "A full-scale building without a model base",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Reveal",
+"light": "Studio",
+"palette": [
+"#2d363b",
+"#516169",
+"#b8bbbd",
+"#e4e6e6",
+"#7f868b"
+],
+"tags": [
+"white architectural model",
+"maquette",
+"model photography",
+"architectural study",
+"white card",
+"miniature",
+"brise soleil",
+"louvres",
+"courtyard"
+]
+}

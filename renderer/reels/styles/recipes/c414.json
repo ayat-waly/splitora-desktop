@@ -1,0 +1,38 @@
+{
+"id": "c414",
+"source": "cpp-3d-styles #414",
+"style": "Flush black glass",
+"example": "Steam curves from a red saucepan towards a black extractor above a gleaming glass hob.",
+"look": "A bright seam opens in a black mirror and the vertical fins grow in two directions at once.",
+"mechanism": "A mirrored camera doubles the emerging vanes across the hob. A moving field of suction turns buoyant parcels towards the intake.",
+"form": "Build the slot and its moving vanes in one frame of reference. Trim the vanes at the worktop before drawing either view.",
+"surface": "Reflect camera position and basis in the surface. Resample the second exposure at the same pixel, weighting it by 0.449 plus a grazing term.",
+"optics_and_light": "Stage long light boxes above the set. Curve the front panel gently to catch a narrowing band as the camera descends.",
+"timing": "Raise the panel over frames 53–98. Start suction at 77 and integrate each wisp from its own emission time so the oldest curls turn first.",
+"quality_check": "Vanes should meet their doubles at a continuous dark seam. Check for hidden geometry below the worktop if a second plinth appears.",
+"cheaper_fallback": "Matt dark worktop",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Pull back",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#161819",
+"#c1311e",
+"#3e444d",
+"#65221a",
+"#878f9a"
+],
+"tags": [
+"black glass",
+"reflection",
+"induction hob",
+"mirror plane",
+"vapour",
+"steam",
+"extractor",
+"kitchen",
+"pressure switch",
+"enamel"
+]
+}

@@ -1,0 +1,39 @@
+{
+"id": "c248",
+"source": "cpp-3d-styles #248",
+"style": "Hand-painted 3D animation",
+"example": "Theatre patrons lean sideways around a broad purple hat decorated with a pink flower and peacock feathers.",
+"look": "Broad strokes bend around each cheek and sleeve, breaking into separate bristles on the feathers.",
+"mechanism": "Lay overlapping fans of bristle marks in each model’s local frame. Glaze the cheek patches lightly, press hard on the velvet and catch the turned strokes in warm footlights.",
+"form": "Sculpt the blush into the cheek surface. Build each plume from 31 pairs of tapered barbs around a flexible gilt shaft.",
+"surface": "Overlap three rows of bristled dabs in local coordinates. Use 22 rows per unit on faces and 11 on velvet, reversing the stroke direction.",
+"optics_and_light": "Mix low amber footlights with a cooler overhead fill. Let dark strokes break up highlights as the model turns.",
+"timing": "Raise the brim in 21 frames. Orbit as each row begins leaning 4.37 frames after the previous one, leading each tilt with the eyes.",
+"quality_check": "The red dress should show broad warm strokes below finer cheek marks. Scrub through the turn and check that the marks follow the folds.",
+"cheaper_fallback": "Smooth paint and continuous lighting",
+"mood": "Mischievous",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Turn",
+"light": "Chiaroscuro",
+"palette": [
+"#78373a",
+"#422039",
+"#c2543e",
+"#d09b79",
+"#436d64"
+],
+"tags": [
+"painterly 3D",
+"hand painted textures",
+"painted CGI",
+"3D brushwork",
+"oil painting",
+"bristles",
+"opera",
+"peacock",
+"hat",
+"velvet",
+"crowd"
+]
+}

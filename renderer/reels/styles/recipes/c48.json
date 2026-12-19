@@ -1,0 +1,35 @@
+{
+"id": "c48",
+"source": "cpp-3d-styles #48",
+"style": "Ember stipple",
+"example": "A tiny blue shrimp faces the open jaws of an anglerfish beneath its glowing yellow lure.",
+"look": "A constellation of ember points holds the shape of a predator beside a cyan escape trail.",
+"mechanism": "Seed the flexing skin and fin rays with thousands of tiny lights. Modulate their intensity by the angle to a moving lure and send a pulse along the flank when the jaws snap shut.",
+"form": "Articulate jaws below a flexible lure and retain solid surfaces behind luminous skin points.",
+"surface": "Seed points on moving skin and fin rays, letting pore and ridge masks cluster their intensities.",
+"optics_and_light": "Modulate the grains by lure incidence and suppress bulb brightness by up to 80 percent after the snap.",
+"timing": "Start the backward kick at 60.5 percent just before the jaws close at 62.2–69.2 percent. Dive after the kick starts. Lift the predator a little as the shrimp skirts its chin.",
+"quality_check": "Check the orange dots along the fin rays. A continuous red fan needs surface points restored over the solid mesh.",
+"cheaper_fallback": "Remove luminous skin and fin points",
+"mood": "Tense",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Pursuit",
+"light": "Emissive",
+"palette": [
+"#0b0a1a",
+"#441f23",
+"#863f33",
+"#589ba1",
+"#e1a956"
+],
+"tags": [
+"anglerfish",
+"shrimp",
+"lure",
+"bioluminescence",
+"deep sea",
+"points",
+"teeth"
+]
+}

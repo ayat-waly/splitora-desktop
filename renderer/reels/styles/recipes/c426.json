@@ -1,0 +1,38 @@
+{
+"id": "c426",
+"source": "cpp-3d-styles #426",
+"style": "Dimensional paper animation",
+"example": "A pink paper sow stands beside three piglets on concertina folds in a green trough.",
+"look": "Pale cut cores flash as the paper springs open and a single hard fold throws a moving shadow into the next.",
+"mechanism": "Overlap curved paper gores on the heads and crease the ears into peaked flaps. Solve the height of each ridge from a fixed sheet span as the accordion expands.",
+"form": "Wrap the sow’s body in 18 overlapping gores. Use 13 for her head and nine for each piglet head, leaving a pale cut edge.",
+"surface": "Put a sharp valley inside each peaked ear. Keep the dyed face slightly grainy and reserve pale stock for the cut edges.",
+"optics_and_light": "Aim a low side key across the ridges. Arc from 2.86 units left of centre to 3.39 right to expose the overlapping seams.",
+"timing": "Stagger releases by 12 frames. Solve ridge height from the projected run and fixed panel length, 0.412 across the trough and 0.31 on each vertical spring.",
+"quality_check": "The pleats should change from dark recesses to lit rims as the third piglet rises. Split the normals where adjacent panels meet.",
+"cheaper_fallback": "Rounded shells and smooth ribbons",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Orbit",
+"movement": "Unfold",
+"light": "Daylight",
+"palette": [
+"#c16f5b",
+"#426876",
+"#898e5f",
+"#e4be96",
+"#e0a750"
+],
+"tags": [
+"paper sculpture",
+"paper stop motion",
+"papercraft",
+"pop-up paper",
+"concertina",
+"origami",
+"piglets",
+"sow",
+"farm",
+"windmill"
+]
+}

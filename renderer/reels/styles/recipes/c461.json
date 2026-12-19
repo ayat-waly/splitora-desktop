@@ -1,0 +1,38 @@
+{
+"id": "c461",
+"source": "cpp-3d-styles #461",
+"style": "False-depth peepshow",
+"example": "A giant in round spectacles peers through a doorway at a red-uniformed porter holding a parcel.",
+"look": "A shrinking vault makes a short walk feel impossibly deep until a pair of spectacles fills the doorway.",
+"mechanism": "Raise the floor while tapering the clear span, vaulted ribs and tile rows together. Keep the porter at a fixed scale and dolly sideways as the doors open.",
+"form": "Scale the transverse section from 1 to 0.419 over nine units. Raise the floor by 0.113 for each unit of depth.",
+"surface": "Alternate light and dark tiles along the shortening bays. Repeat flutes, lamps and gold trim to carry the apparent scale through each opening.",
+"optics_and_light": "Begin near the central axis. Move the eye 1.271 units sideways as the doors swing, allowing the arches to overlap the doorway.",
+"timing": "Keep the walker full size and sample each stance foot from the sloped floor. Swing the doors between frames 72 and 108.",
+"quality_check": "The far doors should look small beside the planted porter. Removing convergence must make the doors tower over him along the same route.",
+"cheaper_fallback": "Parallel full-size bays",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Daylight",
+"palette": [
+"#987152",
+"#2e464a",
+"#9e412c",
+"#4a2c26",
+"#d29e4e"
+],
+"tags": [
+"forced perspective",
+"peepshow",
+"trompe l’oeil",
+"miniature architecture",
+"arches",
+"porter",
+"checkerboard",
+"reading glasses",
+"parcel",
+"giant"
+]
+}

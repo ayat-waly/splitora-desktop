@@ -1,0 +1,35 @@
+{
+"id": "c31",
+"source": "cpp-3d-styles #31",
+"style": "Marbled crema",
+"example": "A silver jug pours milk into a leaf pattern in a cup of coffee on a blue saucer.",
+"look": "A moving source pushes earlier deposits into nested crescents.",
+"mechanism": "Advect the existing crema outwards under the falling jet at four substeps per frame. Pull the coloured fluid back through the middle on the return pass and shade the dent, raised meniscus and pinhead bubbles separately.",
+"form": "Drive a surface concentration grid from the same moving spout that defines the visible jet.",
+"surface": "Advect previous milk values outwards and damp expansion near the rim so a dark crema ring survives.",
+"optics_and_light": "Rise toward overhead as the pattern opens. Reflect the dark lip along one edge of the narrowing jet against pale foam.",
+"timing": "Reduce flow by 93% from 69.5% to 76.2% of the shot as the return stroke begins.",
+"quality_check": "Check that earlier arcs converge along the return stroke. Increase local drag if a fresh white stripe simply covers them.",
+"cheaper_fallback": "Milk deposited without outward flow or return drag",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Overhead",
+"movement": "Flow",
+"light": "Daylight",
+"palette": [
+"#c5c4b9",
+"#63615b",
+"#94592d",
+"#152e7c",
+"#303a63"
+],
+"tags": [
+"coffee",
+"latte art",
+"milk",
+"advection",
+"foam",
+"ceramics",
+"rosetta"
+]
+}

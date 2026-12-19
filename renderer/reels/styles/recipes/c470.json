@@ -1,0 +1,39 @@
+{
+"id": "c470",
+"source": "cpp-3d-styles #470",
+"style": "Risograph",
+"example": "A woman with swept-back blue hair wears oversized pink headphones and a dangling circular earring.",
+"look": "Two spot inks make a violet pendant only where the pink drum covers the cobalt one.",
+"mechanism": "Keep the hidden cobalt impression under the pink cup. Give the two drums different dry marks, roll pink slightly off register and print the pendant at full blue density.",
+"form": "Keep separate depth buffers for the portrait and headset. Reserve a narrow unprinted outline around the moving jewellery on the first drum.",
+"surface": "Shift the pink drum five supersamples across and two up at 2×. Thin the underlying blue to 39 percent except on the pendant.",
+"optics_and_light": "Bring the camera from 93 mm to 202 mm in front of the ear plane. Keep fibre noise fixed on the paper.",
+"timing": "Swing the pendant through a decaying 0.68 radian arc from frame 55 and let the brow follow fourteen frames later.",
+"quality_check": "Look for violet above the cup edge and blue below. If the upper crescent vanishes, check for an early depth knockout.",
+"cheaper_fallback": "Blue knocked out under pink",
+"mood": "Tender",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Gesture",
+"light": "Studio",
+"palette": [
+"#faf5db",
+"#3a5ed7",
+"#c43585",
+"#a0aeda",
+"#af569e"
+],
+"tags": [
+"risograph",
+"riso",
+"fluorescent pink",
+"two colour",
+"overprint",
+"ink",
+"cobalt",
+"headphones",
+"jewellery",
+"earring",
+"profile"
+]
+}

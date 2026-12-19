@@ -1,0 +1,37 @@
+{
+"id": "c629",
+"source": "cpp-3d-styles #629",
+"style": "Wayfinding pictograms",
+"example": "A white traveller runs for the lift. The suitcase rolls inside, the doors slide shut and the yellow arrow turns upward.",
+"look": "Use a sign’s limited vocabulary to tell the whole story. Keep the figure, luggage and doorway white against blue, then spend one accent colour on the change of direction.",
+"mechanism": "Use a sign’s limited vocabulary to tell the whole story. Keep the figure, luggage and doorway white against blue, then spend one accent colour on the change of direction.",
+"form": "Join round-ended bars at the elbow and knee. Leave the head separated, hang the case from the trailing arm and put both doors in front of the figure.",
+"surface": "Round each enamel edge just enough for a narrow highlight. Give the white traveller a thin blue backing to keep the limbs clear against the jamb.",
+"optics_and_light": "Set the long lens square to the sign. Use a little cast shadow to separate the raised pictograms from the dark lift well.",
+"timing": "Plant alternate feet while the doors open. Tip the case upright inside the car, allow one beat to read the complete sign and flip the arrow as the doors meet.",
+"quality_check": "At thumbnail size, trace the wheel across the jamb. It must remain attached to the suitcase and be fully inside before the doors conceal it.",
+"cheaper_fallback": "A sliding stick figure without joint motion",
+"mood": "Kinetic",
+"scale": "Room",
+"camera": "Locked",
+"movement": "Gesture",
+"light": "Studio",
+"palette": [
+"#1556c7",
+"#acc6da",
+"#6191be",
+"#0f285a",
+"#e8d22e"
+],
+"tags": [
+"wayfinding",
+"airport signage",
+"pictogram",
+"direction arrow",
+"travel",
+"luggage",
+"lift",
+"icon animation",
+"public information"
+]
+}

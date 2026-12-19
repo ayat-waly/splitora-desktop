@@ -1,0 +1,38 @@
+{
+"id": "c539",
+"source": "cpp-3d-styles #539",
+"style": "Mesh gradient abstraction",
+"example": "A half-twist travels around a floating ribbon, drawing a peach fold through a pool of violet and back to the start.",
+"look": "One broad surface carries several merging pools of colour. A travelling twist brings the far side forward without a cut or a colour seam.",
+"mechanism": "One broad surface carries several merging pools of colour. A travelling twist brings the far side forward without a cut or a colour seam.",
+"form": "Start with a closed elliptical spine. Sweep a thin, bowed oval around it and introduce exactly half a turn into the transverse frame on each circuit.",
+"surface": "Bind colour to both surface coordinates. Reverse the transverse colour field at the join and blend iris, coral and peach through broad overlapping ramps.",
+"optics_and_light": "Estimate soft occlusion from 144 patches across the band. Keep a white sweep, a shallow pool of shadow and enough light on the inner face to read the returning fold.",
+"timing": "Advance the twist one full circuit in six seconds. Bank the band as the narrow edge approaches, then open it towards the viewer again.",
+"quality_check": "Trace the peach through the violet overlap and across the loop boundary. A jump in hue at the join means the cross section reversed without its colour field.",
+"cheaper_fallback": "Use a single diffuse pigment on the same ribbon",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Locked",
+"movement": "Flow",
+"light": "Studio",
+"palette": [
+"#fdfdfd",
+"#fdb496",
+"#9459ea",
+"#f873ae",
+"#9092ee"
+],
+"tags": [
+"gradient mesh",
+"Möbius strip",
+"satin",
+"violet",
+"coral",
+"pastel",
+"loop",
+"ribbon",
+"colour interpolation",
+"abstract motion"
+]
+}

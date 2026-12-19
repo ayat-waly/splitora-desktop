@@ -1,0 +1,39 @@
+{
+"id": "c355",
+"source": "cpp-3d-styles #355",
+"style": "Split-diopter suspense",
+"example": "A turquoise earring fills the foreground as a waiter holds a ruby ring beyond the misted glass.",
+"look": "The distant ruby and a huge, damp ear both resolve as the passing uniform slips between two different degrees of blur.",
+"mechanism": "Set the ear against a steamed pane and bevel the brass divider at the split. Resolve different ranges on either side with a half-lens attachment and let a white coat cross the join.",
+"form": "Give each focus plane a small action. Place a bevelled brass upright against the window to cover the glass edge of the half lens.",
+"surface": "Compress the cartilage against the pane. Use stationary bead coordinates and clear an oval in the fog that persists through the head turn.",
+"optics_and_light": "Aim a 39.5 mm lens at the waiter. Compute separate blur discs about 1280 and 163 mm with depth tests across the split.",
+"timing": "Swing a passing shoulder across the junction at frame 17. Keep both planes occupied until the ring drops and the near eye opens at frame 124.",
+"quality_check": "The hoop, helix and ruby should resolve together. If the control keeps the helix crisp, check the near disc against the distant focus setting.",
+"cheaper_fallback": "Far focus without half lens",
+"mood": "Tense",
+"scale": "Room",
+"camera": "Locked",
+"movement": "Reveal",
+"light": "Chiaroscuro",
+"palette": [
+"#a6795a",
+"#656f75",
+"#302825",
+"#e3cdae",
+"#92282b"
+],
+"tags": [
+"split diopter",
+"split field",
+"dual focus",
+"suspense",
+"theft",
+"ring",
+"waiter",
+"ear",
+"eye",
+"condensation",
+"glass"
+]
+}

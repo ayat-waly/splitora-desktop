@@ -1,0 +1,39 @@
+{
+"id": "c623",
+"source": "cpp-3d-styles #623",
+"style": "Gold foil stationery",
+"example": "A brass stamp lifts and the foil curls away from a green card. A glint travels from the swallow’s forked tail to its beak.",
+"look": "The foil leaves a fine metallic impression in dark, textured stock. A moving bank of light passes along the gold while the paper holds its diffuse colour.",
+"mechanism": "The foil leaves a fine metallic impression in dark, textured stock. A moving bank of light passes along the gold while the paper holds its diffuse colour.",
+"form": "Derive the raised brass tool, compressed paper surface and missing metal on the carrier from a single engraving. Form a cylindrical peel with a straight, tangential free end.",
+"surface": "Cut the shoulders of the recess just wide enough for a thin rim reflection. Keep the paper fibrous, the foil glossy and the unused metal a softer satin.",
+"optics_and_light": "Look across the thick card edge as the die rises. Ease towards the normal to read the engraving and soften the shadow in proportion to the distance of the casting surface.",
+"timing": "Lift the die clear before feeding the carrier from left to right. Hold the finished card through the full sweep of the reflected light.",
+"quality_check": "Watch the released film at the tip of the wing. Its opening should match the mark below, including the narrow channels, with a cast shadow that softens as the film lifts.",
+"cheaper_fallback": "Matte bird printed flush with green stock",
+"mood": "Elegant",
+"scale": "Macro",
+"camera": "Overhead",
+"movement": "Reveal",
+"light": "Reflected",
+"palette": [
+"#124438",
+"#e9dfc6",
+"#d2c9b3",
+"#6e7560",
+"#dcc16b"
+],
+"tags": [
+"stationery",
+"gold foil",
+"hot stamping",
+"brass die",
+"metallic paper",
+"swallow",
+"deep green",
+"debossing",
+"letterpress",
+"print finishing",
+"foil transfer"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c364",
+"source": "cpp-3d-styles #364",
+"style": "Nodal sand table",
+"example": "Golden sand forms four rounded diamonds on a dark blue plate beside a red clamp.",
+"look": "Individual bright grains scatter across blue steel and collect in the quiet seams between waves.",
+"mechanism": "Drive a blued steel plate with two vibration modes. Move each grain down the local amplitude gradient, with short hops and repulsion from its neighbours.",
+"form": "Blend a sum of two cosines into a product of two sines on a square plate. Both fields supply analytic slopes.",
+"surface": "Give 14,903 grains irregular facets. Repel neighbours inside one combined radius to turn the zero contours into banks of finite width.",
+"optics_and_light": "Lift the lens from 0.238 to 1.424 radians above the plate. Take focus from one row of grains to the whole pattern.",
+"timing": "Keep 67.6% of grain velocity per frame. Switch modes over frames 69–84 and let the grains catch up over two seconds.",
+"quality_check": "A cross should have dense arms with a faint curved trail in each quadrant. Reduce drift if the old paths vanish immediately.",
+"cheaper_fallback": "Uniform grain excitation",
+"mood": "Quiet",
+"scale": "Macro",
+"camera": "Pull back",
+"movement": "Transformation",
+"light": "Studio",
+"palette": [
+"#172636",
+"#c6b271",
+"#473930",
+"#818686",
+"#874028"
+],
+"tags": [
+"Chladni",
+"cymatics",
+"vibration",
+"sand",
+"standing waves",
+"bow",
+"steel",
+"resonance",
+"particles",
+"nodal lines"
+]
+}

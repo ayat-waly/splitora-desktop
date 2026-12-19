@@ -1,0 +1,39 @@
+{
+"id": "c390",
+"source": "cpp-3d-styles #390",
+"style": "Blister mosaic",
+"example": "A round flatbread speckled with seeds and dark brown blisters puffs into a dome on a griddle.",
+"look": "One pressed blister feeds its neighbour before the smaller blisters lift into a single dome.",
+"mechanism": "Open seams between 36 cells when local strain rises. Move toasted patches and seeds with the stretching surface as neighbouring air spaces unite into a single cap.",
+"form": "Connect 36 irregular cells across seams shorter than 36.6 mm. Send the displaced charge to one neighbour before strain starts opening other seams.",
+"surface": "Bake the contact marks in material coordinates. Bend radial lines through 1.36 radians as the cap fills so the edge pattern stays compact.",
+"optics_and_light": "Orbit from a 68 mm to a 62 mm view. Keep the griddle dark and let a warm rear source rake the relief.",
+"timing": "Compress from frames 24 to 41, then withdraw the tongs. Wait until most cells communicate before the large envelope reaches its full height.",
+"quality_check": "At frame 106, compare the one intact dome with the separate bumps in the control. Anchor any sliding seeds to the same deformed material coordinates.",
+"cheaper_fallback": "All intercell passages sealed",
+"mood": "Awe",
+"scale": "Intimate",
+"camera": "Orbit",
+"movement": "Growth",
+"light": "Backlit",
+"palette": [
+"#532b23",
+"#241518",
+"#86471f",
+"#8e6c4c",
+"#c49859"
+],
+"tags": [
+"bread",
+"flatbread",
+"pita",
+"steam",
+"inflation",
+"macro food",
+"cooking",
+"griddle",
+"blisters",
+"tongs",
+"toasting"
+]
+}

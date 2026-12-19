@@ -1,0 +1,40 @@
+{
+"id": "c404",
+"source": "cpp-3d-styles #404",
+"style": "Cloud in broth",
+"example": "Dark broth drips from a spoon holding thin golden folds of egg above a blue bowl.",
+"look": "A pale fringe glows against amber folds, then rises through the glittering surface while a thin thread of broth drains away.",
+"mechanism": "Turn 22 ribbons through a current that follows the spoon. Sum their optical thickness on either side of the rippling surface, then attach set folds to the moving scoop.",
+"form": "Emit 22 strips along a moving pour. Advance the centre lines every half frame with circulation, eddies and drag from a passing solid.",
+"surface": "Vary the width and twist by emission time. Splat the folds into 2 mm cells along the light direction to shade the interior.",
+"optics_and_light": "Sum optical thickness separately above and below the water. Refract the lower image by the surface slope and lay the dry folds over it.",
+"timing": "Capture local coordinates at frame 76 and lift through 122. Weight the attachment by age and distance to the scoop so loose ends lag.",
+"quality_check": "At 111 the control carries only liquid. If all the ribbons lift together, taper attachment outside 1.12 times the scoop radius.",
+"cheaper_fallback": "Folds keep circulating",
+"mood": "Elegant",
+"scale": "Macro",
+"camera": "Follow",
+"movement": "Flow",
+"light": "Transmitted",
+"palette": [
+"#56472f",
+"#221216",
+"#cab685",
+"#c7954e",
+"#8b562a"
+],
+"tags": [
+"egg drop soup",
+"broth",
+"ribbon",
+"porcelain",
+"food",
+"advection",
+"absorption",
+"refraction",
+"translucency",
+"spoon",
+"liquid",
+"folds"
+]
+}

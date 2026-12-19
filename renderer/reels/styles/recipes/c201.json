@@ -1,0 +1,38 @@
+{
+"id": "c201",
+"source": "cpp-3d-styles #201",
+"style": "Ring flash rodeo",
+"example": "Seven views of a flying cowboy hat trace an arc from a rider towards a spectator’s outstretched hands.",
+"look": "A curved chain of brim silhouettes makes the spin visible along the throw.",
+"mechanism": "Hold the spinning hat in a series of strobes fired round the ring. Depth test the brim against the raised fingers, then let the earlier exposures fall away.",
+"form": "Build the brim as a radial grid. Roll the sides up quadratically and turn the front lip down to identify the spin from underneath.",
+"surface": "Expose the same moving mesh under a key rotating 0.784 radians between flashes. Give the piping its own highlight to separate neighbouring silhouettes.",
+"optics_and_light": "Reproject each past pose through the current lens. Compare depth against the live subject and the receiver at each late flash.",
+"timing": "Space six flashes 12 frames apart along a 72-frame throw. Fade the stored poses over frames 112 to 121 as the hands close.",
+"quality_check": "Six brims should lead to a seventh above the fingers. If the two highest disappear, move the floodlight bank off the flight path.",
+"cheaper_fallback": "Live exposure only",
+"mood": "Playful",
+"scale": "Room",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Night",
+"palette": [
+"#0c141b",
+"#462822",
+"#77573c",
+"#d1a060",
+"#a45536"
+],
+"tags": [
+"stroboscope",
+"multiple exposure",
+"chronophotography",
+"horse",
+"cowgirl",
+"rodeo",
+"hat",
+"catch",
+"flash photography",
+"spin"
+]
+}

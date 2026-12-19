@@ -1,0 +1,38 @@
+{
+"id": "c417",
+"source": "cpp-3d-styles #417",
+"style": "Subtractive shadow printing",
+"example": "Two people stand apart as their tall red and blue shadows cross hands on a sunlit courtyard wall.",
+"look": "Two inks find a third colour where their reaching hands meet.",
+"mechanism": "Project each walker from a separate low point source onto the plaster and each stair. Overprint the underlying pattern in red and blue, reserving violet for doubly blocked samples.",
+"form": "Separate the actors by four metres and calculate each wrist against the intersection of two projection cones on a wall.",
+"surface": "Let each plate transmit the plaster pattern and the stair risers. Reserve a dark violet for double coverage.",
+"optics_and_light": "Put the lamps 0.116 m above the paving and 3.35 m behind the walkers. Rasterise each casting group into its own 1488-square depth map.",
+"timing": "Start the second reach about 11 frames after the first. Lift the wrists together only once the fingers have crossed.",
+"quality_check": "Look for a violet knot with separate fingertips above it. If the arms merge, move the lamps closer together.",
+"cheaper_fallback": "Opaque plates with blue on top",
+"mood": "Tender",
+"scale": "Street",
+"camera": "Push in",
+"movement": "Gesture",
+"light": "Backlit",
+"palette": [
+"#ddb687",
+"#cb3641",
+"#1d293a",
+"#315b5a",
+"#0f6b91"
+],
+"tags": [
+"ink",
+"overprint",
+"shadows",
+"romance",
+"courtyard",
+"red",
+"blue",
+"violet",
+"silhouette",
+"theatre"
+]
+}

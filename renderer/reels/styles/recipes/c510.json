@@ -1,0 +1,37 @@
+{
+"id": "c510",
+"source": "cpp-3d-styles #510",
+"style": "Digital rain",
+"example": "A humpback breaches through falling green code, scattering letters from its back before its flukes slip out of sight.",
+"look": "White-green heads race down columns of dimmer type. A turning body briefly carries the same alphabet on its skin.",
+"mechanism": "White-green heads race down columns of dimmer type. A turning body briefly carries the same alphabet on its skin.",
+"form": "Extrude a small alphabet into six-sided strokes. Set upright columns across five depth ranges and give the type on the moving surface a local frame.",
+"surface": "Move the light down a column faster than the characters fall. Fade each green tail by distance from its bright head and exchange letters on staggered clocks.",
+"optics_and_light": "Resolve foreground emission separately and soften it by one sample. Track along the arc so the nearest column slides past the much smaller writing behind.",
+"timing": "Lead with the rising jaw. Roll the flukes into view after the crest and release spinning letters from successively later poses along the spine.",
+"quality_check": "Pause when a large character crosses the throat. The glowing pleats must still show through, and the smallest code behind the animal must keep its rows.",
+"cheaper_fallback": "Plain black air around the luminous whale",
+"mood": "Awe",
+"scale": "Monumental",
+"camera": "Follow",
+"movement": "Flow",
+"light": "Emissive",
+"palette": [
+"#030e07",
+"#0c2e18",
+"#276c40",
+"#10504c",
+"#37a08b"
+],
+"tags": [
+"code rain",
+"cascading characters",
+"terminal green",
+"luminous letters",
+"glyphs",
+"whale",
+"data stream",
+"typography",
+"cyberspace"
+]
+}

@@ -1,0 +1,38 @@
+{
+"id": "c353",
+"source": "cpp-3d-styles #353",
+"style": "Knotted terrain",
+"example": "A snowy mountain road loops into a giant knot above a tiny orange snowplough.",
+"look": "A pullback from the snowplough reveals a valley already tied in a knot. The road, rock and firs rise together.",
+"mechanism": "Transport a local frame along an open trefoil and distribute the remaining bank around its tangent. Sweep snow, rock, road and trees on that frame while measuring wheel travel in the bent valley.",
+"form": "Build 488 segments and transport the surface frame by the smallest rotation between tangents. Spread the remaining twist along the path.",
+"surface": "Bind strata, tracks, snow banks and fir trees to the section. Model the underside so exposed cuts read as rock through the crossings.",
+"optics_and_light": "Begin beside the blade. Pull back to reveal the existing crossings and place the distant sun low to separate the overlapping roadways.",
+"timing": "Start with the trefoil pitched down 1.393 radians. Lift it towards upright over 65% of the shot and draw the bends closer.",
+"quality_check": "Check all three crossings. With a 5.2 metre section, sampled nonlocal centreline separation stayed above 7.2 metres across the shot.",
+"cheaper_fallback": "Straight pass and fixed peak",
+"mood": "Awe",
+"scale": "Landscape",
+"camera": "Pull back",
+"movement": "Transformation",
+"light": "Sunset",
+"palette": [
+"#a3979d",
+"#737c95",
+"#4d5367",
+"#d9b7a5",
+"#fbf3d2"
+],
+"tags": [
+"trefoil",
+"knot",
+"snowplough",
+"snow",
+"alpine",
+"impossible road",
+"mountain",
+"parallel transport",
+"valley",
+"ice"
+]
+}

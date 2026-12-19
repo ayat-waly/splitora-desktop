@@ -1,0 +1,38 @@
+{
+"id": "c90",
+"source": "cpp-3d-styles #90",
+"style": "Porcelain lithophane grotto",
+"example": "A giant woman in a glowing crown cups her hands around a tiny traveller on an ice bridge.",
+"look": "A warm portrait appears inside an unbroken wall as light takes shorter paths through the ceramic.",
+"mechanism": "Rasterise a three-dimensional portrait into a depth and lighting map, then carve variable optical thickness into the back of a fluted biscuit shell. A moving light passes through it at different rates in red, green and blue.",
+"form": "Sculpt the reverse image in full relief. Combine its depth, surface lighting and crevice shading in a 1536 by 1024 long-lens master.",
+"surface": "Convert pale marks to thin biscuit with a negative logarithm. Keep the flutes on the front independent of the image on the back.",
+"optics_and_light": "For optical depth d set red transmission to exp(−0.76d). Use 0.83 times its square for green and 0.74 times its fourth power for blue.",
+"timing": "Let the moving lamp arrive first. Grow the inner source from frame 38 to 103 while the traveller lifts the lantern.",
+"quality_check": "Look for cool grooves continuing across warm eyelids. If they obscure the lashes, reduce the amplitude of the front fluting.",
+"cheaper_fallback": "Uniform porcelain thickness",
+"mood": "Tender",
+"scale": "Monumental",
+"camera": "Push in",
+"movement": "Reveal",
+"light": "Transmitted",
+"palette": [
+"#243149",
+"#6f3b3c",
+"#cd6a44",
+"#5b83af",
+"#f5c570"
+],
+"tags": [
+"lithophane",
+"porcelain",
+"lantern",
+"ice cave",
+"grotto",
+"carved porcelain",
+"portrait",
+"translucency",
+"transmission",
+"traveller"
+]
+}

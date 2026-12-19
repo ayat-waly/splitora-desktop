@@ -1,0 +1,42 @@
+{
+"id": "c504",
+"source": "cpp-3d-styles #504",
+"style": "High-key black-and-white photography",
+"example": "A little egret folds low over a silver pond and lifts clear of its reflection in a shower of droplets.",
+"look": "White feathers open against pale water and white sky. A black bill and two fine dark legs hold the silhouette together.",
+"mechanism": "White feathers open against pale water and white sky. A black bill and two fine dark legs hold the silhouette together.",
+"form": "Carry the head on a folding spine. Pin each foot through the crouch and spread the flight feathers in overlapping rows from shoulder to wrist to tip.",
+"surface": "Bend the two webs of each feather around its shaft. Keep the upper surfaces as pale as the sky and let overlap leave narrow bands of silver underneath.",
+"optics_and_light": "Follow with a long lens under a broad overhead light. Attenuate white where neighbouring feathers block the sky, then print one channel with just enough room for the brightest edges.",
+"timing": "Lower the neck first. Lift the elbows ahead of the tips, let the toes trail through the spray and fold the neck back on the first downstroke.",
+"quality_check": "Watch the folded wing unfurl and check that neighbouring tips stay separate at the top of the stroke. If they vanish into the sky, lower the light on the underside.",
+"cheaper_fallback": "Coloured plumage against a darker background",
+"mood": "Elegant",
+"scale": "Intimate",
+"camera": "Follow",
+"movement": "Flight",
+"light": "Overcast",
+"palette": [
+"#efefef",
+"#f7f7f7",
+"#bfbfbf",
+"#d9d9d9",
+"#7e7e7e"
+],
+"tags": [
+"high key",
+"monochrome",
+"black and white",
+"white bird",
+"egret",
+"wildlife photography",
+"telephoto",
+"feathers",
+"flight",
+"slow motion",
+"reflection",
+"soft light",
+"minimalism",
+"water"
+]
+}
