@@ -74,12 +74,12 @@
     $('keyState').textContent = S.ai.hasKey ? 'فيه مفتاح محفوظ. سيبي الخانة فاضية علشان تفضلي عليه.' : 'مفيش مفتاح محفوظ.';
     if (!S.ai.secure) $('keyState').textContent += ' (التشفير مش متاح على الجهاز ده)';
     const m = $('aiModel');
-    m.innerHTML = S.ai.model ? `<option value="${esc(S.ai.model)}">${esc(S.ai.model)}</option>` : '<option value="">— اضغطي «جلب الموديلات» —</option>';
+    m.innerHTML = S.ai.model ? `<option value="${esc(S.ai.model)}">${esc(S.ai.model)}</option>` : '<option value="">تلقائي (أفضل موديل مجاني)</option>';
     $('aiErr').textContent = '';
     $('aiModal').hidden = false;
   }
   $('aiChip').onclick = openAi;
-  $('aiProvider').onchange = () => { $('aiModel').innerHTML = '<option value="">— اضغطي «جلب الموديلات» —</option>'; };
+  $('aiProvider').onchange = () => { $('aiModel').innerHTML = '<option value="">تلقائي (أفضل موديل مجاني)</option>'; };
   $('getKeyLink').onclick = (e) => { e.preventDefault(); api.openExternal(S.ai.providers[$('aiProvider').value].keyUrl); };
   $('loadModels').onclick = async () => {
     $('aiErr').textContent = '';
@@ -88,14 +88,19 @@
       const list = await api.reelsAiModels({ provider: $('aiProvider').value, key: $('aiKey').value });
       if (!list.length) throw new Error('مفيش موديلات متاحة للمفتاح ده.');
       const cur = $('aiModel').value || S.ai.model;
-      $('aiModel').innerHTML = list.map((m) => `<option value="${esc(m.id)}">${esc(m.label)}${m.label !== m.id ? ` — ${esc(m.id)}` : ''}</option>`).join('');
+      $('aiModel').innerHTML = '<option value="">تلقائي (أفضل موديل مجاني)</option>' + list.map((m) => `<option value="${esc(m.id)}">${esc(m.label)}${m.label !== m.id ? ` — ${esc(m.id)}` : ''}</option>`).join('');
       if (list.some((m) => m.id === cur)) $('aiModel').value = cur;
     } catch (e) { $('aiErr').textContent = errText(e); }
     finally { $('loadModels').disabled = false; }
   };
   $('saveAi').onclick = async () => {
+    $('aiErr').textContent = '';
     await api.reelsAiSet({ provider: $('aiProvider').value, model: $('aiModel').value, key: $('aiKey').value });
     $('aiKey').value = '';
+    try {
+      // no model picked → choose the best free one automatically
+      if (!$('aiModel').value) await api.reelsAiAuto();
+    } catch (e) { $('aiErr').textContent = errText(e); await refreshAi(); return; }
     await refreshAi();
     $('aiModal').hidden = true;
   };
@@ -287,6 +292,7 @@
       try {
         const r = await api.reelsAiScene(attempt === 0 ? base : { ...base, fix: { code, error: lastErr } });
         code = r.code;
+        if (r.model !== S.ai.model) refreshAi();
       } catch (e) {
         console.error('scene', sc.id, e);
         sc.status = 'fail';
@@ -320,7 +326,7 @@
 
   $('genBtn').onclick = async () => {
     $('sideErr').textContent = '';
-    if (!S.ai.hasKey || !S.ai.model) { openAi(); return; }
+    if (!S.ai.hasKey) { openAi(); return; }
     if (!S.styleId) { openGallery(null); return; }
     if (S.voice === 'text') {
       const list = scenesFromText();
@@ -392,7 +398,7 @@
       el.onclick = (e) => {
         const act = e.target.closest('[data-act]')?.dataset.act;
         if (e.target.closest('.idea input')) return;
-        if (act === 'regen') { e.stopPropagation(); if (!S.ai.hasKey || !S.ai.model) return openAi(); if (!sc.style) sc.style = S.styleId; return generateScene(sc); }
+        if (act === 'regen') { e.stopPropagation(); if (!S.ai.hasKey) return openAi(); if (!sc.style) sc.style = S.styleId; return generateScene(sc); }
         if (act === 'idea') { e.stopPropagation(); el.classList.toggle('show-idea'); el.querySelector('.idea input').focus(); return; }
         if (act === 'idea-go') { e.stopPropagation(); sc.idea = el.querySelector('.idea input').value.trim(); if (!sc.style) sc.style = S.styleId; return generateScene(sc); }
         if (act === 'style') { e.stopPropagation(); return openGallery(sc.id); }

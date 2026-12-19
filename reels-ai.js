@@ -119,6 +119,32 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     throw new Error('E_BAD_PROVIDER');
   }
 
+  // Picks a working model automatically so the user only has to paste a key.
+  function flashScore(id) {
+    const v = parseFloat((id.match(/gemini-(\d+(?:\.\d+)?)/) || [])[1] || '0');
+    let s = v * 10;
+    if (/flash/i.test(id)) s += 5;
+    if (/lite/i.test(id)) s -= 3;
+    if (/pro/i.test(id)) s -= 50; // Pro has no free tier
+    if (/preview|exp/i.test(id)) s -= 1;
+    return s;
+  }
+  async function autoModel(provider, key) {
+    const list = await listModels(provider, key);
+    if (!list.length) throw new Error('E_NO_MODEL');
+    if (provider === 'gemini') return list.slice().sort((a, b) => flashScore(b.id) - flashScore(a.id))[0].id;
+    return list[0].id;
+  }
+
+  ipcMain.handle('reels-ai-auto', async () => {
+    const s = read();
+    const key = getKey();
+    if (!key) throw new Error('E_NO_KEY');
+    s.model = await autoModel(s.provider || 'gemini', key);
+    write(s);
+    return s.model;
+  });
+
   ipcMain.handle('reels-ai-models', async (_e, o = {}) => {
     const s = read();
     const provider = o.provider || s.provider || 'gemini';
@@ -141,8 +167,7 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     const s = read();
     const key = getKey();
     if (!key) throw new Error('E_NO_KEY');
-    if (!s.model) throw new Error('E_NO_MODEL');
-    if (NOT_TEXT.test(s.model)) throw new Error('E_TEXT_MODEL');
+    if (!s.model || NOT_TEXT.test(s.model)) { s.model = await autoModel(s.provider || 'gemini', key); write(s); }
     const r = recipe(o.styleId);
     const user = SYSTEM.userPrompt({ recipe: r, ...o });
     const text = await complete(s.provider || 'gemini', key, s.model, SYSTEM.system, user);
