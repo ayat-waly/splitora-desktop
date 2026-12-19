@@ -66,7 +66,14 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     } finally { clearTimeout(timer); }
   }
 
+  // Only models that write text/code. Speech, image, video, embedding and realtime models cannot write a scene.
+  const NOT_TEXT = /(tts|audio|speech|transcribe|whisper|image|imagen|veo|video|embed|embedding|aqa|live|realtime|moderation|dall|sora|search|learnlm|robotics|computer-use|native-audio)/i;
+  const rank = (id) => (/pro|opus|sonnet|gpt-5|gpt-4\.1|o3|o4/i.test(id) ? 0 : /flash|mini|haiku/i.test(id) ? 1 : 2);
   async function listModels(provider, key) {
+    const all = await listModelsRaw(provider, key);
+    return all.filter((m) => !NOT_TEXT.test(m.id)).sort((a, b) => rank(a.id) - rank(b.id) || b.id.localeCompare(a.id));
+  }
+  async function listModelsRaw(provider, key) {
     if (provider === 'gemini') {
       const j = await http('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200', { headers: { 'x-goog-api-key': key } });
       return (j.models || []).filter(m => (m.supportedGenerationMethods || []).includes('generateContent'))
@@ -135,6 +142,7 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     const key = getKey();
     if (!key) throw new Error('E_NO_KEY');
     if (!s.model) throw new Error('E_NO_MODEL');
+    if (NOT_TEXT.test(s.model)) throw new Error('E_TEXT_MODEL');
     const r = recipe(o.styleId);
     const user = SYSTEM.userPrompt({ recipe: r, ...o });
     const text = await complete(s.provider || 'gemini', key, s.model, SYSTEM.system, user);

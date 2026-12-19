@@ -34,6 +34,7 @@
   const ERR = {
     E_NO_KEY: 'اضبطي مفتاح الذكاء الاصطناعي الأول (الزرار اللي فوق).',
     E_NO_MODEL: 'اختاري موديل من إعدادات الذكاء الاصطناعي.',
+    E_TEXT_MODEL: 'الموديل المختار مش بيكتب نص (زي موديلات الصوت أو الصور). افتحي الإعدادات واختاري موديل نصي زي Pro أو Flash.',
     E_NETWORK: 'مفيش اتصال بالإنترنت أو الشركة مش بترد.',
     E_TIMEOUT: 'الشركة اتأخرت في الرد. جربي تاني أو موديل أسرع.',
     E_NO_CODE: 'الموديل ما رجعش كود مشهد صالح.',
@@ -55,7 +56,7 @@
       if (st === 404) return 'الموديل ده مش متاح لحسابك. اختاري موديل تاني.';
       return `الشركة رجّعت خطأ ${st}: ${pm[2].slice(0, 160)}`;
     }
-    return m.slice(0, 300);
+    return m.slice(0, 300) || 'حصل خطأ غير معروف. جربي تاني أو موديل تاني.';
   }
 
   // ---------------- AI settings ----------------
@@ -118,7 +119,7 @@
       if (!cur) { cur = { start: c.start, end: c.end, text: c.text }; continue; }
       const len = cur.end - cur.start;
       const ended = /[.!?؟…،,]$/.test(cur.text.trim());
-      if ((ended && len >= 2.5) || len >= 7 || cur.text.length > 110) { out.push(cur); cur = { start: c.start, end: c.end, text: c.text }; }
+      if ((ended && len >= 2.5) || len >= 5 || cur.text.length > 80) { out.push(cur); cur = { start: c.start, end: c.end, text: c.text }; }
       else { cur.end = c.end; cur.text += ' ' + c.text; }
     }
     if (cur) out.push(cur);
@@ -287,6 +288,7 @@
         const r = await api.reelsAiScene(attempt === 0 ? base : { ...base, fix: { code, error: lastErr } });
         code = r.code;
       } catch (e) {
+        console.error('scene', sc.id, e);
         sc.status = 'fail';
         sc.error = errText(e);
         renderScene(sc);
