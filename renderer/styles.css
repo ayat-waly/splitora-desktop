@@ -675,3 +675,6 @@ body:has(.results.show) .import-stage{display:none}
   .workspace{padding:var(--sp-4) var(--sp-3)}
   .media-surface{min-height:300px}.media-surface video{height:42vh}.player-hint{display:none}.player-toolbar{grid-template-columns:1fr auto}
 }
+
+/* entry to the Reels studio */
+.reels-entry{text-decoration:none;display:inline-flex;align-items:center;gap:4px}

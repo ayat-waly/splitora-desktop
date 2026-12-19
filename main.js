@@ -1,5 +1,5 @@
 /* Splitora Desktop — main process */
-const { app, BrowserWindow, ipcMain, dialog, shell } = require('electron');
+const { app, BrowserWindow, ipcMain, dialog, shell, safeStorage } = require('electron');
 const { spawn } = require('child_process');
 const path = require('path');
 const fs = require('fs');
@@ -187,6 +187,15 @@ function captionForceStyle(styleKey, aspectRatio=16/9) {
   const fontSize=(11*Math.min(1,Math.max(0.25,aspectRatio))).toFixed(2);
   return `${base},FontSize=${fontSize},MarginV=18,MarginL=28,MarginR=28,WrapStyle=0,ScaledBorderAndShadow=1`;
 }
+
+/* ---------- Reels studio (AI scenes + export) ---------- */
+require('./reels-ai')({ app, ipcMain, safeStorage });
+require('./reels-export')({ app, ipcMain, getWindow: () => win, FFMPEG, license, unpacked });
+ipcMain.handle('reels-style-index', () => JSON.parse(fs.readFileSync(path.join(__dirname, 'renderer', 'reels', 'styles', 'index.json'), 'utf8')));
+// only the provider pages that explain where to get an API key
+const REELS_LINKS = ['https://aistudio.google.com/apikey', 'https://platform.openai.com/api-keys', 'https://console.anthropic.com/settings/keys', 'https://openrouter.ai/keys'];
+ipcMain.handle('open-external', (_e, url) => { if (REELS_LINKS.includes(url)) shell.openExternal(url); return REELS_LINKS.includes(url); });
+ipcMain.handle('reels-show-file', (_e, f) => { if (typeof f === 'string' && f.includes('Splitora Reels')) shell.showItemInFolder(f); });
 
 /* ---------- license ---------- */
 ipcMain.handle('license-status', () => license.getStatus());

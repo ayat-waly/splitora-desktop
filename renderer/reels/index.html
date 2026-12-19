@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: file:; media-src 'self' file: blob:; font-src 'self'; frame-src 'self'; script-src 'self'">
+<title>Splitora — صانع الريلز</title>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="reels.css">
+<script src="theme.js"></script>
+</head>
+<body class="reels">
+<div class="rs-shell">
+
+  <header class="rs-top">
+    <a class="rs-back" href="../index.html" title="رجوع لتقسيم الفيديو">
+      <svg class="icon" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+      <span>Splitora</span>
+    </a>
+    <div class="rs-brand">
+      <img src="../logo.webp" alt="">
+      <b>صانع الريلز</b>
+      <span class="rs-badge">تجريبي</span>
+    </div>
+    <div class="rs-top-spacer"></div>
+    <button class="rs-ai-chip" id="aiChip" type="button">
+      <span class="dot"></span><span id="aiChipText">اضبطي مفتاح الذكاء الاصطناعي</span>
+    </button>
+    <button class="rs-primary" id="exportBtn" type="button" disabled>
+      <svg class="icon" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+      <span>تصدير الفيديو</span>
+    </button>
+  </header>
+
+  <main class="rs-main">
+
+    <!-- ===== setup column ===== -->
+    <aside class="rs-side">
+      <section class="rs-step" id="stepVoice">
+        <div class="rs-step-h"><span class="rs-num">1</span><h3>الكلام</h3></div>
+        <div class="rs-seg">
+          <button class="on" data-voice="audio" type="button">من ملف صوتي</button>
+          <button data-voice="text" type="button">كتابة الجمل</button>
+        </div>
+        <div id="voiceAudio">
+          <button class="rs-drop" id="pickAudio" type="button">
+            <svg class="icon-lg" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+            <b id="audioName">اختاري ملف صوت أو فيديو</b>
+            <span>هيتفرّغ الكلام على جهازك ويتقسّم جمل بتوقيتها</span>
+          </button>
+          <div class="rs-row">
+            <label>اللغة</label>
+            <select id="whLang"><option value="ar">العربية</option><option value="auto">اكتشاف تلقائي</option><option value="en">English</option></select>
+            <label>الدقة</label>
+            <select id="whModel"><option value="base">متوازن 142MB</option><option value="small">أدق 466MB</option><option value="tiny">سريع 75MB</option></select>
+          </div>
+          <div class="rs-progress" id="whProg" hidden><div class="bar"><i></i></div><span></span></div>
+        </div>
+        <div id="voiceText" hidden>
+          <textarea id="lines" rows="6" placeholder="كل سطر = مشهد واحد&#10;مثال:&#10;كل يوم بنصحى على نفس الروتين&#10;لكن خطوة صغيرة ممكن تغيّر كل حاجة"></textarea>
+          <p class="rs-hint">مدة كل مشهد بتتحسب من عدد الكلمات.</p>
+        </div>
+      </section>
+
+      <section class="rs-step">
+        <div class="rs-step-h"><span class="rs-num">2</span><h3>الستايل</h3><span class="rs-count" id="styleCount"></span></div>
+        <button class="rs-style-pick" id="stylePick" type="button">
+          <img id="styleThumb" alt="">
+          <span><b id="styleName">اختاري ستايل</b><small id="styleCat">من أكثر من 800 ستايل</small></span>
+          <svg class="icon" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg>
+        </button>
+      </section>
+
+      <section class="rs-step">
+        <div class="rs-step-h"><span class="rs-num">3</span><h3>المقاس</h3></div>
+        <div class="rs-seg">
+          <button class="on" data-aspect="9:16" type="button">طولي 9:16</button>
+          <button data-aspect="16:9" type="button">عرضي 16:9</button>
+        </div>
+      </section>
+
+      <button class="rs-generate" id="genBtn" type="button">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2"/></svg>
+        <span>ولّدي المشاهد</span>
+      </button>
+      <p class="rs-err" id="sideErr" role="alert"></p>
+    </aside>
+
+    <!-- ===== preview ===== -->
+    <section class="rs-stage">
+      <div class="rs-canvas-wrap" id="canvasWrap">
+        <canvas id="preview" width="1080" height="1920"></canvas>
+        <div class="rs-empty" id="emptyState">
+          <b>المعاينة هتظهر هنا</b>
+          <span>اختاري الكلام والستايل، وبعدين «ولّدي المشاهد»</span>
+        </div>
+      </div>
+      <div class="rs-transport">
+        <button class="rs-play" id="playBtn" type="button" title="تشغيل"><svg class="icon" viewBox="0 0 24 24"><path d="m9 6 9 6-9 6V6Z"/></svg></button>
+        <span class="tnum" id="timeLbl">0:00.0 / 0:00.0</span>
+        <input type="range" id="scrub" min="0" max="1000" value="0">
+        <label class="rs-check"><input type="checkbox" id="capToggle" checked> الكلام على الشاشة</label>
+      </div>
+      <audio id="audio" preload="auto"></audio>
+    </section>
+
+    <!-- ===== scenes ===== -->
+    <section class="rs-scenes">
+      <div class="rs-scenes-h"><h3>المشاهد</h3><span id="scenesSummary"></span></div>
+      <div id="sceneList" class="rs-scene-list"><p class="rs-hint">لسه مفيش مشاهد.</p></div>
+    </section>
+  </main>
+</div>
+
+<!-- ===== AI settings ===== -->
+<div class="rs-modal" id="aiModal" hidden>
+  <div class="rs-dialog">
+    <div class="rs-dialog-h"><h3>مفتاح الذكاء الاصطناعي</h3><button class="rs-x" data-close type="button">✕</button></div>
+    <p class="rs-hint">المفتاح بتاعك، والاستهلاك على حسابك عند الشركة اللي تختاريها. بيتحفظ متشفّر على الجهاز ده بس، وبيتبعت للشركة دي بس.</p>
+    <label class="rs-label">الشركة</label>
+    <select id="aiProvider"></select>
+    <label class="rs-label">المفتاح <a href="#" id="getKeyLink">منين أجيبه؟</a></label>
+    <input type="password" id="aiKey" placeholder="الصقي المفتاح هنا" autocomplete="off" spellcheck="false" dir="ltr">
+    <p class="rs-hint" id="keyState"></p>
+    <label class="rs-label">الموديل</label>
+    <div class="rs-row"><select id="aiModel"><option value="">— اضغطي «جلب الموديلات» —</option></select><button class="rs-btn" id="loadModels" type="button">جلب الموديلات</button></div>
+    <p class="rs-hint">كل ما الموديل أقوى، المشاهد بتطلع أحسن وأكثر تنوعًا.</p>
+    <p class="rs-err" id="aiErr" role="alert"></p>
+    <div class="rs-dialog-f"><button class="rs-btn ghost" id="clearKey" type="button">مسح المفتاح</button><button class="rs-primary" id="saveAi" type="button">حفظ</button></div>
+  </div>
+</div>
+
+<!-- ===== style gallery ===== -->
+<div class="rs-modal" id="galleryModal" hidden>
+  <div class="rs-dialog wide">
+    <div class="rs-dialog-h">
+      <h3>اختاري الستايل</h3>
+      <input type="search" id="gSearch" placeholder="ابحثي: مطر ليلي، فرعوني، neon، watercolor…">
+      <button class="rs-x" data-close type="button">✕</button>
+    </div>
+    <div class="rs-chips" id="gCats"></div>
+    <div class="rs-gallery" id="gGrid"></div>
+    <p class="rs-hint rs-credit">الستايلات من ثلاث مشاريع مفتوحة المصدر برخصة MIT: cpp-3d-styles وexplainer-video وhuashu-art-motion.</p>
+  </div>
+</div>
+
+<!-- ===== export ===== -->
+<div class="rs-modal" id="exportModal" hidden>
+  <div class="rs-dialog">
+    <div class="rs-dialog-h"><h3 id="exTitle">جاري التصدير…</h3></div>
+    <div class="rs-progress"><div class="bar"><i id="exBar"></i></div><span id="exPct" class="tnum">0%</span></div>
+    <p class="rs-hint" id="exNote"></p>
+    <div class="rs-dialog-f"><button class="rs-btn ghost" id="exCancel" type="button">إلغاء</button><button class="rs-primary" id="exShow" type="button" hidden>عرض في المجلد</button></div>
+  </div>
+</div>
+
+<iframe id="sandbox" sandbox="allow-scripts" src="sandbox.html" title="scene sandbox" hidden></iframe>
+<script src="sandbox-host.js"></script>
+<script src="reels.js"></script>
+</body>
+</html>

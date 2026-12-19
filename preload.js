@@ -42,6 +42,19 @@ contextBridge.exposeInMainWorld('splitora', {
   cancelWhisperModelDownload: () => ipcRenderer.invoke('cancel-whisper-model-download'),
   whisperTranscribe: (input, model, language) => ipcRenderer.invoke('whisper-transcribe', { input, model, language }),
   cancelWhisper: () => ipcRenderer.invoke('cancel-whisper'),
+  // Reels studio
+  reelsAiGet: () => ipcRenderer.invoke('reels-ai-get'),
+  reelsAiSet: (o) => ipcRenderer.invoke('reels-ai-set', o),
+  reelsAiModels: (o) => ipcRenderer.invoke('reels-ai-models', o),
+  reelsAiScene: (o) => ipcRenderer.invoke('reels-ai-scene', o),
+  reelsStyleIndex: () => ipcRenderer.invoke('reels-style-index'),
+  reelsStyleRecipe: (id) => ipcRenderer.invoke('reels-style-recipe', id),
+  reelsExportBegin: (o) => ipcRenderer.invoke('reels-export-begin', o),
+  reelsExportFrame: (buf) => ipcRenderer.invoke('reels-export-frame', buf),
+  reelsExportEnd: () => ipcRenderer.invoke('reels-export-end'),
+  reelsExportCancel: () => ipcRenderer.invoke('reels-export-cancel'),
+  reelsShowFile: (f) => ipcRenderer.invoke('reels-show-file', f),
+  openExternal: (url) => ipcRenderer.invoke('open-external', url),
   onWhisperModelProgress: (cb) => {
     ipcRenderer.removeAllListeners('whisper-model-progress');
     ipcRenderer.on('whisper-model-progress', (_e, ratio) => cb(ratio));
