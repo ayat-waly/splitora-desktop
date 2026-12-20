@@ -99,7 +99,7 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
 
   const isFree = (m) => /:free$/.test(m.id) || (m.pricing && +m.pricing.prompt === 0 && +m.pricing.completion === 0);
   // Free OpenRouter models, strongest coders first. Unknown free models come after these.
-  const OR_PREF = [/glm-5|glm-latest/i, /nemotron-3-ultra/i, /intellect/i, /gemma-4-31b/i, /nemotron-3\.5-super/i, /gemma-4/i, /qwen.*coder/i, /deepseek/i];
+  const OR_PREF = [/glm-5|glm-latest/i, /nemotron-3\.5-super/i, /intellect/i, /gemma-4-31b/i, /nemotron-3-ultra/i, /gemma-4/i, /qwen.*coder/i, /deepseek/i];
   const OR_BAD = /(toolcall|1\.7b|nano|lightning|lyria|^openrouter\/free$)/i;
   function orScore(id) { const i = OR_PREF.findIndex(r => r.test(id)); return i < 0 ? OR_PREF.length : i; }
 
@@ -190,14 +190,21 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     const r = recipe(o.styleId);
     const user = SYSTEM.userPrompt({ recipe: r, ...o });
     let text;
-    try { text = await complete(s.provider || 'gemini', key, s.model, SYSTEM.system, user); }
+    const provider = s.provider || 'gemini';
+    try { text = await complete(provider, key, s.model, SYSTEM.system, user); }
     catch (e) {
-      // OpenRouter: no credit for a paid model -> move to the best free model and try once more
-      if (s.provider !== 'openrouter' || e.status !== 402) throw e;
-      const free = await autoModel('openrouter', key);
-      if (free === s.model) throw e;
-      s.model = free; write(s);
-      text = await complete('openrouter', key, s.model, SYSTEM.system, user);
+      // OpenRouter: free models are often busy (429) and paid ones need credit (402).
+      // Walk through the free models until one answers, then remember it.
+      if (provider !== 'openrouter' || ![400, 402, 404, 429, 500, 502, 503].includes(e.status)) throw e;
+      const list = await listModels('openrouter', key);
+      const free = list.filter(m => m.free && !OR_BAD.test(m.id)).sort((a, b) => orScore(a.id) - orScore(b.id)).map(m => m.id);
+      const tries = [...new Set([...free, 'openrouter/free'])].filter(id => id !== s.model).slice(0, 7);
+      let last = e;
+      for (const id of tries) {
+        try { text = await complete('openrouter', key, id, SYSTEM.system, user); if (!text.trim()) throw new Error('E_EMPTY'); s.model = id; write(s); break; }
+        catch (err) { last = err; }
+      }
+      if (!text) throw last;
     }
     const code = SYSTEM.extractCode(text);
     if (!code) throw new Error('E_NO_CODE');
