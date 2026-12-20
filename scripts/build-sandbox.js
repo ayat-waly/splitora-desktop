@@ -18,6 +18,7 @@ function start() {
 }
 window.addEventListener('message', (e) => {
   if (e.source !== parent) return;
+  if (e.data && e.data.type === 'ping') { parent.postMessage({ type: 'ready' }, '*'); return; }
   if (e.data && e.data.type === 'reset') { start(); parent.postMessage({ type: 'reset-done' }, '*'); return; }
   w.postMessage(e.data);
 });

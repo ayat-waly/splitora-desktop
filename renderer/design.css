@@ -5,6 +5,11 @@
    No gradients, no glows. Loaded last by both windows.
    ============================================================ */
 @font-face { font-family: 'Cairo'; src: url('fonts/Cairo-Variable.ttf') format('truetype'); font-weight: 200 1000; font-display: block; }
+/* UI face: IBM Plex Sans Arabic — a tool face, calm and precise in both scripts (SIL OFL) */
+@font-face { font-family: 'IBM Plex Sans Arabic'; src: url('fonts/IBMPlexSansArabic-Regular.ttf'); font-weight: 400; font-display: block; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; src: url('fonts/IBMPlexSansArabic-Medium.ttf'); font-weight: 500; font-display: block; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; src: url('fonts/IBMPlexSansArabic-SemiBold.ttf'); font-weight: 600; font-display: block; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; src: url('fonts/IBMPlexSansArabic-Bold.ttf'); font-weight: 700 900; font-display: block; }
 
 :root, :root[data-theme=dark] {
   color-scheme: dark;
@@ -40,8 +45,8 @@
   --shadow-sm: none;
   --shadow-md: 0 8px 24px rgba(0, 0, 0, .4);
   --shadow-lg: 0 20px 50px rgba(0, 0, 0, .55);
-  --font-ui: 'Cairo', 'Segoe UI', system-ui, sans-serif;
-  --font-ar: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+  --font-ui: 'IBM Plex Sans Arabic', 'Segoe UI', system-ui, sans-serif;
+  --font-ar: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
   --r-sm: 4px; --r-md: 6px; --r-lg: 8px; --r-xl: 10px;
 }
 :root[data-theme=light] {
@@ -222,39 +227,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: non
 .audio-only .media-surface { background: var(--media) !important; }
 .audio-only .media-surface::before { color: var(--text-muted) !important; font-family: var(--font-ui) !important; font-weight: 600 !important; }
 
-/* ---------- reels studio on the same system ---------- */
-.reels .rs-side, .reels .rs-scenes { background: var(--panel) !important; border-color: var(--border) !important; padding: 16px !important; }
-.reels .rs-stage { background: var(--media) !important; }
-.reels .rs-num { background: transparent !important; color: var(--text-muted) !important; border: 1px solid var(--border-strong); width: 20px !important; height: 20px !important; font-size: 11px !important; font-weight: 700 !important; }
-.reels .rs-badge { background: transparent !important; border: 1px solid var(--border-strong) !important; color: var(--text-muted) !important; border-radius: 3px !important; font-weight: 600 !important; }
-.reels .rs-ai-chip { height: 30px; border-radius: var(--r-md) !important; border-color: var(--border) !important; background: transparent !important; color: var(--text-secondary); font-weight: 600 !important; font-size: 12px !important; }
-.reels .rs-ai-chip:hover { border-color: var(--border-strong) !important; color: var(--text); background: var(--elevated) !important; }
-.reels .rs-drop { border-radius: var(--r-lg) !important; border-width: 1px !important; background: var(--sunken) !important; border-color: var(--border-strong) !important; }
-.reels .rs-drop:hover { border-color: var(--accent) !important; color: var(--accent) !important; }
-.reels .rs-style-pick { border-radius: var(--r-lg) !important; background: var(--sunken) !important; border-color: var(--border) !important; }
-.reels .rs-style-pick:hover { border-color: var(--border-strong) !important; }
-.reels .rs-style-pick img { border-radius: var(--r-sm) !important; }
-.reels .rs-generate { height: 40px; padding: 0 !important; font-size: 14px !important; }
-.reels .rs-scene { background: var(--sunken); border-color: var(--border) !important; border-radius: var(--r-lg) !important; }
-.reels .rs-scene.active { border-color: var(--accent-soft-border) !important; box-shadow: none !important; background: var(--accent-soft); }
-.reels .rs-scene .thumb { border-radius: var(--r-sm) !important; }
-.reels .rs-scene .actions button { border-radius: var(--r-sm) !important; background: transparent !important; }
-.reels .rs-scene .status { border-radius: 3px !important; }
-.reels .rs-play { background: var(--text) !important; color: var(--bg) !important; box-shadow: none !important; width: 36px !important; height: 36px !important; }
-.reels .rs-play:hover { background: var(--accent) !important; color: var(--accent-ink) !important; }
-.reels .rs-play svg { stroke: currentColor; fill: currentColor; }
-.reels .rs-transport input[type=range] { accent-color: var(--accent) !important; }
-.reels .rs-canvas-wrap canvas { border-radius: var(--r-md) !important; box-shadow: none !important; outline: 1px solid var(--border); }
-.reels .rs-dialog { border: 1px solid var(--border); border-radius: var(--r-xl) !important; }
-.reels .rs-chips button { border-radius: var(--r-sm) !important; }
-.reels .rs-chips button.on { background: var(--elevated) !important; border-color: var(--border-strong) !important; color: var(--text) !important; }
-.reels .rs-card { border-radius: var(--r-lg) !important; background: var(--sunken) !important; }
-.reels .rs-card:hover { transform: none !important; box-shadow: none !important; border-color: var(--border-strong) !important; }
-.reels .rs-card.on { border-color: var(--accent) !important; box-shadow: inset 0 0 0 1px var(--accent) !important; }
-.reels .rs-progress .bar { border-radius: 2px !important; }
-.reels .rs-progress .bar i { background: var(--accent) !important; }
-.reels .rs-btn { border-radius: var(--r-md) !important; }
-.reels .rs-x { border-radius: var(--r-md) !important; background: transparent !important; border: 1px solid var(--border) !important; }
+/* reels studio styles live in reels/reels.css */
 
 /* ---------- calmer editor layout ---------- */
 /* one control deck under the video: time | transport | start/end marks */

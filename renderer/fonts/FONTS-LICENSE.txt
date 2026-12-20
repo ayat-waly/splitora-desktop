@@ -1,0 +1,4 @@
+Arabic caption fonts bundled with Splitora Reels.
+All are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org)
+and were taken from the Google Fonts repository (github.com/google/fonts, ofl/):
+IBM Plex Sans Arabic, Cairo, Tajawal, Almarai, Lalezar, Amiri, Rakkas, Aref Ruqaa, Reem Kufi, El Messiri, Changa.

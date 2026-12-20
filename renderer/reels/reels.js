@@ -22,7 +22,13 @@
     t: 0,
     selected: null,
     busy: false,
+    cap: loadCap(),
   };
+  function loadCap() {
+    try { return { style: 'karaoke', font: 'Cairo', size: 1, y: null, fill: '', accent: '', ...JSON.parse(localStorage.getItem('reels-cap') || '{}') }; }
+    catch { return { style: 'karaoke', font: 'Cairo', size: 1, y: null, fill: '', accent: '' }; }
+  }
+  function saveCap() { try { localStorage.setItem('reels-cap', JSON.stringify(S.cap)); } catch { /* ignore */ } }
   const dims = () => (S.aspect === '16:9' ? { W: 1920, H: 1080 } : { W: 1080, H: 1920 });
   const total = () => (S.scenes.length ? S.scenes[S.scenes.length - 1].end : 0);
   const fmt = (s) => { s = Math.max(0, s || 0); const m = Math.floor(s / 60); return `${m}:${(s - m * 60).toFixed(1).padStart(4, '0')}`; };
@@ -66,7 +72,8 @@
     S.ai = await api.reelsAiGet();
     const ok = S.ai.hasKey && S.ai.model;
     $('aiChip').classList.toggle('ok', !!ok);
-    $('aiChipText').textContent = ok ? `${S.ai.providers[S.ai.provider].label} · ${S.ai.model}` : S.ai.hasKey ? 'اختاري موديل' : 'اضبطي مفتاح الذكاء الاصطناعي';
+    $('aiChipText').textContent = ok ? `${S.ai.model}` : S.ai.hasKey ? 'اختاري موديل' : 'اضبطي مفتاح الذكاء الاصطناعي';
+    $('aiChip').title = ok ? `${S.ai.providers[S.ai.provider].label}: ${S.ai.model}` : 'إعدادات الذكاء الاصطناعي';
   }
   function openAi() {
     const sel = $('aiProvider');
@@ -90,7 +97,11 @@
       const list = await api.reelsAiModels({ provider: $('aiProvider').value, key: $('aiKey').value });
       if (!list.length) throw new Error('مفيش موديلات متاحة للمفتاح ده.');
       const cur = $('aiModel').value || S.ai.model;
-      $('aiModel').innerHTML = '<option value="">تلقائي (أفضل موديل مجاني)</option>' + list.map((m) => `<option value="${esc(m.id)}">${esc(m.label)}${m.label !== m.id ? ` — ${esc(m.id)}` : ''}</option>`).join('');
+      const opt = (m) => `<option value="${esc(m.id)}">${esc(m.label)}${m.label !== m.id ? ` — ${esc(m.id)}` : ''}${m.price ? ` · ≈ $${m.price < 0.01 ? m.price.toFixed(4) : m.price.toFixed(3)} للمشهد` : ''}</option>`;
+      const free = list.filter((m) => m.free), paid = list.filter((m) => !m.free).sort((a, b) => (a.price || 0) - (b.price || 0));
+      $('aiModel').innerHTML = '<option value="">تلقائي (أفضل موديل مجاني)</option>'
+        + (free.length ? `<optgroup label="مجاني (${free.length})">${free.map(opt).join('')}</optgroup>` : '')
+        + (paid.length ? `<optgroup label="${free.length ? 'بفلوس' : 'الموديلات'} (${paid.length})">${paid.map(opt).join('')}</optgroup>` : '');
       if (list.some((m) => m.id === cur)) $('aiModel').value = cur;
     } catch (e) { $('aiErr').textContent = errText(e); }
     finally { $('loadModels').disabled = false; }
@@ -208,7 +219,7 @@
   function setStyleCard() {
     const s = styleById(S.styleId);
     $('styleName').textContent = s ? styleName(s) : 'اختاري ستايل';
-    $('styleCat').textContent = s ? `${S.cats[s.cat] || ''}${s.mood ? ' · ' + s.mood : ''}` : `من أكثر من ${Math.floor(S.styles.length / 100) * 100} ستايل`;
+    $('styleCat').textContent = s ? `${S.cats[s.cat] || ''}${s.mood ? '، ' + s.mood : ''}` : `من أكتر من ${Math.floor(S.styles.length / 100) * 100} ستايل`;
     $('styleThumb').src = s && s.thumb ? 'styles/' + s.thumb : '';
   }
   function norm(x) { return String(x || '').toLowerCase().normalize('NFKD').replace(/[\u064B-\u065F]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه'); }
@@ -234,7 +245,7 @@
       const img = s.thumb
         ? `<img class="img" loading="lazy" decoding="async" alt="" src="styles/${s.thumb}">`
         : `<div class="img sw" style="background:linear-gradient(135deg,${(s.palette || [])[0] || '#334'},${(s.palette || [])[2] || '#778'})"></div>`;
-      return `<button class="rs-card ${s.id === current ? 'on' : ''}" data-id="${s.id}" type="button">${img}<div class="cap"><b>${esc(styleName(s))}</b><small>${esc(S.cats[s.cat] || '')}${s.mood ? ' · ' + esc(s.mood) : ''}</small></div></button>`;
+      return `<button class="rs-card ${s.id === current ? 'on' : ''}" data-id="${s.id}" type="button">${img}<div class="cap"><b>${esc(styleName(s))}</b><small>${esc(S.cats[s.cat] || '')}${s.mood ? '، ' + esc(s.mood) : ''}</small></div></button>`;
     });
     if (list.length > gLimit) cards.push(`<button class="rs-btn rs-more" id="gMore" type="button">عرض المزيد (${list.length - gLimit})</button>`);
     if (!list.length) cards.push('<p class="rs-hint">مفيش ستايل بالاسم ده. جربي كلمة تانية بالعربي أو بالإنجليزي.</p>');
@@ -290,6 +301,7 @@
     renderScene(sc);
     let code = '';
     let lastErr = '';
+    let motionChecked = false;
     for (let attempt = 0; attempt < 3; attempt++) {
       try {
         const r = await api.reelsAiScene(attempt === 0 ? base : { ...base, fix: { code, error: lastErr } });
@@ -306,6 +318,20 @@
       renderScene(sc);
       try {
         const res = await sandbox.load(sc.id, code, W, H, dur);
+        if (!motionChecked && attempt < 2) {
+          motionChecked = true;
+          const moved = await motionScore(sc.id, dur);
+          if (moved < 2.5) {
+            // almost a still picture: ask the model once for a livelier version
+            sc.note = 'المشهد شبه ثابت، بنطلب نسخة فيها حركة أكتر…';
+            renderScene(sc);
+            try {
+              const r2 = await api.reelsAiScene({ ...base, fix: { code, static: true } });
+              await sandbox.load(sc.id, r2.code, W, H, dur);
+              code = r2.code;
+            } catch { await sandbox.load(sc.id, code, W, H, dur); }
+          }
+        }
         sc.code = code;
         sc.status = 'ready';
         sc.perf = res.frameMs;
@@ -339,12 +365,26 @@
     $('genBtn').disabled = true;
     try {
       const queue = S.scenes.filter((sc) => sc.status !== 'ready');
-      const workers = Array.from({ length: Math.min(2, queue.length) }, async () => {
+      const workers = Array.from({ length: Math.min(6, queue.length) }, async () => {
         while (queue.length) await generateScene(queue.shift());
       });
       await Promise.all(workers);
     } finally { $('genBtn').disabled = false; }
   };
+
+  /** mean pixel change between the start and the end of a scene (0–255) */
+  async function motionScore(id, dur) {
+    try {
+      const c = document.createElement('canvas');
+      c.width = 36; c.height = 64;
+      const x = c.getContext('2d', { willReadFrequently: true });
+      const grab = async (t) => { const b = await sandbox.frameAt(id, t); x.drawImage(b, 0, 0, 36, 64); b.close(); return x.getImageData(0, 0, 36, 64).data; };
+      const a = await grab(dur * 0.1), m = await grab(dur * 0.5), z = await grab(dur * 0.9);
+      let d = 0;
+      for (let i = 0; i < a.length; i += 4) d += Math.abs(a[i] - z[i]) + Math.abs(a[i + 1] - z[i + 1]) + Math.abs(a[i + 2] - z[i + 2]) + Math.abs(a[i] - m[i]) + Math.abs(a[i + 1] - m[i + 1]) + Math.abs(a[i + 2] - m[i + 2]);
+      return d / ((a.length / 4) * 6);
+    } catch { return 99; }
+  }
 
   async function makeThumb(sc) {
     try {
@@ -359,29 +399,34 @@
   }
 
   // ---------------- scene list ----------------
+  const SCENE_COLORS = ['var(--sc-1)', 'var(--sc-2)', 'var(--sc-3)', 'var(--sc-4)'];
+  const colorOf = (i) => SCENE_COLORS[i % SCENE_COLORS.length];
   function sceneHtml(sc, i) {
     const s = styleById(sc.style || S.styleId);
-    const status = { idle: ['', 'لسه'], work: ['work', 'شغّال'], ready: ['ready', 'جاهز'], fail: ['fail', 'فشل'] }[sc.status];
-    return `<div class="rs-scene ${S.aspect === '16:9' ? 'wide' : ''} ${sc.id === S.selected ? 'active' : ''}" data-id="${sc.id}">
+    const status = { idle: ['', 'لسه'], work: ['work', 'بيتعمل'], ready: ['ready', 'جاهز'], fail: ['fail', 'فشل'] }[sc.status];
+    return `<div class="rs-scene ${S.aspect === '16:9' ? 'wide' : ''} ${sc.id === S.selected ? 'active' : ''}" data-id="${sc.id}" style="--c:${colorOf(i)}">
       <div class="thumb" style="${sc.thumb ? `background-image:url(${sc.thumb})` : ''}">${sc.status === 'work' ? '<div class="spin"></div>' : ''}</div>
       <div class="meta">
-        <div class="top"><b>${i + 1}</b><span class="tnum">${fmt(sc.start)} – ${fmt(sc.end)}</span><span class="status ${status[0]}">${status[1]}</span></div>
-        <div class="text">${esc(sc.text)}</div>
+        <div class="top"><b>مشهد ${i + 1}</b><span class="tnum">${fmt(sc.start)} – ${fmt(sc.end)}</span><span class="status ${status[0]}">${status[1]}</span></div>
+        <div class="text" title="دبل كليك للتعديل">${esc(sc.text)}</div>
         ${s ? `<span class="style-tag">${esc(styleName(s))}</span>` : ''}
         ${sc.status === 'work' && sc.note ? `<div class="rs-hint">${esc(sc.note)}</div>` : ''}
         ${sc.status === 'fail' ? `<div class="rs-scene-err">${esc(sc.error)}</div>` : ''}
         <div class="actions">
           <button data-act="regen" ${sc.status === 'work' ? 'disabled' : ''}>${sc.status === 'ready' ? 'إعادة توليد' : 'توليد'}</button>
           <button data-act="idea">فكرة بصرية</button>
-          <button data-act="style">ستايل مختلف</button>
+          <button data-act="style">ستايل تاني</button>
+          <button data-act="edit">تعديل الكلام</button>
+          <button data-act="del" class="del">حذف</button>
         </div>
-        <div class="idea"><input placeholder="مثال: بنت بتمشي في مطر وماسكة شمسية" value="${esc(sc.idea)}"><button data-act="idea-go">ولّدي</button></div>
+        <div class="idea"><input placeholder="مثال: بنت ماشية في المطر وماسكة شمسية" value="${esc(sc.idea)}"><button data-act="idea-go">ولّدي</button></div>
       </div></div>`;
   }
   function renderScenes() {
-    $('sceneList').innerHTML = S.scenes.length ? S.scenes.map(sceneHtml).join('') : '<p class="rs-hint">لسه مفيش مشاهد.</p>';
+    $('sceneList').innerHTML = S.scenes.length ? S.scenes.map(sceneHtml).join('') : '<p class="rs-hint">المشاهد هتظهر هنا بعد ما تختاري الكلام.</p>';
     bindScenes();
     summary();
+    renderTimeline();
     updateExportBtn();
     $('emptyState').hidden = S.scenes.length > 0;
   }
@@ -393,6 +438,7 @@
     if (keepIdea) $('sceneList').querySelector(`[data-id="${sc.id}"]`).classList.add('show-idea');
     bindScenes();
     summary();
+    renderTimeline();
   }
   function bindScenes() {
     $('sceneList').querySelectorAll('.rs-scene').forEach((el) => {
@@ -404,19 +450,37 @@
         if (act === 'idea') { e.stopPropagation(); el.classList.toggle('show-idea'); el.querySelector('.idea input').focus(); return; }
         if (act === 'idea-go') { e.stopPropagation(); sc.idea = el.querySelector('.idea input').value.trim(); if (!sc.style) sc.style = S.styleId; return generateScene(sc); }
         if (act === 'style') { e.stopPropagation(); return openGallery(sc.id); }
-        S.selected = sc.id;
+        if (act === 'del') { e.stopPropagation(); return deleteScene(sc); }
+        if (act === 'edit') { e.stopPropagation(); return editSceneText(sc); }
+        if (e.target.closest('.text[contenteditable=true]')) return;
+        if (S.selected !== sc.id) { S.selected = sc.id; renderScenes(); }
         seek(sc.start + 0.01);
-        $('sceneList').querySelectorAll('.rs-scene').forEach((x) => x.classList.toggle('active', x === el));
       };
+      el.querySelector('.text').ondblclick = (e) => { e.stopPropagation(); editSceneText(sc); };
       const inp = el.querySelector('.idea input');
       inp.onkeydown = (e) => { if (e.key === 'Enter') { sc.idea = inp.value.trim(); if (!sc.style) sc.style = S.styleId; generateScene(sc); } };
     });
   }
   function summary() {
     const ready = S.scenes.filter((s) => s.status === 'ready').length;
-    $('scenesSummary').textContent = S.scenes.length ? `${ready} من ${S.scenes.length} جاهز · ${fmt(total())}` : '';
+    $('scenesSummary').textContent = S.scenes.length ? `${ready} من ${S.scenes.length} جاهز، المدة ${fmt(total())}` : '';
   }
-  function updateExportBtn() { $('exportBtn').disabled = !S.scenes.length || !S.scenes.some((s) => s.status === 'ready'); }
+  function updateExportBtn() {
+    $('exportBtn').disabled = !S.scenes.length || !S.scenes.some((s) => s.status === 'ready');
+    $('addScene').disabled = !S.scenes.length;
+  }
+
+  // ---------------- timeline ----------------
+  function renderTimeline() {
+    const T = total();
+    $('tracks').innerHTML = T ? S.scenes.map((sc, i) => `<div class="rs-clip ${sc.status} ${sc.id === S.selected ? 'sel' : ''}" style="--c:${colorOf(i)};width:${((sc.end - sc.start) / T) * 100}%;${sc.thumb ? `background-image:url(${sc.thumb})` : ''}"><b>${i + 1}</b></div>`).join('') : '';
+    movePlayhead();
+  }
+  function movePlayhead() {
+    const T = total();
+    $('playhead').style.left = T ? `${(S.t / T) * 100}%` : '0';
+    $('playhead').hidden = !T;
+  }
 
   // ---------------- compositing ----------------
   function placeholder(ctx, W, H, sc) {
@@ -428,41 +492,12 @@
     ctx.fillStyle = g;
     ctx.fillRect(0, 0, W, H);
   }
-  function wrapLines(ctx, text, maxW) {
-    const words = text.split(/\s+/);
-    const lines = [];
-    let line = '';
-    for (const w of words) {
-      const test = line ? line + ' ' + w : w;
-      if (ctx.measureText(test).width > maxW && line) { lines.push(line); line = w; } else line = test;
-    }
-    if (line) lines.push(line);
-    return lines;
-  }
+  let capBox = null; // where the caption was last drawn on the preview (canvas px)
+  function cueAt(t) { return S.cues.find((c) => t >= c.start && t < c.end); }
   function drawCaption(ctx, W, H, t) {
-    if (!$('capToggle').checked) return;
-    const cue = S.cues.find((c) => t >= c.start && t < c.end);
-    if (!cue) return;
-    const size = Math.round(Math.min(W, H) * (W > H ? 0.05 : 0.058));
-    ctx.save();
-    ctx.direction = 'rtl';
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'middle';
-    ctx.font = `800 ${size}px Cairo, sans-serif`;
-    let lines = wrapLines(ctx, cue.text, W * 0.84);
-    if (lines.length > 3) lines = lines.slice(0, 3);
-    const lh = size * 1.35;
-    const y0 = H * (W > H ? 0.86 : 0.82) - ((lines.length - 1) * lh) / 2;
-    ctx.lineJoin = 'round';
-    lines.forEach((ln, i) => {
-      const y = y0 + i * lh;
-      ctx.lineWidth = size * 0.2;
-      ctx.strokeStyle = 'rgba(0,0,0,0.85)';
-      ctx.strokeText(ln, W / 2, y);
-      ctx.fillStyle = '#ffffff';
-      ctx.fillText(ln, W / 2, y);
-    });
-    ctx.restore();
+    if (!$('capToggle').checked) return null;
+    if (editCue) return capBox; // the text box sits on top while editing
+    return window.ReelCaptions.draw(ctx, W, H, t, cueAt(t), S.cap);
   }
   async function sceneFrame(sc, lt) {
     if (sc.status !== 'ready') return null;
@@ -478,11 +513,22 @@
     const lt = t - sc.start;
     const prev = S.scenes[i - 1];
     const [cur, old] = await Promise.all([sceneFrame(sc, lt), prev && lt < FADE ? sceneFrame(prev, prev.end - prev.start) : null]);
-    if (old) { ctx.drawImage(old, 0, 0, W, H); old.close(); }
+    if (old) { camera(ctx, W, H, old, i - 1, 1); old.close(); }
     ctx.globalAlpha = old ? Math.min(1, lt / FADE) : 1;
-    if (cur) { ctx.drawImage(cur, 0, 0, W, H); cur.close(); } else placeholder(ctx, W, H, sc);
+    if (cur) { camera(ctx, W, H, cur, i, lt / Math.max(0.5, sc.end - sc.start)); cur.close(); } else placeholder(ctx, W, H, sc);
     ctx.globalAlpha = 1;
-    drawCaption(ctx, W, H, t);
+    return drawCaption(ctx, W, H, t);
+  }
+  // a gentle Ken Burns move on every scene, so even a calm scene never looks frozen
+  function camera(ctx, W, H, img, idx, p) {
+    p = Math.max(0, Math.min(1, p));
+    const e = p * p * (3 - 2 * p);
+    const zoomIn = idx % 2 === 0;
+    const z = zoomIn ? 1.02 + 0.08 * e : 1.10 - 0.08 * e;
+    const dir = [[1, 0], [-1, 0], [0, 1], [0, -1]][idx % 4];
+    const dx = dir[0] * W * 0.025 * (e - 0.5), dy = dir[1] * H * 0.02 * (e - 0.5);
+    const w = W * z, h = H * z;
+    ctx.drawImage(img, (W - w) / 2 + dx, (H - h) / 2 + dy, w, h);
   }
 
   // keep the preview canvas inside the stage at the right aspect ratio
@@ -495,8 +541,215 @@
   }
   new ResizeObserver(fitCanvas).observe($('canvasWrap'));
 
+
+  // ---------------- captions panel ----------------
+  function renderCapPanel() {
+    const C = window.ReelCaptions;
+    $('capStyles').innerHTML = C.STYLES.map((st) => {
+      const f = C.FONTS.find((x) => x.id === st.font) || C.FONTS[0];
+      const look = `font-family:'${f.id}';font-weight:${f.weight};color:${st.fill};${st.box ? `background:${st.box};` : ''}${st.glow ? `text-shadow:0 0 8px ${st.glow};` : st.stroke ? 'text-shadow:0 0 2px #000,0 0 2px #000,0 0 2px #000;' : ''}`;
+      return `<button type="button" data-cap="${st.id}" class="${st.id === S.cap.style ? 'on' : ''}" style="${look}" title="${esc(st.label)}">${esc(st.label)}</button>`;
+    }).join('');
+    $('capStyles').querySelectorAll('button').forEach((b) => (b.onclick = () => {
+      const st = C.STYLES.find((x) => x.id === b.dataset.cap);
+      S.cap.style = st.id;
+      S.cap.font = st.font;
+      S.cap.fill = '';
+      S.cap.accent = '';
+      saveCap();
+      renderCapPanel();
+      drawNow();
+    }));
+    $('capFont').innerHTML = C.FONTS.map((f) => `<option value="${esc(f.id)}" style="font-family:'${f.id}'">${esc(f.label)}</option>`).join('');
+    $('capFont').value = S.cap.font;
+    $('capSize').value = Math.round((S.cap.size || 1) * 100);
+    const st = C.STYLES.find((x) => x.id === S.cap.style) || C.STYLES[0];
+    $('capFill').value = S.cap.fill || st.fill;
+    $('capAccent').value = S.cap.accent || st.accent;
+  }
+  $('capFont').onchange = () => { S.cap.font = $('capFont').value; saveCap(); drawNow(); };
+  $('capSize').oninput = () => { S.cap.size = +$('capSize').value / 100; saveCap(); drawNow(); };
+  $('capFill').oninput = () => { S.cap.fill = $('capFill').value; saveCap(); drawNow(); };
+  $('capAccent').oninput = () => { S.cap.accent = $('capAccent').value; saveCap(); drawNow(); };
+
+  // ---------------- edit the caption right on the preview ----------------
+  const cv = $('preview');
+  function toCanvas(e) {
+    const r = cv.getBoundingClientRect();
+    return { x: (e.clientX - r.left) * (cv.width / r.width), y: (e.clientY - r.top) * (cv.height / r.height), r };
+  }
+  const inCap = (p) => capBox && p.x >= capBox.x && p.x <= capBox.x + capBox.w && p.y >= capBox.y && p.y <= capBox.y + capBox.h;
+  let drag = null;
+  cv.addEventListener('mousemove', (e) => {
+    const p = toCanvas(e);
+    if (drag) {
+      const dy = p.y - drag.y0;
+      if (Math.abs(dy) > 4) drag.moved = true;
+      if (drag.moved) { S.cap.y = Math.max(0.08, Math.min(0.95, drag.cap0 + dy / cv.height)); drawNow(); }
+      return;
+    }
+    cv.classList.toggle('cap-hover', inCap(p));
+  });
+  cv.addEventListener('mousedown', (e) => {
+    const p = toCanvas(e);
+    if (!inCap(p)) return;
+    e.preventDefault();
+    const { H } = dims();
+    drag = { y0: p.y, cap0: S.cap.y ?? (capBox.y + capBox.h / 2) / H, moved: false };
+  });
+  window.addEventListener('mouseup', (e) => {
+    if (!drag) return;
+    const d = drag;
+    drag = null;
+    if (d.moved) { saveCap(); return; }
+    openCapEdit();
+  });
+  cv.addEventListener('wheel', (e) => {
+    if (!inCap(toCanvas(e))) return;
+    e.preventDefault();
+    S.cap.size = Math.max(0.6, Math.min(1.8, (S.cap.size || 1) * (e.deltaY < 0 ? 1.06 : 0.94)));
+    $('capSize').value = Math.round(S.cap.size * 100);
+    saveCap();
+    drawNow();
+  }, { passive: false });
+
+  let editCue = null;
+  function openCapEdit() {
+    const cue = cueAt(S.t);
+    if (!cue || !capBox) return;
+    stop();
+    editCue = cue;
+    const r = cv.getBoundingClientRect();
+    const wr = $('canvasWrap').getBoundingClientRect();
+    const k = r.width / cv.width;
+    const ta = $('capEdit');
+    ta.value = cue.text;
+    ta.style.left = r.left - wr.left + capBox.x * k + 'px';
+    ta.style.top = r.top - wr.top + capBox.y * k + 'px';
+    ta.style.width = Math.max(160, capBox.w * k) + 'px';
+    ta.style.height = Math.max(44, capBox.h * k) + 'px';
+    const { W, H } = dims();
+    ta.style.fontSize = Math.max(13, Math.round(Math.min(W, H) * 0.058 * (S.cap.size || 1) * k * 0.9)) + 'px';
+    ta.style.fontFamily = `'${S.cap.font}', Cairo, sans-serif`;
+    ta.hidden = false;
+    ta.focus();
+    ta.select();
+  }
+  function closeCapEdit(save) {
+    const ta = $('capEdit');
+    if (ta.hidden) return;
+    if (save && editCue) {
+      const v = ta.value.replace(/\s+/g, ' ').trim();
+      if (v) {
+        editCue.text = v;
+        // in typed mode the caption and the scene line are the same text
+        const sc = S.scenes.find((x) => Math.abs(x.start - editCue.start) < 0.01 && Math.abs(x.end - editCue.end) < 0.01);
+        if (sc && S.voice === 'text') { sc.text = v; renderScene(sc); }
+      }
+    }
+    ta.hidden = true;
+    editCue = null;
+    drawNow();
+  }
+  $('capEdit').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); closeCapEdit(true); }
+    if (e.key === 'Escape') { e.preventDefault(); closeCapEdit(false); }
+  });
+  $('capEdit').addEventListener('blur', () => closeCapEdit(true));
+
+  // ---------------- add / delete / retext scenes ----------------
+  function shiftAfter(t, d) {
+    for (const sc of S.scenes) if (sc.start >= t - 1e-6) { sc.start += d; sc.end += d; }
+    for (const c of S.cues) if (c.start >= t - 1e-6) { c.start += d; c.end += d; }
+  }
+  $('addScene').onclick = () => {
+    if (!S.scenes.length) return;
+    const cur = S.scenes.find((x) => x.id === S.selected) || S.scenes[S.scenes.length - 1];
+    const i = S.scenes.indexOf(cur);
+    let ns;
+    if (S.audioPath) {
+      // the voice fixes the timing: split the chosen scene in two at the playhead (or its middle)
+      const at = S.t > cur.start + 0.8 && S.t < cur.end - 0.8 ? S.t : (cur.start + cur.end) / 2;
+      if (cur.end - cur.start < 1.6) { $('sideErr').textContent = 'المشهد ده قصير جدًا على التقسيم.'; return; }
+      const words = cur.text.split(/\s+/);
+      const cut = Math.max(1, Math.round(words.length * (at - cur.start) / (cur.end - cur.start)));
+      ns = { id: 'sc' + ++seq, start: at, end: cur.end, text: words.slice(cut).join(' ') || cur.text, style: cur.style, idea: '', status: 'idle', code: '', error: '', thumb: '' };
+      cur.end = at;
+      cur.text = words.slice(0, cut).join(' ') || cur.text;
+    } else {
+      const d = 3;
+      const at = cur.end;
+      shiftAfter(at, d);
+      ns = { id: 'sc' + ++seq, start: at, end: at + d, text: 'مشهد جديد — اكتبي كلامه', style: cur.style, idea: '', status: 'idle', code: '', error: '', thumb: '' };
+      S.cues.push({ start: at, end: at + d, text: ns.text });
+      S.cues.sort((a, b) => a.start - b.start);
+      $('lines').value = [...S.scenes.slice(0, i + 1), ns, ...S.scenes.slice(i + 1)].map((x) => x.text).join('\n');
+    }
+    S.scenes.splice(i + 1, 0, ns);
+    S.selected = ns.id;
+    renderScenes();
+    seek(ns.start + 0.01);
+    const el = $('sceneList').querySelector(`[data-id="${ns.id}"]`);
+    if (el) { el.scrollIntoView({ block: 'nearest' }); editSceneText(ns); }
+  };
+  function deleteScene(sc) {
+    const i = S.scenes.indexOf(sc);
+    if (i < 0) return;
+    sandbox.unload(sc.id);
+    if (S.audioPath) {
+      // keep the voice continuous: the neighbour takes over the time
+      const prev = S.scenes[i - 1], next = S.scenes[i + 1];
+      if (prev) prev.end = sc.end; else if (next) next.start = sc.start;
+    } else {
+      const d = sc.end - sc.start;
+      S.cues = S.cues.filter((c) => !(c.start >= sc.start - 1e-6 && c.end <= sc.end + 1e-6));
+      shiftAfter(sc.end, -d);
+    }
+    S.scenes.splice(i, 1);
+    if (S.voice === 'text') $('lines').value = S.scenes.map((x) => x.text).join('\n');
+    S.selected = S.scenes[Math.max(0, i - 1)]?.id || null;
+    S.t = Math.min(S.t, total());
+    renderScenes();
+    drawNow();
+  }
+  function editSceneText(sc) {
+    const el = $('sceneList').querySelector(`[data-id="${sc.id}"] .text`);
+    if (!el) return;
+    el.contentEditable = 'true';
+    el.focus();
+    const range = document.createRange();
+    range.selectNodeContents(el);
+    const sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    const done = (save) => {
+      el.contentEditable = 'false';
+      el.onblur = el.onkeydown = null;
+      const v = el.textContent.replace(/\s+/g, ' ').trim();
+      if (save && v && v !== sc.text) {
+        if (!S.audioPath) {
+          const cue = S.cues.find((c) => Math.abs(c.start - sc.start) < 0.01);
+          if (cue) cue.text = v;
+          $('lines').value = S.scenes.map((x) => (x === sc ? v : x.text)).join('\n');
+        }
+        sc.text = v;
+        if (sc.status === 'ready') sc.note = '';
+      }
+      renderScene(sc);
+      drawNow();
+    };
+    el.onblur = () => done(true);
+    el.onkeydown = (e) => {
+      if (e.key === 'Enter') { e.preventDefault(); el.blur(); }
+      if (e.key === 'Escape') { e.preventDefault(); done(false); }
+    };
+  }
+
   // ---------------- playback ----------------
   const pctx = $('preview').getContext('2d');
+  // frames are composed off-screen and copied in one go, so the preview never flashes black while a frame is on its way
+  const back = document.createElement('canvas');
+  const bctx = back.getContext('2d');
   let drawing = false;
   let pendingDraw = false;
   async function drawNow() {
@@ -504,7 +757,9 @@
     drawing = true;
     try {
       const { W, H } = dims();
-      await composeAt(pctx, W, H, S.t);
+      if (back.width !== W || back.height !== H) { back.width = W; back.height = H; }
+      capBox = await composeAt(bctx, W, H, S.t);
+      pctx.drawImage(back, 0, 0);
     } finally {
       drawing = false;
       if (pendingDraw) { pendingDraw = false; drawNow(); }
@@ -513,6 +768,9 @@
   }
   function updateTime() {
     $('timeLbl').textContent = `${fmt(S.t)} / ${fmt(total())}`;
+    movePlayhead();
+    const cur = S.scenes.find((x) => S.t >= x.start && S.t < x.end);
+    if (cur && cur.id !== S.selected && S.playing) { S.selected = cur.id; renderScenes(); }
     if (!scrubbing) $('scrub').value = total() ? Math.round((S.t / total()) * 1000) : 0;
   }
   let clock0 = 0;
@@ -604,6 +862,8 @@
   // ---------------- start ----------------
   (async () => {
     await document.fonts.load('800 40px Cairo').catch(() => {});
+    await window.ReelCaptions.loadFonts();
+    renderCapPanel();
     await Promise.all([refreshAi(), loadStyles()]);
     setStyleCard();
     renderScenes();

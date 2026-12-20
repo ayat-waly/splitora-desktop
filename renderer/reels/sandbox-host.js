@@ -7,6 +7,11 @@
       this.req = 0;
       this.loaded = new Map(); // id -> {code,W,H,dur} so scenes survive a worker reset
       this.readyP = new Promise((res) => (this._ready = res));
+      // the frame may have said "ready" before this listener existed: keep asking until it answers
+      let isReady = false;
+      this.readyP.then(() => { isReady = true; });
+      const ping = () => { if (isReady) return; try { this.frame.contentWindow.postMessage({ type: 'ping' }, '*'); } catch { /* not loaded yet */ } setTimeout(ping, 150); };
+      setTimeout(ping, 0);
       window.addEventListener('message', (e) => {
         if (e.source !== this.frame.contentWindow) return;
         const m = e.data || {};

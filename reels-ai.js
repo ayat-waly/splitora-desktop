@@ -9,6 +9,15 @@ const PROVIDERS = {
   openai: { label: 'OpenAI', keyUrl: 'https://platform.openai.com/api-keys' },
   anthropic: { label: 'Anthropic Claude', keyUrl: 'https://console.anthropic.com/settings/keys' },
   openrouter: { label: 'OpenRouter', keyUrl: 'https://openrouter.ai/keys' },
+  mistral: { label: 'Mistral (مجاني)', keyUrl: 'https://console.mistral.ai/api-keys' },
+  groq: { label: 'Groq (مجاني وسريع)', keyUrl: 'https://console.groq.com/keys' },
+};
+// OpenAI-compatible endpoints
+const COMPAT = {
+  openai: 'https://api.openai.com/v1',
+  openrouter: 'https://openrouter.ai/api/v1',
+  mistral: 'https://api.mistral.ai/v1',
+  groq: 'https://api.groq.com/openai/v1',
 };
 
 module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
@@ -87,11 +96,25 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
       const j = await http('https://api.anthropic.com/v1/models?limit=100', { headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01' } });
       return (j.data || []).map(m => ({ id: m.id, label: m.display_name || m.id }));
     }
+    if (provider === 'mistral' || provider === 'groq') {
+      const j = await http(`${COMPAT[provider]}/models`, { headers: { Authorization: `Bearer ${key}` } });
+      // both are used on their free tier, so every chat model counts as free here
+      return (j.data || [])
+        .filter(m => provider !== 'mistral' || (m.capabilities ? m.capabilities.completion_chat !== false : true))
+        .filter(m => !/(embed|moderation|ocr|whisper|guard|tts|orpheus|playai|safeguard|compound)/i.test(m.id))
+        .map(m => ({ id: m.id, label: m.id, free: true }));
+    }
     if (provider === 'openrouter') {
       const j = await http('https://openrouter.ai/api/v1/models', { headers: { Authorization: `Bearer ${key}` } });
       return (j.data || [])
         .filter(m => !(m.architecture?.output_modalities || ['text']).some(x => x !== 'text'))
-        .map(m => { const free = isFree(m); return { id: m.id, label: (free ? '🆓 ' : '') + (m.name || m.id), free }; })
+        .filter(m => !(m.pricing && (+m.pricing.prompt < 0 || +m.pricing.completion < 0)))
+        .map(m => {
+          const free = isFree(m);
+          // rough cost of one scene: ~6k tokens in, ~6k out
+          const price = free ? 0 : (+m.pricing?.prompt || 0) * 6000 + (+m.pricing?.completion || 0) * 6000;
+          return { id: m.id, label: m.name || m.id, free, price };
+        })
         .sort((a, b) => (b.free - a.free));
     }
     throw new Error('E_BAD_PROVIDER');
@@ -103,7 +126,18 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
   const OR_BAD = /(toolcall|1\.7b|nano|lightning|lyria|^openrouter\/free$)/i;
   function orScore(id) { const i = OR_PREF.findIndex(r => r.test(id)); return i < 0 ? OR_PREF.length : i; }
 
+  // free tiers answer 429 when several scenes ask at once: wait and try again
   async function complete(provider, key, model, system, user) {
+    const waits = provider === 'openrouter' ? [] : [1500, 3000, 6000, 12000, 20000];
+    for (let i = 0; ; i++) {
+      try { return await completeOnce(provider, key, model, system, user); }
+      catch (e) {
+        if (e.status !== 429 || i >= waits.length) throw e;
+        await new Promise(r => setTimeout(r, waits[i] + Math.floor(Math.random() * 800)));
+      }
+    }
+  }
+  async function completeOnce(provider, key, model, system, user) {
     if (provider === 'gemini') {
       const j = await http(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
         method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key },
@@ -116,11 +150,11 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
       if (!text.trim()) throw new Error(c?.finishReason === 'SAFETY' ? 'E_BLOCKED' : 'E_EMPTY');
       return text;
     }
-    if (provider === 'openai' || provider === 'openrouter') {
-      const url = provider === 'openai' ? 'https://api.openai.com/v1/chat/completions' : 'https://openrouter.ai/api/v1/chat/completions';
+    if (COMPAT[provider]) {
+      const url = `${COMPAT[provider]}/chat/completions`;
       const headers = { 'content-type': 'application/json', Authorization: `Bearer ${key}` };
       if (provider === 'openrouter') { headers['X-Title'] = 'Splitora Reels'; }
-      const j = await http(url, { method: 'POST', headers, body: JSON.stringify({ model, ...(provider === 'openrouter' ? { max_tokens: 16000 } : {}), messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }) });
+      const j = await http(url, { method: 'POST', headers, body: JSON.stringify({ model, ...(provider === 'openrouter' ? { max_tokens: 16000 } : provider === 'groq' ? { max_tokens: 5000 } : provider === 'mistral' ? { max_tokens: 16000 } : {}), messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }) });
       return j.choices?.[0]?.message?.content || '';
     }
     if (provider === 'anthropic') {
@@ -147,6 +181,14 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     const list = await listModels(provider, key);
     if (!list.length) throw new Error('E_NO_MODEL');
     if (provider === 'gemini') return list.slice().sort((a, b) => flashScore(b.id) - flashScore(a.id))[0].id;
+    if (provider === 'mistral') {
+      const pref = [/^mistral-large-latest$/, /^devstral-medium/, /^mistral-medium-latest$/, /^codestral-latest$/, /large/, /medium/, /codestral/];
+      for (const r of pref) { const m = list.find(x => r.test(x.id)); if (m) return m.id; }
+    }
+    if (provider === 'groq') {
+      const pref = [/gpt-oss-120b$/, /qwen.*27b|qwen3/, /kimi/, /llama-3\.3-70b/, /gpt-oss-20b$/];
+      for (const r of pref) { const m = list.find(x => r.test(x.id)); if (m) return m.id; }
+    }
     if (provider === 'openrouter') {
       const free = list.filter(m => m.free && !OR_BAD.test(m.id)).sort((a, b) => orScore(a.id) - orScore(b.id));
       if (free.length) return free[0].id;
@@ -188,7 +230,7 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     if (!key) throw new Error('E_NO_KEY');
     if (!s.model || NOT_TEXT.test(s.model)) { s.model = await autoModel(s.provider || 'gemini', key); write(s); }
     const r = recipe(o.styleId);
-    const user = SYSTEM.userPrompt({ recipe: r, ...o });
+    const user = SYSTEM.userPrompt({ recipe: r, ...o, recipeMax: s.provider === 'groq' ? 2500 : 9000 });
     let text;
     const provider = s.provider || 'gemini';
     try { text = await complete(provider, key, s.model, SYSTEM.system, user); }
