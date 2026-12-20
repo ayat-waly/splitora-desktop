@@ -98,9 +98,14 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     if (provider === 'gemini') {
       const j = await http(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
         method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key },
-        body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: { temperature: 0.9, maxOutputTokens: 16000 } }),
+        body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: { temperature: 0.9, maxOutputTokens: 32768 } }),
       });
-      return (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
+      if (j.promptFeedback?.blockReason) throw new Error('E_BLOCKED');
+      const c = j.candidates?.[0];
+      // thinking models return their reasoning as parts marked thought:true — keep only the answer
+      const text = (c?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('');
+      if (!text.trim()) throw new Error(c?.finishReason === 'SAFETY' ? 'E_BLOCKED' : 'E_EMPTY');
+      return text;
     }
     if (provider === 'openai' || provider === 'openrouter') {
       const url = provider === 'openai' ? 'https://api.openai.com/v1/chat/completions' : 'https://openrouter.ai/api/v1/chat/completions';
@@ -112,7 +117,7 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     if (provider === 'anthropic') {
       const j = await http('https://api.anthropic.com/v1/messages', {
         method: 'POST', headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
-        body: JSON.stringify({ model, max_tokens: 16000, system, messages: [{ role: 'user', content: user }] }),
+        body: JSON.stringify({ model, max_tokens: 32000, system, messages: [{ role: 'user', content: user }] }),
       });
       return (j.content || []).filter(b => b.type === 'text').map(b => b.text).join('');
     }

@@ -37,7 +37,9 @@
     E_TEXT_MODEL: 'الموديل المختار مش بيكتب نص (زي موديلات الصوت أو الصور). افتحي الإعدادات واختاري موديل نصي زي Pro أو Flash.',
     E_NETWORK: 'مفيش اتصال بالإنترنت أو الشركة مش بترد.',
     E_TIMEOUT: 'الشركة اتأخرت في الرد. جربي تاني أو موديل أسرع.',
-    E_NO_CODE: 'الموديل ما رجعش كود مشهد صالح.',
+    E_NO_CODE: 'الموديل ما رجّعش كود مشهد. جربي «توليد» تاني.',
+    E_EMPTY: 'الموديل رجّع رد فاضي (غالبًا خلص الحد المسموح للرد). جربي تاني.',
+    E_BLOCKED: 'الشركة رفضت الطلب لأسباب الأمان. جربي تعديل الجملة أو «فكرة بصرية».',
     E_BAD_STYLE: 'الستايل ده مش موجود.',
     E_LICENSE_LOCKED: 'انتهت الفترة التجريبية. فعّلي الاشتراك من شاشة Splitora الرئيسية.',
     E_NO_WHISPER: 'مكوّن التفريغ الصوتي مش موجود في النسخة دي.',
@@ -367,7 +369,7 @@
         <div class="text">${esc(sc.text)}</div>
         ${s ? `<span class="style-tag">${esc(styleName(s))}</span>` : ''}
         ${sc.status === 'work' && sc.note ? `<div class="rs-hint">${esc(sc.note)}</div>` : ''}
-        ${sc.status === 'fail' ? `<div class="err">${esc(sc.error)}</div>` : ''}
+        ${sc.status === 'fail' ? `<div class="rs-scene-err">${esc(sc.error)}</div>` : ''}
         <div class="actions">
           <button data-act="regen" ${sc.status === 'work' ? 'disabled' : ''}>${sc.status === 'ready' ? 'إعادة توليد' : 'توليد'}</button>
           <button data-act="idea">فكرة بصرية</button>

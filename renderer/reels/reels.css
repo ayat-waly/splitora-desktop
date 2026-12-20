@@ -1,9 +1,5 @@
 /* Splitora Reels studio — built on the tokens in ../styles.css */
-@font-face { font-family: 'Cairo'; src: url('fonts/Cairo-Variable.ttf') format('truetype'); font-weight: 200 1000; font-display: block; }
 
-/* same theme tokens as the main Splitora window (editor.css) */
-:root{color-scheme:dark;--bg:#0b1426;--panel:#111f36;--elevated:#203250;--sunken:#0d192d;--text:#ecf4ff;--text-secondary:#b1c4df;--text-muted:#8ba4c5;--border:#293d5a;--border-strong:#3c5577;--divider:#293d5a;--accent:#1689ee;--accent-hover:#0871ce;--accent-soft:#163553;--accent-soft-border:#24638c;--success-soft:#123c3c;--warning-soft:#382f20;--warning:#e1b76d;--warning-soft-border:#564529;--danger-soft:#3b242b;--danger-soft-border:#66363c;--focus-ring:#20c8df;--chrome:#101c30;--brand-gradient:linear-gradient(110deg,#1769ef,#05bbd1)}
-:root[data-theme=light]{color-scheme:light;--bg:#f1f6fc;--panel:#fff;--elevated:#edf3fc;--sunken:#f2f6fb;--text:#102449;--text-secondary:#435c7c;--text-muted:#647b99;--border:#d9e3f0;--border-strong:#b8cae0;--divider:#d9e3f0;--accent:#087cdb;--accent-hover:#0866b4;--accent-soft:#e6f3ff;--accent-soft-border:#aed7f5;--chrome:#f8fbff;--success-soft:#e2f6f0;--warning-soft:#fff3da;--warning:#936308;--warning-soft-border:#e5d29d;--danger-soft:#fff0f0;--danger-soft-border:#f0c6cc}
 
 body.reels { margin: 0; background: var(--bg); color: var(--text); font-family: 'Cairo', var(--font-ar); height: 100vh; overflow: hidden; }
 .reels .icon { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -107,7 +103,7 @@ body.reels { margin: 0; background: var(--bg); color: var(--text); font-family: 
 .rs-scene .status.work { color: var(--accent); background: var(--accent-soft); }
 .rs-scene .status.fail { color: var(--danger); background: var(--danger-soft); }
 .rs-scene .text { font-size: 13.5px; line-height: 1.7; color: var(--text); }
-.rs-scene .err { font-size: 11.5px; color: var(--danger); line-height: 1.5; word-break: break-word; }
+.rs-scene .rs-scene-err { font-size: 11.5px; color: var(--danger); line-height: 1.5; word-break: break-word; }
 .rs-scene .actions { display: flex; flex-wrap: wrap; gap: 6px; }
 .rs-scene .actions button { border: 1px solid var(--border); background: var(--panel); border-radius: 8px; padding: 4px 10px; font-weight:600; font-size:12px; line-height:1.4; font-family:inherit; color: var(--text-secondary); cursor: pointer; }
 .rs-scene .actions button:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
