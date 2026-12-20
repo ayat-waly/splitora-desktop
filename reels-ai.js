@@ -71,7 +71,7 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
   const rank = (id) => (/pro|opus|sonnet|gpt-5|gpt-4\.1|o3|o4/i.test(id) ? 0 : /flash|mini|haiku/i.test(id) ? 1 : 2);
   async function listModels(provider, key) {
     const all = await listModelsRaw(provider, key);
-    return all.filter((m) => !NOT_TEXT.test(m.id)).sort((a, b) => rank(a.id) - rank(b.id) || b.id.localeCompare(a.id));
+    return all.filter((m) => !NOT_TEXT.test(m.id)).sort((a, b) => (b.free ? 1 : 0) - (a.free ? 1 : 0) || rank(a.id) - rank(b.id) || b.id.localeCompare(a.id));
   }
   async function listModelsRaw(provider, key) {
     if (provider === 'gemini') {
@@ -89,10 +89,19 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     }
     if (provider === 'openrouter') {
       const j = await http('https://openrouter.ai/api/v1/models', { headers: { Authorization: `Bearer ${key}` } });
-      return (j.data || []).map(m => ({ id: m.id, label: m.name || m.id }));
+      return (j.data || [])
+        .filter(m => !(m.architecture?.output_modalities || ['text']).some(x => x !== 'text'))
+        .map(m => { const free = isFree(m); return { id: m.id, label: (free ? '🆓 ' : '') + (m.name || m.id), free }; })
+        .sort((a, b) => (b.free - a.free));
     }
     throw new Error('E_BAD_PROVIDER');
   }
+
+  const isFree = (m) => /:free$/.test(m.id) || (m.pricing && +m.pricing.prompt === 0 && +m.pricing.completion === 0);
+  // Free OpenRouter models, strongest coders first. Unknown free models come after these.
+  const OR_PREF = [/glm-5|glm-latest/i, /nemotron-3-ultra/i, /intellect/i, /gemma-4-31b/i, /nemotron-3\.5-super/i, /gemma-4/i, /qwen.*coder/i, /deepseek/i];
+  const OR_BAD = /(toolcall|1\.7b|nano|lightning|lyria|^openrouter\/free$)/i;
+  function orScore(id) { const i = OR_PREF.findIndex(r => r.test(id)); return i < 0 ? OR_PREF.length : i; }
 
   async function complete(provider, key, model, system, user) {
     if (provider === 'gemini') {
@@ -111,7 +120,7 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
       const url = provider === 'openai' ? 'https://api.openai.com/v1/chat/completions' : 'https://openrouter.ai/api/v1/chat/completions';
       const headers = { 'content-type': 'application/json', Authorization: `Bearer ${key}` };
       if (provider === 'openrouter') { headers['X-Title'] = 'Splitora Reels'; }
-      const j = await http(url, { method: 'POST', headers, body: JSON.stringify({ model, messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }) });
+      const j = await http(url, { method: 'POST', headers, body: JSON.stringify({ model, ...(provider === 'openrouter' ? { max_tokens: 16000 } : {}), messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }) });
       return j.choices?.[0]?.message?.content || '';
     }
     if (provider === 'anthropic') {
@@ -138,6 +147,11 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     const list = await listModels(provider, key);
     if (!list.length) throw new Error('E_NO_MODEL');
     if (provider === 'gemini') return list.slice().sort((a, b) => flashScore(b.id) - flashScore(a.id))[0].id;
+    if (provider === 'openrouter') {
+      const free = list.filter(m => m.free && !OR_BAD.test(m.id)).sort((a, b) => orScore(a.id) - orScore(b.id));
+      if (free.length) return free[0].id;
+      if (list.some(m => m.id === 'openrouter/free')) return 'openrouter/free';
+    }
     return list[0].id;
   }
 
@@ -175,7 +189,16 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     if (!s.model || NOT_TEXT.test(s.model)) { s.model = await autoModel(s.provider || 'gemini', key); write(s); }
     const r = recipe(o.styleId);
     const user = SYSTEM.userPrompt({ recipe: r, ...o });
-    const text = await complete(s.provider || 'gemini', key, s.model, SYSTEM.system, user);
+    let text;
+    try { text = await complete(s.provider || 'gemini', key, s.model, SYSTEM.system, user); }
+    catch (e) {
+      // OpenRouter: no credit for a paid model -> move to the best free model and try once more
+      if (s.provider !== 'openrouter' || e.status !== 402) throw e;
+      const free = await autoModel('openrouter', key);
+      if (free === s.model) throw e;
+      s.model = free; write(s);
+      text = await complete('openrouter', key, s.model, SYSTEM.system, user);
+    }
     const code = SYSTEM.extractCode(text);
     if (!code) throw new Error('E_NO_CODE');
     return { code, model: s.model, provider: s.provider };
