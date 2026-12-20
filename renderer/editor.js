@@ -107,13 +107,13 @@ Object.assign(I18N.ar,{captionPreviewHelp:'اختاري ملف SRT أو ولّد
 Object.assign(I18N.en,{captionPreviewHelp:'Choose an SRT file or generate captions to see them during playback and in exports.',trimHint:'Mark start, then end — the clip is added automatically. Edit times in the sidebar.',lightTheme:'Light mode',darkTheme:'Dark mode'});
 const themeButton=document.createElement('button');themeButton.id='themeToggle';themeButton.className='lang-btn';
 document.querySelector('.topbar-right').prepend(themeButton);
-let theme=localStorage.getItem('splitora-theme')||'dark';
+let theme=localStorage.getItem('splitora-theme-v2')||'light';
 function applyTheme(){
  document.documentElement.dataset.theme=theme;
  themeButton.dataset.i18n=theme==='dark'?'lightTheme':'darkTheme';
  themeButton.textContent=t(themeButton.dataset.i18n);
  themeButton.setAttribute('aria-pressed',String(theme==='light'));
- localStorage.setItem('splitora-theme',theme);
+ localStorage.setItem('splitora-theme-v2',theme);
 }
 themeButton.onclick=()=>{theme=theme==='dark'?'light':'dark';applyTheme();};
 applyTheme();

@@ -75,7 +75,7 @@
     S.ai = await api.reelsAiGet();
     const ok = S.ai.hasKey && S.ai.model;
     $('aiChip').classList.toggle('ok', !!ok);
-    $('aiChipText').textContent = ok ? `${S.ai.model}` : S.ai.hasKey ? 'اختاري موديل' : 'اضبطي مفتاح الذكاء الاصطناعي';
+    $('aiChipText').textContent = ok ? 'الذكاء الاصطناعي جاهز' : S.ai.hasKey ? 'اختاري موديل' : 'اضبطي مفتاح الذكاء الاصطناعي';
     $('aiChip').title = ok ? `${S.ai.providers[S.ai.provider].label}: ${S.ai.model}` : 'إعدادات الذكاء الاصطناعي';
   }
   function openAi() {
@@ -167,6 +167,7 @@
       S.audioPath = p;
       S.audioDur = info.duration;
       $('audioName').textContent = info.name;
+      $('audioMeta').textContent = 'بيتفرّغ…';
       $('audio').src = toFileUrl(p);
       const st = await api.whisperStatus();
       if (!st.available) throw new Error('E_NO_WHISPER');
@@ -177,10 +178,32 @@
       S.cues = await api.readCaptions(srt);
       const sents = sentencesFromCues(S.cues);
       setScenes(sents);
-      setWh(1, `${S.cues.length} سطر كلام → ${sents.length} مشهد`);
+      $('whProg').hidden = true;
+      $('audioMeta').textContent = `${fmt(S.audioDur).replace(/\.\d$/, '')}، ${sents.length} مشاهد`;
+      $('whOpts').hidden = true;
+      drawWave(p);
     } catch (e) { $('whProg').hidden = true; $('sideErr').textContent = errText(e); }
     finally { S.busy = false; }
   };
+
+  // a small real waveform of the chosen voice
+  async function drawWave(p) {
+    try {
+      const buf = await (await fetch(toFileUrl(p))).arrayBuffer();
+      const ac = new OfflineAudioContext(1, 1, 8000);
+      const audio = await ac.decodeAudioData(buf);
+      const d = audio.getChannelData(0);
+      const c = $('wave'), x = c.getContext('2d');
+      const n = 30, step = Math.floor(d.length / n), bars = [];
+      for (let i = 0; i < n; i++) { let m = 0; for (let j = i * step; j < (i + 1) * step; j += 64) m = Math.max(m, Math.abs(d[j])); bars.push(m); }
+      const top = Math.max(...bars) || 1;
+      x.clearRect(0, 0, c.width, c.height);
+      x.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#1593e5';
+      const bw = c.width / n;
+      bars.forEach((v, i) => { const h = Math.max(6, (v / top) * c.height); x.globalAlpha = 0.55 + 0.45 * (v / top); x.beginPath(); x.roundRect(i * bw + 2, (c.height - h) / 2, bw - 4, h, 3); x.fill(); });
+      c.hidden = false;
+    } catch { /* the waveform is only decoration */ }
+  }
 
   function scenesFromText() {
     const lines = $('lines').value.split('\n').map((l) => l.trim()).filter(Boolean);
@@ -222,7 +245,7 @@
   function setStyleCard() {
     const s = styleById(S.styleId);
     $('styleName').textContent = s ? styleName(s) : 'اختاري ستايل';
-    $('styleCat').textContent = s ? `${S.cats[s.cat] || ''}${s.mood ? '، ' + s.mood : ''}` : `من أكتر من ${Math.floor(S.styles.length / 100) * 100} ستايل`;
+    $('styleCat').textContent = s ? (S.cats[s.cat] || '') : '';
     $('styleThumb').src = s && s.thumb ? 'styles/' + s.thumb : '';
   }
   function norm(x) { return String(x || '').toLowerCase().normalize('NFKD').replace(/[\u064B-\u065F]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه'); }
@@ -408,19 +431,18 @@
     const s = styleById(sc.style || S.styleId);
     const status = { idle: ['', 'لسه'], work: ['work', 'بيتعمل'], ready: ['ready', 'جاهز'], fail: ['fail', 'فشل'] }[sc.status];
     return `<div class="rs-scene ${S.aspect === '16:9' ? 'wide' : ''} ${sc.id === S.selected ? 'active' : ''}" data-id="${sc.id}" style="--c:${colorOf(i)}">
-      <div class="thumb" style="${sc.thumb ? `background-image:url(${sc.thumb})` : ''}">${sc.status === 'work' ? '<div class="spin"></div>' : ''}</div>
+      <div class="thumb" style="${sc.thumb ? `background-image:url(${sc.thumb})` : ''}"><b class="n">${i + 1}</b>${sc.status === 'work' ? '<div class="spin"></div>' : ''}</div>
       <div class="meta">
-        <div class="top"><b>مشهد ${i + 1}</b><span class="tnum">${fmt(sc.start)} – ${fmt(sc.end)}</span><span class="status ${status[0]}">${status[1]}</span></div>
         <div class="text" title="دبل كليك للتعديل">${esc(sc.text)}</div>
-        ${s ? `<span class="style-tag">${esc(styleName(s))}</span>` : ''}
+        <div class="top"><span class="status ${status[0]}">${status[1]}</span><span class="tnum time">${fmt(sc.start)} – ${fmt(sc.end)}</span></div>
         ${sc.status === 'work' && sc.note ? `<div class="rs-hint">${esc(sc.note)}</div>` : ''}
         ${sc.status === 'fail' ? `<div class="rs-scene-err">${esc(sc.error)}</div>` : ''}
         <div class="actions">
           <button data-act="regen" ${sc.status === 'work' ? 'disabled' : ''}>${sc.status === 'ready' ? 'إعادة توليد' : 'توليد'}</button>
           <button data-act="idea">فكرة بصرية</button>
           <button data-act="style">ستايل تاني</button>
-          <button data-act="edit">تعديل الكلام</button>
-          <button data-act="del" class="del">حذف</button>
+          <button data-act="edit">تعديل</button>
+          <button data-act="del" class="del" title="حذف المشهد"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button>
         </div>
         <div class="idea"><input placeholder="مثال: بنت ماشية في المطر وماسكة شمسية" value="${esc(sc.idea)}"><button data-act="idea-go">ولّدي</button></div>
       </div></div>`;
@@ -466,7 +488,7 @@
   }
   function summary() {
     const ready = S.scenes.filter((s) => s.status === 'ready').length;
-    $('scenesSummary').textContent = S.scenes.length ? `${ready} من ${S.scenes.length} جاهز، المدة ${fmt(total())}` : '';
+    $('scenesSummary').textContent = S.scenes.length ? `${ready} من ${S.scenes.length} جاهزين` : '';
   }
   function updateExportBtn() {
     $('exportBtn').disabled = !S.scenes.length || !S.scenes.some((s) => s.status === 'ready');
@@ -548,7 +570,12 @@
   // ---------------- captions panel ----------------
   function renderCapPanel() {
     const C = window.ReelCaptions;
-    $('capStyles').innerHTML = C.STYLES.map((st) => `<button type="button" data-cap="${st.id}" class="${st.id === S.cap.style ? 'on' : ''}" title="${esc(st.label)}"><canvas width="360" height="150"></canvas><span>${esc(st.label)}</span></button>`).join('');
+    const showAll = $('capStyles').classList.contains('all');
+    let list = C.STYLES;
+    if (!showAll) { list = C.STYLES.slice(0, 6); const cur = C.STYLES.find((x) => x.id === S.cap.style); if (cur && !list.includes(cur)) list = [cur, ...list.slice(0, 5)]; }
+    $('capName').textContent = (C.STYLES.find((x) => x.id === S.cap.style) || C.STYLES[0]).label;
+    $('capMore').textContent = showAll ? 'أشكال أقل' : `كل الأشكال (${C.STYLES.length})`;
+    $('capStyles').innerHTML = list.map((st) => `<button type="button" data-cap="${st.id}" class="${st.id === S.cap.style ? 'on' : ''}" title="${esc(st.label)}"><canvas width="360" height="150"></canvas><span>${esc(st.label)}</span></button>`).join('');
     $('capStyles').querySelectorAll('button').forEach((b) => {
       C.sample(b.querySelector('canvas'), b.dataset.cap);
       b.onclick = () => {
@@ -569,6 +596,10 @@
     $('capFill').value = S.cap.fill || (Array.isArray(st.fill) ? st.fill[0] : st.fill);
     $('capAccent').value = S.cap.accent || st.accent || '#ffe600';
   }
+  $('capMore').onclick = () => { $('capStyles').classList.toggle('all'); renderCapPanel(); };
+  $('capCustom').onclick = () => { $('capOpts').hidden = !$('capOpts').hidden; $('capCustom').classList.toggle('on', !$('capOpts').hidden); };
+  $('prevScene').onclick = () => { const i = S.scenes.findIndex((x) => S.t >= x.start && S.t < x.end); const sc = S.scenes[Math.max(0, (i < 0 ? 0 : i) - (S.t - (S.scenes[i]?.start || 0) > 0.5 ? 0 : 1))]; if (sc) { S.selected = sc.id; renderScenes(); seek(sc.start + 0.01); } };
+  $('nextScene').onclick = () => { const i = S.scenes.findIndex((x) => S.t >= x.start && S.t < x.end); const sc = S.scenes[Math.min(S.scenes.length - 1, i + 1)]; if (sc) { S.selected = sc.id; renderScenes(); seek(sc.start + 0.01); } };
   $('capFont').onchange = () => { S.cap.font = $('capFont').value; saveCap(); drawNow(); };
   $('capSize').oninput = () => { S.cap.size = +$('capSize').value / 100; saveCap(); drawNow(); };
   $('capFill').oninput = () => { S.cap.fill = $('capFill').value; saveCap(); drawNow(); };
