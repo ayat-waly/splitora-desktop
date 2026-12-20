@@ -25,8 +25,11 @@
     cap: loadCap(),
   };
   function loadCap() {
-    try { return { style: 'karaoke', font: 'Cairo', size: 1, y: null, fill: '', accent: '', ...JSON.parse(localStorage.getItem('reels-cap') || '{}') }; }
-    catch { return { style: 'karaoke', font: 'Cairo', size: 1, y: null, fill: '', accent: '' }; }
+    const def = { style: 'hormozi', font: 'Lalezar', size: 1, y: null, fill: '', accent: '' };
+    try {
+      const c = { ...def, ...JSON.parse(localStorage.getItem('reels-cap') || '{}') };
+      return window.ReelCaptions.STYLES.some((x) => x.id === c.style) ? c : def;
+    } catch { return def; }
   }
   function saveCap() { try { localStorage.setItem('reels-cap', JSON.stringify(S.cap)); } catch { /* ignore */ } }
   const dims = () => (S.aspect === '16:9' ? { W: 1920, H: 1080 } : { W: 1080, H: 1920 });
@@ -545,27 +548,26 @@
   // ---------------- captions panel ----------------
   function renderCapPanel() {
     const C = window.ReelCaptions;
-    $('capStyles').innerHTML = C.STYLES.map((st) => {
-      const f = C.FONTS.find((x) => x.id === st.font) || C.FONTS[0];
-      const look = `font-family:'${f.id}';font-weight:${f.weight};color:${st.fill};${st.box ? `background:${st.box};` : ''}${st.glow ? `text-shadow:0 0 8px ${st.glow};` : st.stroke ? 'text-shadow:0 0 2px #000,0 0 2px #000,0 0 2px #000;' : ''}`;
-      return `<button type="button" data-cap="${st.id}" class="${st.id === S.cap.style ? 'on' : ''}" style="${look}" title="${esc(st.label)}">${esc(st.label)}</button>`;
-    }).join('');
-    $('capStyles').querySelectorAll('button').forEach((b) => (b.onclick = () => {
-      const st = C.STYLES.find((x) => x.id === b.dataset.cap);
-      S.cap.style = st.id;
-      S.cap.font = st.font;
-      S.cap.fill = '';
-      S.cap.accent = '';
-      saveCap();
-      renderCapPanel();
-      drawNow();
-    }));
+    $('capStyles').innerHTML = C.STYLES.map((st) => `<button type="button" data-cap="${st.id}" class="${st.id === S.cap.style ? 'on' : ''}" title="${esc(st.label)}"><canvas width="360" height="150"></canvas><span>${esc(st.label)}</span></button>`).join('');
+    $('capStyles').querySelectorAll('button').forEach((b) => {
+      C.sample(b.querySelector('canvas'), b.dataset.cap);
+      b.onclick = () => {
+        const st = C.STYLES.find((x) => x.id === b.dataset.cap);
+        S.cap.style = st.id;
+        S.cap.font = st.font;
+        S.cap.fill = '';
+        S.cap.accent = '';
+        saveCap();
+        renderCapPanel();
+        drawNow();
+      };
+    });
     $('capFont').innerHTML = C.FONTS.map((f) => `<option value="${esc(f.id)}" style="font-family:'${f.id}'">${esc(f.label)}</option>`).join('');
     $('capFont').value = S.cap.font;
     $('capSize').value = Math.round((S.cap.size || 1) * 100);
     const st = C.STYLES.find((x) => x.id === S.cap.style) || C.STYLES[0];
-    $('capFill').value = S.cap.fill || st.fill;
-    $('capAccent').value = S.cap.accent || st.accent;
+    $('capFill').value = S.cap.fill || (Array.isArray(st.fill) ? st.fill[0] : st.fill);
+    $('capAccent').value = S.cap.accent || st.accent || '#ffe600';
   }
   $('capFont').onchange = () => { S.cap.font = $('capFont').value; saveCap(); drawNow(); };
   $('capSize').oninput = () => { S.cap.size = +$('capSize').value / 100; saveCap(); drawNow(); };
