@@ -333,3 +333,4 @@ body.reels { margin: 0; height: 100vh; overflow: hidden; background: var(--bg); 
 .rs-tl-resize { position: absolute; top: -5px; left: 0; right: 0; height: 12px; cursor: ns-resize; z-index: 5; touch-action: none; }
 .rs-tl-resize::before { content: ''; position: absolute; top: 7px; left: 50%; width: 44px; height: 4px; margin-left: -22px; border-radius: 2px; background: var(--border-strong); }
 .rs-tl-resize:hover::before { background: var(--accent); }
+.rs-keyform [hidden], .rs-key .kbtn[hidden] { display: none; }

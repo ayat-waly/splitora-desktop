@@ -52,6 +52,8 @@ contextBridge.exposeInMainWorld('splitora', {
   reelsAiKeyRemove: (id) => ipcRenderer.invoke('reels-ai-key-remove', id),
   reelsAiKeyOrder: (ids) => ipcRenderer.invoke('reels-ai-key-order', ids),
   reelsAiScene: (o) => ipcRenderer.invoke('reels-ai-scene', o),
+  reelsAiPaint: (o) => ipcRenderer.invoke('reels-ai-paint', o),
+  onReelsPaintStep: (cb) => ipcRenderer.on('reels-paint-step', (_e, m) => cb(m)),
   reelsStyleIndex: () => ipcRenderer.invoke('reels-style-index'),
   reelsStyleRecipe: (id) => ipcRenderer.invoke('reels-style-recipe', id),
   reelsExportBegin: (o) => ipcRenderer.invoke('reels-export-begin', o),

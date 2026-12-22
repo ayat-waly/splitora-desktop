@@ -32,6 +32,7 @@
     "files": [
       "main.js",
       "reels-ai.js",
+      "reels-image.js",
       "reels-prompt.js",
       "reels-export.js",
       "font-library.js",

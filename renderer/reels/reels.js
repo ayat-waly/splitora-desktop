@@ -46,6 +46,10 @@
     E_ALL_KEYS_DOWN: 'كل المفاتيح واقفة دلوقتي (حدودها خلصت أو اترفضت). افتحي «مفاتيح الذكاء الاصطناعي» وضيفي مفتاح تاني أو استني لما ترجع.',
     E_NO_MODELS: 'المفتاح شغال بس مفيش موديلات نصية متاحة عليه.',
     E_BAD_PROVIDER: 'اختاري الشركة.',
+    E_NO_BRIEF: 'الموديل ما فهمش الجملة. جربي «إعادة توليد» أو اكتبي «فكرة بصرية».',
+    E_IMG_TIMEOUT: 'موقع الصور اتأخر في الرد. جربي تاني.',
+    E_IMG_EMPTY: 'موقع الصور رجّع صورة فاضية. جربي تاني.',
+    E_CF_FORMAT: 'الـAccount ID مش مظبوط: لازم يكون 32 حرف ورقم.',
     E_TEXT_MODEL: 'الموديل المختار مش بيكتب نص (زي موديلات الصوت أو الصور). افتحي الإعدادات واختاري موديل نصي زي Pro أو Flash.',
     E_NETWORK: 'مفيش اتصال بالإنترنت أو الشركة مش بترد.',
     E_TIMEOUT: 'الشركة اتأخرت في الرد. جربي تاني أو موديل أسرع.',
@@ -74,7 +78,7 @@
   }
 
   // ---------------- AI keys ----------------
-  const LOGO = { gemini: ['G', 'var(--sc-1)'], openrouter: ['OR', 'var(--sc-3)'], mistral: ['M', 'var(--sc-4)'], groq: ['GQ', 'var(--sc-2)'], openai: ['AI', '#10a37f'], anthropic: ['C', '#c96442'] };
+  const LOGO = { gemini: ['G', 'var(--sc-1)'], openrouter: ['OR', 'var(--sc-3)'], mistral: ['M', 'var(--sc-4)'], groq: ['GQ', 'var(--sc-2)'], openai: ['AI', '#10a37f'], anthropic: ['C', '#c96442'], cloudflare: ['CF', '#f6821f'] };
   async function refreshAi() {
     S.ai = await api.reelsAiGet();
     const act = S.ai.keys.find((k) => k.state === 'active');
@@ -98,7 +102,7 @@
       <span class="logo" style="background:${c}">${l}</span>
       <div class="t"><b>${esc(name)}</b><small><bdi>${esc(k.model || 'تلقائي')}</bdi> <bdi>••••${esc(k.tail || '')}</bdi></small></div>
       <span class="st ${st[0]}" title="${esc(st[1])}">${esc(st[1])}</span>
-      <button class="kbtn" data-k="edit" type="button" title="الموديل"><svg class="icon" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></button>
+      <button class="kbtn" data-k="edit" ${S.ai.providers[k.provider].image ? 'hidden' : ''} type="button" title="الموديل"><svg class="icon" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></button>
       <button class="kbtn del" data-k="del" type="button" title="حذف المفتاح"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button>
       <div class="kedit" hidden><select class="kmodel"><option value="">تلقائي (أفضل موديل مجاني)</option></select>${k.state === 'bad' || k.state === 'limit' ? '<button class="rs-btn" data-k="retry" type="button">جربيه تاني</button>' : ''}</div>
     </div>`;
@@ -157,12 +161,18 @@
     await refreshAi();
     $('aiProvider').innerHTML = Object.entries(S.ai.providers).map(([k, v]) => `<option value="${k}">${esc(v.label)}</option>`).join('');
     $('aiProvider').value = 'mistral';
+    $('aiProvider').onchange();
     $('aiErr').textContent = '';
     $('keyForm').hidden = S.ai.keys.length > 0;
     $('keyAddOpen').hidden = !$('keyForm').hidden;
     renderKeys();
     $('aiModal').hidden = false;
   }
+  $('aiProvider').onchange = () => {
+    const cf = $('aiProvider').value === 'cloudflare';
+    $('cfAccount').hidden = !cf;
+    $('aiKey').placeholder = cf ? 'API Token' : 'الصقي المفتاح هنا';
+  };
   $('aiChip').onclick = openAi;
   $('keyAddOpen').onclick = () => { $('keyForm').hidden = false; $('keyAddOpen').hidden = true; $('aiKey').focus(); };
   $('keyAddCancel').onclick = () => { $('keyForm').hidden = true; $('keyAddOpen').hidden = false; $('aiKey').value = ''; };
@@ -170,11 +180,13 @@
   $('keyAdd').onclick = async () => {
     $('aiErr').textContent = '';
     if (!$('aiKey').value.trim()) { $('aiErr').textContent = 'الصقي المفتاح الأول.'; return; }
+    const cf = $('aiProvider').value === 'cloudflare';
+    if (cf && !$('cfAccount').value.trim()) { $('aiErr').textContent = 'اكتبي الـAccount ID كمان.'; return; }
     $('keyAdd').disabled = true;
     $('keyAdd').textContent = 'بنجرّب المفتاح…';
     try {
-      S.ai.keys = await api.reelsAiKeyAdd({ provider: $('aiProvider').value, key: $('aiKey').value });
-      $('aiKey').value = '';
+      S.ai.keys = await api.reelsAiKeyAdd({ provider: $('aiProvider').value, key: (cf ? $('cfAccount').value.trim() + ':' : '') + $('aiKey').value });
+      $('aiKey').value = $('cfAccount').value = '';
       $('keyForm').hidden = true;
       $('keyAddOpen').hidden = false;
       await refreshAi();
@@ -385,66 +397,53 @@
     const base = { styleId, sentence: sc.text, index: S.scenes.indexOf(sc), sentences: S.scenes.map((x) => x.text), aspect: S.aspect, duration: dur, idea: sc.idea };
     const wasReady = sc.status === 'ready';
     record(true);
-    sc.prev = { status: sc.status, code: sc.code, thumb: sc.thumb, error: sc.error };
+    sc.prev = { status: sc.status, code: sc.code, art: sc.art, thumb: sc.thumb, error: sc.error };
     sc.status = 'work';
     sc.error = '';
     sc.note = 'الذكاء الاصطناعي بيكتب المشهد…';
     renderScene(sc);
-    let code = '';
-    let lastErr = '';
-    let motionChecked = false;
-    for (let attempt = 0; attempt < 3; attempt++) {
-      try {
-        const r = await api.reelsAiScene(attempt === 0 ? base : { ...base, fix: { code, error: lastErr } });
-        code = r.code;
-        refreshAi();
-      } catch (e) {
-        console.error('scene', sc.id, e);
-        refreshAi();
-        sc.status = 'fail';
-        sc.error = errText(e);
-        renderScene(sc);
-        return;
-      }
-      sc.note = attempt === 0 ? 'بنجرّب المشهد…' : `بنصلّح المشهد (محاولة ${attempt + 1})…`;
+    try {
+      const art = await api.reelsAiPaint({ ...base, id: sc.id });
+      refreshAi();
+      const file = art.file;
+      await window.ReelPainting.load(file, toFileUrl(file));
+      sc.art = { file, camera: art.camera, fx: art.fx, focus: art.focus };
+      sc.code = '';
+      sc.status = 'ready';
+      sc.style = styleId;
+      sandbox.unload(sc.id);
+      await makeThumb(sc);
+      if (!wasReady) fillHistory(sc);
       renderScene(sc);
-      try {
-        const res = await sandbox.load(sc.id, code, W, H, dur);
-        if (!motionChecked && attempt < 2) {
-          motionChecked = true;
-          const moved = await motionScore(sc.id, dur);
-          if (moved < 2.5) {
-            // almost a still picture: ask the model once for a livelier version
-            sc.note = 'المشهد شبه ثابت، بنطلب نسخة فيها حركة أكتر…';
-            renderScene(sc);
-            try {
-              const r2 = await api.reelsAiScene({ ...base, fix: { code, static: true } });
-              await sandbox.load(sc.id, r2.code, W, H, dur);
-              code = r2.code;
-            } catch { await sandbox.load(sc.id, code, W, H, dur); }
-          }
-        }
-        sc.code = code;
-        sc.status = 'ready';
-        sc.perf = res.frameMs;
-        sc.style = styleId;
-        await makeThumb(sc);
-        if (!wasReady) fillHistory(sc);
-        renderScene(sc);
-        updateExportBtn();
-        if (!S.playing) drawNow();
-        return;
-      } catch (e) {
-        lastErr = String(e.message || e);
-        sc.note = 'المشهد فيه خطأ، بنرجّعه للموديل يصلّحه…';
-        renderScene(sc);
-      }
+      updateExportBtn();
+      if (!S.playing) drawNow();
+    } catch (e) {
+      console.error('scene', sc.id, e);
+      refreshAi();
+      sc.status = 'fail';
+      sc.error = errText(e);
+      renderScene(sc);
     }
-    sc.status = 'fail';
-    sc.error = 'الموديل ما قدرش يكتب مشهد شغال بعد 3 محاولات. جربي «إعادة توليد» أو موديل أقوى.';
-    renderScene(sc);
   }
-
+  api.onReelsPaintStep((m) => {
+    const sc = S.scenes.find((x) => x.id === m.id);
+    if (!sc || sc.status !== 'work') return;
+    clearInterval(sc.tick);
+    const show = (n) => { sc.note = n; renderScene(sc); };
+    if (m.step === 'brief') show('بنفهم الجملة وبنختار المشهد…');
+    else if (m.step === 'paint') show('بنرسم اللوحة…');
+    else if (m.sec) {
+      let left = m.sec;
+      show(`في الدور، هتترسم بعد ${left} ثانية`);
+      sc.tick = setInterval(() => {
+        left -= 1;
+        if (left <= 0 || sc.status !== 'work') { clearInterval(sc.tick); return; }
+        const el = $('sceneList').querySelector(`[data-id="${sc.id}"] .meta > .rs-hint`);
+        sc.note = `في الدور، هتترسم بعد ${left} ثانية`;
+        if (el) el.textContent = sc.note;
+      }, 1000);
+    } else show('مستنية دورها في الرسم…');
+  });
   $('genBtn').onclick = async () => {
     $('sideErr').textContent = '';
     if (!S.ai.hasKey) { openAi(); return; }
@@ -465,28 +464,23 @@
     } finally { $('genBtn').disabled = false; }
   };
 
-  /** mean pixel change between the start and the end of a scene (0–255) */
-  async function motionScore(id, dur) {
-    try {
-      const c = document.createElement('canvas');
-      c.width = 36; c.height = 64;
-      const x = c.getContext('2d', { willReadFrequently: true });
-      const grab = async (t) => { const b = await sandbox.frameAt(id, t); x.drawImage(b, 0, 0, 36, 64); b.close(); return x.getImageData(0, 0, 36, 64).data; };
-      const a = await grab(dur * 0.1), m = await grab(dur * 0.5), z = await grab(dur * 0.9);
-      let d = 0;
-      for (let i = 0; i < a.length; i += 4) d += Math.abs(a[i] - z[i]) + Math.abs(a[i + 1] - z[i + 1]) + Math.abs(a[i + 2] - z[i + 2]) + Math.abs(a[i] - m[i]) + Math.abs(a[i + 1] - m[i + 1]) + Math.abs(a[i + 2] - m[i + 2]);
-      return d / ((a.length / 4) * 6);
-    } catch { return 99; }
-  }
-
   async function makeThumb(sc) {
     try {
-      const bmp = await sandbox.frameAt(sc.id, (sc.end - sc.start) * 0.6);
       const c = document.createElement('canvas');
       c.width = S.aspect === '16:9' ? 224 : 126;
       c.height = S.aspect === '16:9' ? 126 : 224;
-      c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
-      bmp.close();
+      const x = c.getContext('2d'), d = sc.end - sc.start;
+      if (sc.art) {
+        const { W, H } = dims();
+        const big = document.createElement('canvas');
+        big.width = W / 4; big.height = H / 4;
+        window.ReelPainting.draw(big.getContext('2d'), W / 4, H / 4, await window.ReelPainting.load(sc.art.file, toFileUrl(sc.art.file)), { ...sc.art, fx: 'none' }, d * 0.4, d, 1);
+        x.drawImage(big, 0, 0, c.width, c.height);
+      } else {
+        const bmp = await sandbox.frameAt(sc.id, d * 0.6);
+        x.drawImage(bmp, 0, 0, c.width, c.height);
+        bmp.close();
+      }
       sc.thumb = c.toDataURL('image/jpeg', 0.8);
     } catch { sc.thumb = ''; }
   }
@@ -691,6 +685,9 @@
   }
   async function sceneFrame(sc, lt) {
     if (sc.status !== 'ready') return null;
+    if (sc.art) {
+      try { return { img: await window.ReelPainting.load(sc.art.file, toFileUrl(sc.art.file)), art: sc.art, lt, dur: sc.end - sc.start, seed: +sc.id.replace(/\D/g, '') || 1 }; } catch { return null; }
+    }
     try { return await sandbox.frameAt(sc.id, lt); } catch { return null; }
   }
   /** draws the full frame at time t into ctx (W×H) */
@@ -703,9 +700,14 @@
     const lt = t - sc.start;
     const prev = S.scenes[i - 1];
     const [cur, old] = await Promise.all([sceneFrame(sc, lt), prev && lt < FADE ? sceneFrame(prev, prev.end - prev.start) : null]);
-    if (old) { camera(ctx, W, H, old, i - 1, 1); old.close(); }
+    const put = (fr, idx, p) => {
+      if (fr.art) return window.ReelPainting.draw(ctx, W, H, fr.img, fr.art, fr.lt, fr.dur, fr.seed);
+      camera(ctx, W, H, fr, idx, p);
+      fr.close();
+    };
+    if (old) put(old, i - 1, 1);
     ctx.globalAlpha = old ? Math.min(1, lt / FADE) : 1;
-    if (cur) { camera(ctx, W, H, cur, i, lt / Math.max(0.5, sc.end - sc.start)); cur.close(); } else placeholder(ctx, W, H, sc);
+    if (cur) put(cur, i, lt / Math.max(0.5, sc.end - sc.start)); else placeholder(ctx, W, H, sc);
     ctx.globalAlpha = 1;
     return drawCaption(ctx, W, H, t);
   }
@@ -1074,7 +1076,7 @@
   const HIST_MAX = 80;
   /** a scene as it stands without the generation running on it */
   function settled(x) {
-    const { prev, ...o } = x;
+    const { prev, tick, ...o } = x;
     if (x.status === 'work') Object.assign(o, prev && prev.status !== 'work' ? prev : { status: 'idle' });
     return { ...o, note: '' };
   }
@@ -1087,7 +1089,7 @@
     };
   }
   const keyOf = (s) => JSON.stringify([s.lines, s.audioPath, s.cues, s.styleId, s.aspect, s.capOn, s.cap,
-    s.scenes.map((x) => [x.id, x.start, x.end, x.text, x.style || s.styleId, x.idea, x.status === 'ready' ? x.code : ''])]);
+    s.scenes.map((x) => [x.id, x.start, x.end, x.text, x.style || s.styleId, x.idea, x.status === 'ready' ? (x.art ? x.art.file : x.code) : ''])]);
   function histButtons() {
     $('undoBtn').disabled = !hist.past.length;
     $('redoBtn').disabled = !hist.future.length;
@@ -1115,7 +1117,7 @@
     if (!hist.now) return;
     for (const s of [...hist.past, hist.now, ...hist.future]) {
       const x = s.scenes.find((y) => y.id === sc.id);
-      if (x && x.status !== 'ready' && s.aspect === S.aspect) Object.assign(x, { status: 'ready', code: sc.code, thumb: sc.thumb, style: sc.style, error: '' });
+      if (x && x.status !== 'ready' && s.aspect === S.aspect) Object.assign(x, { status: 'ready', code: sc.code, art: sc.art, thumb: sc.thumb, style: sc.style, error: '' });
     }
     hist.key = hist.seen = keyOf(hist.now);
   }
@@ -1143,11 +1145,11 @@
       live.delete(x.id);
       if (o.status === 'work') {
         // still being drawn: take back the text and timing, let the drawing finish
-        const { status, code, thumb, error, note, ...rest } = x;
-        o.prev = { status, code, thumb, error };
+        const { status, code, art, thumb, error, note, ...rest } = x;
+        o.prev = { status, code, art, thumb, error };
         return Object.assign(o, rest);
       }
-      return Object.assign(o, x);
+      return Object.assign(o, { art: undefined }, x);
     });
     for (const id of live.keys()) sandbox.unload(id);
     S.voice = st.voice;
