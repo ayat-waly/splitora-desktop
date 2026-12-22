@@ -11,7 +11,6 @@ const PROVIDERS = {
   openrouter: { label: 'OpenRouter', keyUrl: 'https://openrouter.ai/keys' },
   mistral: { label: 'Mistral (مجاني)', keyUrl: 'https://console.mistral.ai/api-keys' },
   groq: { label: 'Groq (مجاني وسريع)', keyUrl: 'https://console.groq.com/keys' },
-  cloudflare: { label: 'Cloudflare (رسم الصور، مجاني)', keyUrl: 'https://dash.cloudflare.com/?to=/:account/ai/workers-ai', image: true },
 };
 // OpenAI-compatible endpoints
 const COMPAT = {
@@ -20,8 +19,6 @@ const COMPAT = {
   mistral: 'https://api.mistral.ai/v1',
   groq: 'https://api.groq.com/openai/v1',
 };
-
-const IMG = require('./reels-image');
 
 module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
   const file = () => path.join(app.getPath('userData'), 'reels-ai.json');
@@ -51,11 +48,10 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     return s;
   }
   function patchKey(id, fn) { const s = load(); const e = s.keys.find(x => x.id === id); if (e) { fn(e); write(s); } return e; }
-  const isText = (e) => !(PROVIDERS[e.provider] || {}).image;
   const usable = (e, now = Date.now()) => !(e.status && (e.status.state === 'bad' || (e.status.state === 'limit' && e.status.until > now)));
   function publicKeys(s) {
     const now = Date.now();
-    const first = s.keys.find(e => isText(e) && usable(e, now));
+    const first = s.keys.find(e => usable(e, now));
     return s.keys.map(e => ({
       id: e.id, provider: e.provider, model: e.model || '', label: e.label || '', tail: e.tail || '',
       state: !usable(e, now) ? e.status.state : e === first ? 'active' : 'ready',
@@ -75,13 +71,6 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     if (!PROVIDERS[o.provider]) throw new Error('E_BAD_PROVIDER');
     const k = String(o.key || '').trim();
     if (!k) throw new Error('E_NO_KEY');
-    if (o.provider === 'cloudflare') {
-      await IMG.checkCloudflare(k);
-      const s = load();
-      s.keys.push({ id: 'k' + Date.now().toString(36), provider: 'cloudflare', model: 'flux-2-klein', ...enc(k), tail: k.slice(-4), label: '' });
-      write(s);
-      return publicKeys(s);
-    }
     const list = await listModels(o.provider, k); // throws with the provider's message if the key is refused
     if (!list.length) throw new Error('E_NO_MODELS');
     const model = o.model && list.some(m => m.id === o.model) ? o.model : await autoModel(o.provider, k);
@@ -274,7 +263,7 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
 
   ipcMain.handle('reels-ai-auto', async () => {
     const s = load();
-    const e = s.keys.find(x => isText(x) && usable(x));
+    const e = s.keys.find(x => usable(x));
     if (!e) throw new Error('E_NO_KEY');
     const model = await autoModel(e.provider, dec(e));
     patchKey(e.id, (x) => { x.model = model; });
@@ -324,12 +313,12 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     return null; // timeouts, empty answers, server hiccups: try the next key but keep this one
   }
 
-  async function sceneWithKey(e, user, system = SYSTEM.system) {
+  async function sceneWithKey(e, user) {
     const key = dec(e);
     if (!key) throw Object.assign(new Error('E_NO_KEY'), { status: 401 });
     let model = e.model;
     if (!model || NOT_TEXT.test(model)) { model = await autoModel(e.provider, key); patchKey(e.id, (x) => { x.model = model; }); }
-    try { return { text: await complete(e.provider, key, model, system, user), model }; }
+    try { return { text: await complete(e.provider, key, model, SYSTEM.system, user), model }; }
     catch (err) {
       // OpenRouter: free models are often busy (429) and paid ones need credit (402).
       // Walk through the free models of the same key before giving up on it.
@@ -340,7 +329,7 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
       let last = err;
       for (const id of tries) {
         try {
-          const text = await complete('openrouter', key, id, system, user);
+          const text = await complete('openrouter', key, id, SYSTEM.system, user);
           if (!text.trim()) throw new Error('E_EMPTY');
           patchKey(e.id, (x) => { x.model = id; });
           return { text, model: id };
@@ -354,7 +343,7 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     const r = recipe(o.styleId);
     const s = load();
     const now = Date.now();
-    const order = s.keys.filter(e => isText(e) && usable(e, now));
+    const order = s.keys.filter(e => usable(e, now));
     if (!order.length) throw new Error(s.keys.length ? 'E_ALL_KEYS_DOWN' : 'E_NO_KEY');
     let last = null;
     const pic = styleImage(o.styleId);
@@ -374,48 +363,5 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
       }
     }
     throw last;
-  });
-
-  // ---------- painted scenes ----------
-  const imgDir = () => path.join(app.getPath('userData'), 'reels-images');
-  /** asks the text keys in order for the art brief */
-  async function artBrief(o) {
-    const s = load(), now = Date.now();
-    const order = s.keys.filter(e => isText(e) && usable(e, now));
-    if (!order.length) throw new Error(s.keys.some(isText) ? 'E_ALL_KEYS_DOWN' : 'E_NO_KEY');
-    const user = IMG.brief({ recipe: recipe(o.styleId), ...o });
-    let last = null;
-    for (const e of order) {
-      try {
-        for (let i = 0; i < 2; i++) {
-          const b = IMG.parse((await sceneWithKey(e, user, IMG.SYSTEM)).text);
-          if (b) return b;
-        }
-        last = new Error('E_NO_BRIEF');
-      } catch (err) {
-        last = err;
-        const v = judge(err);
-        if (v) patchKey(e.id, (x) => { x.status = v; });
-      }
-    }
-    throw last;
-  }
-  ipcMain.handle('reels-ai-paint', async (ev, o) => {
-    const tell = (step, sec) => { try { ev.sender.send('reels-paint-step', { id: o.id, step, sec }); } catch { /* window closed */ } };
-    tell('brief');
-    const b = await artBrief(o);
-    const [w, h] = o.aspect === '16:9' ? [1344, 768] : [768, 1344];
-    let buf = null, source = 'cloudflare';
-    for (const e of load().keys.filter(x => x.provider === 'cloudflare' && usable(x))) {
-      tell('paint');
-      try { buf = await IMG.paintCloudflare(dec(e), b.prompt, w, h); break; }
-      catch (err) { const v = judge(err); if (v) patchKey(e.id, (x) => { x.status = v; }); }
-    }
-    if (!buf) {
-      source = 'free';
-      tell('queue');
-      buf = await IMG.paintFree(b.prompt, w, h, Math.floor(Math.random() * 1e6), (sec) => tell(sec ? 'queue' : 'paint', sec));
-    }
-    return { file: IMG.save(imgDir(), buf), camera: b.camera, fx: b.fx, focus: b.focus, prompt: b.prompt, source };
   });
 };

@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' file:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: file:; media-src 'self' file: blob:; font-src 'self'; frame-src 'self'; script-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: file:; media-src 'self' file: blob:; font-src 'self'; frame-src 'self'; script-src 'self'">
 <title>Splitora — صانع الريلز</title>
 <link rel="stylesheet" href="../styles.css">
 <link rel="stylesheet" href="../design.css">
@@ -151,7 +151,6 @@
     <button class="rs-keyadd" id="keyAddOpen" type="button">+ إضافة مفتاح</button>
     <div class="rs-keyform" id="keyForm" hidden>
       <div class="rs-row"><select id="aiProvider"></select><a href="#" id="getKeyLink" class="rs-link">منين أجيبه؟</a></div>
-      <input type="text" id="cfAccount" placeholder="Account ID" autocomplete="off" spellcheck="false" dir="ltr" hidden>
       <input type="password" id="aiKey" placeholder="الصقي المفتاح هنا" autocomplete="off" spellcheck="false" dir="ltr">
       <div class="rs-row"><button class="rs-primary" id="keyAdd" type="button">إضافة</button><button class="rs-btn ghost" id="keyAddCancel" type="button">إلغاء</button></div>
     </div>
@@ -188,7 +187,6 @@
 <iframe id="sandbox" sandbox="allow-scripts" src="sandbox.html" title="scene sandbox" hidden></iframe>
 <script src="sandbox-host.js"></script>
 <script src="captions.js"></script>
-<script src="painting.js"></script>
 <script src="reels.js"></script>
 </body>
 </html>
