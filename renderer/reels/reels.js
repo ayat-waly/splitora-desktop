@@ -355,6 +355,7 @@
       S.styleId = id;
       setStyleCard();
     }
+    $('sideErr').textContent = '';
     $('galleryModal').hidden = true;
   }
   let searchTimer = 0;
@@ -382,6 +383,9 @@
     const { W, H } = dims();
     const dur = Math.max(0.5, sc.end - sc.start);
     const base = { styleId, sentence: sc.text, index: S.scenes.indexOf(sc), sentences: S.scenes.map((x) => x.text), aspect: S.aspect, duration: dur, idea: sc.idea };
+    const wasReady = sc.status === 'ready';
+    record(true);
+    sc.prev = { status: sc.status, code: sc.code, thumb: sc.thumb, error: sc.error };
     sc.status = 'work';
     sc.error = '';
     sc.note = 'الذكاء الاصطناعي بيكتب المشهد…';
@@ -425,6 +429,7 @@
         sc.perf = res.frameMs;
         sc.style = styleId;
         await makeThumb(sc);
+        if (!wasReady) fillHistory(sc);
         renderScene(sc);
         updateExportBtn();
         if (!S.playing) drawNow();
@@ -560,7 +565,7 @@
   // ---------------- timeline ----------------
   function renderTimeline() {
     const T = total();
-    $('tracks').innerHTML = T ? S.scenes.map((sc, i) => `<div class="rs-clip ${sc.status} ${sc.id === S.selected ? 'sel' : ''}" style="--c:${colorOf(i)};width:${((sc.end - sc.start) / T) * 100}%;${sc.thumb ? `background-image:url(${sc.thumb})` : ''}"><b>${i + 1}</b><i class="dur">${(sc.end - sc.start).toFixed(1)}s</i></div>`).join('') : '';
+    $('tracks').innerHTML = T ? S.scenes.map((sc, i) => `<div class="rs-clip ${sc.status} ${sc.id === S.selected ? 'sel' : ''}" style="--c:${colorOf(i)};width:${((sc.end - sc.start) / T) * 100}%;${sc.thumb ? `background-image:url(${sc.thumb});background-size:auto 100%;background-repeat:repeat-x;background-position:0 0` : ''}"><b>${i + 1}</b><i class="dur">${(sc.end - sc.start).toFixed(1)}s</i></div>`).join('') : '';
     // a handle on the end of each scene: drag it to make the scene shorter or longer
     const last = S.scenes.length - 1;
     $('trims').innerHTML = T ? S.scenes.map((sc, i) => (S.audioPath && i === last) ? '' : `<span class="rs-trim" data-i="${i}" style="left:${(sc.end / T) * 100}%;--c:${colorOf(i)}" title="اسحبي لتطويل أو تقصير المشهد ${i + 1}"></span>`).join('') : '';
@@ -580,9 +585,8 @@
     const x0 = e.clientX, end0 = sc.end;
     const cue = S.cues.find((c) => Math.abs(c.end - end0) < 0.01);
     const later = S.cues.filter((c) => c !== cue && c.start >= end0 - 0.01);
-    const changed = new Set([sc]);
-    if (next) changed.add(next);
     h.classList.add('on');
+    dragging = true;
     const move = (ev) => {
       let t = end0 + (ev.clientX - x0) * secPerPx;
       if (S.audioPath) {
@@ -606,11 +610,11 @@
     const up = async () => {
       window.removeEventListener('pointermove', move);
       window.removeEventListener('pointerup', up);
+      dragging = false;
+      record(true);
       renderScenes();
       // finished scenes keep their drawing, reloaded for their new length
-      const { W, H } = dims();
-      for (const x of changed) if (x.status === 'ready' && x.code) await sandbox.load(x.id, x.code, W, H, x.end - x.start).catch(() => {});
-      drawNow();
+      syncSandbox();
     };
     // listen on the window: the handles are redrawn while dragging
     window.addEventListener('pointermove', move);
@@ -620,7 +624,53 @@
     const T = total();
     $('playhead').style.left = T ? `${(S.t / T) * 100}%` : '0';
     $('playhead').hidden = !T;
+    // when zoomed in, keep the playhead in view
+    const box = $('tlScroll');
+    if (T && zoom > 1 && !dragging && !scrubbing) {
+      const x = (S.t / T) * $('timeline').offsetWidth;
+      if (x < box.scrollLeft + 20 || x > box.scrollLeft + box.clientWidth - 40) box.scrollLeft = x - box.clientWidth * 0.2;
+    }
   }
+
+  // timeline zoom (buttons or Ctrl + wheel) and height (drag its top edge)
+  let zoom = 1;
+  let dragging = false;
+  function setZoom(z, anchorX) {
+    const box = $('tlScroll');
+    const w0 = $('timeline').offsetWidth || 1;
+    const ax = anchorX ?? Math.min(box.clientWidth, Math.max(0, (S.t / (total() || 1)) * w0 - box.scrollLeft));
+    const at = (box.scrollLeft + ax) / w0;
+    zoom = Math.max(1, Math.min(12, z));
+    $('timeline').style.width = zoom * 100 + '%';
+    box.scrollLeft = at * $('timeline').offsetWidth - ax;
+    $('zoomOut').disabled = zoom <= 1;
+    $('zoomIn').disabled = zoom >= 12;
+  }
+  $('zoomIn').onclick = () => setZoom(zoom * 1.5);
+  $('zoomOut').onclick = () => setZoom(zoom / 1.5);
+  $('tlScroll').addEventListener('wheel', (e) => {
+    if (e.ctrlKey) { e.preventDefault(); setZoom(zoom * (e.deltaY < 0 ? 1.2 : 1 / 1.2), e.clientX - $('tlScroll').getBoundingClientRect().left); }
+    else if (zoom > 1) { e.preventDefault(); $('tlScroll').scrollLeft += e.deltaY || e.deltaX; }
+  }, { passive: false });
+  function setTlHeight(h) {
+    h = Math.round(Math.max(70, Math.min(window.innerHeight * 0.4, h)));
+    $('timeline').style.height = h + 'px';
+    return h;
+  }
+  try { const h = +localStorage.getItem('reels-tl-h'); if (h) setTlHeight(h); } catch { /* default height */ }
+  $('tlResize').onpointerdown = (e) => {
+    e.preventDefault();
+    const y0 = e.clientY, h0 = $('timeline').offsetHeight;
+    let h = h0;
+    const move = (ev) => { h = setTlHeight(h0 + y0 - ev.clientY); };
+    const up = () => {
+      window.removeEventListener('pointermove', move);
+      window.removeEventListener('pointerup', up);
+      try { localStorage.setItem('reels-tl-h', h); } catch { /* ignore */ }
+    };
+    window.addEventListener('pointermove', move);
+    window.addEventListener('pointerup', up);
+  };
 
   // ---------------- compositing ----------------
   function placeholder(ctx, W, H, sc) {
@@ -1017,6 +1067,149 @@
     else $('exportModal').hidden = true;
   };
 
+  // ---------------- undo / redo ----------------
+  // Every settled change is one step. The first drawing of a scene is not a step: it is written into
+  // the older steps too, so undoing a text edit never throws away a scene that took minutes to make.
+  const hist = { past: [], future: [], now: null, key: '', seen: '' };
+  const HIST_MAX = 80;
+  /** a scene as it stands without the generation running on it */
+  function settled(x) {
+    const { prev, ...o } = x;
+    if (x.status === 'work') Object.assign(o, prev && prev.status !== 'work' ? prev : { status: 'idle' });
+    return { ...o, note: '' };
+  }
+  function state() {
+    return {
+      voice: S.voice, lines: $('lines').value, audioPath: S.audioPath, audioDur: S.audioDur,
+      audioName: $('audioName').textContent, audioMeta: $('audioMeta').textContent,
+      cues: S.cues.map((c) => ({ ...c })), styleId: S.styleId, aspect: S.aspect, selected: S.selected,
+      capOn: $('capToggle').checked, cap: { ...S.cap }, scenes: S.scenes.map(settled),
+    };
+  }
+  const keyOf = (s) => JSON.stringify([s.lines, s.audioPath, s.cues, s.styleId, s.aspect, s.capOn, s.cap,
+    s.scenes.map((x) => [x.id, x.start, x.end, x.text, x.style || s.styleId, x.idea, x.status === 'ready' ? x.code : ''])]);
+  function histButtons() {
+    $('undoBtn').disabled = !hist.past.length;
+    $('redoBtn').disabled = !hist.future.length;
+  }
+  /** notes a change; without `force` it waits until the change has settled (typing, sliders) */
+  function record(force) {
+    if (!hist.now || dragging || S.busy) return;
+    const s = state(), k = keyOf(s);
+    if (k === hist.key) { hist.now = s; hist.seen = k; return; }
+    if (!force && k !== hist.seen) { hist.seen = k; return; }
+    hist.past.push(hist.now);
+    if (hist.past.length > HIST_MAX) hist.past.shift();
+    hist.future.length = 0; // same array: undo/redo hold a reference to it
+    hist.now = s;
+    hist.key = hist.seen = k;
+    histButtons();
+  }
+  function startHistory() {
+    hist.now = state();
+    hist.key = hist.seen = keyOf(hist.now);
+    histButtons();
+    setInterval(record, 400);
+  }
+  function fillHistory(sc) {
+    if (!hist.now) return;
+    for (const s of [...hist.past, hist.now, ...hist.future]) {
+      const x = s.scenes.find((y) => y.id === sc.id);
+      if (x && x.status !== 'ready' && s.aspect === S.aspect) Object.assign(x, { status: 'ready', code: sc.code, thumb: sc.thumb, style: sc.style, error: '' });
+    }
+    hist.key = hist.seen = keyOf(hist.now);
+  }
+  let syncing = Promise.resolve();
+  /** makes the sandbox hold the finished scenes at their current code, length and frame shape */
+  function syncSandbox() {
+    syncing = syncing.then(async () => {
+      const { W, H } = dims();
+      for (const x of [...S.scenes]) {
+        if (x.status !== 'ready' || !x.code || !S.scenes.includes(x)) continue;
+        const l = sandbox.loaded.get(x.id), d = x.end - x.start;
+        if (l && l.code === x.code && l.W === W && l.H === H && Math.abs(l.dur - d) < 0.001) continue;
+        try { await sandbox.load(x.id, x.code, W, H, d); } catch { x.status = 'idle'; renderScene(x); }
+      }
+      drawNow();
+    }).catch(() => {});
+    return syncing;
+  }
+  function apply(st) {
+    stop();
+    const live = new Map(S.scenes.map((x) => [x.id, x]));
+    S.scenes = st.scenes.map((x) => {
+      const o = live.get(x.id);
+      if (!o) return { ...x };
+      live.delete(x.id);
+      if (o.status === 'work') {
+        // still being drawn: take back the text and timing, let the drawing finish
+        const { status, code, thumb, error, note, ...rest } = x;
+        o.prev = { status, code, thumb, error };
+        return Object.assign(o, rest);
+      }
+      return Object.assign(o, x);
+    });
+    for (const id of live.keys()) sandbox.unload(id);
+    S.voice = st.voice;
+    document.querySelectorAll('[data-voice]').forEach((x) => x.classList.toggle('on', x.dataset.voice === S.voice));
+    $('voiceAudio').hidden = S.voice !== 'audio';
+    $('voiceText').hidden = S.voice !== 'text';
+    $('lines').value = st.lines;
+    S.cues = st.cues.map((c) => ({ ...c }));
+    S.styleId = st.styleId;
+    setStyleCard();
+    if (S.aspect !== st.aspect) {
+      S.aspect = st.aspect;
+      document.querySelectorAll('[data-aspect]').forEach((x) => x.classList.toggle('on', x.dataset.aspect === S.aspect));
+      const { W, H } = dims();
+      $('preview').width = W;
+      $('preview').height = H;
+      fitCanvas();
+    }
+    if (S.audioPath !== st.audioPath) {
+      S.audioPath = st.audioPath;
+      if (st.audioPath) { $('audio').src = toFileUrl(st.audioPath); drawWave(st.audioPath); }
+      else { $('audio').removeAttribute('src'); $('wave').hidden = true; }
+      $('whOpts').hidden = !!st.audioPath;
+    }
+    S.audioDur = st.audioDur;
+    $('audioName').textContent = st.audioName;
+    $('audioMeta').textContent = st.audioMeta;
+    $('capToggle').checked = st.capOn;
+    S.cap = { ...st.cap };
+    saveCap();
+    renderCapPanel();
+    S.selected = S.scenes.some((x) => x.id === st.selected) ? st.selected : S.scenes[0]?.id || null;
+    $('sideErr').textContent = '';
+    renderScenes();
+    seek(Math.min(S.t, total()));
+    syncSandbox();
+  }
+  function travel(from, to) {
+    if (S.busy || dragging) return;
+    record(true); // a change made a moment ago is a step of its own
+    if (!from.length) return;
+    to.push(hist.now);
+    hist.now = from.pop();
+    apply(hist.now);
+    hist.now = state();
+    hist.key = hist.seen = keyOf(hist.now);
+    histButtons();
+  }
+  const undo = () => travel(hist.past, hist.future);
+  const redo = () => travel(hist.future, hist.past);
+  $('undoBtn').onclick = undo;
+  $('redoBtn').onclick = redo;
+  window.addEventListener('keydown', (e) => {
+    if (!(e.ctrlKey || e.metaKey) || e.altKey) return;
+    const a = document.activeElement;
+    // text fields keep their own undo; e.code so it also works on an Arabic keyboard
+    if (/TEXTAREA/.test(a.tagName) || (a.tagName === 'INPUT' && !/range|checkbox|color/.test(a.type)) || a.isContentEditable) return;
+    if (document.querySelector('.rs-modal:not([hidden])')) return;
+    if (e.code === 'KeyZ') { e.preventDefault(); e.shiftKey ? redo() : undo(); }
+    else if (e.code === 'KeyY') { e.preventDefault(); redo(); }
+  });
+
   // ---------------- the project survives switching sections; only «مشروع جديد» clears it ----------------
   const PKEY = 'reels-project';
   let lastSaved = '';
@@ -1025,7 +1218,7 @@
       v: 1, voice: S.voice, lines: $('lines').value, audioPath: S.audioPath, audioDur: S.audioDur,
       audioName: $('audioName').textContent, audioMeta: $('audioMeta').textContent,
       cues: S.cues, styleId: S.styleId, aspect: S.aspect, selected: S.selected, t: S.t, seq, capOn: $('capToggle').checked,
-      scenes: S.scenes.map((x) => ({ ...x, status: x.status === 'work' ? 'idle' : x.status, note: '' })),
+      scenes: S.scenes.map(settled),
     });
   }
   function saveProject() {
@@ -1113,6 +1306,7 @@
     setStyleCard();
     renderScenes();
     await restoreProject();
+    startHistory();
     drawNow();
   })();
 })();

@@ -102,26 +102,6 @@
           <span>اختاري الكلام والستايل، وبعدين «ولّدي المشاهد»</span>
         </div>
       </div>
-      <div class="rs-deck">
-        <div class="rs-transport">
-          <span class="tnum rs-time" id="timeLbl">0:00.0 / 0:00.0</span>
-          <div class="rs-ctl">
-            <button class="rs-iconbtn" id="prevScene" type="button" title="المشهد اللي قبله"><svg class="icon" viewBox="0 0 24 24"><path d="M19 20 9 12l10-8zM5 19V5"/></svg></button>
-            <button class="rs-play" id="playBtn" type="button" title="تشغيل (مسافة)"><svg class="icon" viewBox="0 0 24 24"><path d="m9 6 9 6-9 6V6Z"/></svg></button>
-            <button class="rs-iconbtn" id="nextScene" type="button" title="المشهد اللي بعده"><svg class="icon" viewBox="0 0 24 24"><path d="m5 4 10 8-10 8zM19 5v14"/></svg></button>
-          </div>
-          <div class="rs-transport-end">
-            <label class="rs-chip"><input type="checkbox" id="capToggle" checked><span>الكلام ظاهر</span></label>
-            <button class="rs-chip blue" id="addScene" type="button" disabled title="مشهد جديد بعد المشهد المختار">+ مشهد</button>
-          </div>
-        </div>
-        <div class="rs-timeline" id="timeline" aria-label="التايم لاين">
-          <div class="rs-tracks" id="tracks"></div>
-          <div class="rs-playhead" id="playhead"></div>
-          <div class="rs-trims" id="trims"></div>
-          <input type="range" id="scrub" min="0" max="1000" value="0" aria-label="مكان التشغيل">
-        </div>
-      </div>
       <audio id="audio" preload="auto"></audio>
     </section>
 
@@ -130,6 +110,35 @@
       <div class="rs-scenes-h"><h3>المشاهد</h3><span id="scenesSummary"></span></div>
       <div id="sceneList" class="rs-scene-list"></div>
     </section>
+
+    <!-- ===== timeline, full window width ===== -->
+      <div class="rs-deck">
+        <div class="rs-tl-resize" id="tlResize" title="اسحبي لتكبير التايم لاين"></div>
+        <div class="rs-transport">
+          <div class="rs-transport-start">
+            <span class="tnum rs-time" id="timeLbl">0:00.0 / 0:00.0</span>
+            <button class="rs-iconbtn" id="undoBtn" type="button" disabled title="تراجع (Ctrl+Z)" aria-label="تراجع"><svg class="icon" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
+            <button class="rs-iconbtn" id="redoBtn" type="button" disabled title="إعادة (Ctrl+Y)" aria-label="إعادة"><svg class="icon" viewBox="0 0 24 24"><path d="m15 14 5-5-5-5"/><path d="M20 9H10a6 6 0 0 0 0 12h3"/></svg></button>
+          </div>
+          <div class="rs-ctl">
+            <button class="rs-iconbtn" id="prevScene" type="button" title="المشهد اللي قبله"><svg class="icon" viewBox="0 0 24 24"><path d="M19 20 9 12l10-8zM5 19V5"/></svg></button>
+            <button class="rs-play" id="playBtn" type="button" title="تشغيل (مسافة)"><svg class="icon" viewBox="0 0 24 24"><path d="m9 6 9 6-9 6V6Z"/></svg></button>
+            <button class="rs-iconbtn" id="nextScene" type="button" title="المشهد اللي بعده"><svg class="icon" viewBox="0 0 24 24"><path d="m5 4 10 8-10 8zM19 5v14"/></svg></button>
+          </div>
+          <div class="rs-transport-end">
+            <button class="rs-iconbtn" id="zoomOut" type="button" disabled title="تصغير التايم لاين" aria-label="تصغير التايم لاين"><svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M8 11h6"/></svg></button>
+            <button class="rs-iconbtn" id="zoomIn" type="button" title="تكبير التايم لاين (Ctrl + العجلة)" aria-label="تكبير التايم لاين"><svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M8 11h6M11 8v6"/></svg></button>
+            <label class="rs-chip"><input type="checkbox" id="capToggle" checked><span>الكلام ظاهر</span></label>
+            <button class="rs-chip blue" id="addScene" type="button" disabled title="مشهد جديد بعد المشهد المختار">+ مشهد</button>
+          </div>
+        </div>
+        <div class="rs-tl-scroll" id="tlScroll"><div class="rs-timeline" id="timeline" aria-label="التايم لاين">
+          <div class="rs-tracks" id="tracks"></div>
+          <div class="rs-playhead" id="playhead"></div>
+          <div class="rs-trims" id="trims"></div>
+          <input type="range" id="scrub" min="0" max="1000" value="0" aria-label="مكان التشغيل">
+        </div></div>
+      </div>
   </main>
 </div>
 
