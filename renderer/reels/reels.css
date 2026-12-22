@@ -303,3 +303,7 @@ body.reels { margin: 0; height: 100vh; overflow: hidden; background: var(--bg); 
 .rs-keyform input { height: 42px; padding: 0 12px; background: var(--panel) !important; }
 .rs-keyform select { background: var(--panel); }
 .rs-note { padding: 12px 14px; border-radius: 12px; background: var(--sunken); font-size: 13px; line-height: 1.7; color: var(--ink-2); }
+.rs-capstyles .rs-capnone { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; aspect-ratio: 360 / 200; background: var(--sunken); color: var(--text-muted); font: 600 12.5px/1 var(--font-ui); border-color: var(--border); }
+.rs-capstyles .rs-capnone b { font-weight: 600; }
+.rs-capstyles .rs-capnone.on { color: var(--text); border-color: var(--sc-4); }
+.rs-new { display: inline-flex; align-items: center; gap: 6px; height: 38px; }

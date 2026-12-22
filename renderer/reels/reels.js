@@ -634,13 +634,17 @@
     const C = window.ReelCaptions;
     const showAll = $('capStyles').classList.contains('all');
     let list = C.STYLES;
-    if (!showAll) { list = C.STYLES.slice(0, 6); const cur = C.STYLES.find((x) => x.id === S.cap.style); if (cur && !list.includes(cur)) list = [cur, ...list.slice(0, 5)]; }
+    if (!showAll) { list = C.STYLES.slice(0, 5); const cur = C.STYLES.find((x) => x.id === S.cap.style); if (cur && !list.includes(cur)) list = [cur, ...list.slice(0, 4)]; }
     $('capName').textContent = (C.STYLES.find((x) => x.id === S.cap.style) || C.STYLES[0]).label;
     $('capMore').textContent = showAll ? 'أشكال أقل' : `كل الأشكال (${C.STYLES.length})`;
-    $('capStyles').innerHTML = list.map((st) => `<button type="button" data-cap="${st.id}" class="${st.id === S.cap.style ? 'on' : ''}" title="${esc(st.label)}"><canvas width="360" height="150"></canvas><span>${esc(st.label)}</span></button>`).join('');
-    $('capStyles').querySelectorAll('button').forEach((b) => {
+    const off = !$('capToggle').checked;
+    $('capName').textContent = off ? 'بدون كلام' : $('capName').textContent;
+    $('capStyles').innerHTML = `<button type="button" data-cap="none" class="rs-capnone ${off ? 'on' : ''}" title="بدون كلام على الشاشة"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg><b>بدون كلام</b></button>` + list.map((st) => `<button type="button" data-cap="${st.id}" class="${!off && st.id === S.cap.style ? 'on' : ''}" title="${esc(st.label)}"><canvas width="360" height="150"></canvas><span>${esc(st.label)}</span></button>`).join('');
+    $('capStyles').querySelector('[data-cap=none]').onclick = () => { $('capToggle').checked = false; renderCapPanel(); drawNow(); };
+    $('capStyles').querySelectorAll('button:not([data-cap=none])').forEach((b) => {
       C.sample(b.querySelector('canvas'), b.dataset.cap);
       b.onclick = () => {
+        $('capToggle').checked = true;
         const st = C.STYLES.find((x) => x.id === b.dataset.cap);
         S.cap.style = st.id;
         S.cap.font = st.font;
@@ -901,8 +905,14 @@
   let scrubbing = false;
   $('scrub').oninput = () => { scrubbing = true; seek((+$('scrub').value / 1000) * total()); };
   $('scrub').onchange = () => { scrubbing = false; };
-  $('capToggle').onchange = () => drawNow();
-  window.addEventListener('keydown', (e) => { if (e.code === 'Space' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); S.playing ? stop() : play(); } });
+  $('capToggle').onchange = () => { renderCapPanel(); drawNow(); };
+  window.addEventListener('keydown', (e) => {
+    const a = document.activeElement;
+    // typing a space in any text (inputs, the caption box, a scene being edited) must stay a space
+    if (e.code !== 'Space' || /INPUT|TEXTAREA|SELECT|BUTTON/.test(a.tagName) || a.isContentEditable || e.target.isContentEditable) return;
+    e.preventDefault();
+    S.playing ? stop() : play();
+  });
 
   // ---------------- export ----------------
   let cancelExport = false;
@@ -954,6 +964,93 @@
     else $('exportModal').hidden = true;
   };
 
+  // ---------------- the project survives switching sections; only «مشروع جديد» clears it ----------------
+  const PKEY = 'reels-project';
+  let lastSaved = '';
+  function snapshot() {
+    return JSON.stringify({
+      v: 1, voice: S.voice, lines: $('lines').value, audioPath: S.audioPath, audioDur: S.audioDur,
+      audioName: $('audioName').textContent, audioMeta: $('audioMeta').textContent,
+      cues: S.cues, styleId: S.styleId, aspect: S.aspect, selected: S.selected, t: S.t, seq, capOn: $('capToggle').checked,
+      scenes: S.scenes.map((x) => ({ ...x, status: x.status === 'work' ? 'idle' : x.status, note: '' })),
+    });
+  }
+  function saveProject() {
+    try {
+      const snap = snapshot();
+      if (snap === lastSaved) return;
+      localStorage.setItem(PKEY, snap);
+      lastSaved = snap;
+    } catch { /* storage full: keep working, nothing to do */ }
+  }
+  setInterval(saveProject, 1500);
+  window.addEventListener('pagehide', saveProject);
+  window.addEventListener('beforeunload', saveProject);
+
+  async function restoreProject() {
+    let p;
+    try { p = JSON.parse(localStorage.getItem(PKEY) || 'null'); } catch { p = null; }
+    if (!p || p.v !== 1) return;
+    S.voice = p.voice || 'audio';
+    document.querySelectorAll('[data-voice]').forEach((x) => x.classList.toggle('on', x.dataset.voice === S.voice));
+    $('voiceAudio').hidden = S.voice !== 'audio';
+    $('voiceText').hidden = S.voice !== 'text';
+    $('lines').value = p.lines || '';
+    S.cues = p.cues || [];
+    S.styleId = p.styleId || null;
+    setStyleCard();
+    if (p.aspect && p.aspect !== S.aspect) {
+      S.aspect = p.aspect;
+      document.querySelectorAll('[data-aspect]').forEach((x) => x.classList.toggle('on', x.dataset.aspect === S.aspect));
+      const { W, H } = dims();
+      $('preview').width = W;
+      $('preview').height = H;
+      fitCanvas();
+    }
+    if (p.capOn === false) $('capToggle').checked = false;
+    if (p.audioPath) {
+      S.audioPath = p.audioPath;
+      S.audioDur = p.audioDur || 0;
+      $('audio').src = toFileUrl(p.audioPath);
+      $('audioName').textContent = p.audioName || '';
+      $('audioMeta').textContent = p.audioMeta || '';
+      $('whOpts').hidden = true;
+      drawWave(p.audioPath);
+    }
+    seq = Math.max(seq, p.seq || 0);
+    S.scenes = p.scenes || [];
+    S.selected = p.selected || S.scenes[0]?.id || null;
+    S.t = Math.min(p.t || 0, total());
+    lastSaved = localStorage.getItem(PKEY);
+    renderScenes();
+    renderCapPanel();
+    // put the finished scenes back into the sandbox
+    const { W, H } = dims();
+    await Promise.all(S.scenes.filter((x) => x.status === 'ready' && x.code).map(async (x) => {
+      try { await sandbox.load(x.id, x.code, W, H, x.end - x.start); }
+      catch { x.status = 'idle'; renderScene(x); }
+    }));
+    drawNow();
+  }
+
+  $('newProject').onclick = () => {
+    if (S.scenes.length && !confirm('تبدأي مشروع جديد؟ المشاهد الحالية هتتمسح.')) return;
+    stop();
+    for (const sc of S.scenes) sandbox.unload(sc.id);
+    localStorage.removeItem(PKEY);
+    lastSaved = '';
+    S.scenes = []; S.cues = []; S.audioPath = null; S.audioDur = 0; S.t = 0; S.selected = null;
+    $('audio').removeAttribute('src');
+    $('lines').value = '';
+    $('audioName').textContent = 'اختاري ملف صوت أو فيديو';
+    $('audioMeta').textContent = 'هيتفرّغ ويتقسّم مشاهد على جهازك';
+    $('wave').hidden = true;
+    $('whOpts').hidden = false;
+    $('sideErr').textContent = '';
+    renderScenes();
+    drawNow();
+  };
+
   // ---------------- start ----------------
   (async () => {
     await document.fonts.load('800 40px Cairo').catch(() => {});
@@ -962,6 +1059,7 @@
     await Promise.all([refreshAi(), loadStyles()]);
     setStyleCard();
     renderScenes();
+    await restoreProject();
     drawNow();
   })();
 })();
