@@ -216,7 +216,7 @@ body.reels { margin: 0; height: 100vh; overflow: hidden; background: var(--bg); 
 .rs-scene .actions { flex-wrap: wrap; gap: 6px; }
 .rs-scene .actions button { height: 30px; padding: 0 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--panel); color: var(--ink-2); font: 600 12.5px/1 var(--font-ui); cursor: pointer; white-space: nowrap; }
 .rs-scene .actions button:hover:not(:disabled) { color: var(--text); border-color: var(--border-strong); }
-.rs-scene .actions button:first-child { color: var(--accent); }
+.rs-scene .actions [data-act=regen] { color: var(--accent); }
 .rs-scene .actions button:disabled { opacity: .5; cursor: not-allowed; }
 .rs-scene .actions .del { width: 30px; padding: 0; display: grid; place-items: center; margin-inline-start: auto; }
 .rs-scene .actions .del .icon { width: 15px; height: 15px; }

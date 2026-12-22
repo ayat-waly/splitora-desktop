@@ -500,10 +500,10 @@
         ${sc.status === 'work' && sc.note ? `<div class="rs-hint">${esc(sc.note)}</div>` : ''}
         ${sc.status === 'fail' ? `<div class="rs-scene-err">${esc(sc.error)}</div>` : ''}
         <div class="actions">
-          <button data-act="regen" ${sc.status === 'work' ? 'disabled' : ''}>${sc.status === 'ready' ? 'إعادة توليد' : 'توليد'}</button>
+          <button data-act="edit">تعديل</button>
           <button data-act="idea">فكرة بصرية</button>
           <button data-act="style">ستايل تاني</button>
-          <button data-act="edit">تعديل</button>
+          <button data-act="regen" ${sc.status === 'work' ? 'disabled' : ''}>${sc.status === 'ready' ? 'إعادة توليد' : 'توليد'}</button>
           <button data-act="del" class="del" title="حذف المشهد"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button>
         </div>
         <div class="idea"><input placeholder="مثال: بنت ماشية في المطر وماسكة شمسية" value="${esc(sc.idea)}"><button data-act="idea-go">ولّدي</button></div>
