@@ -560,8 +560,61 @@
   // ---------------- timeline ----------------
   function renderTimeline() {
     const T = total();
-    $('tracks').innerHTML = T ? S.scenes.map((sc, i) => `<div class="rs-clip ${sc.status} ${sc.id === S.selected ? 'sel' : ''}" style="--c:${colorOf(i)};width:${((sc.end - sc.start) / T) * 100}%;${sc.thumb ? `background-image:url(${sc.thumb})` : ''}"><b>${i + 1}</b></div>`).join('') : '';
+    $('tracks').innerHTML = T ? S.scenes.map((sc, i) => `<div class="rs-clip ${sc.status} ${sc.id === S.selected ? 'sel' : ''}" style="--c:${colorOf(i)};width:${((sc.end - sc.start) / T) * 100}%;${sc.thumb ? `background-image:url(${sc.thumb})` : ''}"><b>${i + 1}</b><i class="dur">${(sc.end - sc.start).toFixed(1)}s</i></div>`).join('') : '';
+    // a handle on the end of each scene: drag it to make the scene shorter or longer
+    const last = S.scenes.length - 1;
+    $('trims').innerHTML = T ? S.scenes.map((sc, i) => (S.audioPath && i === last) ? '' : `<span class="rs-trim" data-i="${i}" style="left:${(sc.end / T) * 100}%;--c:${colorOf(i)}" title="اسحبي لتطويل أو تقصير المشهد ${i + 1}"></span>`).join('') : '';
+    $('trims').querySelectorAll('.rs-trim').forEach((h) => (h.onpointerdown = startTrim));
     movePlayhead();
+  }
+  const MIN_SCENE = 0.8;
+  function startTrim(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    stop();
+    const h = e.currentTarget;
+    const i = +h.dataset.i;
+    const sc = S.scenes[i], next = S.scenes[i + 1];
+    const rect = $('timeline').getBoundingClientRect();
+    const secPerPx = total() / rect.width; // fixed for the whole drag so the scale doesn't slide under the mouse
+    const x0 = e.clientX, end0 = sc.end;
+    const cue = S.cues.find((c) => Math.abs(c.end - end0) < 0.01);
+    const later = S.cues.filter((c) => c !== cue && c.start >= end0 - 0.01);
+    const changed = new Set([sc]);
+    if (next) changed.add(next);
+    h.classList.add('on');
+    const move = (ev) => {
+      let t = end0 + (ev.clientX - x0) * secPerPx;
+      if (S.audioPath) {
+        // the voice sets the length: move the cut between this scene and the next
+        t = Math.max(sc.start + MIN_SCENE, Math.min(next.end - MIN_SCENE, t));
+        sc.end = t;
+        next.start = t;
+      } else {
+        // typed text: this scene gets longer or shorter and everything after it moves
+        t = Math.max(sc.start + MIN_SCENE, Math.min(sc.start + 30, t));
+        const d = t - sc.end;
+        sc.end = t;
+        for (const x of S.scenes.slice(i + 1)) { x.start += d; x.end += d; }
+        for (const c of later) { c.start += d; c.end += d; }
+        if (cue) cue.end = t;
+      }
+      renderTimeline();
+      $('trims').querySelector(`[data-i="${i}"]`)?.classList.add('on');
+      seek(Math.min(sc.end - 0.05, total()));
+    };
+    const up = async () => {
+      window.removeEventListener('pointermove', move);
+      window.removeEventListener('pointerup', up);
+      renderScenes();
+      // finished scenes keep their drawing, reloaded for their new length
+      const { W, H } = dims();
+      for (const x of changed) if (x.status === 'ready' && x.code) await sandbox.load(x.id, x.code, W, H, x.end - x.start).catch(() => {});
+      drawNow();
+    };
+    // listen on the window: the handles are redrawn while dragging
+    window.addEventListener('pointermove', move);
+    window.addEventListener('pointerup', up);
   }
   function movePlayhead() {
     const T = total();

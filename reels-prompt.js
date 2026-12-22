@@ -47,10 +47,11 @@ function trimRecipe(recipe, max = 9000) {
 }
 
 function userPrompt(o) {
-  const { recipe, sentence, index = 0, sentences = [], aspect = '9:16', duration = 4, idea = '', fix, recipeMax } = o;
+  const { recipe, sentence, index = 0, sentences = [], aspect = '9:16', duration = 4, idea = '', fix, recipeMax, hasImage } = o;
   const W = aspect === '16:9' ? 1920 : 1080, H = aspect === '16:9' ? 1080 : 1920;
   const story = sentences.length ? sentences.map((s, i) => `${i === index ? '>>' : '  '} ${i + 1}. ${s}`).join('\n') : '';
   let p = `## Style: ${recipe.style}${recipe.style_ar ? ` (${recipe.style_ar})` : ''}\nStyle recipe:\n${trimRecipe(recipe, recipeMax)}\n\n`;
+  if (hasImage) p += `## Reference picture\nThe attached image is a frame in this exact style. It is the target look: copy its colour palette (sample the real colours), shape language, line weight, texture, lighting and level of detail as closely as Canvas 2D allows. Do NOT copy its subject: draw the subject of the sentence below, in that look.\n\n`;
   if (story) p += `## Whole narration (for context; you draw only the line marked >>)\n${story}\n\n`;
   p += `## This scene\nSentence: «${sentence}»\nCanvas: ${W}x${H} (${aspect})\nDuration: ${Number(duration).toFixed(2)} s\n`;
   if (idea) p += `Creator's visual idea for this scene: ${idea}\n`;

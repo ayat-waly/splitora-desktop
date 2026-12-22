@@ -175,7 +175,21 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
   function orScore(id) { const i = OR_PREF.findIndex(r => r.test(id)); return i < 0 ? OR_PREF.length : i; }
 
   // free tiers answer 429 when several scenes ask at once: wait and try again
+  // `user` is the prompt text, or { text, image: { mime, data } } with a picture of the style
   async function complete(provider, key, model, system, user) {
+    if (typeof user === 'object' && user.image) {
+      try { return await completeWaits(provider, key, model, system, user); }
+      catch (e) {
+        // a model that can't take pictures: ask again with words only
+        // (or a provider whose picture checks are down): ask again with words only.
+        // Only a refused key or empty credit is passed on, so the caller can move to the next key.
+        if ([401, 402, 403].includes(e.status)) throw e;
+        return completeWaits(provider, key, model, system, user.text);
+      }
+    }
+    return completeWaits(provider, key, model, system, typeof user === 'object' ? user.text : user);
+  }
+  async function completeWaits(provider, key, model, system, user) {
     const waits = provider === 'openrouter' ? [] : [1500, 3000, 6000, 12000, 20000];
     for (let i = 0; ; i++) {
       try { return await completeOnce(provider, key, model, system, user); }
@@ -186,29 +200,31 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     }
   }
   async function completeOnce(provider, key, model, system, user) {
+    const img = typeof user === 'object' ? user.image : null;
+    const text = typeof user === 'object' ? user.text : user;
     if (provider === 'gemini') {
       const j = await http(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
         method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key },
-        body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: [{ role: 'user', parts: [{ text: user }] }], generationConfig: { temperature: 0.9, maxOutputTokens: 32768 } }),
+        body: JSON.stringify({ systemInstruction: { parts: [{ text: system }] }, contents: [{ role: 'user', parts: img ? [{ inlineData: { mimeType: img.mime, data: img.data } }, { text }] : [{ text }] }], generationConfig: { temperature: 0.9, maxOutputTokens: 32768 } }),
       });
       if (j.promptFeedback?.blockReason) throw new Error('E_BLOCKED');
       const c = j.candidates?.[0];
       // thinking models return their reasoning as parts marked thought:true — keep only the answer
-      const text = (c?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('');
-      if (!text.trim()) throw new Error(c?.finishReason === 'SAFETY' ? 'E_BLOCKED' : 'E_EMPTY');
-      return text;
+      const out = (c?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('');
+      if (!out.trim()) throw new Error(c?.finishReason === 'SAFETY' ? 'E_BLOCKED' : 'E_EMPTY');
+      return out;
     }
     if (COMPAT[provider]) {
       const url = `${COMPAT[provider]}/chat/completions`;
       const headers = { 'content-type': 'application/json', Authorization: `Bearer ${key}` };
       if (provider === 'openrouter') { headers['X-Title'] = 'Splitora Reels'; }
-      const j = await http(url, { method: 'POST', headers, body: JSON.stringify({ model, ...(provider === 'openrouter' ? { max_tokens: 16000 } : provider === 'groq' ? { max_tokens: 5000 } : provider === 'mistral' ? { max_tokens: 16000 } : {}), messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }) });
+      const j = await http(url, { method: 'POST', headers, body: JSON.stringify({ model, ...(provider === 'openrouter' ? { max_tokens: 16000 } : provider === 'groq' ? { max_tokens: 5000 } : provider === 'mistral' ? { max_tokens: 16000 } : {}), messages: [{ role: 'system', content: system }, { role: 'user', content: img ? [{ type: 'image_url', image_url: { url: `data:${img.mime};base64,${img.data}` } }, { type: 'text', text }] : text }] }) });
       return j.choices?.[0]?.message?.content || '';
     }
     if (provider === 'anthropic') {
       const j = await http('https://api.anthropic.com/v1/messages', {
         method: 'POST', headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
-        body: JSON.stringify({ model, max_tokens: 32000, system, messages: [{ role: 'user', content: user }] }),
+        body: JSON.stringify({ model, max_tokens: 32000, system, messages: [{ role: 'user', content: img ? [{ type: 'image', source: { type: 'base64', media_type: img.mime, data: img.data } }, { type: 'text', text }] : text }] }),
       });
       return (j.content || []).filter(b => b.type === 'text').map(b => b.text).join('');
     }
@@ -267,6 +283,17 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     return JSON.parse(fs.readFileSync(path.join(stylesDir, 'recipes', id + '.json'), 'utf8'));
   }
   ipcMain.handle('reels-style-recipe', (_e, id) => recipe(id));
+  // the style's own preview picture, sent along so the model can see the look it has to match
+  function styleImage(id) {
+    try {
+      const idx = JSON.parse(fs.readFileSync(path.join(stylesDir, 'index.json'), 'utf8'));
+      const st = (idx.styles || idx).find(x => x.id === id);
+      if (!st || !st.thumb) return null;
+      const f = path.join(stylesDir, st.thumb);
+      const ext = path.extname(f).slice(1).toLowerCase();
+      return { mime: ext === 'jpg' ? 'image/jpeg' : `image/${ext}`, data: fs.readFileSync(f).toString('base64') };
+    } catch { return null; }
+  }
 
   const SYSTEM = require('./reels-prompt');
 
@@ -319,8 +346,10 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
     const order = s.keys.filter(e => usable(e, now));
     if (!order.length) throw new Error(s.keys.length ? 'E_ALL_KEYS_DOWN' : 'E_NO_KEY');
     let last = null;
+    const pic = styleImage(o.styleId);
     for (const e of order) {
-      const user = SYSTEM.userPrompt({ recipe: r, ...o, recipeMax: e.provider === 'groq' ? 2500 : 9000 });
+      const text = SYSTEM.userPrompt({ recipe: r, ...o, recipeMax: e.provider === 'groq' ? 2500 : 9000, hasImage: !!pic });
+      const user = pic ? { text, image: pic } : text;
       try {
         const { text, model } = await sceneWithKey(e, user);
         const code = SYSTEM.extractCode(text);
