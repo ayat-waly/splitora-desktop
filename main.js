@@ -193,7 +193,7 @@ require('./reels-ai')({ app, ipcMain, safeStorage });
 require('./reels-export')({ app, ipcMain, getWindow: () => win, FFMPEG, license, unpacked });
 ipcMain.handle('reels-style-index', () => JSON.parse(fs.readFileSync(path.join(__dirname, 'renderer', 'reels', 'styles', 'index.json'), 'utf8')));
 // only the provider pages that explain where to get an API key
-const REELS_LINKS = ['https://aistudio.google.com/apikey', 'https://platform.openai.com/api-keys', 'https://console.anthropic.com/settings/keys', 'https://openrouter.ai/keys'];
+const REELS_LINKS = ['https://aistudio.google.com/apikey', 'https://platform.openai.com/api-keys', 'https://console.anthropic.com/settings/keys', 'https://openrouter.ai/keys', 'https://console.mistral.ai/api-keys', 'https://console.groq.com/keys'];
 ipcMain.handle('open-external', (_e, url) => { if (REELS_LINKS.includes(url)) shell.openExternal(url); return REELS_LINKS.includes(url); });
 ipcMain.handle('reels-show-file', (_e, f) => { if (typeof f === 'string' && f.includes('Splitora Reels')) shell.showItemInFolder(f); });
 

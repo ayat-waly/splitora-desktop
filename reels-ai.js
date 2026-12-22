@@ -25,33 +25,81 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
   const read = () => { try { return JSON.parse(fs.readFileSync(file(), 'utf8')); } catch { return {}; } };
   const write = (o) => { fs.mkdirSync(path.dirname(file()), { recursive: true }); fs.writeFileSync(file(), JSON.stringify(o), 'utf8'); };
 
-  function getKey() {
-    const s = read();
-    if (!s.key) return null;
+  // ---------- keys: an ordered list; scenes use the first usable one and fall through ----------
+  const enc = (k) => safeStorage.isEncryptionAvailable()
+    ? { key: safeStorage.encryptString(k).toString('base64'), enc: true }
+    : { key: Buffer.from(k, 'utf8').toString('base64'), enc: false };
+  const dec = (e) => {
     try {
-      if (s.enc && safeStorage.isEncryptionAvailable()) return safeStorage.decryptString(Buffer.from(s.key, 'base64'));
-      if (!s.enc) return Buffer.from(s.key, 'base64').toString('utf8');
+      if (e.enc && safeStorage.isEncryptionAvailable()) return safeStorage.decryptString(Buffer.from(e.key, 'base64'));
+      if (!e.enc) return Buffer.from(e.key, 'base64').toString('utf8');
     } catch { /* corrupted */ }
     return null;
+  };
+  /** settings with the old single-key format moved into the list */
+  function load() {
+    const s = read();
+    if (!Array.isArray(s.keys)) {
+      s.keys = [];
+      if (s.key) s.keys.push({ id: 'k' + Date.now().toString(36), provider: s.provider || 'gemini', model: s.model || '', key: s.key, enc: !!s.enc, tail: '' });
+      delete s.key; delete s.enc; delete s.provider; delete s.model;
+      write(s);
+    }
+    return s;
+  }
+  function patchKey(id, fn) { const s = load(); const e = s.keys.find(x => x.id === id); if (e) { fn(e); write(s); } return e; }
+  const usable = (e, now = Date.now()) => !(e.status && (e.status.state === 'bad' || (e.status.state === 'limit' && e.status.until > now)));
+  function publicKeys(s) {
+    const now = Date.now();
+    const first = s.keys.find(e => usable(e, now));
+    return s.keys.map(e => ({
+      id: e.id, provider: e.provider, model: e.model || '', label: e.label || '', tail: e.tail || '',
+      state: !usable(e, now) ? e.status.state : e === first ? 'active' : 'ready',
+      msg: e.status && !usable(e, now) ? e.status.msg || '' : '', until: e.status && e.status.until || 0,
+    }));
   }
 
   ipcMain.handle('reels-ai-get', () => {
-    const s = read();
-    return { provider: s.provider || 'gemini', model: s.model || '', hasKey: !!getKey(), providers: PROVIDERS, secure: safeStorage.isEncryptionAvailable() };
+    const s = load();
+    const keys = publicKeys(s);
+    const act = keys.find(k => k.state === 'active');
+    return { keys, hasKey: !!act, provider: act ? act.provider : (keys[0] || {}).provider || 'gemini', model: act ? act.model : '', providers: PROVIDERS, secure: safeStorage.isEncryptionAvailable() };
   });
 
-  ipcMain.handle('reels-ai-set', (_e, o) => {
-    const s = read();
-    if (o.provider && PROVIDERS[o.provider]) s.provider = o.provider;
-    if (typeof o.model === 'string') s.model = o.model.trim().slice(0, 200);
-    if (o.clearKey) { delete s.key; delete s.enc; }
-    if (typeof o.key === 'string' && o.key.trim()) {
-      const k = o.key.trim();
-      if (safeStorage.isEncryptionAvailable()) { s.key = safeStorage.encryptString(k).toString('base64'); s.enc = true; }
-      else { s.key = Buffer.from(k, 'utf8').toString('base64'); s.enc = false; }
-    }
+  // add a key after checking it really answers
+  ipcMain.handle('reels-ai-key-add', async (_e, o) => {
+    if (!PROVIDERS[o.provider]) throw new Error('E_BAD_PROVIDER');
+    const k = String(o.key || '').trim();
+    if (!k) throw new Error('E_NO_KEY');
+    const list = await listModels(o.provider, k); // throws with the provider's message if the key is refused
+    if (!list.length) throw new Error('E_NO_MODELS');
+    const model = o.model && list.some(m => m.id === o.model) ? o.model : await autoModel(o.provider, k);
+    const s = load();
+    const e = { id: 'k' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), provider: o.provider, model, ...enc(k), tail: k.slice(-4), label: String(o.label || '').slice(0, 60) };
+    s.keys.push(e);
     write(s);
-    return { ok: true, hasKey: !!getKey() };
+    return publicKeys(s);
+  });
+  ipcMain.handle('reels-ai-key-update', (_e, o) => {
+    patchKey(o.id, (e) => {
+      if (typeof o.model === 'string') e.model = o.model.trim().slice(0, 200);
+      if (typeof o.label === 'string') e.label = o.label.trim().slice(0, 60);
+      if (o.retry) delete e.status;
+    });
+    return publicKeys(load());
+  });
+  ipcMain.handle('reels-ai-key-remove', (_e, id) => { const s = load(); s.keys = s.keys.filter(e => e.id !== id); write(s); return publicKeys(s); });
+  ipcMain.handle('reels-ai-key-order', (_e, ids) => {
+    const s = load();
+    s.keys.sort((a, b) => ids.indexOf(a.id) - ids.indexOf(b.id));
+    write(s);
+    return publicKeys(s);
+  });
+  // old single-key calls from earlier builds keep working
+  ipcMain.handle('reels-ai-set', (_e, o) => {
+    const s = load();
+    if (o.clearKey) { s.keys = []; write(s); }
+    return { ok: true, hasKey: s.keys.some(e => usable(e)) };
   });
 
   // ---------- provider calls ----------
@@ -198,20 +246,18 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
   }
 
   ipcMain.handle('reels-ai-auto', async () => {
-    const s = read();
-    const key = getKey();
-    if (!key) throw new Error('E_NO_KEY');
-    s.model = await autoModel(s.provider || 'gemini', key);
-    write(s);
-    return s.model;
+    const s = load();
+    const e = s.keys.find(x => usable(x));
+    if (!e) throw new Error('E_NO_KEY');
+    const model = await autoModel(e.provider, dec(e));
+    patchKey(e.id, (x) => { x.model = model; });
+    return model;
   });
 
   ipcMain.handle('reels-ai-models', async (_e, o = {}) => {
-    const s = read();
-    const provider = o.provider || s.provider || 'gemini';
-    const key = (o.key && o.key.trim()) || getKey();
-    if (!key) throw new Error('E_NO_KEY');
-    return listModels(provider, key);
+    if (o.id) { const e = load().keys.find(x => x.id === o.id); if (!e) throw new Error('E_NO_KEY'); return listModels(e.provider, dec(e)); }
+    if (!o.provider || !o.key) throw new Error('E_NO_KEY');
+    return listModels(o.provider, o.key.trim());
   });
 
   // ---------- recipes ----------
@@ -224,32 +270,69 @@ module.exports = function setupReelsAI({ app, ipcMain, safeStorage }) {
 
   const SYSTEM = require('./reels-prompt');
 
-  ipcMain.handle('reels-ai-scene', async (_e, o) => {
-    const s = read();
-    const key = getKey();
-    if (!key) throw new Error('E_NO_KEY');
-    if (!s.model || NOT_TEXT.test(s.model)) { s.model = await autoModel(s.provider || 'gemini', key); write(s); }
-    const r = recipe(o.styleId);
-    const user = SYSTEM.userPrompt({ recipe: r, ...o, recipeMax: s.provider === 'groq' ? 2500 : 9000 });
-    let text;
-    const provider = s.provider || 'gemini';
-    try { text = await complete(provider, key, s.model, SYSTEM.system, user); }
-    catch (e) {
+  /** what a failed call says about the key: out of free quota for now, refused for good, or just a bad moment */
+  function judge(e) {
+    const m = String(e.message || '').replace(/^E_PROVIDER \d+: /, '');
+    if (e.status === 401 || /invalid.*key|api key not valid|unauthori[sz]ed|incorrect api key/i.test(m)) return { state: 'bad', msg: m.slice(0, 160) || 'المفتاح مرفوض' };
+    if (e.status === 403) {
+      if (/free tier|billing|quota|credits/i.test(m)) return { state: 'bad', msg: m.slice(0, 160) };
+      return { state: 'bad', msg: m.slice(0, 160) || 'الشركة رفضت المفتاح' };
+    }
+    if (e.status === 402 || /per.?day|daily|requests per day|RPD|insufficient|credits|quota/i.test(m)) {
+      const t = new Date(); t.setUTCHours(24, 5, 0, 0); // free daily limits reset at midnight UTC
+      return { state: 'limit', msg: 'الحدود المجانية خلصت', until: t.getTime() };
+    }
+    if (e.status === 429) return { state: 'limit', msg: 'زحمة، هيرجع بعد شوية', until: Date.now() + 10 * 60 * 1000 };
+    return null; // timeouts, empty answers, server hiccups: try the next key but keep this one
+  }
+
+  async function sceneWithKey(e, user) {
+    const key = dec(e);
+    if (!key) throw Object.assign(new Error('E_NO_KEY'), { status: 401 });
+    let model = e.model;
+    if (!model || NOT_TEXT.test(model)) { model = await autoModel(e.provider, key); patchKey(e.id, (x) => { x.model = model; }); }
+    try { return { text: await complete(e.provider, key, model, SYSTEM.system, user), model }; }
+    catch (err) {
       // OpenRouter: free models are often busy (429) and paid ones need credit (402).
-      // Walk through the free models until one answers, then remember it.
-      if (provider !== 'openrouter' || ![400, 402, 404, 429, 500, 502, 503].includes(e.status)) throw e;
+      // Walk through the free models of the same key before giving up on it.
+      if (e.provider !== 'openrouter' || ![400, 402, 404, 429, 500, 502, 503].includes(err.status)) throw err;
       const list = await listModels('openrouter', key);
       const free = list.filter(m => m.free && !OR_BAD.test(m.id)).sort((a, b) => orScore(a.id) - orScore(b.id)).map(m => m.id);
-      const tries = [...new Set([...free, 'openrouter/free'])].filter(id => id !== s.model).slice(0, 7);
-      let last = e;
+      const tries = [...new Set([...free, 'openrouter/free'])].filter(id => id !== model).slice(0, 7);
+      let last = err;
       for (const id of tries) {
-        try { text = await complete('openrouter', key, id, SYSTEM.system, user); if (!text.trim()) throw new Error('E_EMPTY'); s.model = id; write(s); break; }
-        catch (err) { last = err; }
+        try {
+          const text = await complete('openrouter', key, id, SYSTEM.system, user);
+          if (!text.trim()) throw new Error('E_EMPTY');
+          patchKey(e.id, (x) => { x.model = id; });
+          return { text, model: id };
+        } catch (er) { last = er; }
       }
-      if (!text) throw last;
+      throw last;
     }
-    const code = SYSTEM.extractCode(text);
-    if (!code) throw new Error('E_NO_CODE');
-    return { code, model: s.model, provider: s.provider };
+  }
+
+  ipcMain.handle('reels-ai-scene', async (_e, o) => {
+    const r = recipe(o.styleId);
+    const s = load();
+    const now = Date.now();
+    const order = s.keys.filter(e => usable(e, now));
+    if (!order.length) throw new Error(s.keys.length ? 'E_ALL_KEYS_DOWN' : 'E_NO_KEY');
+    let last = null;
+    for (const e of order) {
+      const user = SYSTEM.userPrompt({ recipe: r, ...o, recipeMax: e.provider === 'groq' ? 2500 : 9000 });
+      try {
+        const { text, model } = await sceneWithKey(e, user);
+        const code = SYSTEM.extractCode(text);
+        if (!code) throw new Error('E_NO_CODE');
+        if (e.status) patchKey(e.id, (x) => { delete x.status; });
+        return { code, model, provider: e.provider, keyId: e.id };
+      } catch (err) {
+        last = err;
+        const verdict = judge(err);
+        if (verdict) patchKey(e.id, (x) => { x.status = verdict; });
+      }
+    }
+    throw last;
   });
 };

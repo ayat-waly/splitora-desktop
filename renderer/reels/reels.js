@@ -43,6 +43,9 @@
   const ERR = {
     E_NO_KEY: 'اضبطي مفتاح الذكاء الاصطناعي الأول (الزرار اللي فوق).',
     E_NO_MODEL: 'اختاري موديل من إعدادات الذكاء الاصطناعي.',
+    E_ALL_KEYS_DOWN: 'كل المفاتيح واقفة دلوقتي (حدودها خلصت أو اترفضت). افتحي «مفاتيح الذكاء الاصطناعي» وضيفي مفتاح تاني أو استني لما ترجع.',
+    E_NO_MODELS: 'المفتاح شغال بس مفيش موديلات نصية متاحة عليه.',
+    E_BAD_PROVIDER: 'اختاري الشركة.',
     E_TEXT_MODEL: 'الموديل المختار مش بيكتب نص (زي موديلات الصوت أو الصور). افتحي الإعدادات واختاري موديل نصي زي Pro أو Flash.',
     E_NETWORK: 'مفيش اتصال بالإنترنت أو الشركة مش بترد.',
     E_TIMEOUT: 'الشركة اتأخرت في الرد. جربي تاني أو موديل أسرع.',
@@ -70,57 +73,115 @@
     return m.slice(0, 300) || 'حصل خطأ غير معروف. جربي تاني أو موديل تاني.';
   }
 
-  // ---------------- AI settings ----------------
+  // ---------------- AI keys ----------------
+  const LOGO = { gemini: ['G', 'var(--sc-1)'], openrouter: ['OR', 'var(--sc-3)'], mistral: ['M', 'var(--sc-4)'], groq: ['GQ', 'var(--sc-2)'], openai: ['AI', '#10a37f'], anthropic: ['C', '#c96442'] };
   async function refreshAi() {
     S.ai = await api.reelsAiGet();
-    const ok = S.ai.hasKey && S.ai.model;
-    $('aiChip').classList.toggle('ok', !!ok);
-    $('aiChipText').textContent = ok ? 'الذكاء الاصطناعي جاهز' : S.ai.hasKey ? 'اختاري موديل' : 'اضبطي مفتاح الذكاء الاصطناعي';
-    $('aiChip').title = ok ? `${S.ai.providers[S.ai.provider].label}: ${S.ai.model}` : 'إعدادات الذكاء الاصطناعي';
+    const act = S.ai.keys.find((k) => k.state === 'active');
+    $('aiChip').classList.toggle('ok', !!act);
+    $('aiChipText').textContent = act ? (S.ai.keys.length > 1 ? `الذكاء الاصطناعي جاهز (${S.ai.keys.length} مفاتيح)` : 'الذكاء الاصطناعي جاهز')
+      : S.ai.keys.length ? 'كل المفاتيح واقفة' : 'ضيفي مفتاح الذكاء الاصطناعي';
+    $('aiChip').title = act ? `${S.ai.providers[act.provider].label}: ${act.model}` : 'مفاتيح الذكاء الاصطناعي';
   }
-  function openAi() {
-    const sel = $('aiProvider');
-    sel.innerHTML = Object.entries(S.ai.providers).map(([k, v]) => `<option value="${k}">${esc(v.label)}</option>`).join('');
-    sel.value = S.ai.provider;
-    $('aiKey').value = '';
-    $('keyState').textContent = S.ai.hasKey ? 'فيه مفتاح محفوظ. سيبي الخانة فاضية علشان تفضلي عليه.' : 'مفيش مفتاح محفوظ.';
-    if (!S.ai.secure) $('keyState').textContent += ' (التشفير مش متاح على الجهاز ده)';
-    const m = $('aiModel');
-    m.innerHTML = S.ai.model ? `<option value="${esc(S.ai.model)}">${esc(S.ai.model)}</option>` : '<option value="">تلقائي (أفضل موديل مجاني)</option>';
+  function untilText(t) {
+    const d = new Date(t), now = new Date();
+    const hm = d.toLocaleTimeString('ar-EG', { hour: 'numeric', minute: '2-digit' });
+    return d.toDateString() === now.toDateString() ? `يرجع ${hm}` : 'يرجع بكرة';
+  }
+  function keyRow(k, i) {
+    const [l, c] = LOGO[k.provider] || ['?', 'var(--text-muted)'];
+    const st = { active: ['ok', 'شغال دلوقتي'], ready: ['ok', 'جاهز'], limit: ['wait', `${k.msg || 'خلصت حدوده'}، ${untilText(k.until)}`], bad: ['bad', `مرفوض: ${k.msg || ''}`] }[k.state];
+    const name = k.label || S.ai.providers[k.provider].label;
+    return `<div class="rs-key ${k.state === 'active' ? 'on' : ''}" draggable="true" data-id="${k.id}">
+      <span class="grip" title="اسحبي للترتيب">⋮⋮</span>
+      <span class="n" style="background:${colorOf(i)}">${i + 1}</span>
+      <span class="logo" style="background:${c}">${l}</span>
+      <div class="t"><b>${esc(name)}</b><small><bdi>${esc(k.model || 'تلقائي')}</bdi> <bdi>••••${esc(k.tail || '')}</bdi></small></div>
+      <span class="st ${st[0]}" title="${esc(st[1])}">${esc(st[1])}</span>
+      <button class="kbtn" data-k="edit" type="button" title="الموديل"><svg class="icon" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></button>
+      <button class="kbtn del" data-k="del" type="button" title="حذف المفتاح"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button>
+      <div class="kedit" hidden><select class="kmodel"><option value="">تلقائي (أفضل موديل مجاني)</option></select>${k.state === 'bad' || k.state === 'limit' ? '<button class="rs-btn" data-k="retry" type="button">جربيه تاني</button>' : ''}</div>
+    </div>`;
+  }
+  function renderKeys() {
+    const list = $('keyList');
+    list.innerHTML = S.ai.keys.length ? S.ai.keys.map(keyRow).join('') : '<p class="rs-hint">لسه مفيش مفاتيح. ضيفي أول مفتاح.</p>';
+    list.querySelectorAll('.rs-key').forEach((row) => {
+      const id = row.dataset.id;
+      row.querySelector('[data-k=del]').onclick = async () => { S.ai.keys = await api.reelsAiKeyRemove(id); await refreshAi(); renderKeys(); };
+      row.querySelector('[data-k=edit]').onclick = async () => {
+        const ed = row.querySelector('.kedit');
+        ed.hidden = !ed.hidden;
+        if (ed.hidden || ed.dataset.loaded) return;
+        const sel = ed.querySelector('.kmodel');
+        const k = S.ai.keys.find((x) => x.id === id);
+        try {
+          const ms = await api.reelsAiModels({ id });
+          sel.innerHTML = '<option value="">تلقائي (أفضل موديل مجاني)</option>' + modelOptions(ms);
+          sel.value = ms.some((m) => m.id === k.model) ? k.model : '';
+          ed.dataset.loaded = '1';
+        } catch (e) { $('aiErr').textContent = errText(e); }
+        sel.onchange = async () => {
+          await api.reelsAiKeyUpdate({ id, model: sel.value });
+          if (!sel.value) await api.reelsAiAuto().catch(() => {});
+          await refreshAi();
+        };
+      };
+      const retry = row.querySelector('[data-k=retry]');
+      if (retry) retry.onclick = async () => { await api.reelsAiKeyUpdate({ id, retry: true }); await refreshAi(); renderKeys(); };
+      // drag to reorder
+      row.ondragstart = (e) => { row.classList.add('drag'); e.dataTransfer.effectAllowed = 'move'; };
+      row.ondragend = async () => {
+        row.classList.remove('drag');
+        const ids = [...list.querySelectorAll('.rs-key')].map((x) => x.dataset.id);
+        S.ai.keys = await api.reelsAiKeyOrder(ids);
+        await refreshAi();
+        renderKeys();
+      };
+      row.ondragover = (e) => {
+        e.preventDefault();
+        const d = list.querySelector('.drag');
+        if (!d || d === row) return;
+        const r = row.getBoundingClientRect();
+        list.insertBefore(d, e.clientY < r.top + r.height / 2 ? row : row.nextSibling);
+      };
+    });
+  }
+  function modelOptions(list) {
+    const opt = (m) => `<option value="${esc(m.id)}">${esc(m.label)}${m.label !== m.id ? ` — ${esc(m.id)}` : ''}${m.price ? ` · ≈ $${m.price < 0.01 ? m.price.toFixed(4) : m.price.toFixed(3)} للمشهد` : ''}</option>`;
+    const free = list.filter((m) => m.free), paid = list.filter((m) => !m.free).sort((a, b) => (a.price || 0) - (b.price || 0));
+    return (free.length ? `<optgroup label="مجاني (${free.length})">${free.map(opt).join('')}</optgroup>` : '')
+      + (paid.length ? `<optgroup label="${free.length ? 'بفلوس' : 'الموديلات'} (${paid.length})">${paid.map(opt).join('')}</optgroup>` : '');
+  }
+  async function openAi() {
+    await refreshAi();
+    $('aiProvider').innerHTML = Object.entries(S.ai.providers).map(([k, v]) => `<option value="${k}">${esc(v.label)}</option>`).join('');
+    $('aiProvider').value = 'mistral';
     $('aiErr').textContent = '';
+    $('keyForm').hidden = S.ai.keys.length > 0;
+    $('keyAddOpen').hidden = !$('keyForm').hidden;
+    renderKeys();
     $('aiModal').hidden = false;
   }
   $('aiChip').onclick = openAi;
-  $('aiProvider').onchange = () => { $('aiModel').innerHTML = '<option value="">تلقائي (أفضل موديل مجاني)</option>'; };
+  $('keyAddOpen').onclick = () => { $('keyForm').hidden = false; $('keyAddOpen').hidden = true; $('aiKey').focus(); };
+  $('keyAddCancel').onclick = () => { $('keyForm').hidden = true; $('keyAddOpen').hidden = false; $('aiKey').value = ''; };
   $('getKeyLink').onclick = (e) => { e.preventDefault(); api.openExternal(S.ai.providers[$('aiProvider').value].keyUrl); };
-  $('loadModels').onclick = async () => {
+  $('keyAdd').onclick = async () => {
     $('aiErr').textContent = '';
-    $('loadModels').disabled = true;
+    if (!$('aiKey').value.trim()) { $('aiErr').textContent = 'الصقي المفتاح الأول.'; return; }
+    $('keyAdd').disabled = true;
+    $('keyAdd').textContent = 'بنجرّب المفتاح…';
     try {
-      const list = await api.reelsAiModels({ provider: $('aiProvider').value, key: $('aiKey').value });
-      if (!list.length) throw new Error('مفيش موديلات متاحة للمفتاح ده.');
-      const cur = $('aiModel').value || S.ai.model;
-      const opt = (m) => `<option value="${esc(m.id)}">${esc(m.label)}${m.label !== m.id ? ` — ${esc(m.id)}` : ''}${m.price ? ` · ≈ $${m.price < 0.01 ? m.price.toFixed(4) : m.price.toFixed(3)} للمشهد` : ''}</option>`;
-      const free = list.filter((m) => m.free), paid = list.filter((m) => !m.free).sort((a, b) => (a.price || 0) - (b.price || 0));
-      $('aiModel').innerHTML = '<option value="">تلقائي (أفضل موديل مجاني)</option>'
-        + (free.length ? `<optgroup label="مجاني (${free.length})">${free.map(opt).join('')}</optgroup>` : '')
-        + (paid.length ? `<optgroup label="${free.length ? 'بفلوس' : 'الموديلات'} (${paid.length})">${paid.map(opt).join('')}</optgroup>` : '');
-      if (list.some((m) => m.id === cur)) $('aiModel').value = cur;
+      S.ai.keys = await api.reelsAiKeyAdd({ provider: $('aiProvider').value, key: $('aiKey').value });
+      $('aiKey').value = '';
+      $('keyForm').hidden = true;
+      $('keyAddOpen').hidden = false;
+      await refreshAi();
+      renderKeys();
     } catch (e) { $('aiErr').textContent = errText(e); }
-    finally { $('loadModels').disabled = false; }
+    finally { $('keyAdd').disabled = false; $('keyAdd').textContent = 'إضافة'; }
   };
-  $('saveAi').onclick = async () => {
-    $('aiErr').textContent = '';
-    await api.reelsAiSet({ provider: $('aiProvider').value, model: $('aiModel').value, key: $('aiKey').value });
-    $('aiKey').value = '';
-    try {
-      // no model picked → choose the best free one automatically
-      if (!$('aiModel').value) await api.reelsAiAuto();
-    } catch (e) { $('aiErr').textContent = errText(e); await refreshAi(); return; }
-    await refreshAi();
-    $('aiModal').hidden = true;
-  };
-  $('clearKey').onclick = async () => { await api.reelsAiSet({ clearKey: true }); await refreshAi(); openAi(); };
   document.querySelectorAll('[data-close]').forEach((b) => (b.onclick = () => (b.closest('.rs-modal').hidden = true)));
   document.querySelectorAll('.rs-modal').forEach((m) => m.addEventListener('mousedown', (e) => { if (e.target === m && m.id !== 'exportModal') m.hidden = true; }));
 
@@ -332,9 +393,10 @@
       try {
         const r = await api.reelsAiScene(attempt === 0 ? base : { ...base, fix: { code, error: lastErr } });
         code = r.code;
-        if (r.model !== S.ai.model) refreshAi();
+        refreshAi();
       } catch (e) {
         console.error('scene', sc.id, e);
+        refreshAi();
         sc.status = 'fail';
         sc.error = errText(e);
         renderScene(sc);

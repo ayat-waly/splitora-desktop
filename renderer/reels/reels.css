@@ -270,3 +270,36 @@ body.reels { margin: 0; height: 100vh; overflow: hidden; background: var(--bg); 
 .rs-brand b span { color: var(--accent); }
 .rs-top-spacer { flex: 1; }
 .rs-ctl { direction: ltr; }
+
+/* ---------- AI keys dialog ---------- */
+.rs-keys-dlg { width: 620px; }
+.rs-keys { display: flex; flex-direction: column; gap: 8px; }
+.rs-key { display: grid; grid-template-columns: auto auto auto 1fr auto auto auto; align-items: center; gap: 10px; padding: 12px 14px; border: 1.5px solid var(--border); border-radius: 13px; background: var(--panel); }
+.rs-key.on { border-color: var(--accent-soft-border); background: var(--tint-1); }
+.rs-key.drag { opacity: .5; }
+.rs-key .grip { color: var(--text-muted); cursor: grab; letter-spacing: -3px; font-size: 16px; user-select: none; }
+.rs-key .n { width: 24px; height: 24px; border-radius: 7px; display: grid; place-items: center; color: #fff; font-size: 13px; font-weight: 700; }
+.rs-key .logo { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; color: #fff; font-size: 13px; font-weight: 700; }
+.rs-key .t { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.rs-key .t b { font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rs-key .t small { font-size: 12.5px; color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: flex; gap: 8px; }
+.rs-key .st { max-width: 210px; padding: 3px 10px; border-radius: 8px; font-size: 12.5px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rs-key .st.ok { background: var(--tint-2); color: #0b8a72; }
+.rs-key .st.wait { background: var(--warning-soft); color: var(--warning); }
+.rs-key .st.bad { background: var(--danger-soft); color: var(--danger); }
+:root[data-theme=dark] .rs-key .st.ok, :root:not([data-theme]) .rs-key .st.ok { color: #4fe0c3; }
+.rs-key .kbtn { width: 30px; height: 30px; display: grid; place-items: center; border: 0; border-radius: 8px; background: transparent; color: var(--text-muted); cursor: pointer; }
+.rs-key .kbtn .icon { width: 16px; height: 16px; }
+.rs-key .kbtn:hover { background: var(--sunken); color: var(--text); }
+.rs-key .kbtn.del:hover { color: var(--danger); }
+.rs-key .kedit { grid-column: 1 / -1; display: flex; gap: 8px; }
+.rs-key .kedit[hidden] { display: none; }
+.rs-key .kedit select { flex: 1; }
+.rs-keyadd { height: 46px; border: 1.5px dashed var(--border-strong); border-radius: 13px; background: transparent; color: var(--accent); font: 600 14.5px/1 var(--font-ui); cursor: pointer; }
+.rs-keyadd:hover { border-color: var(--accent); }
+.rs-keyadd[hidden] { display: none; }
+.rs-keyform { display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: 13px; background: var(--sunken); }
+.rs-keyform[hidden] { display: none; }
+.rs-keyform input { height: 42px; padding: 0 12px; background: var(--panel) !important; }
+.rs-keyform select { background: var(--panel); }
+.rs-note { padding: 12px 14px; border-radius: 12px; background: var(--sunken); font-size: 13px; line-height: 1.7; color: var(--ink-2); }

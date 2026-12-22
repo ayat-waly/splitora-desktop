@@ -133,19 +133,19 @@
 
 <!-- ===== AI settings ===== -->
 <div class="rs-modal" id="aiModal" hidden>
-  <div class="rs-dialog">
-    <div class="rs-dialog-h"><h3>مفتاح الذكاء الاصطناعي</h3><button class="rs-x" data-close type="button">✕</button></div>
-    <p class="rs-hint">المفتاح بتاعك، والاستهلاك على حسابك عند الشركة اللي تختاريها. بيتحفظ متشفّر على الجهاز ده بس، وبيتبعت للشركة دي بس.</p>
-    <label class="rs-label">الشركة</label>
-    <select id="aiProvider"></select>
-    <label class="rs-label">المفتاح <a href="#" id="getKeyLink">منين أجيبه؟</a></label>
-    <input type="password" id="aiKey" placeholder="الصقي المفتاح هنا" autocomplete="off" spellcheck="false" dir="ltr">
-    <p class="rs-hint" id="keyState"></p>
-    <label class="rs-label">الموديل</label>
-    <div class="rs-row"><select id="aiModel"><option value="">تلقائي (أفضل موديل مجاني)</option></select><button class="rs-btn" id="loadModels" type="button">جلب الموديلات</button></div>
-    <p class="rs-hint">سيبيها «تلقائي» وهنختار أفضل موديل مجاني يكتب المشاهد.</p>
+  <div class="rs-dialog rs-keys-dlg">
+    <div class="rs-dialog-h"><h3>مفاتيح الذكاء الاصطناعي</h3><button class="rs-x" data-close type="button">✕</button></div>
+    <p class="rs-hint">البرنامج بيستخدم أول مفتاح شغال، ولو حدوده المجانية خلصت أو اترفض بينقل للي بعده لوحده. اسحبي المفاتيح علشان ترتبيها.</p>
+    <div class="rs-keys" id="keyList"></div>
+    <button class="rs-keyadd" id="keyAddOpen" type="button">+ إضافة مفتاح</button>
+    <div class="rs-keyform" id="keyForm" hidden>
+      <div class="rs-row"><select id="aiProvider"></select><a href="#" id="getKeyLink" class="rs-link">منين أجيبه؟</a></div>
+      <input type="password" id="aiKey" placeholder="الصقي المفتاح هنا" autocomplete="off" spellcheck="false" dir="ltr">
+      <div class="rs-row"><button class="rs-primary" id="keyAdd" type="button">إضافة</button><button class="rs-btn ghost" id="keyAddCancel" type="button">إلغاء</button></div>
+    </div>
     <p class="rs-err" id="aiErr" role="alert"></p>
-    <div class="rs-dialog-f"><button class="rs-btn ghost" id="clearKey" type="button">مسح المفتاح</button><button class="rs-primary" id="saveAi" type="button">حفظ</button></div>
+    <div class="rs-note">ينفع تحطي أكتر من مفتاح لنفس الشركة (من حسابات مختلفة) أو لشركات مختلفة. المفاتيح بتتحفظ متشفّرة على الجهاز ده بس، وكل مفتاح بيتبعت لشركته بس.</div>
+    <div class="rs-dialog-f"><span></span><button class="rs-primary" data-close type="button">تم</button></div>
   </div>
 </div>
 
