@@ -9,6 +9,11 @@ const security = {
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { ...security, 'Content-Type': 'application/json' } });
 const hash = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', enc.encode(s)))].map(n => n.toString(16).padStart(2, '0')).join('');
 const b64 = bytes => btoa(String.fromCharCode(...bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const newKey = () => 'SP2-' + [...crypto.getRandomValues(new Uint8Array(24))].map(n => n.toString(16).padStart(2, '0')).join('');
+// The panel sells groups by number of people, so capacity is simply the codes that exist. Groups made
+// before that carry small limits; they are lifted whenever the group grows or is edited.
+const NO_LIMIT = { customers: 10000, devices: 100000 };
+const lift = (env, id) => env.DB.prepare('UPDATE subscription_groups SET max_customers=?,max_devices=? WHERE id=?').bind(NO_LIMIT.customers, NO_LIMIT.devices, id);
 function fail(code, status = 400) { throw Object.assign(new Error(code), { status }); }
 function expiry(data, base=Date.now()) {
   if(data.until){const value=Date.parse(data.until);if(!Number.isFinite(value)||value<=Date.now()||value>Date.now()+36600*86400000)fail('INVALID_INPUT');return value;}
@@ -79,31 +84,48 @@ export default {
       }
       if(route==='/api/groups'&&req.method==='POST'){
         const data=await body(req),name=String(data.name||'').trim();
-        if(!name||name.length>120||!Number.isInteger(data.maxCustomers)||data.maxCustomers<1||data.maxCustomers>10000||!Number.isInteger(data.maxDevices)||data.maxDevices<1||data.maxDevices>100000)fail('INVALID_INPUT');
-        const id=crypto.randomUUID();await env.DB.prepare('INSERT INTO subscription_groups(id,name,expires,max_customers,max_devices,created) VALUES(?,?,?,?,?,?)').bind(id,name,expiry(data),data.maxCustomers,data.maxDevices,Date.now()).run();return json({id},201);
+        if(!name||name.length>110||!Number.isInteger(data.people)||data.people<1||data.people>100)fail('INVALID_INPUT');
+        const id=crypto.randomUUID(),now=Date.now(),expires=expiry(data),codes=[],members=[];
+        for(let n=1;n<=data.people;n++){const key=newKey(),person={id:crypto.randomUUID(),name:name+' '+n};codes.push({name:person.name,key});members.push({...person,hash:await hash(key)});}
+        const list=JSON.stringify(members);
+        // One batch: either the group and all its codes exist, or nothing does.
+        await env.DB.batch([
+          env.DB.prepare('INSERT INTO subscription_groups(id,name,expires,max_customers,max_devices,created) VALUES(?,?,?,?,?,?)').bind(id,name,expires,NO_LIMIT.customers,NO_LIMIT.devices,now),
+          env.DB.prepare("INSERT INTO subscriptions(id,key_hash,customer,plan,expires,max_devices,created) SELECT json_extract(value,'$.id'),json_extract(value,'$.hash'),json_extract(value,'$.name'),?,?,1,? FROM json_each(?)").bind(data.plan==='lifetime'?'lifetime':'custom',expires,now,list),
+          env.DB.prepare("INSERT INTO group_members(subscription_id,group_id) SELECT json_extract(value,'$.id'),? FROM json_each(?)").bind(id,list),
+          env.DB.prepare("INSERT INTO audit(subscription_id,action,created) SELECT json_extract(value,'$.id'),'create',? FROM json_each(?)").bind(now,list),
+          env.DB.prepare('INSERT INTO audit(subscription_id,action,created) VALUES(?,?,?)').bind(id,'create-group',now)
+        ]);
+        return json({id,codes},201);
       }
       const groupMatch=route.match(/^\/api\/groups\/([a-f0-9-]{36})$/);
       if(groupMatch&&req.method==='POST'){
         const id=groupMatch[1],data=await body(req),group=await env.DB.prepare('SELECT * FROM subscription_groups WHERE id=?').bind(id).first();if(!group)fail('NOT_FOUND',404);
-        let statement;
-        if(['suspend','resume'].includes(data.action))statement=env.DB.prepare('UPDATE subscription_groups SET suspended=? WHERE id=?').bind(data.action==='suspend'?1:0,id);
+        const log=action=>env.DB.prepare('INSERT INTO audit(subscription_id,action,created) VALUES(?,?,?)').bind(id,action,Date.now());
+        const people='SELECT subscription_id FROM group_members WHERE group_id=?';
+        let statements;
+        if(['suspend','resume'].includes(data.action))statements=[env.DB.prepare('UPDATE subscription_groups SET suspended=? WHERE id=?').bind(data.action==='suspend'?1:0,id)];
         else if(data.action==='edit'){
-          const name=String(data.name||'').trim();
-          if(!name||name.length>120||!Number.isInteger(data.maxCustomers)||data.maxCustomers<1||data.maxCustomers>10000||!Number.isInteger(data.maxDevices)||data.maxDevices<1||data.maxDevices>100000)fail('INVALID_INPUT');
-          const used=await env.DB.prepare('SELECT (SELECT COUNT(*) FROM group_members WHERE group_id=?) AS customers,(SELECT COUNT(*) FROM devices d JOIN group_members m ON m.subscription_id=d.subscription_id WHERE m.group_id=?) AS devices').bind(id,id).first();
-          if(used.customers>data.maxCustomers||used.devices>data.maxDevices)fail('GROUP_BELOW_USAGE');
-          statement=env.DB.prepare('UPDATE subscription_groups SET name=?,max_customers=?,max_devices=? WHERE id=?').bind(name,data.maxCustomers,data.maxDevices,id);
+          const name=String(data.name||'').trim();if(!name||name.length>110)fail('INVALID_INPUT');
+          statements=[env.DB.prepare('UPDATE subscription_groups SET name=? WHERE id=?').bind(name,id),lift(env,id)];
         }
-        else if(data.action==='renew')statement=env.DB.prepare('UPDATE subscription_groups SET expires=? WHERE id=?').bind(expiry(data,Math.max(Date.now(),group.expires)),id);
+        else if(data.action==='renew'){
+          // Everyone in the group shares its end date.
+          const expires=expiry(data,Math.max(Date.now(),group.expires));
+          statements=[env.DB.prepare('UPDATE subscription_groups SET expires=? WHERE id=?').bind(expires,id),env.DB.prepare(`UPDATE subscriptions SET expires=? WHERE id IN (${people})`).bind(expires,id)];
+        }
         else if(data.action==='delete'){
           if(data.confirm!==id)fail('CONFIRM_REQUIRED');
-          if(await env.DB.prepare('SELECT 1 FROM group_members WHERE group_id=? LIMIT 1').bind(id).first())fail('GROUP_NOT_EMPTY');
-          await env.DB.batch([
+          const {results}=await env.DB.prepare(people).bind(id).all(),codes=JSON.stringify(results.map(x=>x.subscription_id));
+          // The caller states how many codes it is deleting. A code added after this check still points to
+          // the group, which makes the batch fail as a whole instead of losing that code unseen.
+          if(results.length!==(data.people||0))fail('GROUP_CHANGED',409);
+          statements=[...['devices','blocked_devices','group_members'].map(t=>env.DB.prepare(`DELETE FROM ${t} WHERE subscription_id IN (SELECT value FROM json_each(?))`).bind(codes)),
+            env.DB.prepare('DELETE FROM subscriptions WHERE id IN (SELECT value FROM json_each(?))').bind(codes),
             env.DB.prepare('DELETE FROM subscription_groups WHERE id=?').bind(id),
-            env.DB.prepare('INSERT INTO audit(subscription_id,action,created) VALUES(?,?,?)').bind(id,'delete-group',Date.now())
-          ]);return json({ok:true});
+            env.DB.prepare("INSERT INTO audit(subscription_id,action,created) SELECT value,'delete',? FROM json_each(?)").bind(Date.now(),codes)];
         }else fail('INVALID_ACTION');
-        await env.DB.batch([statement,env.DB.prepare('INSERT INTO audit(subscription_id,action,created) VALUES(?,?,?)').bind(id,'group-'+data.action,Date.now())]);return json({ok:true});
+        await env.DB.batch(statements.concat([log(data.action+'-group')]));return json({ok:true});
       }
       const deviceMatch=route.match(/^\/api\/subscriptions\/([a-f0-9-]{36})\/devices$/);
       if(deviceMatch){
@@ -124,11 +146,11 @@ export default {
         if (!customer || customer.length > 120 || !Number.isInteger(data.maxDevices) || data.maxDevices < 1 || data.maxDevices > 20) fail('INVALID_INPUT');
         const expires=expiry(data);
         if(data.groupId&&!await env.DB.prepare('SELECT id FROM subscription_groups WHERE id=?').bind(data.groupId).first())fail('NOT_FOUND',404);
-        const key = 'SP2-' + [...crypto.getRandomValues(new Uint8Array(24))].map(n => n.toString(16).padStart(2, '0')).join('');
+        const key = newKey();
         const id = crypto.randomUUID(), now = Date.now();
         await env.DB.batch([
           env.DB.prepare('INSERT INTO subscriptions(id,key_hash,customer,plan,expires,max_devices,created) VALUES(?,?,?,?,?,?,?)').bind(id, await hash(key), customer, data.plan||'custom', expires, data.maxDevices, now),
-          ...(data.groupId?[env.DB.prepare('INSERT INTO group_members(subscription_id,group_id) VALUES(?,?)').bind(id,data.groupId)]:[]),
+          ...(data.groupId?[lift(env,data.groupId),env.DB.prepare('INSERT INTO group_members(subscription_id,group_id) VALUES(?,?)').bind(id,data.groupId)]:[]),
           env.DB.prepare('INSERT INTO audit(subscription_id,action,created) VALUES(?,?,?)').bind(id, 'create', now)
         ]);
         return json({ id, key }, 201);
@@ -153,6 +175,8 @@ export default {
           const count = await env.DB.prepare('SELECT COUNT(*) AS n FROM devices WHERE subscription_id=?').bind(id).first();
           if (count.n > data.maxDevices) fail('REMOVE_DEVICES_FIRST');
           stmt = env.DB.prepare('UPDATE subscriptions SET max_devices=? WHERE id=?').bind(data.maxDevices, id);
+          const member = await env.DB.prepare('SELECT group_id FROM group_members WHERE subscription_id=?').bind(id).first();
+          if (member) await lift(env, member.group_id).run();
         } else fail('INVALID_ACTION');
         await env.DB.batch([stmt, env.DB.prepare('INSERT INTO audit(subscription_id,action,created) VALUES(?,?,?)').bind(id, data.action, Date.now())]);
         return json({ ok: true });

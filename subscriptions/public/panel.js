@@ -5,8 +5,7 @@ const MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'ماي�
 const ERRORS = {
   UNAUTHORIZED: 'مفتاح الإدارة غير صحيح.', NOT_CONFIGURED: 'السيرفر لسه ما اتجهزش.', RATE_LIMITED: 'طلبات كتير ورا بعض. استني دقيقة وجربي تاني.',
   REMOVE_DEVICES_FIRST: 'الأجهزة المتفعلة أكتر من العدد ده. احظري جهاز الأول.', INVALID_INPUT: 'راجعي الاسم والمدة والأعداد.', NOT_FOUND: 'مش موجود. حدّثي القائمة.',
-  GROUP_CUSTOMER_LIMIT: 'المجموعة وصلت لحد العملاء.', GROUP_DEVICE_LIMIT: 'المجموعة وصلت لحد الأجهزة.', GROUP_NOT_EMPTY: 'احذفي عملاء المجموعة الأول.',
-  GROUP_BELOW_USAGE: 'الحد الجديد أقل من عدد العملاء أو الأجهزة الموجودين في المجموعة.', SERVER_ERROR: 'السيرفر ما كمّلش الطلب. جربي تاني.',
+  GROUP_CHANGED: 'المجموعة اتغيرت من شوية. اقفلي النافذة وحدّثي القائمة الأول.', SERVER_ERROR: 'السيرفر ما كمّلش الطلب. جربي تاني.',
 };
 let token = '', subs = [], groups = [], view = 'customers', filter = '', selected = null;
 
@@ -221,13 +220,10 @@ function renderDetail() {
     const v = picker.value(Math.max(Date.now(), s.expires)); if (!v) return;
     if (await run(async () => { await api(path, { action: 'renew', ...v.data }); await load(); })) toast('تم التجديد ' + endText(v.end));
   }, 'primary wide');
-  const capped = el('p', { class: 'warn', hidden: true });
   const picker = durationPicker('', syncRenew);
   function syncRenew() {
     const v = picker.value(Math.max(Date.now(), s.expires)); submit.disabled = !v;
     submit.textContent = !v ? 'اختاري المدة' : v.end < s.expires ? 'تقصير ' + endText(v.end) : 'تجديد ' + endText(v.end);
-    capped.hidden = !(v && s.group && v.end > s.group.expires);
-    if (!capped.hidden) capped.textContent = `المجموعة بتنتهي ${dateText(s.group.expires)}، فالعميل هيقف معاها. جددي المجموعة كمان.`;
   }
   syncRenew();
 
@@ -242,7 +238,8 @@ function renderDetail() {
     el('p', { class: 'muted' }, `${s.group ? 'مجموعة ' + s.group.name : 'اشتراك فردي'}، ${state}`),
     el('div', { class: 'count' + (/^\d/.test(big[0]) ? '' : ' text') }, el('b', {}, big[0]), el('span', {}, big[1])),
     life ? '' : el('p', { class: 'muted' }, `${dead ? 'انتهى' : 'ينتهي'} ${dateText(s.end)}`),
-    el('section', { class: 'sec' }, el('h3', {}, 'تجديد لمدة'), picker.element, capped, submit),
+    s.group ? el('section', { class: 'sec' }, el('p', { class: 'muted' }, `مدته تبع مجموعة ${s.group.name}، وبتتجدد معاها لكل اللي فيها.`), btn('تجديد المجموعة', () => renewGroup(s.group), 'primary wide'))
+      : el('section', { class: 'sec' }, el('h3', {}, 'تجديد لمدة'), picker.element, submit),
     el('section', { class: 'sec' }, el('div', { class: 'between' }, el('h3', {}, `الأجهزة، ${s.devices} من ${s.max_devices}`), limit.element), saveLimit, devices),
     el('div', { class: 'foot' },
       btn(s.suspended ? 'استئناف' : 'إيقاف مؤقت', async () => {
@@ -272,21 +269,37 @@ function renderDetail() {
 function renderGroups() {
   const q = plain($('search').value), list = groups.filter(g => plain(g.name).includes(q)), box = $('groupList');
   if (!list.length) { box.replaceChildren(el('p', { class: 'empty' }, groups.length ? 'مفيش مجموعة بالاسم ده.' : 'لسه مفيش مجموعات. ابدئي بزرار «مجموعة جديدة».')); return; }
-  const members = subs.filter(s => s.group), ax = axis(members);
   box.replaceChildren(...list.map(g => {
-    const mine = members.filter(s => s.group.id === g.id), path = '/api/groups/' + g.id, over = g.expires <= Date.now();
+    const mine = groupPeople(g), path = '/api/groups/' + g.id, over = g.expires <= Date.now(), on = mine.filter(s => s.devices).length;
+    const end = isLifetime(g.expires) ? 'مدى الحياة' : `${over ? 'انتهت' : 'تنتهي'} ${dateText(g.expires)}`;
     return el('section', { class: 'card' },
-      el('div', { class: 'card-top' }, el('h2', {}, el('bdi', {}, g.name)),
-        btn('إضافة عميل', () => newCustomer(g.id), '', 'plus'), btn('تعديل', () => editGroup(g), '', 'edit'), btn('تجديد', () => renewGroup(g)),
-        btn(g.suspended ? 'استئناف' : 'إيقاف', async () => {
-          if (!g.suspended && !await ask(`إيقاف مجموعة ${g.name}؟`, `هيقف معاها ${mine.length ? count(mine.length, 'عميل واحد', 'عميلين', 'عملاء', 'عميل') : 'أي عميل تضيفيه'}، لحد ما تعملي استئناف.`, 'إيقاف المجموعة')) return;
-          if (await run(async () => { await api(path, { action: g.suspended ? 'resume' : 'suspend' }); await load(); })) toast(g.suspended ? 'تم استئناف المجموعة' : 'تم إيقاف المجموعة');
-        }, '', g.suspended ? 'play' : 'pause')),
-      el('div', { class: 'facts' }, g.suspended ? el('b', {}, 'موقوفة') : '', el('span', {}, el('b', {}, `${g.customers} من ${g.max_customers}`), ' عملاء'), el('span', {}, el('b', {}, `${g.devices} من ${g.max_devices}`), ' أجهزة'),
-        el('span', {}, isLifetime(g.expires) ? el('b', {}, 'مدى الحياة') : [over ? 'انتهت ' : 'تنتهي ', el('b', {}, dateText(g.expires)), over ? '' : `، ${leftText(g.expires)}`])),
-      mine.length ? el('div', { class: 'rows' }, mine.map(s => row(s, ax))) : el('p', { class: 'empty' }, 'لسه مفيش عملاء في المجموعة دي.'));
+      el('div', { class: 'card-top' }, el('div', { class: 'card-name' }, el('h2', {}, el('bdi', {}, g.name)), el('p', { class: 'muted' }, `${mine.length ? people(mine.length) : 'مفيش أشخاص'}، ${end}${g.suspended ? '، موقوفة' : ''}`)),
+        btn('إضافة شخص', () => addPerson(g), '', 'plus'), btn('تجديد', () => renewGroup(g)),
+        btn(g.suspended ? 'تشغيل الكل' : 'إيقاف الكل', async () => {
+          if (!g.suspended && !await ask(`إيقاف ${g.name}؟`, `البرنامج هيقف عند ${mine.length ? people(mine.length) : 'كل اللي فيها'} خلال ساعة لو متصلين، و24 ساعة بالكتير من غير نت. تقدري تشغّليهم تاني في أي وقت.`, 'إيقاف الكل')) return;
+          if (await run(async () => { await api(path, { action: g.suspended ? 'resume' : 'suspend' }); await load(); })) toast(g.suspended ? 'المجموعة اشتغلت تاني' : 'تم إيقاف المجموعة');
+        }, '', g.suspended ? 'play' : 'pause'),
+        el('button', { type: 'button', class: 'icon', title: 'تعديل المجموعة', 'aria-label': 'تعديل المجموعة', on: () => editGroup(g) }, icon('edit'))),
+      mine.length ? el('div', { class: 'progress' }, el('span', {}, el('b', {}, String(on)), ` فعّلوا من ${mine.length}`), meter(on, mine.length)) : '',
+      mine.length ? el('div', { class: 'people' }, mine.map(s => person(s, g))) : el('p', { class: 'empty' }, 'لسه مفيش حد في المجموعة دي. اضغطي «إضافة شخص».'));
   }));
-  placeNotes(box);
+}
+const people = n => count(n, 'شخص واحد', 'شخصين', 'أشخاص', 'شخص');
+const groupPeople = g => subs.filter(s => s.group && s.group.id === g.id).sort((a, b) => a.customer.localeCompare(b.customer, 'ar', { numeric: true }));
+function meter(on, total) {
+  const box = el('div', { class: 'meter', 'aria-hidden': 'true' });
+  if (total <= 20) box.append(...Array.from({ length: total }, (_, i) => el('i', { class: i < on ? 'on' : '' })));
+  else { const bar = el('i', { class: 'on whole' }); bar.style.width = on / total * 100 + '%'; box.append(bar); box.classList.add('solid'); }
+  return box;
+}
+function person(s, g) {
+  const [state, cls] = s.kind === 'dead' ? ['منتهي', 'dead'] : s.off ? ['موقوف', 'off'] : s.devices ? ['شغال', 'on'] : s.blocked ? ['جهازه محظور', 'off'] : ['لسه ما فعّلش', 'wait'];
+  const early = s.kind !== 'dead' && s.expires < g.expires - DAY ? `، ينتهي ${dateText(s.expires)}` : '';
+  return el('div', { class: 'person' }, el('button', { type: 'button', class: 'name', title: 'تفاصيل', on: () => openCustomer(s.id) }, el('bdi', {}, s.customer)), el('span', { class: 'state ' + cls }, state + early),
+    el('button', { type: 'button', class: 'link', 'aria-label': 'حذف ' + s.customer, on: async () => {
+      if (!await ask(`حذف ${s.customer}؟`, 'الكود بتاعه هيتمسح نهائيًا ومش هينفع يرجع. باقي المجموعة مش هتتأثر.', 'حذف نهائي', true)) return;
+      if (await run(async () => { await api('/api/subscriptions/' + s.id, { action: 'delete', confirm: s.id }); await load(); })) toast('تم الحذف');
+    } }, 'حذف'));
 }
 
 // ---------- dialogs ----------
@@ -300,30 +313,34 @@ const field = (label, input) => el('label', { class: 'field' }, label, input);
 function nameInput(value = '') { return el('input', { type: 'text', maxLength: 120, value, autocomplete: 'off' }); }
 const needName = input => { const v = input.value.trim(); if (!v) { input.focus(); throw new Error('اكتبي الاسم الأول.'); } return v; };
 
-function newCustomer(groupId = '') {
-  const name = nameInput(), devices = stepper(1, 20, 'عدد الأجهزة'), hint = el('p', { class: 'muted' }), warn = el('p', { class: 'warn', hidden: true });
-  const select = el('select', {}, ...groups.map(g => el('option', { value: g.id }, g.name))); if (groupId) select.value = groupId;
-  let grouped = !!groupId;
-  const picker = durationPicker('1y', sync), submit = el('button', { class: 'btn primary wide' }, 'إنشاء كود التفعيل'), groupField = field('المجموعة', select);
-  const types = [['فردي', false], ['ضمن مجموعة', true]].map(([t, v]) => el('button', { type: 'button', disabled: v && !groups.length, title: v && !groups.length ? 'اعملي مجموعة الأول' : '', on: () => { grouped = v; sync(); } }, t));
-  function sync() {
-    types.forEach((b, i) => b.setAttribute('aria-pressed', String(grouped === !!i))); groupField.hidden = !grouped;
-    const v = picker.value(Date.now()), g = grouped && groups.find(x => x.id === select.value);
-    hint.textContent = v ? (isLifetime(v.end) ? 'من غير تاريخ انتهاء' : 'ينتهي ' + dateText(v.end)) : 'حددي المدة'; submit.disabled = !v;
-    warn.hidden = !(v && g && v.end > g.expires); if (!warn.hidden) warn.textContent = `المجموعة بتنتهي ${dateText(g.expires)}، فالعميل هيقف معاها.`;
-  }
-  select.onchange = sync; sync();
-  const { form, error } = openDialog('اشتراك جديد', field('اسم العميل', name),
-    el('div', { class: 'field' }, 'نوع الاشتراك', el('div', { class: 'chips two', role: 'group', 'aria-label': 'نوع الاشتراك' }, types)), groupField,
-    el('div', { class: 'field' }, 'المدة', picker.element, hint, warn), el('div', { class: 'between' }, el('h3', {}, 'عدد الأجهزة'), devices.element));
+function newCustomer() {
+  const name = nameInput(), devices = stepper(1, 20, 'عدد الأجهزة'), hint = el('p', { class: 'muted' }), picker = durationPicker('1y', sync), submit = el('button', { class: 'btn primary wide' }, 'إنشاء كود التفعيل');
+  function sync() { const v = picker.value(Date.now()); hint.textContent = v ? (isLifetime(v.end) ? 'من غير تاريخ انتهاء' : 'ينتهي ' + dateText(v.end)) : 'حددي المدة'; submit.disabled = !v; }
+  sync();
+  const { form, error } = openDialog('اشتراك جديد', field('اسم العميل', name), el('div', { class: 'field' }, 'المدة', picker.element, hint), el('div', { class: 'between' }, el('h3', {}, 'عدد الأجهزة'), devices.element));
   form.append(submit); name.focus();
   form.onsubmit = e => {
     e.preventDefault();
     run(async () => {
       const customer = needName(name), v = picker.value(Date.now()); if (!v) return;
-      const made = await api('/api/subscriptions', { customer, maxDevices: devices.value(), groupId: grouped ? select.value : undefined, ...v.data });
+      const made = await api('/api/subscriptions', { customer, maxDevices: devices.value(), ...v.data });
       showCode(customer, made.key, v.end, devices.value()); // before anything else can fail: this key is never shown again
       selected = made.id; await load().catch(err => toast(err.message, true));
+    }, error);
+  };
+}
+/** one more code inside a group, ending with the group */
+function addPerson(g) {
+  if (g.expires <= Date.now()) { toast('المجموعة منتهية. جدديها الأول.', true); return; }
+  const used = groupPeople(g).map(s => s.customer.startsWith(g.name + ' ') ? Number(s.customer.slice(g.name.length + 1)) || 0 : 0);
+  const name = nameInput(`${g.name} ${Math.max(0, groupPeople(g).length, ...used) + 1}`), { form, error } = openDialog('إضافة شخص', field('الاسم', name), el('p', { class: 'muted' }, `كود لجهاز واحد، ${isLifetime(g.expires) ? 'مدى الحياة' : 'ينتهي مع المجموعة ' + dateText(g.expires)}.`));
+  form.append(el('button', { class: 'btn primary wide' }, 'إنشاء الكود')); name.select();
+  form.onsubmit = e => {
+    e.preventDefault();
+    run(async () => {
+      const customer = needName(name), made = await api('/api/subscriptions', { customer, maxDevices: 1, groupId: g.id, until: new Date(g.expires).toISOString() });
+      showCode(customer, made.key, g.expires, 1);
+      await load().catch(err => toast(err.message, true));
     }, error);
   };
 }
@@ -338,37 +355,60 @@ function showCode(customer, key, end, devices) {
   }, 'primary');
   const send = el('a', { class: 'btn', href: 'https://wa.me/?text=' + encodeURIComponent(message), target: '_blank', rel: 'noopener noreferrer', on: () => { saved = true; } }, 'إرسال واتساب');
   const { d } = openDialog(`كود ${customer} جاهز`, el('p', { class: 'muted' }, `${term}، ${count(devices, 'جهاز واحد', 'جهازين', 'أجهزة', 'جهاز')}`), code, el('div', { class: 'pair' }, copy, send), el('p', { class: 'warn' }, 'الكود بيظهر مرة واحدة بس. انسخيه قبل ما تقفلي.'));
-  const leave = async () => { if (saved || await ask('تقفلي من غير نسخ الكود؟', 'الكود مش هيظهر تاني، وهتضطري تعملي اشتراك جديد.', 'قفل من غير نسخ', true)) { d.oncancel = null; d.close(); } };
+  guard(d, () => saved, 'الكود مش هيظهر تاني، وهتضطري تعملي اشتراك جديد.'); copy.focus();
+}
+/** keeps a dialog with unseen codes from closing by accident */
+function guard(d, done, text) {
+  const leave = async () => { if (done() || await ask('تقفلي من غير نسخ؟', text, 'قفل من غير نسخ', true)) { d.oncancel = null; d.close(); } };
   d.oncancel = e => { e.preventDefault(); leave(); };
-  d.querySelector('.title .icon').onclick = leave; copy.focus();
+  d.querySelector('.title .icon').onclick = leave;
+}
+function showCodes(title, codes, end) {
+  const left = new Set(codes.map(c => c.key)), term = isLifetime(end) ? 'مدى الحياة' : 'لحد ' + dateText(end);
+  const all = codes.map(c => `${c.name}\n${c.key}`).join('\n\n');
+  const put = async (text, keys, ok) => { try { await navigator.clipboard.writeText(text); } catch { toast('المتصفح منع النسخ. علّمي على الكود وانسخيه بإيدك.', true); return; } keys.forEach(k => left.delete(k)); toast(ok); };
+  const copyAll = btn('نسخ كل الأكواد', () => put(all, codes.map(c => c.key), 'تم نسخ كل الأكواد'), 'primary');
+  const message = `أكواد تفعيل Splitora (${term}).\nكل كود لجهاز واحد.\n\n${all}\n\nالكود يتلصق في شاشة «تفعيل الاشتراك» جوه البرنامج.`;
+  // a very long message does not survive inside a link
+  const send = codes.length <= 20 && el('a', { class: 'btn', href: 'https://wa.me/?text=' + encodeURIComponent(message), target: '_blank', rel: 'noopener noreferrer', on: () => left.clear() }, 'إرسال واتساب');
+  const { d } = openDialog(title, el('p', { class: 'muted' }, `${people(codes.length)}، كل كود لجهاز واحد، ${term}`),
+    el('div', { class: 'codes' }, codes.map(c => { const b = btn('نسخ', async () => { await put(c.key, [c.key], `تم نسخ كود ${c.name}`); if (!left.has(c.key)) b.textContent = 'اتنسخ'; }); return el('div', {}, el('b', {}, el('bdi', {}, c.name)), el('code', { title: c.key }, c.key), b); })),
+    send ? el('div', { class: 'pair' }, copyAll, send) : copyAll, el('p', { class: 'warn' }, 'الأكواد بتظهر مرة واحدة بس. انسخيها قبل ما تقفلي.'));
+  guard(d, () => !left.size, 'فيه أكواد لسه ما اتنسختش، ومش هتظهر تاني.'); copyAll.focus();
 }
 function renameDialog(s) {
   const name = nameInput(s.customer), { d, form, error } = openDialog('تعديل اسم العميل', field('اسم العميل', name));
   form.append(el('button', { class: 'btn primary wide' }, 'حفظ الاسم')); name.select();
   form.onsubmit = async e => { e.preventDefault(); if (await run(async () => { await api('/api/subscriptions/' + s.id, { action: 'rename', customer: needName(name) }); await load(); }, error)) { d.close(); toast('تم حفظ الاسم'); } };
 }
-function groupFields(g) {
-  const name = nameInput(g ? g.name : ''), customers = el('input', { type: 'number', min: 1, max: 10000, value: g ? g.max_customers : 100 }), devices = el('input', { type: 'number', min: 1, max: 100000, value: g ? g.max_devices : 100 });
-  return { name, nodes: [field('اسم المجموعة', name), el('div', { class: 'pair' }, field('حد العملاء', customers), field('إجمالي الأجهزة', devices))], value: () => ({ name: needName(name), maxCustomers: Number(customers.value), maxDevices: Number(devices.value) }) };
-}
 function newGroup() {
-  const f = groupFields(), hint = el('p', { class: 'muted' }), submit = el('button', { class: 'btn primary wide' }, 'إنشاء المجموعة'), picker = durationPicker('1y', sync);
-  function sync() { const v = picker.value(Date.now()); hint.textContent = v ? (isLifetime(v.end) ? 'من غير تاريخ انتهاء' : 'تنتهي ' + dateText(v.end)) : 'حددي المدة'; submit.disabled = !v; }
-  sync(); const { d, form, error } = openDialog('مجموعة جديدة', ...f.nodes, el('div', { class: 'field' }, 'المدة', picker.element, hint)); form.append(submit); f.name.focus();
-  form.onsubmit = async e => { e.preventDefault(); if (await run(async () => { const v = picker.value(Date.now()); await api('/api/groups', { ...f.value(), ...v.data }); await load(); }, error)) { d.close(); toast('تم إنشاء المجموعة'); } };
+  const name = nameInput(), hint = el('p', { class: 'muted' }), submit = el('button', { class: 'btn primary wide' }); name.maxLength = 110;
+  const size = stepper(5, 100, 'عدد الأشخاص', sync), picker = durationPicker('1y', sync);
+  function sync() { const v = picker.value(Date.now()); hint.textContent = v ? (isLifetime(v.end) ? 'من غير تاريخ انتهاء' : 'تنتهي ' + dateText(v.end)) : 'حددي المدة'; submit.disabled = !v; submit.textContent = 'إنشاء ' + count(size.value(), 'كود واحد', 'كودين', 'أكواد', 'كود'); }
+  sync();
+  const { form, error } = openDialog('مجموعة جديدة', field('اسم السنتر أو الشركة', name), el('div', { class: 'between' }, el('h3', {}, 'كام شخص؟'), size.element), el('div', { class: 'field' }, 'المدة', picker.element, hint)); form.append(submit); name.focus();
+  form.onsubmit = e => {
+    e.preventDefault();
+    run(async () => {
+      const title = needName(name), v = picker.value(Date.now()); if (!v) return;
+      const made = await api('/api/groups', { name: title, people: size.value(), ...v.data });
+      showCodes(`أكواد ${title} جاهزة`, made.codes, v.end); // first: these keys are never shown again
+      await load().catch(err => toast(err.message, true));
+    }, error);
+  };
 }
 function editGroup(g) {
-  const f = groupFields(g), { d, form, error } = openDialog('تعديل المجموعة', ...f.nodes);
-  form.append(el('button', { class: 'btn primary wide' }, 'حفظ التعديل'), el('div', { class: 'between' }, el('p', { class: 'muted' }, g.customers ? 'عشان تحذفي المجموعة، احذفي عملاءها الأول.' : ''), el('button', { type: 'button', class: 'link', disabled: !!g.customers, on: async () => {
-    if (!await ask(`حذف مجموعة ${g.name}؟`, 'المجموعة هتتمسح نهائيًا.', 'حذف نهائي', true)) return;
-    if (await run(async () => { await api('/api/groups/' + g.id, { action: 'delete', confirm: g.id }); await load(); }, error)) { d.close(); toast('تم حذف المجموعة'); }
-  } }, 'حذف المجموعة')));
-  form.onsubmit = async e => { e.preventDefault(); if (await run(async () => { await api('/api/groups/' + g.id, { action: 'edit', ...f.value() }); await load(); }, error)) { d.close(); toast('تم حفظ المجموعة'); } };
+  const name = nameInput(g.name), n = groupPeople(g).length, { d, form, error } = openDialog('تعديل المجموعة', field('اسم السنتر أو الشركة', name)); name.maxLength = 110;
+  form.append(el('button', { class: 'btn primary wide' }, 'حفظ الاسم'), el('button', { type: 'button', class: 'link', on: async () => {
+    if (!await ask(`حذف ${g.name}؟`, n ? `هيتمسح معاها ${count(n, 'كود واحد', 'كودين', 'أكواد', 'كود')} نهائيًا، والبرنامج هيقف عند أصحابها. لو عايزة توقفيهم لفترة، استخدمي «إيقاف الكل».` : 'المجموعة فاضية وهتتمسح نهائيًا.', 'حذف نهائي', true)) return;
+    if (await run(async () => { await api('/api/groups/' + g.id, { action: 'delete', confirm: g.id, people: n }); await load(); }, error)) { d.close(); toast('تم حذف المجموعة'); }
+  } }, 'حذف المجموعة'));
+  form.onsubmit = async e => { e.preventDefault(); if (await run(async () => { await api('/api/groups/' + g.id, { action: 'edit', name: needName(name) }); await load(); }, error)) { d.close(); toast('تم حفظ الاسم'); } };
 }
 function renewGroup(g) {
   const submit = el('button', { class: 'btn primary wide' }), base = () => Math.max(Date.now(), g.expires), picker = durationPicker('', sync);
   function sync() { const v = picker.value(base()); submit.disabled = !v; submit.textContent = !v ? 'اختاري المدة' : (v.end < g.expires ? 'تقصير ' : 'تجديد ') + endText(v.end); }
-  sync(); const { d, form, error } = openDialog(`تجديد ${g.name}`, el('p', { class: 'muted' }, 'مدة كل عميل بتتجدد لوحدها من صفحته.'), picker.element); form.append(submit);
+  sync(); const { d, form, error } = openDialog(`تجديد ${g.name}`, el('p', { class: 'muted' }, 'المدة هتتغير لكل اللي في المجموعة.'), picker.element); form.append(submit);
   form.onsubmit = async e => { e.preventDefault(); const v = picker.value(base()); if (v && await run(async () => { await api('/api/groups/' + g.id, { action: 'renew', ...v.data }); await load(); }, error)) { d.close(); toast('تم تجديد المجموعة ' + endText(v.end)); } };
 }
 

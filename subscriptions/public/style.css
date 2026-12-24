@@ -71,8 +71,13 @@ aside{background:var(--panel);border-inline-start:1px solid var(--line);padding:
 .foot{margin-top:auto;padding-top:24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .warn{background:var(--wait-bg);color:var(--wait-ink);border-radius:9px;padding:10px 14px;font-size:14px}
 
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;margin-bottom:20px;overflow:hidden;flex:none}.card-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:18px 24px}.card-top h2{font-size:21px;margin-inline-end:auto}.card-top .btn{height:42px;padding:0 16px}
-.facts{display:flex;flex-wrap:wrap;gap:6px 34px;padding:0 24px 18px;color:var(--muted)}.facts b{color:var(--text);font-weight:600}.card .rows{border-top:1px solid var(--grid)}.card .row:last-child{border:0}.card .empty{padding:18px 24px;text-align:start;border-top:1px solid var(--grid)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;margin-bottom:20px;overflow:hidden;flex:none}.card-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:18px 24px}.card-top h2{font-size:21px}.card-top .btn{height:42px;padding:0 16px}
+.card-name{margin-inline-end:auto;min-width:0}.card-top .icon{width:42px;height:42px}
+.progress{display:flex;align-items:center;gap:16px;padding:0 24px 16px;font-size:14px}.progress span{white-space:nowrap}.meter{display:flex;gap:5px;flex:1;max-width:640px}.meter i{flex:0 1 34px;height:10px;border-radius:5px;background:var(--wait-bg);box-shadow:inset 0 0 0 1.5px var(--wait)}.meter .on{background:var(--solo);box-shadow:none}.meter.solid{max-width:300px;border-radius:5px;background:var(--wait-bg);box-shadow:inset 0 0 0 1.5px var(--wait)}.meter .whole{flex:none}
+.people{border-top:1px solid var(--grid)}.person{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr) auto;gap:12px;align-items:center;min-height:50px;padding:0 24px;border-bottom:1px solid var(--grid)}.person:last-child{border:0}.person .name{border:0;background:none;padding:8px 0;font-weight:600;text-align:start;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.person .name:hover{text-decoration:underline}
+.state{display:flex;gap:8px;align-items:center;font-size:14px}.state:before{content:"";width:9px;height:9px;border-radius:50%;flex:none;background:var(--off)}.state.on:before{background:var(--solo)}.state.wait:before{background:var(--wait)}.state.dead:before{background:var(--dead)}.state.off,.state.wait,.state.dead{background:none;color:inherit;box-shadow:none}
+.card .empty{padding:18px 24px;text-align:start;border-top:1px solid var(--grid)}
+.codes{max-height:min(300px,40dvh);overflow-y:auto}.codes div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,150px) 78px;gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid var(--grid)}.codes div:last-child{border:0}.codes b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.codes code{font-family:inherit;font-size:14px;color:var(--muted);direction:ltr;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;user-select:all}.codes .btn{height:36px;padding:0 10px;font-size:14px}
 #groups{grid-column:1/-1;padding-inline:max(28px,calc(50vw - 660px))}
 
 dialog{width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:var(--shadow)}dialog::backdrop{background:rgba(15,18,42,.55)}
@@ -88,7 +93,7 @@ dialog #toast{position:fixed}
  main{padding:18px 16px}#customers{overflow:visible}h1{font-size:26px}.timeline{border:1px solid var(--line);border-radius:14px;overflow:hidden}.ruler{position:relative}
  .row{height:auto;flex-direction:column;align-items:flex-start;gap:6px;padding-block:10px}.clip{height:42px;max-width:100%}.clip b{max-width:60vw}.row>.note{padding-inline-start:22px;max-width:100%}
  aside{position:fixed;inset:auto 0 0;max-height:86dvh;border:0;border-radius:18px 18px 0 0;box-shadow:var(--shadow);z-index:8}aside:not(.open){display:none}.foot{margin-top:0}
- dialog{padding:20px}.card-top h2{flex-basis:100%}.card-top .btn{flex:1}
+ dialog{padding:20px}.card-name{flex-basis:100%}.card-top .btn{flex:1 1 auto}.person{padding:0 16px;grid-template-columns:minmax(0,1fr) auto auto}.codes div{grid-template-columns:minmax(0,1fr) 78px}.codes code{display:none}
 }
 @media(min-width:821px){.only-small{display:none!important}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
