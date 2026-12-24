@@ -87,6 +87,13 @@ export default {
         const id=groupMatch[1],data=await body(req),group=await env.DB.prepare('SELECT * FROM subscription_groups WHERE id=?').bind(id).first();if(!group)fail('NOT_FOUND',404);
         let statement;
         if(['suspend','resume'].includes(data.action))statement=env.DB.prepare('UPDATE subscription_groups SET suspended=? WHERE id=?').bind(data.action==='suspend'?1:0,id);
+        else if(data.action==='edit'){
+          const name=String(data.name||'').trim();
+          if(!name||name.length>120||!Number.isInteger(data.maxCustomers)||data.maxCustomers<1||data.maxCustomers>10000||!Number.isInteger(data.maxDevices)||data.maxDevices<1||data.maxDevices>100000)fail('INVALID_INPUT');
+          const used=await env.DB.prepare('SELECT (SELECT COUNT(*) FROM group_members WHERE group_id=?) AS customers,(SELECT COUNT(*) FROM devices d JOIN group_members m ON m.subscription_id=d.subscription_id WHERE m.group_id=?) AS devices').bind(id,id).first();
+          if(used.customers>data.maxCustomers||used.devices>data.maxDevices)fail('GROUP_BELOW_USAGE');
+          statement=env.DB.prepare('UPDATE subscription_groups SET name=?,max_customers=?,max_devices=? WHERE id=?').bind(name,data.maxCustomers,data.maxDevices,id);
+        }
         else if(data.action==='renew')statement=env.DB.prepare('UPDATE subscription_groups SET expires=? WHERE id=?').bind(expiry(data,Math.max(Date.now(),group.expires)),id);
         else if(data.action==='delete'){
           if(data.confirm!==id)fail('CONFIRM_REQUIRED');
@@ -109,7 +116,7 @@ export default {
         }
       }
       if (route === '/api/subscriptions' && req.method === 'GET') {
-        const { results } = await env.DB.prepare('SELECT id,customer,plan,expires,max_devices,suspended,created,(SELECT group_id FROM group_members WHERE subscription_id=subscriptions.id) AS group_id,(SELECT COUNT(*) FROM devices WHERE subscription_id=subscriptions.id) AS devices FROM subscriptions ORDER BY created DESC LIMIT 10000').all();
+        const { results } = await env.DB.prepare('SELECT id,customer,plan,expires,max_devices,suspended,created,(SELECT group_id FROM group_members WHERE subscription_id=subscriptions.id) AS group_id,(SELECT COUNT(*) FROM devices WHERE subscription_id=subscriptions.id) AS devices,(SELECT COUNT(*) FROM blocked_devices WHERE subscription_id=subscriptions.id) AS blocked FROM subscriptions ORDER BY created DESC LIMIT 10000').all();
         return json({ subscriptions: results });
       }
       if (route === '/api/subscriptions' && req.method === 'POST') {
@@ -132,6 +139,10 @@ export default {
         const sub = await env.DB.prepare('SELECT * FROM subscriptions WHERE id=?').bind(id).first(); if (!sub) fail('NOT_FOUND', 404);
         let stmt;
         if (data.action === 'suspend' || data.action === 'resume') stmt = env.DB.prepare('UPDATE subscriptions SET suspended=? WHERE id=?').bind(data.action === 'suspend' ? 1 : 0, id);
+        else if (data.action === 'rename') {
+          const customer = String(data.customer || '').trim(); if (!customer || customer.length > 120) fail('INVALID_INPUT');
+          stmt = env.DB.prepare('UPDATE subscriptions SET customer=? WHERE id=?').bind(customer, id);
+        }
         else if (data.action === 'renew') stmt = env.DB.prepare('UPDATE subscriptions SET expires=?,plan=? WHERE id=?').bind(expiry(data,Math.max(Date.now(),sub.expires)),data.plan||'custom',id);
         else if(data.action==='delete'){
           if(data.confirm!==id)fail('CONFIRM_REQUIRED');

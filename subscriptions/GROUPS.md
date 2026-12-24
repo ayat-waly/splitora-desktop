@@ -23,4 +23,12 @@ empty. The UI requires confirmation for permanent deletion. No customer data is 
 during deployment. Signed offline leases may remain valid for up to 24 hours; online
 clients normally refresh hourly or when activation is requested.
 
-Functional tests were not run, at the owner's request.
+## Admin panel
+
+`public/` is plain HTML, CSS and JavaScript with no build step. Light and dark themes share one
+set of CSS variables; the choice is remembered per browser. The admin key is kept in memory only.
+`rename` (customer) and `edit` (group name and limits) are the panel's additions to the API; a group
+limit can't be set below what the group already uses.
+
+Pushing to GitHub does not update the live panel. Publish with `npx wrangler deploy` from this folder,
+or with `deploy-api.cjs`. Both keep the secrets already stored on Cloudflare.
