@@ -30,5 +30,6 @@ set of CSS variables; the choice is remembered per browser. The admin key is kep
 `rename` (customer) and `edit` (group name and limits) are the panel's additions to the API; a group
 limit can't be set below what the group already uses.
 
-Pushing to GitHub does not update the live panel. Publish with `npx wrangler deploy` from this folder,
-or with `deploy-api.cjs`. Both keep the secrets already stored on Cloudflare.
+Publishing: Cloudflare Workers Builds is connected to this repository. A push to `reels-studio` that
+changes this folder runs `npx wrangler deploy` and updates the live panel within a few minutes, so test
+first. Secrets stay on Cloudflare. To undo a release, roll back in the Worker's Deployments tab.
