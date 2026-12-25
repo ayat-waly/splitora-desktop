@@ -140,7 +140,8 @@
       else if (k === 'drop') { const sh = SE.shadowOf(sp, 0.045), d = z * (st.sd ?? 0.03); g.save(); g.globalAlpha *= a * (st.sa ?? 0.38); g.translate(X + d * 0.5, Y + d); g.scale(s, s); g.drawImage(sh, -sp.S / 2, -sp.S / 2, sp.S, sp.S); g.restore(); }
       else if (k === 'hard') { if (!sp.hard) sp.hard = tinted(sp.c[0], st.shc || '#000000'); const d = z * (st.sd ?? 0.03); g.save(); g.globalAlpha *= a * (st.sa ?? 1); g.translate(X + d, Y + d); g.scale(s, s); g.drawImage(sp.hard, -sp.S / 2, -sp.S / 2); g.restore(); }
       else if (k === 'glow') glow(g, X, Y, z * 0.82 * s, st.glowc || this.pal.acc[0], 0.34 * a);
-      else if (k === 'halo') { g.save(); g.globalAlpha *= a; g.fillStyle = css(st.haloc || light(this.pal.acc[1] || this.pal.acc[0], 0.5), st.haloa ?? 0.8); g.beginPath(); for (let i = 0; i <= 40; i++) { const q = (i / 40) * TAU, r = z * 0.56 * s * (1 + 0.07 * noise(Math.cos(q) * 1.6 + it.x, S(q) * 1.6, 3)); g.lineTo(it.x + (it.dx || 0) + r * Math.cos(q), it.y + (it.dy || 0) + r * S(q)); } g.fill(); g.restore(); }
+      else if (k === 'halo' && this.kind !== 'free') { // a disc behind a thing would hide who stands beside it
+         g.save(); g.globalAlpha *= a; g.fillStyle = css(st.haloc || light(this.pal.acc[1] || this.pal.acc[0], 0.5), st.haloa ?? 0.8); g.beginPath(); for (let i = 0; i <= 40; i++) { const q = (i / 40) * TAU, r = z * 0.56 * s * (1 + 0.07 * noise(Math.cos(q) * 1.6 + it.x, S(q) * 1.6, 3)); g.lineTo(it.x + (it.dx || 0) + r * Math.cos(q), it.y + (it.dy || 0) + r * S(q)); } g.fill(); g.restore(); }
     }
     /** o.path(t) moves and scales it (mv = walking direction), o.play(t) tells the pose, o.reach(t) a point its hand goes to */
     person(d, x, fy, h, t0, o = {}) {
