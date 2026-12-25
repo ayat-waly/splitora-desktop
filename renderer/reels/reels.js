@@ -822,7 +822,10 @@
     if (save && editCue) {
       const v = ta.value.replace(/\s+/g, ' ').trim();
       if (v) {
+        // in a recording the scene's words follow a caption that is corrected on the video
+        const along = S.audioPath ? S.scenes.filter((x) => x.start < editCue.end && x.end > editCue.start && Voice.said(S.cues, x.start, x.end) === x.text.replace(/\s+/g, ' ').trim()) : [];
         editCue.text = v;
+        for (const x of along) { x.text = Voice.said(S.cues, x.start, x.end) || x.text; renderScene(x); }
         // in typed mode the caption and the scene line are the same text
         const sc = S.scenes.find((x) => Math.abs(x.start - editCue.start) < 0.01 && Math.abs(x.end - editCue.end) < 0.01);
         if (sc && S.voice === 'text') { sc.text = v; renderScene(sc); }
@@ -913,7 +916,7 @@
           const cue = S.cues.find((c) => Math.abs(c.start - sc.start) < 0.01);
           if (cue) cue.text = v;
           $('lines').value = S.scenes.map((x) => (x === sc ? v : x.text)).join('\n');
-        }
+        } else S.cues = Voice.reword(S.cues, sc.start, sc.end, v); // the words on the video are corrected with it
         sc.text = v;
         if (sc.status === 'ready') { sc.note = ''; const { W, H } = dims(); mount(sc, sc.code, W, H, sc.end - sc.start, true); }
       }

@@ -138,7 +138,7 @@ module.exports = function setupDirector({ app, ipcMain, safeStorage, clipboard, 
   const auth = (kind, key) => (kind === 'google' ? { 'x-goog-api-key': key } : kind === 'anthropic' ? { 'x-api-key': key, 'anthropic-version': '2023-06-01' } : { Authorization: `Bearer ${key}` });
   /** asks the company which models this key opens; throws when the key is refused */
   async function models(kind, key) {
-    if (kind === 'google') { const j = await http(`${GOOGLE}/models?pageSize=1000`, { headers: auth(kind, key) }, 25e3); return (j.models || []).filter((m) => !m.supportedGenerationMethods || m.supportedGenerationMethods.includes('generateContent')).map((m) => ({ id: String(m.name || '').replace(/^models\//, ''), out: m.outputTokenLimit || 0 })); }
+    if (kind === 'google') { const j = await http(`${GOOGLE}/models?pageSize=1000`, { headers: auth(kind, key) }, 25e3); return (j.models || []).filter((m) => !m.supportedGenerationMethods || m.supportedGenerationMethods.includes('generateContent')).map((m) => ({ id: String(m.name || '').replace(/^models\//, '') })); }
     if (kind === 'openrouter') await http(`${BASE.openrouter}/key`, { headers: auth(kind, key) }, 25e3); // its model list is open to everyone, so the key is checked here
     const j = await http(`${BASE[kind]}/models${kind === 'anthropic' ? '?limit=100' : ''}`, { headers: auth(kind, key) }, 25e3);
     return (j.data || []).filter((m) => kind !== 'openrouter' || /:free$/.test(m.id)).map((m) => ({ id: m.id }));
@@ -147,15 +147,16 @@ module.exports = function setupDirector({ app, ipcMain, safeStorage, clipboard, 
     const key = open.get(k.id), kind = k.kind, post = (url, body) => http(url, { method: 'POST', headers: { 'content-type': 'application/json', ...auth(kind, key), ...(kind === 'openrouter' ? { 'X-Title': 'Splitora' } : {}) }, body: JSON.stringify(body) });
     let out = '';
     if (kind === 'google') {
-      const lim = ((k.list || []).find((m) => m.id === model) || {}).out || 32768, ask = (json) => post(`${GOOGLE}/models/${encodeURIComponent(model)}:generateContent`, { contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { maxOutputTokens: Math.min(32768, lim), ...(json ? { responseMimeType: 'application/json' } : {}) } });
-      let j; try { j = await ask(!/gemma/.test(model)); } catch (e) { if (e.status !== 400 || !/json|mime/i.test(e.message)) throw e; j = await ask(false); }
+      const j = await post(`${GOOGLE}/models/${encodeURIComponent(model)}:generateContent`, { contents: [{ role: 'user', parts: [{ text: prompt }] }] });
       out = (((j.candidates || [])[0] || {}).content?.parts || []).filter((p) => !p.thought).map((p) => p.text || '').join('');
     } else if (kind === 'anthropic') {
       const j = await post(`${BASE.anthropic}/messages`, { model, max_tokens: 12000, messages: [{ role: 'user', content: prompt }] }); out = (j.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('');
     } else {
       // Groq's free allowance counts what is asked for and what may be answered together: 8000 a minute
       const room = kind === 'groq' ? { max_completion_tokens: Math.max(1500, Math.min(5000, 7800 - tokens(prompt))), ...(/gpt-oss/.test(model) ? { reasoning_effort: 'low' } : {}) } : kind === 'openai' ? { max_completion_tokens: 12000 } : { max_tokens: 12000 };
-      const j = await post(`${BASE[kind]}/chat/completions`, { model, ...room, messages: [{ role: 'user', content: prompt }] }); if (j.error) throw Object.assign(new Error(String(j.error.message || 'error')), { status: +j.error.code || 502, body: j });
+      const ask = (extra) => post(`${BASE[kind]}/chat/completions`, { model, ...extra, messages: [{ role: 'user', content: prompt }] });
+      let j; try { j = await ask(room); } catch (e) { if (e.status !== 400 || judge(e, kind, now()).what !== 'skip') throw e; j = await ask({}); } // a setting this model does not know
+      if (j.error) throw Object.assign(new Error(String(j.error.message || 'error')), { status: +j.error.code || 502, body: j });
       out = String((((j.choices || [])[0] || {}).message || {}).content || '');
     }
     out = out.replace(/<think>[\s\S]*?<\/think>/g, ''); if (!/"?things"?\s*:/.test(out)) throw fail('E_EMPTY'); return out;

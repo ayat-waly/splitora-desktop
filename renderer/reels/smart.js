@@ -101,7 +101,8 @@
   $('smAdd').onclick = more; $('smDone').onclick = () => { const f = after; after = null; close(); if (f) f(); };
   $('smSkip').onclick = () => { const f = after; after = null; close(); if (f) f(); };
   $('smartModal').addEventListener('click', (e) => { if (e.target === $('smartModal') || e.target.closest('[data-close]')) { after = null; close(); } });
-  window.addEventListener('focus', () => { if (!$('smartModal').hidden && waiting) take(true, st.keys.length ? 'smKey2' : 'smKey'); });
+  const back = () => { if (!$('smartModal').hidden && waiting && document.hasFocus()) take(true, st.keys.length ? 'smKey2' : 'smKey'); };
+  window.addEventListener('focus', () => setTimeout(back, 60)); setInterval(back, 1500);
   window.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !$('smartModal').hidden) { after = null; close(); } });
   if (api.onDirectorSwitch) api.onDirectorSwitch(() => say('رصيد خلص، كمّلنا بغيره'));
   async function refresh() { try { st = (await api.directorStatus()) || st; } catch { /* stays off */ } strip(); }
