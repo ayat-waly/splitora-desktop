@@ -68,22 +68,48 @@
     $('voiceText').hidden = S.voice !== 'text';
   }));
 
+  /**
+   * Whisper gives short pieces; a scene should be one whole thought (about 2.5–6 s).
+   * A cut costs little at a full stop or a pause, and a lot before "و…" or after a word that hangs (من، في، اللي…).
+   * The cheapest way to cut the whole recording wins.
+   */
   function sentencesFromCues(cues) {
-    // Whisper segments are short; group them into sentence-sized scenes (2.5–7 s).
-    const out = [];
-    let cur = null;
+    const P = [];
     for (const c of cues) {
-      if (!cur) { cur = { start: c.start, end: c.end, text: c.text }; continue; }
-      const len = cur.end - cur.start;
-      const ended = /[.!?؟…،,]$/.test(cur.text.trim());
-      if ((ended && len >= 2.5) || len >= 5 || cur.text.length > 80) { out.push(cur); cur = { start: c.start, end: c.end, text: c.text }; }
-      else { cur.end = c.end; cur.text += ' ' + c.text; }
+      const parts = c.text.replace(/\s+/g, ' ').trim().split(/(?<=[.!?؟…])\s+(?=\S)/).filter(Boolean);
+      const n = parts.reduce((a, x) => a + x.length, 0) || 1;
+      let t = c.start;
+      for (const x of parts) { const d = ((c.end - c.start) * x.length) / n; P.push({ start: t, end: t + d, text: x }); t += d; }
     }
-    if (cur) out.push(cur);
+    if (!P.length) return [];
+    const cut = P.map((c, i) => {
+      const next = P[i + 1];
+      if (!next) return 0;
+      const gap = next.start - c.end;
+      let k = /[.!?؟…]$/.test(c.text) ? 3 : /[،,؛:]$/.test(c.text) ? 1 : 0;
+      k += gap >= 0.6 ? 3 : gap >= 0.25 ? 2 : gap >= 0.12 ? 1 : 0;
+      if (/^(و\S|بس |لكن |عشان |علشان |اللي |ولا |لان |لأن |and |but |because )/.test(next.text)) k -= 1;
+      if (/(^|\s)(من|في|فى|على|الى|إلى|عن|مع|اللي|ان|إن|أن|لو|او|أو|كل|بين|زي|مش|يا|the|a|of|to|and|in|for)$/.test(c.text)) k -= 3;
+      return Math.max(0, 3 - k);
+    });
+    const long = (d, w) => (d < 1.6 ? 4 : d < 2.4 ? 1 : d <= 6 ? 0 : d <= 7.5 ? 1.5 : 4 + d - 7.5) + (w > 18 ? 2 : 0);
+    const best = [0], from = [0];
+    for (let e = 1; e <= P.length; e++) {
+      best[e] = Infinity;
+      let w = 0;
+      for (let b = e - 1; b >= Math.max(0, e - 12); b--) {
+        w += P[b].text.split(' ').length;
+        const v = best[b] + long(P[e - 1].end - P[b].start, w) + cut[e - 1];
+        if (v < best[e]) { best[e] = v; from[e] = b; }
+      }
+    }
+    const out = [];
+    for (let e = P.length; e > 0; e = from[e]) out.unshift({ start: P[from[e]].start, end: P[e - 1].end, text: P.slice(from[e], e).map((x) => x.text).join(' ') });
     // close the gaps so the picture never goes black
-    for (let i = 0; i < out.length; i++) { out[i].start = i === 0 ? 0 : out[i].start; if (out[i + 1]) out[i].end = out[i + 1].start; }
-    if (out.length && S.audioDur) out[out.length - 1].end = Math.max(out[out.length - 1].end, S.audioDur);
-    return out.map((x) => ({ ...x, text: x.text.replace(/\s+/g, ' ').trim() }));
+    out[0].start = 0;
+    for (let i = 0; i < out.length - 1; i++) out[i].end = out[i + 1].start;
+    if (S.audioDur) out[out.length - 1].end = Math.max(out[out.length - 1].end, S.audioDur);
+    return out;
   }
 
   api.onWhisperModelProgress((r) => setWh(r, 'تحميل موديل التفريغ (أول مرة بس)…'));
