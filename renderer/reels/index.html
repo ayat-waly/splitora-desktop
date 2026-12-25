@@ -86,6 +86,11 @@
       <div class="rs-side-foot">
         <p class="rs-err" id="sideErr" role="alert"></p>
         <p class="rs-hint" id="sideInfo" role="status"></p>
+        <button class="rs-smart" id="smartBtn" type="button" data-state="off" aria-haspopup="dialog">
+          <i class="dot" aria-hidden="true"></i>
+          <span class="t"><b id="smartTitle">المخرج الذكي</b><small id="smartNote">مشاهد على معنى كلامك</small></span>
+          <em id="smartAct">تفعيل مجاني</em>
+        </button>
         <button class="rs-generate" id="genBtn" type="button"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z"/></svg><span>ولّدي المشاهد</span></button>
       </div>
     </aside>
@@ -138,6 +143,44 @@
         </div></div>
       </div>
   </main>
+</div>
+
+<!-- ===== smart director: one key, everything else is automatic ===== -->
+<div class="rs-modal" id="smartModal" hidden>
+  <div class="rs-dialog rs-smart-dlg" role="dialog" aria-modal="true" aria-labelledby="smTitle">
+    <div class="sm-show" aria-hidden="true">
+      <div class="sm-frame"><canvas id="smCanvas" width="540" height="640"></canvas></div>
+      <p id="smLine"></p>
+    </div>
+    <div class="sm-main">
+      <button class="rs-x" data-close type="button" aria-label="إغلاق">✕</button>
+
+      <div id="smSetup">
+        <h3 id="smTitle">خلّي المشاهد تفهم كلامك</h3>
+        <p class="sm-lead">المخرج الذكي بيقرا الجملة ويرسم لها مشهد يعبّر عن معناها. مجاني، من غير فيزا، وبيتعمل مرة واحدة.</p>
+        <ol class="sm-steps">
+          <li id="smStep1"><i>1</i><div><b>انسخي مفتاحك من جوجل</b><span>ادخلي بحساب جوجل، افتحي المفتاح، ودوسي <bdi>Copy key</bdi>.</span><button class="rs-primary" id="smOpen" type="button">افتحي صفحة المفتاح<svg class="icon" viewBox="0 0 24 24"><path d="M14 5H6a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/><path d="M18 4h2v2M20 4l-9 9"/></svg></button></div></li>
+          <li id="smStep2"><i>2</i><div><b>ارجعي هنا</b><span>المفتاح هيتضاف لوحده.</span>
+            <label class="sm-key"><svg class="icon" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8M16 7l3 3"/></svg><input id="smKey" type="password" dir="ltr" autocomplete="off" spellcheck="false" placeholder="أو الصقيه هنا" aria-label="المفتاح"></label>
+            <p class="sm-msg" id="smMsg" role="status"></p></div></li>
+        </ol>
+        <div class="sm-foot"><span class="sm-safe"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>المفتاح متشفّر على جهازك، ونص الكلام بس بيتبعت لجوجل</span><button class="rs-link" id="smSkip" type="button">مش دلوقتي</button></div>
+      </div>
+
+      <div id="smReady" hidden>
+        <span class="sm-ok" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+        <h3 id="smReadyT">المخرج الذكي شغال</h3>
+        <p class="sm-lead" id="smReadyP">من دلوقتي كل مشهد بيطلع على معنى الجملة. مفيش حاجة تانية تعمليها.</p>
+        <div class="sm-keys" id="smKeys"></div>
+        <div class="sm-more" id="smMore" hidden>
+          <label class="sm-key"><svg class="icon" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8M16 7l3 3"/></svg><input id="smKey2" type="password" dir="ltr" autocomplete="off" spellcheck="false" placeholder="الصقي المفتاح، والبرنامج هيعرف نوعه" aria-label="مفتاح احتياطي"></label>
+          <p class="sm-msg" id="smMsg2" role="status"></p>
+          <p class="sm-from">مفاتيح مجانية: <button class="rs-link" data-get="google" type="button">جوجل</button><button class="rs-link" data-get="groq" type="button">Groq</button><button class="rs-link" data-get="openrouter" type="button">OpenRouter</button></p><p class="sm-from">وبيقبل مفاتيح ChatGPT وClaude المدفوعة.</p>
+        </div>
+        <div class="sm-foot"><button class="rs-link" id="smAdd" type="button">+ مفتاح احتياطي</button><button class="rs-primary" id="smDone" type="button">تمام</button></div>
+      </div>
+    </div>
+  </div>
 </div>
 
 <!-- ===== what is drawn in a scene ===== -->
@@ -210,6 +253,7 @@
 <script src="engine/plan.js"></script>
 <script src="engine/director.js"></script>
 <script src="engine/engine.js"></script>
+<script src="smart.js"></script>
 <script src="reels.js"></script>
 </body>
 </html>

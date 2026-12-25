@@ -35,10 +35,14 @@
 
   // ---------- the question ----------
   const list = () => Object.entries(NAMES).map(([k, s]) => `${k}: ${s.replace(/=[^,]+/g, '')}`).join('\n');
-  /** lines: [{text, dur}] ; o: {heard, avoid: [ideas already used], wish: {n: "what the creator wants to see"}} */
+  /** lines: [{text, dur}] ; o: {heard, only: [line numbers to picture], wish: {n: "what the creator wants to see"},
+      avoid: {n: "what must not come again"}, done: {n: "the picture that line has already"}} */
   function ask(lines, o = {}) {
-    const L = lines.map((l, i) => `${i + 1}. ${typeof l === 'string' ? l : l.text}${l.dur ? `  (${Math.round(l.dur)} s)` : ''}${o.wish && o.wish[i + 1] ? `\n   The creator wants to see: ${o.wish[i + 1]}` : ''}`).join('\n');
-    return `You direct a short animated film. A narrator speaks the lines below${o.heard ? '; a machine wrote them down, so some words may be misheard' : ''}. For each line invent ONE animated picture that makes a viewer understand the MEANING with the sound off. A drawing engine builds exactly what you describe.
+    const all = lines.map((_, i) => i + 1), want = o.only && o.only.length ? o.only : all, part = want.length < all.length, lo = Math.min(...want), hi = Math.max(...want);
+    const near = all.length <= 24 ? all : all.filter((n) => n >= lo - 8 && n <= hi + 6); // in a long script the lines around are enough to follow the story
+    const L = near.map((n) => { const l = lines[n - 1]; return `${n}. ${typeof l === 'string' ? l : l.text}${l.dur ? `  (${Math.round(l.dur)} s)` : ''}${o.wish && o.wish[n] ? `\n   The creator wants to see: ${o.wish[n]}` : ''}`; }).join('\n');
+    const made = part ? Object.entries(o.done || {}).filter(([n]) => near.includes(+n) && !want.includes(+n)).map(([n, a]) => `  line ${n}: ${a}`).slice(-12) : [], nums = want.join(', ');
+    return `You direct a short animated film. A narrator speaks the lines below${o.heard ? '; a machine wrote them down, so some words may be misheard' : ''}. ${part ? `Work ONLY on line ${nums}; the other lines are there so that you follow the story. For ${want.length > 1 ? 'each of these lines' : 'it'}` : 'For each line'} invent ONE animated picture that makes a viewer understand the MEANING with the sound off. A drawing engine builds exactly what you describe.
 
 LINES
 ${L}
@@ -48,14 +52,14 @@ THINK about each line first
 - Show a figure of speech by what it means, not by the object it names.
 - People act on each other: one stands between two others, gives to another, carries another, bends down to a child.
 - Something must change while the line is spoken: a thing grows, moves, lights up, breaks, or turns into another thing.
-- The same main character comes back in every picture, but no two pictures are staged alike. Every thing on stage helps to tell the idea; no decoration.${o.avoid && Object.keys(o.avoid).length ? `\n- The creator asks for NEW pictures. Think of another scene from life, another place and other people. Forbidden this time:\n${Object.entries(o.avoid).map(([n, a]) => `  line ${n}: ${a}`).join('\n')}` : ''}
+- The same main character comes back in every picture, but no two pictures are staged alike. Every thing on stage helps to tell the idea; no decoration.${made.length ? `\n- These lines have their pictures already. Keep the same main character and do not stage any of them again:\n${made.join('\n')}` : ''}${o.avoid && Object.keys(o.avoid).length ? `\n- The creator asks for NEW pictures. Think of another scene from life, another place and other people. Forbidden this time:\n${Object.entries(o.avoid).filter(([n]) => want.includes(+n)).map(([n, a]) => `  line ${n}: ${a}`).join('\n')}` : ''}
 
 STAGE
 A square, 100 by 100. x: 0 is the left edge, 100 the right. y: 0 is the top, 100 the ground. x and y are the middle of a thing, size is its height. Standing on the ground means y = 100 - size/2: a person of size 70 has y 65. Of that person the face is at y 40, the chest at y 56, the hands at y 66. Main figure 55 to 85, child 45 to 60 beside grown-ups, props 15 to 45. Use 2 to 6 things and fill the square. Never cover a face. List them from back to front.
 
-ANSWER with JSON only, an array with one object per line:
-{"n":1,"text":"the line${o.heard ? ' in correct Arabic' : ''}","idea":"what the viewer sees, one short Arabic sentence","title":"2 to 4 Arabic words","key":"the word of the title to highlight","things":[{"name":"boy","x":50,"y":70,"size":60,"act":"walk","look":"right","at":"كلمة","then":{"at":"كلمة","x":70,"size":80,"act":"cheer"}}]}
-"at": the thing enters when this word is spoken; copy the word from the line. Leave "at" out when the thing is there from the start.
+ANSWER with JSON only, an array with ${part ? (want.length > 1 ? `one object for each of the lines ${nums}` : `one object, for line ${nums}`) : 'one object per line'}:
+{"n":${want[0]},"text":"the line${o.heard ? ' in correct Arabic' : ''}","idea":"what the viewer sees, one short Arabic sentence","title":"2 to 4 Arabic words","key":"the word of the title to highlight","things":[{"name":"boy","x":50,"y":70,"size":60,"act":"walk","look":"right","at":"كلمة","then":{"at":"كلمة","x":70,"size":80,"act":"cheer"}}]}
+"at": the thing enters when this word is spoken; copy the word from the line${o.heard ? ' exactly as it is written above' : ''}. Leave "at" out when the thing is there from the start.
 "then": optional, the one change that happens to it, at a word of the line. Give only what changes: x, y, size, act, or a new "name" when it turns into something else.
 "holds":"open book" puts a thing in a person's hands. "look" is left or right.
 act for people: stand, walk, run, talk, think, point, hold, give, hug, carry, read, pray, kneel, sit, wave, cheer, sad, cry, angry, scared, shrug, push, open arms.

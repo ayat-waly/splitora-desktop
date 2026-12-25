@@ -49,6 +49,17 @@ contextBridge.exposeInMainWorld('splitora', {
   reelsExportEnd: () => ipcRenderer.invoke('reels-export-end'),
   reelsExportCancel: () => ipcRenderer.invoke('reels-export-cancel'),
   reelsShowFile: (f) => ipcRenderer.invoke('reels-show-file', f),
+  // the smart director (keys never come back to the page)
+  directorStatus: () => ipcRenderer.invoke('director-status'),
+  directorAdd: (key) => ipcRenderer.invoke('director-add', key),
+  directorClip: (take) => ipcRenderer.invoke('director-clip', !!take),
+  directorRemove: (id) => ipcRenderer.invoke('director-remove', id),
+  directorAsk: (o) => ipcRenderer.invoke('director-ask', o),
+  directorOpen: (kind) => ipcRenderer.invoke('director-open', kind),
+  onDirectorSwitch: (cb) => {
+    ipcRenderer.removeAllListeners('director-switch');
+    ipcRenderer.on('director-switch', () => cb());
+  },
   onWhisperModelProgress: (cb) => {
     ipcRenderer.removeAllListeners('whisper-model-progress');
     ipcRenderer.on('whisper-model-progress', (_e, ratio) => cb(ratio));

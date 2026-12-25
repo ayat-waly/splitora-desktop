@@ -32,6 +32,7 @@
     "files": [
       "main.js",
       "reels-export.js",
+      "reels-director.js",
       "font-library.js",
       "preload.js",
       "license.js",

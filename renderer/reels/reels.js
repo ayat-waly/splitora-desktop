@@ -1,9 +1,11 @@
 /* Splitora Reels studio: voice or text → sentences → one drawn scene per sentence → preview → MP4.
-   Planning (engine/plan.js) and drawing (engine/) both run on this computer: no key, no internet. */
+   Everything is drawn on this computer (engine/). What is drawn is planned by the smart director when the user has
+   given a key (smart.js), and otherwise, or for whatever it does not answer, by the app itself (engine/plan.js). */
 (() => {
   const $ = (id) => document.getElementById(id);
   const api = window.splitora;
   const SE = window.SE;
+  const Smart = window.SmartDirector;
   const engine = new SE.Engine({ max: 4 });
   const PLAN = '@plan:';
   const isPlan = (code) => typeof code === 'string' && code.startsWith(PLAN);
@@ -334,30 +336,69 @@
     updateExportBtn();
     if (!S.playing) drawNow();
   }
+  // ---------------- the smart director ----------------
+  /** what a plan puts on stage besides people, in plain words */
+  const shown = (p) => [...new Set((p.things || p.draw || []).flatMap((t) => [t.person || (!t.shape && SE.isPerson(t.id)) ? '' : t.id || t.shape, t.b && t.b.id && !t.b.person ? t.b.id : '', t.holds || '']))].filter(Boolean).map((x) => x.replace(/-/g, ' '));
+  /** Asks the director for these scenes and tells it the whole text. `again`: the plan that has to give way to a new idea.
+      -> Map(scene -> plan); a scene it did not answer for is missing */
+  async function direct(list, again) {
+    const all = S.scenes.slice(), o = { only: list.map((x) => all.indexOf(x) + 1).filter(Boolean), heard: !!S.audioPath, wish: {}, avoid: {}, done: {} };
+    all.forEach((sc, i) => {
+      const n = i + 1, p = planOf(sc);
+      if (!list.includes(sc)) { if (p && p.idea) o.done[n] = p.idea; return; }
+      if (sc.idea) o.wish[n] = sc.idea;
+      const about = sc.text + '|' + (sc.idea || ''), changed = sc.tried && sc.tried.about !== about;
+      if (!sc.tried || changed || !again) sc.tried = { about, pics: [], ideas: [] };
+      if (!again || changed || again.layout !== 'free') return; // new words or a new idea start with a clean sheet
+      const T = sc.tried;
+      T.pics = [...new Set([...T.pics, ...shown(again)])].slice(-16);
+      if (again.idea) T.ideas = [...new Set([...T.ideas, again.idea])].slice(-4);
+      // with an idea of the user's own the subject stays, only the staging changes
+      o.avoid[n] = sc.idea ? `the same staging again${T.ideas.length ? ` (${T.ideas.join(' / ')})` : ''}` : [T.pics.join(', '), T.ideas.length ? `and any picture like: ${T.ideas.join(' / ')}` : ''].filter(Boolean).join('; ');
+    });
+    const got = await Smart.plan(all.map((x) => ({ text: x.text, dur: x.end - x.start })), o);
+    return new Map(list.map((sc) => [sc, got.get(all.indexOf(sc) + 1)]).filter((x) => x[1]));
+  }
+  const BATCH = 8;
   /** plans and draws a group of scenes; neighbours never get the same staging */
   async function planMany(list) {
     record(true);
-    for (const sc of list) working(sc, 'بنخطط المشهد…');
+    for (const sc of list) working(sc, Smart.on() ? 'بنفهم الكلام…' : 'بنخطط المشهد…');
     renderScenes();
     let prev = '';
-    for (const sc of list) {
-      const i = S.scenes.indexOf(sc);
-      if (i < 0) continue;
-      const before = planOf(S.scenes[i - 1] || {});
-      const plan = sc.idea ? SE.plan.another(sc.text, i, S.scenes.length, null, sc.idea, i) : SE.plan.guess(sc.text, i, S.scenes.length, prev || (before && before.layout) || '');
-      prev = plan.layout;
-      await place(sc, plan);
+    for (let a = 0; a < list.length; a += BATCH) {
+      const part = list.slice(a, a + BATCH).filter((sc) => S.scenes.includes(sc));
+      if (list.length > BATCH) Smart.say(`${Math.min(a + BATCH, list.length)} من ${list.length}`, 9e5);
+      const plans = await direct(part);
+      for (const sc of part) {
+        const i = S.scenes.indexOf(sc);
+        if (i < 0) continue;
+        const before = planOf(S.scenes[i - 1] || {});
+        const plan = plans.get(sc) || (sc.idea ? SE.plan.another(sc.text, i, S.scenes.length, null, sc.idea, i) : SE.plan.guess(sc.text, i, S.scenes.length, prev || (before && before.layout) || ''));
+        prev = plan.layout;
+        await place(sc, plan);
+      }
     }
+    if (list.length > BATCH) Smart.say('', 0);
   }
-  /** one scene again, staged another way */
+  /** one scene again, with another idea */
   async function planScene(sc) {
     const i = S.scenes.indexOf(sc), old = planOf(sc);
     if (!(sc.style || S.styleId)) { $('sideErr').textContent = 'اختاري ستايل الأول.'; return; }
     record(true);
-    working(sc, 'بنخطط المشهد…');
+    working(sc, Smart.on() ? 'بندوّر على فكرة…' : 'بنخطط المشهد…');
     renderScene(sc);
+    const plan = (await direct([sc], old)).get(sc);
+    if (!S.scenes.includes(sc)) return;
+    if (!plan && old && old.layout === 'free') {
+      // a picture made for the sentence is never replaced by a plainer one
+      Object.assign(sc, { status: 'ready', note: '' });
+      renderScene(sc);
+      Smart.say(Smart.offline() ? 'مفيش نت، المشهد زي ما هو' : 'المشهد زي ما هو، جرّبي كمان شوية', 7000);
+      return;
+    }
     sc.seed = (sc.seed || 0) + (old ? 1 : 0);
-    await place(sc, SE.plan.another(sc.text, i, S.scenes.length, old, sc.idea, sc.seed));
+    await place(sc, plan || SE.plan.another(sc.text, S.scenes.indexOf(sc), S.scenes.length, old, sc.idea, sc.seed));
   }
   /** same plans, new look or new frame shape: no request, only drawing */
   let styling = 0;
@@ -379,6 +420,8 @@
     $('sideErr').textContent = '';
     $('sideInfo').textContent = '';
     if (!S.styleId) { openGallery(null); return; }
+    // the smart director is offered once; after that it waits in its line above the button
+    if (!Smart.has() && !Smart.seen() && (S.voice === 'text' ? $('lines').value.trim() : S.scenes.length)) { Smart.open(() => $('genBtn').click()); return; }
     if (S.voice === 'text') {
       const list = scenesFromText();
       if (!list.length) { $('sideErr').textContent = 'اكتبي جملة واحدة على الأقل.'; return; }
@@ -427,7 +470,7 @@
           <button data-act="regen" ${sc.status === 'work' ? 'disabled' : ''}>${sc.status === 'ready' ? 'إعادة توليد' : 'توليد'}</button>
           <button data-act="del" class="del" title="حذف المشهد"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button>
         </div>
-        <div class="idea"><input placeholder="مثال: بنت ماشية في المطر وماسكة شمسية" value="${esc(sc.idea)}"><button data-act="idea-go">ولّدي</button></div>
+        <div class="idea"><input placeholder="${esc((planOf(sc) || {}).idea || 'مثال: بنت ماشية في المطر وماسكة شمسية')}" value="${esc(sc.idea)}"><button data-act="idea-go">ولّدي</button></div>
       </div></div>`;
   }
   function renderScenes() {
@@ -862,9 +905,11 @@
   const LAY = { hero: 'رسمة كبيرة', pair: 'سبب ونتيجة', versus: 'مقارنة', split: 'قبل وبعد', morph: 'بيتحوّل', list: 'نقط', steps: 'خطوات', stack: 'هرم', time: 'مراحل', loop: 'دايرة', sum: 'جمع', orbit: 'حوالين فكرة', number: 'رقم', donut: 'نسبة', bars: 'أعمدة', line: 'منحنى', grow: 'بيكبر', scale: 'ميزان', race: 'سباق', swarm: 'كتير', rain: 'مطر', wrong: 'غلط', right: 'صح', question: 'سؤال', story: 'شخص بيحكي', chat: 'محادثة', phone: 'موبايل', map: 'خريطة', zoom: 'عدسة', quote: 'جملة', kinetic: 'كلام متحرك', cta: 'ختام' };
   const MOVES = { '': 'حركة تلقائية', still: 'ثابت', float: 'يطفو', shake: 'يهتز', bounce: 'ينط', spin: 'يلف', pulse: 'ينبض', shine: 'يلمع', ring: 'يرن', fly: 'يطير', drive: 'يمشي', launch: 'ينطلق', walk: 'ماشي', run: 'بيجري', talk: 'بيتكلم', think: 'بيفكر', cheer: 'فرحان', sad: 'زعلان', angry: 'متعصب', point: 'بيشاور', scared: 'خايف' };
   const pic = (id) => { const e = SE.DATA.art[id]; if (!e) return ''; const s = e[0] ? 0 : 1, b = s ? 32 : 128; return `<svg viewBox="0 0 ${b} ${b}" aria-hidden="true">${e[s]}</svg>`; };
-  const ED = { sc: null, plan: null, t0: 0, run: 0 };
-  function openDraw(sc) {
-    const plan = planOf(sc);
+  const FREE_P = { '': 'تلقائي', idle: 'واقف', walk: 'ماشي', run: 'بيجري', talk: 'بيتكلم', think: 'بيفكر', point: 'بيشاور', hold: 'ماسك حاجة', give: 'بيدّي', hug: 'حاضن', carry: 'شايل', read: 'بيقرا', pray: 'بيدعي', kneel: 'نازل على ركبته', sit: 'قاعد', wave: 'بيسلّم', cheer: 'فرحان', open: 'فاتح إيديه', sad: 'زعلان', cry: 'بيعيط', angry: 'متعصب', scared: 'خايف', push: 'بيزق' };
+  const FREE_T = { '': 'تلقائي', still: 'ثابت', float: 'يطفو', beat: 'ينبض', shine: 'يلمع', grow: 'يكبر', sway: 'يتمايل', spin: 'يلف', shake: 'يهتز', bounce: 'ينط', fly: 'يطير', rise: 'يطلع', fall: 'يقع', flicker: 'يولّع' };
+  const ED = { sc: null, plan: null, t0: 0, run: 0, sel: null };
+  function openDraw(sc, now) {
+    const plan = now || planOf(sc);
     if (!plan) return;
     stop();
     ED.sc = sc;
@@ -875,7 +920,8 @@
     $('dValue').value = plan.num ? `${plan.num.v}${plan.num.suf || ''}` : '';
     $('dData').value = (plan.data || []).map((d) => `${d.l}: ${d.v}${d.suf || ''}`).join('\n');
     $('dSearch').value = '';
-    $('dLayouts').innerHTML = Object.entries(LAY).map(([k, v]) => `<button type="button" data-lay="${k}">${v}</button>`).join('');
+    ED.sel = null;
+    $('dLayouts').innerHTML = [...(plan.things ? [['free', 'تكوين المخرج الذكي']] : []), ...Object.entries(LAY)].map(([k, v]) => `<button type="button" data-lay="${k}">${v}</button>`).join('');
     $('dLayouts').onclick = (e) => { const k = e.target.dataset.lay; if (k) { ED.plan.layout = k; drawEdit(); } };
     $('drawModal').hidden = false;
     searchPics();
@@ -887,6 +933,7 @@
     $('dLayouts').querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.lay === p.layout));
     const words = String(p.title || '').split(/\s+/).filter(Boolean);
     $('dKey').innerHTML = words.map((w) => `<option${w === p.key ? ' selected' : ''}>${esc(w)}</option>`).join('');
+    if (p.layout === 'free') { freePics(p); editSoon(); return; }
     $('dPics').innerHTML = p.draw.map((d, i) => `<div class="rs-pic" data-i="${i}"><span>${pic(d.id)}</span><input value="${esc(d.label || '')}" placeholder="كلمة تحتها" maxlength="30"><select>${Object.entries(MOVES).map(([k, v]) => `<option value="${k}"${(d.act || '') === k ? ' selected' : ''}>${v}</option>`).join('')}</select><button type="button" title="شيل الرسمة">✕</button></div>`).join('') || '<p class="rs-hint">اختاري رسمة من تحت.</p>';
     $('dPics').querySelectorAll('.rs-pic').forEach((el) => {
       const d = p.draw[+el.dataset.i];
@@ -896,11 +943,39 @@
     });
     editSoon();
   }
+  /** the things of a director's scene: who they are, what they do, and swapping one for another drawing */
+  function freePics(p) {
+    const rows = []; p.things.forEach((t, i) => { if (!t.id) return; rows.push([t, i, false]); if (t.b && t.b.id) rows.push([t, i, true]); });
+    const at = (r) => `${r[1]}${r[2] ? 'b' : ''}`;
+    $('dPics').innerHTML = rows.map((r) => { const [t, , b] = r, q = b ? t.b : t, M = (b ? q.person : t.person) ? FREE_P : FREE_T; return `<div class="rs-pic ${ED.sel === at(r) ? 'sel' : ''}" data-r="${at(r)}"><span class="swap" title="دوسي هنا واختاري رسمة تانية من تحت">${pic(q.id)}</span>${b ? '<span class="into">بيتحوّل إلى</span>' : `<input value="${esc(t.label || '')}" placeholder="كلمة تحتها" maxlength="24">`}<select>${Object.entries(M).map(([k, v]) => `<option value="${k}"${(q.act || '') === k ? ' selected' : ''}>${v}</option>`).join('')}</select><button type="button" title="شيل الرسمة">✕</button></div>`; }).join('') || '<p class="rs-hint">اختاري رسمة من تحت.</p>';
+    $('dPics').querySelectorAll('.rs-pic').forEach((el, k) => {
+      const [t, i, b] = rows[k], q = b ? t.b : t;
+      el.querySelector('.swap').onclick = () => { ED.sel = ED.sel === at(rows[k]) ? null : at(rows[k]); freePics(p); };
+      const inp = el.querySelector('input'); if (inp) inp.oninput = () => { const v = inp.value.trim(); if (v) t.label = v; else delete t.label; editSoon(); };
+      el.querySelector('select').onchange = (e) => { q.act = e.target.value; editSoon(); };
+      el.querySelector('button').onclick = () => { ED.sel = null; if (b) { delete t.b.id; delete t.b.person; delete t.b.role; } else dropThing(p, i); drawEdit(); };
+    });
+  }
+  /** takes a thing off the stage, with the light that belonged to it; the others keep their links */
+  function dropThing(p, i) {
+    const gone = new Set([i]); p.things.forEach((t, k) => { if (t.of === i && t.shape) gone.add(k); });
+    const to = new Map(); let n = 0; p.things.forEach((_, k) => { if (!gone.has(k)) to.set(k, n++); });
+    p.things = p.things.filter((_, k) => !gone.has(k)); for (const t of p.things) for (const e of ['on', 'of']) if (t[e] !== undefined) { if (to.has(t[e])) t[e] = to.get(t[e]); else delete t[e]; }
+  }
+  /** a drawing from the grid: takes the place of the marked one, or a free place on the stage */
+  function putThing(p, id) {
+    const person = SE.isPerson(id);
+    if (ED.sel !== null) { const t = p.things[parseInt(ED.sel, 10)], q = t && (/b$/.test(ED.sel) ? t.b : t); if (q) { q.id = id; if (q.person !== person && q.act) q.act = ''; q.person = person; delete q.role; } ED.sel = null; return; }
+    if (p.things.filter((t) => t.id).length > 7) return; const s = person ? 56 : 24; let best = [-1, 50, 24];
+    for (let x = 14; x <= 86; x += 8) for (let y = person ? 100 - s / 2 : 14; y <= (person ? 100 - s / 2 : 78); y += 8) { const d = Math.min(99, ...p.things.filter((t) => !t.shape).flatMap((t) => (t.b ? [t, { ...t, ...t.b }] : [t])).map((t) => Math.hypot((x - t.x) * 1.15, y - t.y) - t.s * 0.4)); if (d > best[0]) best = [d, x, y]; }
+    p.things.push({ id, person, x: best[1], y: best[2], s, act: '', at: '', look: 0, g: person });
+  }
   let editTimer = 0;
   const editSoon = () => { clearTimeout(editTimer); editTimer = setTimeout(editPreview, 180); };
   /** the plan as the form has it now, made safe */
   function editedPlan() {
     const p = ED.plan, sc = ED.sc, i = S.scenes.indexOf(sc);
+    if (p.layout === 'free' && p.things && p.things.length) { const title = $('dTitle').value.trim(); return { ...p, title, key: title ? $('dKey').value : '', draw: p.things.filter((t) => t.id).slice(0, 5).map((t) => ({ id: t.id })) }; }
     const out = SE.plan.fix({ ...p, title: $('dTitle').value.trim() || p.title, key: $('dKey').value, labels: $('dLabels').value.split('\n').map((x) => x.trim()).filter(Boolean), num: $('dValue').value.trim() || null, data: $('dData').value.split('\n').map((x) => x.trim()).filter(Boolean) }, sc.text, i, S.scenes.length, '');
     const num = $('dValue').value.trim().match(/^([^\d-]*)(-?[\d.,٠-٩]+)\s*(.*)$/);
     if (num) { const v = parseFloat(num[2].replace(/[٠-٩]/g, (c) => '٠١٢٣٤٥٦٧٨٩'.indexOf(c)).replace(/,/g, '')); if (isFinite(v)) out.num = { v, pre: num[1], suf: num[3] }; } else out.num = null;
@@ -933,14 +1008,25 @@
     const add = (id) => { if (!seen.has(id)) { seen.add(id); hits.push(id); } };
     if (q) { const f = SE.plan.find(q); if (f) add(f.id); for (const id of ids) if (norm(W[id].join(' ')).includes(q)) add(id); } else { SE.plan.drawingsIn(ED.sc ? ED.sc.text : '', 6).forEach((d) => add(d.id)); ['money-bag', 'hourglass-not-done', 'light-bulb', 'bullseye', 'rocket', 'trophy', 'brain', 'mobile-phone', 'laptop', 'megaphone', 'red-heart', 'house', 'woman-teacher', 'man-office-worker', 'girl', 'boy', 'family', 'busts-in-silhouette', 'chart-increasing', 'chart-decreasing', 'spiral-calendar', 'alarm-clock', 'books', 'graduation-cap', 'health-worker', 'pill', 'hospital', 'hot-beverage', 'pot-of-food', 'automobile', 'airplane', 'globe-showing-europe-africa', 'pyramids', 'mosque', 'fanous', 'seedling', 'key', 'warning', 'cross-mark', 'check-mark-button', 'shopping-cart', 'package', 'handshake', 'briefcase'].forEach((id) => { if (SE.has(id)) add(id); }); }
     $('dGrid').innerHTML = hits.slice(0, 72).map((id) => `<button type="button" data-id="${id}" title="${esc(W[id][0] || W[id][2])}">${pic(id)}<small>${esc(W[id][0] || W[id][2])}</small></button>`).join('') || '<p class="rs-hint">مفيش رسمة بالاسم ده. جربي كلمة تانية بالعربي أو بالإنجليزي.</p>';
-    $('dGrid').querySelectorAll('button').forEach((b) => (b.onclick = () => { const D = ED.plan.draw; if (D.length > 4) D.pop(); D.push({ id: b.dataset.id }); drawEdit(); }));
+    $('dGrid').querySelectorAll('button').forEach((b) => (b.onclick = () => { if (ED.plan.layout === 'free') putThing(ED.plan, b.dataset.id); else { const D = ED.plan.draw; if (D.length > 4) D.pop(); D.push({ id: b.dataset.id }); } drawEdit(); }));
   }
   let picTimer = 0;
   $('dSearch').oninput = () => { clearTimeout(picTimer); picTimer = setTimeout(searchPics, 140); };
   $('dTitle').oninput = () => { ED.plan.title = $('dTitle').value; const w = ED.plan.title.split(/\s+/).filter(Boolean); $('dKey').innerHTML = w.map((x) => `<option${x === ED.plan.key ? ' selected' : ''}>${esc(x)}</option>`).join(''); editSoon(); };
   $('dKey').onchange = () => { ED.plan.key = $('dKey').value; editSoon(); };
   $('dLabels').oninput = $('dValue').oninput = $('dData').oninput = editSoon;
-  $('dMore').onclick = () => { const i = S.scenes.indexOf(ED.sc); ED.turn = (ED.turn || 0) + 1; ED.plan = SE.plan.another(ED.sc.text, i, S.scenes.length, editedPlan(), '', ED.turn); drawEdit(); };
+  $('dMore').onclick = async () => {
+    const sc = ED.sc, b = $('dMore'), i = S.scenes.indexOf(sc);
+    if (Smart.on()) {
+      b.disabled = true; b.textContent = 'بيفكّر…';
+      const p = (await direct([sc], ED.plan)).get(sc);
+      b.disabled = false; b.textContent = 'اقتراح تاني';
+      if (ED.sc !== sc || $('drawModal').hidden) return;
+      if (p) { openDraw(sc, p); return; }
+    }
+    if (ED.plan.layout === 'free') return; // nothing better to offer now 
+    ED.turn = (ED.turn || 0) + 1; ED.plan = SE.plan.another(sc.text, i, S.scenes.length, editedPlan(), '', ED.turn); drawEdit();
+  };
   $('dSave').onclick = async () => { const sc = ED.sc, plan = editedPlan(); ED.run++; engine.unload('edit'); $('drawModal').hidden = true; if (!S.scenes.includes(sc)) return; record(true); working(sc, 'بنرسم المشهد…'); renderScene(sc); await place(sc, plan); };
 
   // ---------------- playback ----------------

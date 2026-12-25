@@ -48,6 +48,8 @@
     shake: (t, z) => ({ x: 0.016 * z * S(t * 34), r: 0.02 * S(t * 41) }), nod: (t) => ({ r: 0.06 * S(t * 2.6), oy: 1 }), talk: (t, z) => ({ y: -0.012 * z * Math.abs(S(t * 7)), r: 0.035 * S(t * 3.1), oy: 1 }), pulse: (t) => ({ s: 1 + 0.05 * S(t * 4) }), still: () => ({}),
     walk: (t, z) => ({ y: -0.02 * z * Math.abs(S(t * 7)), r: 0.05 * S(t * 7), x: 0.05 * z * S(t * 0.8), oy: 1 }), cheer: (t, z) => ({ y: -0.09 * z * Math.abs(S(t * 5)), sy: 1 + 0.04 * S(t * 10), fx: 'spark' }), sad: (t, z) => ({ r: 0.06 + 0.02 * S(t * 1.2), sy: 0.97, y: 0.01 * z, oy: 1 }),
   };
+  /** how alike two spellings of a word are (0–1): a word said in the recording may be written another way in the plan */
+  const alike = (a, b) => { const p = (w) => Array.from(w, (_, i) => w.slice(i, i + 2)).filter((x) => x.length > 1), A = p(a), B = p(b); if (!A.length || !B.length) return 0; let n = 0; const left = B.slice(); for (const x of A) { const i = left.indexOf(x); if (i >= 0) { n++; left.splice(i, 1); } } return (2 * n) / (A.length + B.length); };
   SE.ACTS = Object.keys(DO);
 
   /** small effects around a thing, in the style's own line */
@@ -92,7 +94,7 @@
     }
     /** time of the i-th of n beats, held near the words that are being said */
     beat(i, n, a = 0.14, b = 0.74) { let t = this.dur * lerp(a, b, n > 1 ? i / (n - 1) : 0); if (this.words) { let best = t, bd = 0.45; for (const w of this.words) { const d = Math.abs(w.t - 0.08 - t); if (d < bd) { bd = d; best = w.t - 0.08; } } t = Math.max(0, best); } return t; }
-    on(word) { if (!word || !this.words) return null; const k = SE.nrm(word).split(' ')[0]; if (!k) return null; const w = this.words.find((x) => SE.nrm(x.w) === k) || this.words.find((x) => SE.nrm(x.w).includes(k) && k.length > 2); return w ? Math.max(0, w.t - 0.08) : null; }
+    on(word) { if (!word || !this.words) return null; const k = SE.nrm(word).split(' ')[0]; if (!k) return null; let w = this.words.find((x) => SE.nrm(x.w) === k) || this.words.find((x) => SE.nrm(x.w).includes(k) && k.length > 2); if (!w && k.length > 2) { let best = 0.54; for (const x of this.words) { const m = alike(SE.nrm(x.w), k); if (m > best) { best = m; w = x; } } } return w ? Math.max(0, w.t - 0.08) : null; }
     add(o) { this.ops.push(o); return o; }
     // ---------- headline ----------
     title(box, o = {}) {

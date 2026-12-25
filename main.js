@@ -1,5 +1,5 @@
 /* Splitora Desktop — main process */
-const { app, BrowserWindow, ipcMain, dialog, shell } = require('electron');
+const { app, BrowserWindow, ipcMain, dialog, shell, safeStorage, clipboard, net } = require('electron');
 const { spawn } = require('child_process');
 const path = require('path');
 const fs = require('fs');
@@ -189,9 +189,11 @@ function captionForceStyle(styleKey, aspectRatio=16/9) {
 }
 
 /* ---------- Reels studio (styles + export) ---------- */
-// the studio plans and draws on this computer now: keys saved by older versions are no longer needed, so they are removed
+// keys saved by versions before 1.11 are not used any more, so they are removed
 fs.rm(path.join(app.getPath('userData'), 'reels-ai.json'), { force: true }, () => {});
 require('./reels-export')({ app, ipcMain, getWindow: () => win, FFMPEG, license, unpacked });
+// the smart director: the customer's own key, and the models it opens (net.fetch follows the system's proxy and certificates)
+require('./reels-director')({ app, ipcMain, safeStorage, clipboard, shell, fetch: (url, o) => net.fetch(url, o), send: (name) => { if (win && !win.isDestroyed()) win.webContents.send(name); } });
 ipcMain.handle('reels-style-index', () => JSON.parse(fs.readFileSync(path.join(__dirname, 'renderer', 'reels', 'styles', 'index.json'), 'utf8')));
 ipcMain.handle('reels-show-file', (_e, f) => { if (typeof f === 'string' && f.includes('Splitora Reels')) shell.showItemInFolder(f); });
 
