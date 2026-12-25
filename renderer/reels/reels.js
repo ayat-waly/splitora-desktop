@@ -141,8 +141,7 @@
       const srt = await api.whisperTranscribe(p, model, $('whLang').value);
       S.cues = await api.readCaptions(srt);
       await drawWave(p);
-      S.fitted = false;
-      if (!fitScript(true)) splitVoice();
+      splitVoice();
       $('whProg').hidden = true;
       $('whOpts').hidden = true;
     } catch (e) { $('whProg').hidden = true; $('sideErr').textContent = errText(e); }
@@ -156,40 +155,6 @@
     setScenes(L);
     $('audioMeta').textContent = `${fmt(S.audioDur).replace(/\.\d$/, '')}، ${L.length} مشاهد`;
   }
-  // ---- the written text: the words come from it, the times from the voice ----
-  const scriptMsg = (t, bad) => { $('scriptMsg').textContent = t; $('scriptMsg').classList.toggle('bad', !!bad); };
-  function scriptState() { $('scriptBtn').textContent = S.fitted ? 'النص مظبوط على الصوت' : 'عندك النص مكتوب؟ الصقيه'; $('scriptBtn').classList.toggle('ok', !!S.fitted); }
-  /** puts the written text on the voice. fresh: a new recording, so the scenes are cut again */
-  function fitScript(fresh) {
-    const text = $('scriptText').value.replace(/\s+/g, ' ').trim();
-    scriptMsg('');
-    if (!text || !S.audioPath || !S.cues.length) { scriptState(); if (text && !S.audioPath) scriptMsg('هيتظبط أول ما تختاري الصوت.'); return false; }
-    const cues = Voice.fit(S.cues, text);
-    if (!cues) { S.fitted = false; scriptState(); scriptMsg('النص ده مش هو اللي في التسجيل. راجعيه والصقيه تاني.', true); $('scriptBox').hidden = false; return false; }
-    if (!fresh) record(true);
-    S.cues = cues;
-    S.fitted = true;
-    if (fresh || !S.scenes.some((x) => x.status === 'ready')) splitVoice();
-    else {
-      // scenes that are drawn stay where they are and take the right words
-      const W = Voice.words(cues);
-      const changed = [];
-      S.scenes.forEach((sc, i) => {
-        const L = W.filter((w) => (w.a + w.b) / 2 >= sc.start && (w.a + w.b) / 2 < sc.end).map((w) => w.w); if (!L.length) return;
-        const was = sc.text.split(/\s+/).map(Voice.nrm); sc.text = L.join(' ');
-        // a word that was heard as something else changes the meaning: the scene is drawn again with the next «ولّدي المشاهد»
-        if (sc.status === 'ready' && L.some((w) => { const n = Voice.nrm(w); return n.length > 2 && !was.some((x) => Voice.alike(x, n) >= 0.45); })) { sc.stale = true; changed.push(i + 1); }
-      });
-      if (changed.length) $('sideInfo').textContent = `كلام المشهد ${changed.join(' و')} اتصحّح. دوسي «ولّدي المشاهد» يترسم من جديد.`;
-      renderScenes(); syncEngine(); drawNow();
-    }
-    $('scriptBox').hidden = true; $('scriptBtn').setAttribute('aria-expanded', 'false');
-    scriptState();
-    return true;
-  }
-  $('scriptBtn').onclick = () => { const b = $('scriptBox'); b.hidden = !b.hidden; $('scriptBtn').setAttribute('aria-expanded', String(!b.hidden)); if (!b.hidden) $('scriptText').focus(); };
-  $('scriptGo').onclick = () => { if (!$('scriptText').value.trim()) { $('scriptBox').hidden = true; return; } fitScript(); };
-  $('scriptText').addEventListener('paste', () => setTimeout(fitScript, 0));
 
   // a small real waveform of the chosen voice
   async function drawWave(p) {
@@ -369,7 +334,6 @@
       const res = await mount(sc, code, W, H, Math.max(0.5, sc.end - sc.start));
       sc.code = code;
       sc.status = 'ready';
-      delete sc.stale;
       delete sc.mine;
       sc.perf = res.frameMs;
       await makeThumb(sc);
@@ -390,7 +354,7 @@
   /** Asks the director for these scenes and tells it the whole text. `again`: the plan that has to give way to a new idea.
       -> Map(scene -> plan); a scene it did not answer for is missing */
   async function direct(list, again) {
-    const all = S.scenes.slice(), o = { only: list.map((x) => all.indexOf(x) + 1).filter(Boolean), heard: !!S.audioPath && !S.fitted, wish: {}, avoid: {}, done: {} };
+    const all = S.scenes.slice(), o = { only: list.map((x) => all.indexOf(x) + 1).filter(Boolean), heard: !!S.audioPath, wish: {}, avoid: {}, done: {} };
     all.forEach((sc, i) => {
       const n = i + 1, p = planOf(sc);
       if (!list.includes(sc)) { if (p && p.idea) o.done[n] = p.idea; return; }
@@ -478,8 +442,8 @@
     for (const sc of S.scenes) { if (!sc.style) sc.style = S.styleId; }
     $('genBtn').disabled = true;
     try {
-      // new words, and scenes the app planned before the director was there (unless the user arranged them by hand)
-      const todo = S.scenes.filter((sc) => sc.status !== 'ready' || sc.stale || (Smart.on() && !sc.mine && (planOf(sc) || {}).layout !== 'free'));
+      // scenes that are not drawn yet, and those the app planned before the director was there (unless the user arranged them by hand)
+      const todo = S.scenes.filter((sc) => sc.status !== 'ready' || (Smart.on() && !sc.mine && (planOf(sc) || {}).layout !== 'free'));
       if (todo.length) await planMany(todo);
       else $('sideInfo').textContent = 'كل المشاهد جاهزة. لو عايزة فكرة تانية لمشهد، دوسي «إعادة توليد» عليه.';
     } finally { $('genBtn').disabled = false; }
@@ -1241,7 +1205,7 @@
     return {
       voice: S.voice, lines: $('lines').value, audioPath: S.audioPath, audioDur: S.audioDur,
       audioName: $('audioName').textContent, audioMeta: $('audioMeta').textContent,
-      cues: S.cues.map((c) => ({ ...c })), fitted: !!S.fitted, styleId: S.styleId, aspect: S.aspect, selected: S.selected,
+      cues: S.cues.map((c) => ({ ...c })), styleId: S.styleId, aspect: S.aspect, selected: S.selected,
       capOn: $('capToggle').checked, cap: { ...S.cap }, scenes: S.scenes.map(settled),
     };
   }
@@ -1315,8 +1279,6 @@
     $('voiceText').hidden = S.voice !== 'text';
     $('lines').value = st.lines;
     S.cues = st.cues.map((c) => ({ ...c }));
-    S.fitted = !!st.fitted;
-    scriptState();
     S.styleId = st.styleId;
     setStyleCard();
     if (S.aspect !== st.aspect) {
@@ -1378,7 +1340,7 @@
     return JSON.stringify({
       v: 1, voice: S.voice, lines: $('lines').value, audioPath: S.audioPath, audioDur: S.audioDur,
       audioName: $('audioName').textContent, audioMeta: $('audioMeta').textContent,
-      cues: S.cues, fitted: !!S.fitted, script: $('scriptText').value, styleId: S.styleId, aspect: S.aspect, selected: S.selected, t: S.t, seq, capOn: $('capToggle').checked,
+      cues: S.cues, styleId: S.styleId, aspect: S.aspect, selected: S.selected, t: S.t, seq, capOn: $('capToggle').checked,
       scenes: S.scenes.map(settled),
     });
   }
@@ -1404,9 +1366,6 @@
     $('voiceText').hidden = S.voice !== 'text';
     $('lines').value = p.lines || '';
     S.cues = p.cues || [];
-    S.fitted = !!p.fitted;
-    $('scriptText').value = p.script || '';
-    scriptState();
     S.styleId = SE.style(p.styleId) && styleById(p.styleId) ? p.styleId : null;
     setStyleCard();
     if (p.aspect && p.aspect !== S.aspect) {
@@ -1463,8 +1422,7 @@
     $('audioMeta').textContent = 'هيتفرّغ ويتقسّم مشاهد على جهازك';
     $('wave').hidden = true;
     $('whOpts').hidden = false;
-    S.fitted = false; S.loud = null;
-    $('scriptText').value = ''; $('scriptBox').hidden = true; scriptMsg(''); scriptState();
+    S.loud = null;
     $('sideErr').textContent = '';
     $('sideInfo').textContent = '';
     renderScenes();

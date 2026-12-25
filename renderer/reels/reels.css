@@ -401,11 +401,3 @@ body.reels { margin: 0; height: 100vh; overflow: hidden; background: var(--bg); 
 #smReady .sm-foot { margin-top: 16px; }
 @media (max-width: 860px) { .sm-show { display: none; } }
 @media (prefers-reduced-motion: reduce) { .rs-smart .dot, .sm-key.wait, .sm-ok svg path { animation: none !important; } }
-
-/* ---------- the written text of a recording ---------- */
-.rs-script-btn { display: block; margin-top: 10px; padding: 2px; text-align: start; }
-.rs-script-btn.ok { color: var(--success); }
-.rs-script { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
-.rs-script[hidden] { display: none; }
-.rs-script > div { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-.rs-script .rs-hint.bad { color: var(--danger); }
