@@ -5,7 +5,7 @@
   const $ = (id) => document.getElementById(id);
   const api = window.splitora;
   const SE = window.SE;
-  const Smart = window.SmartDirector;
+  const Smart = window.SmartDirector, Voice = window.ReelVoice;
   const engine = new SE.Engine({ max: 4 });
   const PLAN = '@plan:';
   const isPlan = (code) => typeof code === 'string' && code.startsWith(PLAN);
@@ -140,23 +140,66 @@
       setWh(1, 'جاري تفريغ الكلام على جهازك…');
       const srt = await api.whisperTranscribe(p, model, $('whLang').value);
       S.cues = await api.readCaptions(srt);
-      const sents = sentencesFromCues(S.cues);
-      setScenes(sents);
+      await drawWave(p);
+      S.fitted = false;
+      if (!fitScript(true)) splitVoice();
       $('whProg').hidden = true;
-      $('audioMeta').textContent = `${fmt(S.audioDur).replace(/\.\d$/, '')}، ${sents.length} مشاهد`;
       $('whOpts').hidden = true;
-      drawWave(p);
     } catch (e) { $('whProg').hidden = true; $('sideErr').textContent = errText(e); }
     finally { S.busy = false; }
   };
 
+  /** the recording as scenes, cut in the quiet between two words */
+  function splitVoice() {
+    const L = sentencesFromCues(S.cues), C = Voice.cuts(S.cues, S.loud);
+    for (let i = 1; i < L.length; i++) { const c = Voice.near(C, L[i].start); if (c && Math.abs(c.t - L[i].start) < 0.35 && c.t > L[i - 1].start + 0.4 && c.t < L[i].end - 0.4) L[i].start = L[i - 1].end = c.t; }
+    setScenes(L);
+    $('audioMeta').textContent = `${fmt(S.audioDur).replace(/\.\d$/, '')}، ${L.length} مشاهد`;
+  }
+  // ---- the written text: the words come from it, the times from the voice ----
+  const scriptMsg = (t, bad) => { $('scriptMsg').textContent = t; $('scriptMsg').classList.toggle('bad', !!bad); };
+  function scriptState() { $('scriptBtn').textContent = S.fitted ? 'النص مظبوط على الصوت' : 'عندك النص مكتوب؟ الصقيه'; $('scriptBtn').classList.toggle('ok', !!S.fitted); }
+  /** puts the written text on the voice. fresh: a new recording, so the scenes are cut again */
+  function fitScript(fresh) {
+    const text = $('scriptText').value.replace(/\s+/g, ' ').trim();
+    scriptMsg('');
+    if (!text || !S.audioPath || !S.cues.length) { scriptState(); if (text && !S.audioPath) scriptMsg('هيتظبط أول ما تختاري الصوت.'); return false; }
+    const cues = Voice.fit(S.cues, text);
+    if (!cues) { S.fitted = false; scriptState(); scriptMsg('النص ده مش هو اللي في التسجيل. راجعيه والصقيه تاني.', true); $('scriptBox').hidden = false; return false; }
+    if (!fresh) record(true);
+    S.cues = cues;
+    S.fitted = true;
+    if (fresh || !S.scenes.some((x) => x.status === 'ready')) splitVoice();
+    else {
+      // scenes that are drawn stay where they are and take the right words
+      const W = Voice.words(cues);
+      const changed = [];
+      S.scenes.forEach((sc, i) => {
+        const L = W.filter((w) => (w.a + w.b) / 2 >= sc.start && (w.a + w.b) / 2 < sc.end).map((w) => w.w); if (!L.length) return;
+        const was = sc.text.split(/\s+/).map(Voice.nrm); sc.text = L.join(' ');
+        // a word that was heard as something else changes the meaning: the scene is drawn again with the next «ولّدي المشاهد»
+        if (sc.status === 'ready' && L.some((w) => { const n = Voice.nrm(w); return n.length > 2 && !was.some((x) => Voice.alike(x, n) >= 0.45); })) { sc.stale = true; changed.push(i + 1); }
+      });
+      if (changed.length) $('sideInfo').textContent = `كلام المشهد ${changed.join(' و')} اتصحّح. دوسي «ولّدي المشاهد» يترسم من جديد.`;
+      renderScenes(); syncEngine(); drawNow();
+    }
+    $('scriptBox').hidden = true; $('scriptBtn').setAttribute('aria-expanded', 'false');
+    scriptState();
+    return true;
+  }
+  $('scriptBtn').onclick = () => { const b = $('scriptBox'); b.hidden = !b.hidden; $('scriptBtn').setAttribute('aria-expanded', String(!b.hidden)); if (!b.hidden) $('scriptText').focus(); };
+  $('scriptGo').onclick = () => { if (!$('scriptText').value.trim()) { $('scriptBox').hidden = true; return; } fitScript(); };
+  $('scriptText').addEventListener('paste', () => setTimeout(fitScript, 0));
+
   // a small real waveform of the chosen voice
   async function drawWave(p) {
+    S.loud = null;
     try {
       const buf = await (await fetch(toFileUrl(p))).arrayBuffer();
       const ac = new OfflineAudioContext(1, 1, 8000);
       const audio = await ac.decodeAudioData(buf);
       const d = audio.getChannelData(0);
+      if (S.audioPath === p) S.loud = Voice.levels(d, audio.sampleRate);
       const c = $('wave'), x = c.getContext('2d');
       const n = 30, step = Math.floor(d.length / n), bars = [];
       for (let i = 0; i < n; i++) { let m = 0; for (let j = i * step; j < (i + 1) * step; j += 64) m = Math.max(m, Math.abs(d[j])); bars.push(m); }
@@ -172,14 +215,16 @@
   function scenesFromText() {
     const lines = $('lines').value.split('\n').map((l) => l.trim()).filter(Boolean);
     let t = 0;
+    const left = S.audioPath ? [] : S.scenes.filter((x) => x.status === 'ready');
     const out = lines.map((text) => {
       const words = text.split(/\s+/).length;
       const d = Math.min(8, Math.max(2.4, words * 0.42 + 0.8));
-      const s = { start: t, end: t + d, text };
-      t += d;
+      const i = left.findIndex((x) => x.text === text), old = i < 0 ? null : left.splice(i, 1)[0], len = old ? old.end - old.start : d;
+      const s = { start: t, end: t + len, text, old };
+      t += len;
       return s;
     });
-    S.cues = out.map((s) => ({ ...s }));
+    S.cues = out.map((s) => ({ start: s.start, end: s.end, text: s.text }));
     S.audioPath = null;
     S.audioDur = 0;
     $('audio').removeAttribute('src');
@@ -194,11 +239,11 @@
     for (const c of S.cues) {
       if (c.end <= sc.start + 0.02 || c.start >= sc.end - 0.02) continue;
       const list = c.text.split(/\s+/).filter(Boolean);
-      const n = list.reduce((a, w) => a + w.length + 1, 0) || 1;
+      const n = list.reduce((a, w) => a + Voice.size(w) + 1, 0) || 1;
       let t = c.start;
       for (const w of list) {
         if (t >= sc.start - 0.05 && t < sc.end) out.push({ w, t: Math.max(0, t - sc.start) });
-        t += (Math.max(0.2, c.end - c.start) * (w.length + 1)) / n;
+        t += (Math.max(0.2, c.end - c.start) * (Voice.size(w) + 1)) / n;
       }
     }
     return out;
@@ -214,7 +259,8 @@
   let seq = 0;
   function setScenes(list) {
     for (const sc of S.scenes) engine.unload(sc.id);
-    S.scenes = list.map((x) => ({ id: 'sc' + ++seq, start: x.start, end: x.end, text: x.text, style: null, idea: '', status: 'idle', code: '', error: '', thumb: '' }));
+    S.scenes = list.map((x) => ({ id: 'sc' + ++seq, style: null, idea: '', status: 'idle', code: '', error: '', thumb: '', ...(x.old && (({ id, prev, ...o }) => o)(x.old)), start: x.start, end: x.end, text: x.text }));
+    { const { W, H } = dims(); for (const sc of S.scenes) if (sc.status === 'ready') mount(sc, sc.code, W, H, sc.end - sc.start, true); }
     S.selected = S.scenes[0]?.id || null;
     S.t = 0;
     renderScenes();
@@ -323,6 +369,8 @@
       const res = await mount(sc, code, W, H, Math.max(0.5, sc.end - sc.start));
       sc.code = code;
       sc.status = 'ready';
+      delete sc.stale;
+      delete sc.mine;
       sc.perf = res.frameMs;
       await makeThumb(sc);
       if (fresh) fillHistory(sc);
@@ -342,7 +390,7 @@
   /** Asks the director for these scenes and tells it the whole text. `again`: the plan that has to give way to a new idea.
       -> Map(scene -> plan); a scene it did not answer for is missing */
   async function direct(list, again) {
-    const all = S.scenes.slice(), o = { only: list.map((x) => all.indexOf(x) + 1).filter(Boolean), heard: !!S.audioPath, wish: {}, avoid: {}, done: {} };
+    const all = S.scenes.slice(), o = { only: list.map((x) => all.indexOf(x) + 1).filter(Boolean), heard: !!S.audioPath && !S.fitted, wish: {}, avoid: {}, done: {} };
     all.forEach((sc, i) => {
       const n = i + 1, p = planOf(sc);
       if (!list.includes(sc)) { if (p && p.idea) o.done[n] = p.idea; return; }
@@ -430,8 +478,10 @@
     for (const sc of S.scenes) { if (!sc.style) sc.style = S.styleId; }
     $('genBtn').disabled = true;
     try {
-      const todo = S.scenes.filter((sc) => sc.status !== 'ready');
+      // new words, and scenes the app planned before the director was there (unless the user arranged them by hand)
+      const todo = S.scenes.filter((sc) => sc.status !== 'ready' || sc.stale || (Smart.on() && !sc.mine && (planOf(sc) || {}).layout !== 'free'));
       if (todo.length) await planMany(todo);
+      else $('sideInfo').textContent = 'كل المشاهد جاهزة. لو عايزة فكرة تانية لمشهد، دوسي «إعادة توليد» عليه.';
     } finally { $('genBtn').disabled = false; }
   };
 
@@ -545,6 +595,8 @@
     const x0 = e.clientX, end0 = sc.end;
     const cue = S.cues.find((c) => Math.abs(c.end - end0) < 0.01);
     const later = S.cues.filter((c) => c !== cue && c.start >= end0 - 0.01);
+    // in a recording the cut steps from word to word, and the words that change sides go with it
+    const C = S.audioPath ? Voice.cuts(S.cues, S.loud) : [], c0 = Voice.near(C, end0), mine = sc.text.split(/\s+/).filter(Boolean), all = next ? [...mine, ...next.text.split(/\s+/).filter(Boolean)] : mine;
     h.classList.add('on');
     dragging = true;
     const move = (ev) => {
@@ -552,6 +604,13 @@
       if (S.audioPath) {
         // the voice sets the length: move the cut between this scene and the next
         t = Math.max(sc.start + MIN_SCENE, Math.min(next.end - MIN_SCENE, t));
+        const c = Voice.near(C.filter((x) => x.t >= sc.start + MIN_SCENE && x.t <= next.end - MIN_SCENE), t);
+        if (c) {
+          t = c.t;
+          const n = Math.max(1, Math.min(all.length - 1, mine.length + c.n - c0.n));
+          sc.text = all.slice(0, n).join(' '); next.text = all.slice(n).join(' ') || next.text;
+          for (const x of [sc, next]) { const el = $('sceneList').querySelector(`[data-id="${x.id}"] .text`); if (el) el.textContent = x.text; }
+        }
         sc.end = t;
         next.start = t;
       } else {
@@ -575,6 +634,8 @@
       renderScenes();
       // finished scenes keep their drawing, reloaded for their new length
       syncEngine();
+      // play from here starts on the first word of the scene, never on the tail of the one before
+      if (S.audioPath && next) { S.selected = next.id; renderScenes(); seek(next.start + 0.01, true); }
     };
     // listen on the window: the handles are redrawn while dragging
     window.addEventListener('pointermove', move);
@@ -825,10 +886,11 @@
     let ns;
     if (S.audioPath) {
       // the voice fixes the timing: split the chosen scene in two at the playhead (or its middle)
-      const at = S.t > cur.start + 0.8 && S.t < cur.end - 0.8 ? S.t : (cur.start + cur.end) / 2;
+      let at = S.t > cur.start + 0.8 && S.t < cur.end - 0.8 ? S.t : (cur.start + cur.end) / 2;
       if (cur.end - cur.start < 1.6) { $('sideErr').textContent = 'المشهد ده قصير جدًا على التقسيم.'; return; }
-      const words = cur.text.split(/\s+/);
-      const cut = Math.max(1, Math.round(words.length * (at - cur.start) / (cur.end - cur.start)));
+      const words = cur.text.split(/\s+/), C = Voice.cuts(S.cues, S.loud), c = Voice.near(C.filter((x) => x.t > cur.start + 0.6 && x.t < cur.end - 0.6), at), c0 = Voice.near(C, cur.start);
+      if (c) at = c.t;
+      const cut = c ? Math.max(1, Math.min(words.length - 1, c.n - (i ? c0.n : 0))) : Math.max(1, Math.round(words.length * (at - cur.start) / (cur.end - cur.start)));
       ns = { id: 'sc' + ++seq, start: at, end: cur.end, text: words.slice(cut).join(' ') || cur.text, style: cur.style, idea: '', status: 'idle', code: '', error: '', thumb: '' };
       cur.end = at;
       cur.text = words.slice(0, cut).join(' ') || cur.text;
@@ -1027,7 +1089,7 @@
     if (ED.plan.layout === 'free') return; // nothing better to offer now 
     ED.turn = (ED.turn || 0) + 1; ED.plan = SE.plan.another(sc.text, i, S.scenes.length, editedPlan(), '', ED.turn); drawEdit();
   };
-  $('dSave').onclick = async () => { const sc = ED.sc, plan = editedPlan(); ED.run++; engine.unload('edit'); $('drawModal').hidden = true; if (!S.scenes.includes(sc)) return; record(true); working(sc, 'بنرسم المشهد…'); renderScene(sc); await place(sc, plan); };
+  $('dSave').onclick = async () => { const sc = ED.sc, plan = editedPlan(); ED.run++; engine.unload('edit'); $('drawModal').hidden = true; if (!S.scenes.includes(sc)) return; record(true); working(sc, 'بنرسم المشهد…'); renderScene(sc); await place(sc, plan); sc.mine = true; };
 
   // ---------------- playback ----------------
   const pctx = $('preview').getContext('2d');
@@ -1179,7 +1241,7 @@
     return {
       voice: S.voice, lines: $('lines').value, audioPath: S.audioPath, audioDur: S.audioDur,
       audioName: $('audioName').textContent, audioMeta: $('audioMeta').textContent,
-      cues: S.cues.map((c) => ({ ...c })), styleId: S.styleId, aspect: S.aspect, selected: S.selected,
+      cues: S.cues.map((c) => ({ ...c })), fitted: !!S.fitted, styleId: S.styleId, aspect: S.aspect, selected: S.selected,
       capOn: $('capToggle').checked, cap: { ...S.cap }, scenes: S.scenes.map(settled),
     };
   }
@@ -1253,6 +1315,8 @@
     $('voiceText').hidden = S.voice !== 'text';
     $('lines').value = st.lines;
     S.cues = st.cues.map((c) => ({ ...c }));
+    S.fitted = !!st.fitted;
+    scriptState();
     S.styleId = st.styleId;
     setStyleCard();
     if (S.aspect !== st.aspect) {
@@ -1314,7 +1378,7 @@
     return JSON.stringify({
       v: 1, voice: S.voice, lines: $('lines').value, audioPath: S.audioPath, audioDur: S.audioDur,
       audioName: $('audioName').textContent, audioMeta: $('audioMeta').textContent,
-      cues: S.cues, styleId: S.styleId, aspect: S.aspect, selected: S.selected, t: S.t, seq, capOn: $('capToggle').checked,
+      cues: S.cues, fitted: !!S.fitted, script: $('scriptText').value, styleId: S.styleId, aspect: S.aspect, selected: S.selected, t: S.t, seq, capOn: $('capToggle').checked,
       scenes: S.scenes.map(settled),
     });
   }
@@ -1340,6 +1404,9 @@
     $('voiceText').hidden = S.voice !== 'text';
     $('lines').value = p.lines || '';
     S.cues = p.cues || [];
+    S.fitted = !!p.fitted;
+    $('scriptText').value = p.script || '';
+    scriptState();
     S.styleId = SE.style(p.styleId) && styleById(p.styleId) ? p.styleId : null;
     setStyleCard();
     if (p.aspect && p.aspect !== S.aspect) {
@@ -1396,6 +1463,8 @@
     $('audioMeta').textContent = 'هيتفرّغ ويتقسّم مشاهد على جهازك';
     $('wave').hidden = true;
     $('whOpts').hidden = false;
+    S.fitted = false; S.loud = null;
+    $('scriptText').value = ''; $('scriptBox').hidden = true; scriptMsg(''); scriptState();
     $('sideErr').textContent = '';
     $('sideInfo').textContent = '';
     renderScenes();
