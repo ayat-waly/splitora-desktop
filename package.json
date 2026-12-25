@@ -31,8 +31,6 @@
     },
     "files": [
       "main.js",
-      "reels-ai.js",
-      "reels-prompt.js",
       "reels-export.js",
       "font-library.js",
       "preload.js",

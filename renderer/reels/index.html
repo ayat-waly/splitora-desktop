@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: file:; media-src 'self' file: blob:; font-src 'self'; frame-src 'self'; script-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: file:; media-src 'self' file: blob:; font-src 'self'; frame-src 'none'; script-src 'self'">
 <title>Splitora — صانع الريلز</title>
 <link rel="stylesheet" href="../styles.css">
 <link rel="stylesheet" href="../design.css">
@@ -19,9 +19,6 @@
     </div>
     <nav class="app-nav" aria-label="Splitora"><a href="../index.html"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg><span data-i18n="navSplit">تقسيم الفيديو</span></a><a aria-current="page" href="../reels/index.html"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><span data-i18n="navReels">صانع الريلز</span><span class="new">جديد</span></a></nav>
     <div class="rs-top-spacer"></div>
-    <button class="rs-ai-chip" id="aiChip" type="button" title="إعدادات الذكاء الاصطناعي">
-      <span class="dot"></span><span id="aiChipText">اضبطي مفتاح الذكاء الاصطناعي</span>
-    </button>
     <button class="rs-btn ghost rs-new" id="newProject" type="button" title="يمسح المشاهد ويبدأ من الأول"><svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>مشروع جديد</button>
     <button class="rs-primary" id="exportBtn" type="button" disabled>
       <svg class="icon" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
@@ -88,6 +85,7 @@
       </div>
       <div class="rs-side-foot">
         <p class="rs-err" id="sideErr" role="alert"></p>
+        <p class="rs-hint" id="sideInfo" role="status"></p>
         <button class="rs-generate" id="genBtn" type="button"><svg class="icon" viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z"/></svg><span>ولّدي المشاهد</span></button>
       </div>
     </aside>
@@ -142,21 +140,30 @@
   </main>
 </div>
 
-<!-- ===== AI settings ===== -->
-<div class="rs-modal" id="aiModal" hidden>
-  <div class="rs-dialog rs-keys-dlg">
-    <div class="rs-dialog-h"><h3>مفاتيح الذكاء الاصطناعي</h3><button class="rs-x" data-close type="button">✕</button></div>
-    <p class="rs-hint">البرنامج بيستخدم أول مفتاح شغال، ولو حدوده المجانية خلصت أو اترفض بينقل للي بعده لوحده. اسحبي المفاتيح علشان ترتبيها.</p>
-    <div class="rs-keys" id="keyList"></div>
-    <button class="rs-keyadd" id="keyAddOpen" type="button">+ إضافة مفتاح</button>
-    <div class="rs-keyform" id="keyForm" hidden>
-      <div class="rs-row"><select id="aiProvider"></select><a href="#" id="getKeyLink" class="rs-link">منين أجيبه؟</a></div>
-      <input type="password" id="aiKey" placeholder="الصقي المفتاح هنا" autocomplete="off" spellcheck="false" dir="ltr">
-      <div class="rs-row"><button class="rs-primary" id="keyAdd" type="button">إضافة</button><button class="rs-btn ghost" id="keyAddCancel" type="button">إلغاء</button></div>
+<!-- ===== what is drawn in a scene ===== -->
+<div class="rs-modal" id="drawModal" hidden>
+  <div class="rs-dialog wide rs-draw">
+    <div class="rs-dialog-h"><h3>الرسم في المشهد <span id="dNum"></span></h3><button class="rs-x" data-close type="button">✕</button></div>
+    <div class="rs-draw-body">
+      <div class="rs-draw-prev"><canvas id="dPrev" width="270" height="480"></canvas><button class="rs-btn" id="dMore" type="button">اقتراح تاني</button></div>
+      <div class="rs-draw-form">
+        <div class="rs-draw-row"><label for="dTitle">العنوان</label><input id="dTitle" maxlength="70"><label for="dKey">الكلمة المميزة</label><select id="dKey"></select></div>
+        <h4>طريقة العرض</h4>
+        <div class="rs-chips rs-lays" id="dLayouts"></div>
+        <h4>الرسومات</h4>
+        <div class="rs-pics" id="dPics"></div>
+        <input type="search" id="dSearch" placeholder="ابحثي عن رسمة: صاروخ، فلوس، قطة…">
+        <div class="rs-picgrid" id="dGrid"></div>
+        <details><summary>نقط وأرقام</summary>
+          <div class="rs-draw-extra">
+            <label>النقط (سطر لكل نقطة)<textarea id="dLabels" rows="4"></textarea></label>
+            <label>الأعمدة (الاسم: الرقم)<textarea id="dData" rows="4" placeholder="يناير: 20"></textarea></label>
+            <label>الرقم أو النسبة<input id="dValue" placeholder="80%"></label>
+          </div>
+        </details>
+      </div>
     </div>
-    <p class="rs-err" id="aiErr" role="alert"></p>
-    <div class="rs-note">ينفع تحطي أكتر من مفتاح لنفس الشركة (من حسابات مختلفة) أو لشركات مختلفة. المفاتيح بتتحفظ متشفّرة على الجهاز ده بس، وكل مفتاح بيتبعت لشركته بس.</div>
-    <div class="rs-dialog-f"><span></span><button class="rs-primary" data-close type="button">تم</button></div>
+    <div class="rs-dialog-f"><span class="rs-hint">أي تغيير بيظهر في المعاينة على طول.</span><button class="rs-primary" id="dSave" type="button">تم</button></div>
   </div>
 </div>
 
@@ -170,7 +177,7 @@
     </div>
     <div class="rs-chips" id="gCats"></div>
     <div class="rs-gallery" id="gGrid"></div>
-    <p class="rs-hint rs-credit">الستايلات من ثلاث مشاريع مفتوحة المصدر برخصة MIT: cpp-3d-styles وexplainer-video وhuashu-art-motion.</p>
+    <p class="rs-hint rs-credit">الستايلات مستوحاة من مشروعين مفتوحي المصدر برخصة MIT: explainer-video وhuashu-art-motion. الرسومات من Noto Emoji وFluent Emoji.</p>
   </div>
 </div>
 
@@ -184,9 +191,24 @@
   </div>
 </div>
 
-<iframe id="sandbox" sandbox="allow-scripts" src="sandbox.html" title="scene sandbox" hidden></iframe>
-<script src="sandbox-host.js"></script>
 <script src="captions.js"></script>
+<script src="engine/data/art.js"></script>
+<script src="engine/data/words.js"></script>
+<script src="engine/data/world.js"></script>
+<script src="engine/core.js"></script>
+<script src="engine/art.js"></script>
+<script src="engine/type.js"></script>
+<script src="engine/people.js"></script>
+<script src="engine/stages.js"></script>
+<script src="engine/map.js"></script>
+<script src="engine/scene.js"></script>
+<script src="engine/hand.js"></script>
+<script src="engine/layouts.js"></script>
+<script src="engine/styles-core.js"></script>
+<script src="engine/styles-explainer.js"></script>
+<script src="engine/styles-art.js"></script>
+<script src="engine/plan.js"></script>
+<script src="engine/engine.js"></script>
 <script src="reels.js"></script>
 </body>
 </html>

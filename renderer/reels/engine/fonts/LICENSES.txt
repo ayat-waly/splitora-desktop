@@ -1,0 +1,24 @@
+All fonts here are under the SIL Open Font License 1.1 (https://openfontlicense.org), copied from fontsource.org packages.
+
+playpen-sans-arabic: Copyright 2023 The Playpen Sans Project Authors (https://github.com/TypeTogether/Playpen-Sans)
+marhey: Copyright 2022 The Marhey Project Authors (https://github.com/namelatype/Marhey)
+lemonada: Copyright 2011 The Lemonada Project Authors (https://github.com/Gue3bara/Lemonada)
+baloo-bhaijaan-2: Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)
+handjet: Copyright 2018 The Handjet Project Authors (https://github.com/rosettatype/Handjet/)
+blaka: Copyright 2019 The Blaka Project Authors (https://github.com/Gue3bara/Blaka)
+jomhuria: Copyright 2015 KB-Studio (www.k-b-studio.com|tarobish@gmail.com). Copyright 2015 Lasse Fister (lasse@graphicore.de). Copyright 2015 Sorkin Type Co (www.sorkintype.com). Copyright 2010-2015 Khaled Hosny (khaledhosny@eglug.org).
+rubik: Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik) Rubik-Italic[wght].ttf: Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)
+readex-pro: Copyright 2019 The Readex Pro Project Authors (https://github.com/ThomasJockin/readexpro)
+alexandria: Copyright 2022 The Alexandria Project Authors (https://github.com/Gue3bara/Alexandria)
+kufam: Copyright 2019 The Kufam Project Authors (https://github.com/originaltype/kufam) Kufam-Italic[wght].ttf: Copyright 2019 The Kufam Project Authors (https://github.com/originaltype/kufam)
+noto-kufi-arabic: Copyright 2019-2022 Google LLC. All Rights Reserved.
+mirza: Copyright 2015, 2016 KB-Studio (www.k-b-studio.com|tarobish@gmail.com). Copyright 2015, 2016 Lasse Fister (lasse@graphicore.de). Copyright 2015, 2016 Eduardo Tunni(edu@tipo.net.ar). Mirza-Medium.ttf: Copyright 2015, 2016 KB-Studio (www.k-b-studio.com|tarobish@gmail.com). Copyright 2015, 2016 Lasse Fister (lasse@graphicore.de). Copyright 2015, 2016 Eduardo Tunni(edu@tipo.net.ar). Mirza-SemiBold.ttf: Copyright 2015, 2016 KB-Studio (www.k-b-studio.com|tarobish@gmail.com). Copyright 2015, 2016 Lasse Fister (lasse@graphicore.de). Copyright 2015, 2016 Eduardo Tunni(edu@tipo.net.ar). Mirza-Bold.ttf: Copyright 2015, 2016 KB-Studio (www.k-b-studio.com|tarobish@gmail.com). Copyright 2015, 2016 Lasse Fister (lasse@graphicore.de). Copyright 2015, 2016 Eduardo Tunni(edu@tipo.net.ar).
+markazi-text: Copyright 2017 The Markazi Text Project Authors (https://github.com/BornaIz/markazitext)
+gulzar: Copyright 2021 The Gulzar Project Authors (http://github.com/googlefonts/gulzar/)
+katibeh: Copyright 2015, 2016 KB-Studio (www.k-b-studio.com|tarobish@gmail.com). Copyright 2015, 2016 Lasse Fister (lasse@graphicore.de). Copyright 2015, 2016 Eduardo Tunni(edu@tipo.net.ar).
+zain: Copyright 2024 The Zain Project Authors (https://github.com/googlefonts/zain) Zain-Light.ttf: Copyright 2024 The Zain Project Authors (https://github.com/googlefonts/zain) Zain-LightItalic.ttf: Copyright 2024 The Zain Project Authors (https://github.com/googlefonts/zain) Zain-Regular.ttf: Copyright 2024 The Zain Project Authors (https://github.com/googlefonts/zain) Zain-Italic.ttf: Copyright 2024 The Zain Project Authors (https://github.com/googlefonts/zain) Zain-Bold.ttf: Copyright 2024 The Zain Project Authors (https://github.com/googlefonts/zain) Zain-ExtraBold.ttf: Copyright 2024 The Zain Project Authors (https://github.com/googlefonts/zain) Zain-Black.ttf: Copyright 2024 The Zain Project Authors (https://github.com/googlefonts/zain)
+beiruti: Copyright 2024 The Beiruti Project Authors (https://github.com/googlefonts/beiruti)
+reem-kufi-fun: Copyright 2015-2022 The Reem Kufi Fun Project Authors (https://github.com/aliftype/reem-kufi).
+qahiri: Copyright 2021 The Qahiri Project Authors (github.com/aliftype/qahiri).
+vibes: Copyright 2019 The Vibes Project Authors (https://github.com/bluemix/vibes-typeface)
+ruwudu: Copyright (c) SIL International, 2015-2023 Ruwudu-Medium.ttf: Copyright (c) SIL International, 2015-2023 Ruwudu-SemiBold.ttf: Copyright (c) SIL International, 2015-2023 Ruwudu-Bold.ttf: Copyright (c) SIL International, 2015-2023

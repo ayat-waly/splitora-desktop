@@ -74,6 +74,8 @@
     return groups.find((x) => t < x[x.length - 1].e) || groups[groups.length - 1];
   }
 
+  /** where the captions sit until the user moves them: above the buttons a phone app puts over a reel */
+  const defaultY = (W, H) => (W > H ? 0.88 : 0.785);
   function roundRect(ctx, x, y, w, h, r) {
     r = Math.min(r, h / 2, w / 2);
     ctx.beginPath();
@@ -131,7 +133,7 @@
     if (lines.length > 3) lines.splice(3);
 
     const lh = size * (st.tag ? 1.55 : 1.3);
-    const cy = H * clamp(o.y ?? (W > H ? 0.84 : 0.74), 0.08, 0.95);
+    const cy = H * clamp(o.y ?? defaultY(W, H), 0.08, 0.95);
     const y0 = cy - ((lines.length - 1) * lh) / 2;
     const widest = Math.max(...lines.map((l) => l.w));
     const pad = size * 0.45;
@@ -251,5 +253,5 @@
     await Promise.all(FONTS.map((f) => document.fonts.load(`${f.weight} 40px "${f.id}"`, 'مرحبا').catch(() => {})));
   }
 
-  window.ReelCaptions = { FONTS, STYLES, draw, sample, loadFonts };
+  window.ReelCaptions = { FONTS, STYLES, draw, sample, loadFonts, defaultY };
 })();

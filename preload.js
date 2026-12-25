@@ -43,23 +43,12 @@ contextBridge.exposeInMainWorld('splitora', {
   whisperTranscribe: (input, model, language) => ipcRenderer.invoke('whisper-transcribe', { input, model, language }),
   cancelWhisper: () => ipcRenderer.invoke('cancel-whisper'),
   // Reels studio
-  reelsAiGet: () => ipcRenderer.invoke('reels-ai-get'),
-  reelsAiSet: (o) => ipcRenderer.invoke('reels-ai-set', o),
-  reelsAiModels: (o) => ipcRenderer.invoke('reels-ai-models', o),
-  reelsAiAuto: () => ipcRenderer.invoke('reels-ai-auto'),
-  reelsAiKeyAdd: (o) => ipcRenderer.invoke('reels-ai-key-add', o),
-  reelsAiKeyUpdate: (o) => ipcRenderer.invoke('reels-ai-key-update', o),
-  reelsAiKeyRemove: (id) => ipcRenderer.invoke('reels-ai-key-remove', id),
-  reelsAiKeyOrder: (ids) => ipcRenderer.invoke('reels-ai-key-order', ids),
-  reelsAiScene: (o) => ipcRenderer.invoke('reels-ai-scene', o),
   reelsStyleIndex: () => ipcRenderer.invoke('reels-style-index'),
-  reelsStyleRecipe: (id) => ipcRenderer.invoke('reels-style-recipe', id),
   reelsExportBegin: (o) => ipcRenderer.invoke('reels-export-begin', o),
   reelsExportFrame: (buf) => ipcRenderer.invoke('reels-export-frame', buf),
   reelsExportEnd: () => ipcRenderer.invoke('reels-export-end'),
   reelsExportCancel: () => ipcRenderer.invoke('reels-export-cancel'),
   reelsShowFile: (f) => ipcRenderer.invoke('reels-show-file', f),
-  openExternal: (url) => ipcRenderer.invoke('open-external', url),
   onWhisperModelProgress: (cb) => {
     ipcRenderer.removeAllListeners('whisper-model-progress');
     ipcRenderer.on('whisper-model-progress', (_e, ratio) => cb(ratio));

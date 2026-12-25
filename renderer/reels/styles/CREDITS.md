@@ -1,32 +1,15 @@
-# Style library credits
+# Credits of the reels studio
 
-Recipes and preview images come from three MIT-licensed projects. Their licences follow.
+The looks take their names, palettes and art direction from two MIT-licensed projects, rebuilt for our own engine.
+The pictures in `thumbs/` are drawn by that engine. Full licence texts: `../engine/data/LICENSES.txt` and `../engine/fonts/LICENSES.txt`.
 
-## cpp-3d-styles
-
-```
-MIT License
-
-Copyright (c) 2026 petergpt and contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
+| Used for | Source | Licence |
+|---|---|---|
+| Drawings | [Noto Emoji](https://github.com/googlefonts/noto-emoji) by Google | Apache License 2.0 |
+| Drawings | [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) by Microsoft | MIT |
+| Names of the drawings in Arabic and English | [Unicode CLDR](https://github.com/unicode-org/cldr) | Unicode License v3 |
+| World map | [Natural Earth](https://www.naturalearthdata.com), country names from [i18n-iso-countries](https://github.com/michaelwittig/node-i18n-iso-countries) | Public domain, MIT |
+| The writing hand | adapted from explainer-video | MIT |
 
 ## explainer-video
 

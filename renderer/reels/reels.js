@@ -1,11 +1,15 @@
-/* Splitora Reels studio: voice → sentences → one AI-written scene per sentence → preview → MP4. */
+/* Splitora Reels studio: voice or text → sentences → one drawn scene per sentence → preview → MP4.
+   Planning (engine/plan.js) and drawing (engine/) both run on this computer: no key, no internet. */
 (() => {
   const $ = (id) => document.getElementById(id);
   const api = window.splitora;
-  const sandbox = new window.SceneSandbox($('sandbox'));
+  const SE = window.SE;
+  const engine = new SE.Engine({ max: 4 });
+  const PLAN = '@plan:';
+  const isPlan = (code) => typeof code === 'string' && code.startsWith(PLAN);
+  const planOf = (sc) => { try { return isPlan(sc.code) ? JSON.parse(sc.code.slice(PLAN.length)) : null; } catch { return null; } };
 
   const FPS = 30;
-  const FADE = 0.4; // crossfade between scenes (s)
 
   const S = {
     voice: 'audio',
@@ -17,7 +21,6 @@
     styles: [],
     cats: {},
     aspect: '9:16',
-    ai: null,
     playing: false,
     t: 0,
     selected: null,
@@ -41,18 +44,7 @@
   function toFileUrl(p) { let s = String(p).replace(/\\/g, '/'); if (!s.startsWith('/')) s = '/' + s; return 'file://' + encodeURI(s); }
 
   const ERR = {
-    E_NO_KEY: 'اضبطي مفتاح الذكاء الاصطناعي الأول (الزرار اللي فوق).',
-    E_NO_MODEL: 'اختاري موديل من إعدادات الذكاء الاصطناعي.',
-    E_ALL_KEYS_DOWN: 'كل المفاتيح واقفة دلوقتي (حدودها خلصت أو اترفضت). افتحي «مفاتيح الذكاء الاصطناعي» وضيفي مفتاح تاني أو استني لما ترجع.',
-    E_NO_MODELS: 'المفتاح شغال بس مفيش موديلات نصية متاحة عليه.',
-    E_BAD_PROVIDER: 'اختاري الشركة.',
-    E_TEXT_MODEL: 'الموديل المختار مش بيكتب نص (زي موديلات الصوت أو الصور). افتحي الإعدادات واختاري موديل نصي زي Pro أو Flash.',
-    E_NETWORK: 'مفيش اتصال بالإنترنت أو الشركة مش بترد.',
-    E_TIMEOUT: 'الشركة اتأخرت في الرد. جربي تاني أو موديل أسرع.',
-    E_NO_CODE: 'الموديل ما رجّعش كود مشهد. جربي «توليد» تاني.',
-    E_EMPTY: 'الموديل رجّع رد فاضي (غالبًا خلص الحد المسموح للرد). جربي تاني.',
-    E_BLOCKED: 'الشركة رفضت الطلب لأسباب الأمان. جربي تعديل الجملة أو «فكرة بصرية».',
-    E_BAD_STYLE: 'الستايل ده مش موجود.',
+    E_NETWORK: 'مفيش اتصال بالإنترنت.',
     E_LICENSE_LOCKED: 'انتهت الفترة التجريبية. فعّلي الاشتراك من شاشة Splitora الرئيسية.',
     E_NO_WHISPER: 'مكوّن التفريغ الصوتي مش موجود في النسخة دي.',
     E_DOWNLOAD_FAILED: 'فشل تحميل موديل التفريغ. اتأكدي من النت.',
@@ -62,126 +54,9 @@
     const m = String((e && e.message) || e).replace(/^Error:\s*/, '').replace(/^Error invoking remote method '[^']+': (Error: )?/, '');
     const code = m.split(/[ :]/)[0];
     if (ERR[code]) return ERR[code];
-    const pm = m.match(/^E_PROVIDER (\d+): ([\s\S]*)/);
-    if (pm) {
-      const st = +pm[1];
-      if (st === 401 || st === 403) return `الشركة رفضت الطلب (${st}). رسالتها: ${pm[2].slice(0, 220)}`;
-      if (st === 429) return 'وصلتي لحد الاستخدام عند الشركة (أو الرصيد خلص). استني شوية أو غيّري الموديل.';
-      if (st === 404) return 'الموديل ده مش متاح لحسابك. اختاري موديل تاني.';
-      return `الشركة رجّعت خطأ ${st}: ${pm[2].slice(0, 160)}`;
-    }
-    return m.slice(0, 300) || 'حصل خطأ غير معروف. جربي تاني أو موديل تاني.';
+    return m.slice(0, 300) || 'حصل خطأ غير معروف. جربي تاني.';
   }
 
-  // ---------------- AI keys ----------------
-  const LOGO = { gemini: ['G', 'var(--sc-1)'], openrouter: ['OR', 'var(--sc-3)'], mistral: ['M', 'var(--sc-4)'], groq: ['GQ', 'var(--sc-2)'], openai: ['AI', '#10a37f'], anthropic: ['C', '#c96442'] };
-  async function refreshAi() {
-    S.ai = await api.reelsAiGet();
-    const act = S.ai.keys.find((k) => k.state === 'active');
-    $('aiChip').classList.toggle('ok', !!act);
-    $('aiChipText').textContent = act ? (S.ai.keys.length > 1 ? `الذكاء الاصطناعي جاهز (${S.ai.keys.length} مفاتيح)` : 'الذكاء الاصطناعي جاهز')
-      : S.ai.keys.length ? 'كل المفاتيح واقفة' : 'ضيفي مفتاح الذكاء الاصطناعي';
-    $('aiChip').title = act ? `${S.ai.providers[act.provider].label}: ${act.model}` : 'مفاتيح الذكاء الاصطناعي';
-  }
-  function untilText(t) {
-    const d = new Date(t), now = new Date();
-    const hm = d.toLocaleTimeString('ar-EG', { hour: 'numeric', minute: '2-digit' });
-    return d.toDateString() === now.toDateString() ? `يرجع ${hm}` : 'يرجع بكرة';
-  }
-  function keyRow(k, i) {
-    const [l, c] = LOGO[k.provider] || ['?', 'var(--text-muted)'];
-    const st = { active: ['ok', 'شغال دلوقتي'], ready: ['ok', 'جاهز'], limit: ['wait', `${k.msg || 'خلصت حدوده'}، ${untilText(k.until)}`], bad: ['bad', `مرفوض: ${k.msg || ''}`] }[k.state];
-    const name = k.label || S.ai.providers[k.provider].label;
-    return `<div class="rs-key ${k.state === 'active' ? 'on' : ''}" draggable="true" data-id="${k.id}">
-      <span class="grip" title="اسحبي للترتيب">⋮⋮</span>
-      <span class="n" style="background:${colorOf(i)}">${i + 1}</span>
-      <span class="logo" style="background:${c}">${l}</span>
-      <div class="t"><b>${esc(name)}</b><small><bdi>${esc(k.model || 'تلقائي')}</bdi> <bdi>••••${esc(k.tail || '')}</bdi></small></div>
-      <span class="st ${st[0]}" title="${esc(st[1])}">${esc(st[1])}</span>
-      <button class="kbtn" data-k="edit" type="button" title="الموديل"><svg class="icon" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></button>
-      <button class="kbtn del" data-k="del" type="button" title="حذف المفتاح"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button>
-      <div class="kedit" hidden><select class="kmodel"><option value="">تلقائي (أفضل موديل مجاني)</option></select>${k.state === 'bad' || k.state === 'limit' ? '<button class="rs-btn" data-k="retry" type="button">جربيه تاني</button>' : ''}</div>
-    </div>`;
-  }
-  function renderKeys() {
-    const list = $('keyList');
-    list.innerHTML = S.ai.keys.length ? S.ai.keys.map(keyRow).join('') : '<p class="rs-hint">لسه مفيش مفاتيح. ضيفي أول مفتاح.</p>';
-    list.querySelectorAll('.rs-key').forEach((row) => {
-      const id = row.dataset.id;
-      row.querySelector('[data-k=del]').onclick = async () => { S.ai.keys = await api.reelsAiKeyRemove(id); await refreshAi(); renderKeys(); };
-      row.querySelector('[data-k=edit]').onclick = async () => {
-        const ed = row.querySelector('.kedit');
-        ed.hidden = !ed.hidden;
-        if (ed.hidden || ed.dataset.loaded) return;
-        const sel = ed.querySelector('.kmodel');
-        const k = S.ai.keys.find((x) => x.id === id);
-        try {
-          const ms = await api.reelsAiModels({ id });
-          sel.innerHTML = '<option value="">تلقائي (أفضل موديل مجاني)</option>' + modelOptions(ms);
-          sel.value = ms.some((m) => m.id === k.model) ? k.model : '';
-          ed.dataset.loaded = '1';
-        } catch (e) { $('aiErr').textContent = errText(e); }
-        sel.onchange = async () => {
-          await api.reelsAiKeyUpdate({ id, model: sel.value });
-          if (!sel.value) await api.reelsAiAuto().catch(() => {});
-          await refreshAi();
-        };
-      };
-      const retry = row.querySelector('[data-k=retry]');
-      if (retry) retry.onclick = async () => { await api.reelsAiKeyUpdate({ id, retry: true }); await refreshAi(); renderKeys(); };
-      // drag to reorder
-      row.ondragstart = (e) => { row.classList.add('drag'); e.dataTransfer.effectAllowed = 'move'; };
-      row.ondragend = async () => {
-        row.classList.remove('drag');
-        const ids = [...list.querySelectorAll('.rs-key')].map((x) => x.dataset.id);
-        S.ai.keys = await api.reelsAiKeyOrder(ids);
-        await refreshAi();
-        renderKeys();
-      };
-      row.ondragover = (e) => {
-        e.preventDefault();
-        const d = list.querySelector('.drag');
-        if (!d || d === row) return;
-        const r = row.getBoundingClientRect();
-        list.insertBefore(d, e.clientY < r.top + r.height / 2 ? row : row.nextSibling);
-      };
-    });
-  }
-  function modelOptions(list) {
-    const opt = (m) => `<option value="${esc(m.id)}">${esc(m.label)}${m.label !== m.id ? ` — ${esc(m.id)}` : ''}${m.price ? ` · ≈ $${m.price < 0.01 ? m.price.toFixed(4) : m.price.toFixed(3)} للمشهد` : ''}</option>`;
-    const free = list.filter((m) => m.free), paid = list.filter((m) => !m.free).sort((a, b) => (a.price || 0) - (b.price || 0));
-    return (free.length ? `<optgroup label="مجاني (${free.length})">${free.map(opt).join('')}</optgroup>` : '')
-      + (paid.length ? `<optgroup label="${free.length ? 'بفلوس' : 'الموديلات'} (${paid.length})">${paid.map(opt).join('')}</optgroup>` : '');
-  }
-  async function openAi() {
-    await refreshAi();
-    $('aiProvider').innerHTML = Object.entries(S.ai.providers).map(([k, v]) => `<option value="${k}">${esc(v.label)}</option>`).join('');
-    $('aiProvider').value = 'mistral';
-    $('aiErr').textContent = '';
-    $('keyForm').hidden = S.ai.keys.length > 0;
-    $('keyAddOpen').hidden = !$('keyForm').hidden;
-    renderKeys();
-    $('aiModal').hidden = false;
-  }
-  $('aiChip').onclick = openAi;
-  $('keyAddOpen').onclick = () => { $('keyForm').hidden = false; $('keyAddOpen').hidden = true; $('aiKey').focus(); };
-  $('keyAddCancel').onclick = () => { $('keyForm').hidden = true; $('keyAddOpen').hidden = false; $('aiKey').value = ''; };
-  $('getKeyLink').onclick = (e) => { e.preventDefault(); api.openExternal(S.ai.providers[$('aiProvider').value].keyUrl); };
-  $('keyAdd').onclick = async () => {
-    $('aiErr').textContent = '';
-    if (!$('aiKey').value.trim()) { $('aiErr').textContent = 'الصقي المفتاح الأول.'; return; }
-    $('keyAdd').disabled = true;
-    $('keyAdd').textContent = 'بنجرّب المفتاح…';
-    try {
-      S.ai.keys = await api.reelsAiKeyAdd({ provider: $('aiProvider').value, key: $('aiKey').value });
-      $('aiKey').value = '';
-      $('keyForm').hidden = true;
-      $('keyAddOpen').hidden = false;
-      await refreshAi();
-      renderKeys();
-    } catch (e) { $('aiErr').textContent = errText(e); }
-    finally { $('keyAdd').disabled = false; $('keyAdd').textContent = 'إضافة'; }
-  };
   document.querySelectorAll('[data-close]').forEach((b) => (b.onclick = () => (b.closest('.rs-modal').hidden = true)));
   document.querySelectorAll('.rs-modal').forEach((m) => m.addEventListener('mousedown', (e) => { if (e.target === m && m.id !== 'exportModal') m.hidden = true; }));
 
@@ -283,9 +158,34 @@
     return out;
   }
 
+  /** height of the captions in the frame (0–1), or false when they are off; the drawing keeps clear of them */
+  const capAt = (W, H) => ($('capToggle').checked ? Math.round((S.cap.y ?? window.ReelCaptions.defaultY(W, H)) * 100) / 100 : false);
+  /** the scene's words and the second each one is said */
+  function sceneWords(sc) {
+    const out = [];
+    for (const c of S.cues) {
+      if (c.end <= sc.start + 0.02 || c.start >= sc.end - 0.02) continue;
+      const list = c.text.split(/\s+/).filter(Boolean);
+      const n = list.reduce((a, w) => a + w.length + 1, 0) || 1;
+      let t = c.start;
+      for (const w of list) {
+        if (t >= sc.start - 0.05 && t < sc.end) out.push({ w, t: Math.max(0, t - sc.start) });
+        t += (Math.max(0.2, c.end - c.start) * (w.length + 1)) / n;
+      }
+    }
+    return out;
+  }
+  const specOf = (sc, code, W, H, d) => ({ plan: JSON.parse(code.slice(PLAN.length)), code, style: sc.style || S.styleId, W, H, dur: d, words: sceneWords(sc), captions: capAt(W, H), seed: (sc.seed || 0) * 3 + S.scenes.indexOf(sc) + 1 });
+  /** gives a scene to the engine. lazy: only noted, built when it is first shown */
+  async function mount(sc, code, W, H, d, lazy) {
+    const spec = specOf(sc, code, W, H, d);
+    if (lazy) { engine.put(sc.id, spec); return { frameMs: 0 }; }
+    return engine.load(sc.id, spec);
+  }
+
   let seq = 0;
   function setScenes(list) {
-    for (const sc of S.scenes) sandbox.unload(sc.id);
+    for (const sc of S.scenes) engine.unload(sc.id);
     S.scenes = list.map((x) => ({ id: 'sc' + ++seq, start: x.start, end: x.end, text: x.text, style: null, idea: '', status: 'idle', code: '', error: '', thumb: '' }));
     S.selected = S.scenes[0]?.id || null;
     S.t = 0;
@@ -344,16 +244,20 @@
   function openGallery(target) {
     gTarget = target || null;
     $('galleryModal').hidden = false;
+    $('gSearch').value = '';
     renderGallery();
     $('gSearch').focus();
   }
   function pickStyle(id) {
     if (gTarget) {
       const sc = S.scenes.find((x) => x.id === gTarget);
-      if (sc) { sc.style = id; renderScenes(); generateScene(sc); }
+      if (sc) { record(true); sc.style = id; if (sc.status === 'ready') restyle([sc]); else renderScenes(); }
     } else {
       S.styleId = id;
       setStyleCard();
+      // the plan stays the same, so the whole video changes its look at once, with no new request
+      const list = S.scenes.filter((x) => x.status === 'ready');
+      if (list.length) { record(true); for (const x of list) x.style = id; restyle(list); }
     }
     $('sideErr').textContent = '';
     $('galleryModal').hidden = true;
@@ -370,84 +274,84 @@
     $('preview').width = W;
     $('preview').height = H;
     fitCanvas();
-    // scenes are written for one frame shape; mark them for regeneration
-    for (const sc of S.scenes) if (sc.status === 'ready') { sc.status = 'idle'; sc.thumb = ''; sandbox.unload(sc.id); }
     renderScenes();
-    drawNow();
+    // the same plans, laid out again for the new frame shape
+    restyle(S.scenes.filter((x) => x.status === 'ready'));
   }));
 
-  // ---------------- generation ----------------
-  async function generateScene(sc) {
-    const styleId = sc.style || S.styleId;
-    if (!styleId) { $('sideErr').textContent = 'اختاري ستايل الأول.'; return; }
-    const { W, H } = dims();
-    const dur = Math.max(0.5, sc.end - sc.start);
-    const base = { styleId, sentence: sc.text, index: S.scenes.indexOf(sc), sentences: S.scenes.map((x) => x.text), aspect: S.aspect, duration: dur, idea: sc.idea };
-    const wasReady = sc.status === 'ready';
-    record(true);
+  // ---------------- planning + drawing ----------------
+  function working(sc, note) {
     sc.prev = { status: sc.status, code: sc.code, thumb: sc.thumb, error: sc.error };
     sc.status = 'work';
     sc.error = '';
-    sc.note = 'الذكاء الاصطناعي بيكتب المشهد…';
-    renderScene(sc);
-    let code = '';
-    let lastErr = '';
-    let motionChecked = false;
-    for (let attempt = 0; attempt < 3; attempt++) {
-      try {
-        const r = await api.reelsAiScene(attempt === 0 ? base : { ...base, fix: { code, error: lastErr } });
-        code = r.code;
-        refreshAi();
-      } catch (e) {
-        console.error('scene', sc.id, e);
-        refreshAi();
-        sc.status = 'fail';
-        sc.error = errText(e);
-        renderScene(sc);
-        return;
-      }
-      sc.note = attempt === 0 ? 'بنجرّب المشهد…' : `بنصلّح المشهد (محاولة ${attempt + 1})…`;
-      renderScene(sc);
-      try {
-        const res = await sandbox.load(sc.id, code, W, H, dur);
-        if (!motionChecked && attempt < 2) {
-          motionChecked = true;
-          const moved = await motionScore(sc.id, dur);
-          if (moved < 2.5) {
-            // almost a still picture: ask the model once for a livelier version
-            sc.note = 'المشهد شبه ثابت، بنطلب نسخة فيها حركة أكتر…';
-            renderScene(sc);
-            try {
-              const r2 = await api.reelsAiScene({ ...base, fix: { code, static: true } });
-              await sandbox.load(sc.id, r2.code, W, H, dur);
-              code = r2.code;
-            } catch { await sandbox.load(sc.id, code, W, H, dur); }
-          }
-        }
-        sc.code = code;
-        sc.status = 'ready';
-        sc.perf = res.frameMs;
-        sc.style = styleId;
-        await makeThumb(sc);
-        if (!wasReady) fillHistory(sc);
-        renderScene(sc);
-        updateExportBtn();
-        if (!S.playing) drawNow();
-        return;
-      } catch (e) {
-        lastErr = String(e.message || e);
-        sc.note = 'المشهد فيه خطأ، بنرجّعه للموديل يصلّحه…';
-        renderScene(sc);
-      }
+    sc.note = note;
+  }
+  async function place(sc, plan) {
+    const { W, H } = dims();
+    const fresh = !(sc.prev && sc.prev.status === 'ready');
+    const code = PLAN + JSON.stringify({ ...plan, text: sc.text });
+    try {
+      if (!sc.style) sc.style = S.styleId;
+      const res = await mount(sc, code, W, H, Math.max(0.5, sc.end - sc.start));
+      sc.code = code;
+      sc.status = 'ready';
+      sc.perf = res.frameMs;
+      await makeThumb(sc);
+      if (fresh) fillHistory(sc);
+    } catch (e) {
+      console.error('scene', sc.id, e);
+      engine.unload(sc.id);
+      sc.status = 'fail';
+      sc.error = 'المشهد ده ما اترسمش. جربي «توليد» تاني أو غيّري الرسومات من «الرسم».';
     }
-    sc.status = 'fail';
-    sc.error = 'الموديل ما قدرش يكتب مشهد شغال بعد 3 محاولات. جربي «إعادة توليد» أو موديل أقوى.';
     renderScene(sc);
+    updateExportBtn();
+    if (!S.playing) drawNow();
+  }
+  /** plans and draws a group of scenes; neighbours never get the same staging */
+  async function planMany(list) {
+    record(true);
+    for (const sc of list) working(sc, 'بنخطط المشهد…');
+    renderScenes();
+    let prev = '';
+    for (const sc of list) {
+      const i = S.scenes.indexOf(sc);
+      if (i < 0) continue;
+      const before = planOf(S.scenes[i - 1] || {});
+      const plan = sc.idea ? SE.plan.another(sc.text, i, S.scenes.length, null, sc.idea, i) : SE.plan.guess(sc.text, i, S.scenes.length, prev || (before && before.layout) || '');
+      prev = plan.layout;
+      await place(sc, plan);
+    }
+  }
+  /** one scene again, staged another way */
+  async function planScene(sc) {
+    const i = S.scenes.indexOf(sc), old = planOf(sc);
+    if (!(sc.style || S.styleId)) { $('sideErr').textContent = 'اختاري ستايل الأول.'; return; }
+    record(true);
+    working(sc, 'بنخطط المشهد…');
+    renderScene(sc);
+    sc.seed = (sc.seed || 0) + (old ? 1 : 0);
+    await place(sc, SE.plan.another(sc.text, i, S.scenes.length, old, sc.idea, sc.seed));
+  }
+  /** same plans, new look or new frame shape: no request, only drawing */
+  let styling = 0;
+  async function restyle(list) {
+    const run = ++styling, { W, H } = dims();
+    for (const sc of list) await mount(sc, sc.code, W, H, sc.end - sc.start, true);
+    renderScenes();
+    drawNow();
+    for (const sc of list) {
+      if (run !== styling) return;
+      if (!S.scenes.includes(sc) || S.playing) continue;
+      await makeThumb(sc);
+      renderScene(sc);
+    }
+    drawNow();
   }
 
   $('genBtn').onclick = async () => {
     $('sideErr').textContent = '';
-    if (!S.ai.hasKey) { openAi(); return; }
+    $('sideInfo').textContent = '';
     if (!S.styleId) { openGallery(null); return; }
     if (S.voice === 'text') {
       const list = scenesFromText();
@@ -457,36 +361,21 @@
     for (const sc of S.scenes) { if (!sc.style) sc.style = S.styleId; }
     $('genBtn').disabled = true;
     try {
-      const queue = S.scenes.filter((sc) => sc.status !== 'ready');
-      const workers = Array.from({ length: Math.min(6, queue.length) }, async () => {
-        while (queue.length) await generateScene(queue.shift());
-      });
-      await Promise.all(workers);
+      const todo = S.scenes.filter((sc) => sc.status !== 'ready');
+      if (todo.length) await planMany(todo);
     } finally { $('genBtn').disabled = false; }
   };
 
-  /** mean pixel change between the start and the end of a scene (0–255) */
-  async function motionScore(id, dur) {
-    try {
-      const c = document.createElement('canvas');
-      c.width = 36; c.height = 64;
-      const x = c.getContext('2d', { willReadFrequently: true });
-      const grab = async (t) => { const b = await sandbox.frameAt(id, t); x.drawImage(b, 0, 0, 36, 64); b.close(); return x.getImageData(0, 0, 36, 64).data; };
-      const a = await grab(dur * 0.1), m = await grab(dur * 0.5), z = await grab(dur * 0.9);
-      let d = 0;
-      for (let i = 0; i < a.length; i += 4) d += Math.abs(a[i] - z[i]) + Math.abs(a[i + 1] - z[i + 1]) + Math.abs(a[i + 2] - z[i + 2]) + Math.abs(a[i] - m[i]) + Math.abs(a[i + 1] - m[i + 1]) + Math.abs(a[i + 2] - m[i + 2]);
-      return d / ((a.length / 4) * 6);
-    } catch { return 99; }
-  }
-
   async function makeThumb(sc) {
     try {
-      const bmp = await sandbox.frameAt(sc.id, (sc.end - sc.start) * 0.6);
+      const bmp = await engine.frameAt(sc.id, (sc.end - sc.start) * 0.86);
       const c = document.createElement('canvas');
       c.width = S.aspect === '16:9' ? 224 : 126;
       c.height = S.aspect === '16:9' ? 126 : 224;
-      c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
-      bmp.close();
+      const cx = c.getContext('2d');
+      cx.imageSmoothingQuality = 'high';
+      cx.drawImage(bmp, 0, 0, c.width, c.height);
+      engine.done(bmp);
       sc.thumb = c.toDataURL('image/jpeg', 0.8);
     } catch { sc.thumb = ''; }
   }
@@ -506,6 +395,7 @@
         ${sc.status === 'fail' ? `<div class="rs-scene-err">${esc(sc.error)}</div>` : ''}
         <div class="actions">
           <button data-act="edit">تعديل</button>
+          ${isPlan(sc.code) && sc.status === 'ready' ? '<button data-act="draw">الرسم</button>' : ''}
           <button data-act="idea">فكرة بصرية</button>
           <button data-act="style">ستايل تاني</button>
           <button data-act="regen" ${sc.status === 'work' ? 'disabled' : ''}>${sc.status === 'ready' ? 'إعادة توليد' : 'توليد'}</button>
@@ -538,19 +428,20 @@
       el.onclick = (e) => {
         const act = e.target.closest('[data-act]')?.dataset.act;
         if (e.target.closest('.idea input')) return;
-        if (act === 'regen') { e.stopPropagation(); if (!S.ai.hasKey) return openAi(); if (!sc.style) sc.style = S.styleId; return generateScene(sc); }
+        if (act === 'regen') { e.stopPropagation(); if (!sc.style) sc.style = S.styleId; return planScene(sc); }
+        if (act === 'draw') { e.stopPropagation(); return openDraw(sc); }
         if (act === 'idea') { e.stopPropagation(); el.classList.toggle('show-idea'); el.querySelector('.idea input').focus(); return; }
-        if (act === 'idea-go') { e.stopPropagation(); sc.idea = el.querySelector('.idea input').value.trim(); if (!sc.style) sc.style = S.styleId; return generateScene(sc); }
+        if (act === 'idea-go') { e.stopPropagation(); sc.idea = el.querySelector('.idea input').value.trim(); if (!sc.style) sc.style = S.styleId; return planScene(sc); }
         if (act === 'style') { e.stopPropagation(); return openGallery(sc.id); }
         if (act === 'del') { e.stopPropagation(); return deleteScene(sc); }
         if (act === 'edit') { e.stopPropagation(); return editSceneText(sc); }
         if (e.target.closest('.text[contenteditable=true]')) return;
         if (S.selected !== sc.id) { S.selected = sc.id; renderScenes(); }
-        seek(sc.start + 0.01);
+        seek(sc.start + 0.01, true);
       };
       el.querySelector('.text').ondblclick = (e) => { e.stopPropagation(); editSceneText(sc); };
       const inp = el.querySelector('.idea input');
-      inp.onkeydown = (e) => { if (e.key === 'Enter') { sc.idea = inp.value.trim(); if (!sc.style) sc.style = S.styleId; generateScene(sc); } };
+      inp.onkeydown = (e) => { if (e.key === 'Enter') { sc.idea = inp.value.trim(); if (!sc.style) sc.style = S.styleId; planScene(sc); } };
     });
   }
   function summary() {
@@ -614,7 +505,7 @@
       record(true);
       renderScenes();
       // finished scenes keep their drawing, reloaded for their new length
-      syncSandbox();
+      syncEngine();
     };
     // listen on the window: the handles are redrawn while dragging
     window.addEventListener('pointermove', move);
@@ -691,7 +582,7 @@
   }
   async function sceneFrame(sc, lt) {
     if (sc.status !== 'ready') return null;
-    try { return await sandbox.frameAt(sc.id, lt); } catch { return null; }
+    try { return await engine.frameAt(sc.id, lt); } catch (e) { console.error('frame', e); return null; }
   }
   /** draws the full frame at time t into ctx (W×H) */
   async function composeAt(ctx, W, H, t) {
@@ -702,23 +593,17 @@
     if (!sc) return;
     const lt = t - sc.start;
     const prev = S.scenes[i - 1];
-    const [cur, old] = await Promise.all([sceneFrame(sc, lt), prev && lt < FADE ? sceneFrame(prev, prev.end - prev.start) : null]);
-    if (old) { camera(ctx, W, H, old, i - 1, 1); old.close(); }
-    ctx.globalAlpha = old ? Math.min(1, lt / FADE) : 1;
-    if (cur) { camera(ctx, W, H, cur, i, lt / Math.max(0.5, sc.end - sc.start)); cur.close(); } else placeholder(ctx, W, H, sc);
-    ctx.globalAlpha = 1;
+    const look = sc.style || S.styleId, fade = Math.min(SE.transTime(look), (sc.end - sc.start) * 0.4);
+    const [cur, old] = await Promise.all([sceneFrame(sc, lt), prev && lt < fade ? sceneFrame(prev, prev.end - prev.start) : null]);
+    const next = S.scenes[i + 1];
+    if (next && engine.has(next.id) && lt > Math.min(0.8, (sc.end - sc.start) * 0.3)) engine.prepare(next.id);
+    // each style changes scenes in its own way: tearing paper, a pan along the board, a glitch…
+    if (cur && old) SE.transition(ctx, W, H, old, cur, lt / fade, look, i);
+    else if (cur) ctx.drawImage(cur, 0, 0);
+    else placeholder(ctx, W, H, sc);
+    if (old) engine.done(old);
+    if (cur) engine.done(cur);
     return drawCaption(ctx, W, H, t);
-  }
-  // a gentle Ken Burns move on every scene, so even a calm scene never looks frozen
-  function camera(ctx, W, H, img, idx, p) {
-    p = Math.max(0, Math.min(1, p));
-    const e = p * p * (3 - 2 * p);
-    const zoomIn = idx % 2 === 0;
-    const z = zoomIn ? 1.02 + 0.08 * e : 1.10 - 0.08 * e;
-    const dir = [[1, 0], [-1, 0], [0, 1], [0, -1]][idx % 4];
-    const dx = dir[0] * W * 0.025 * (e - 0.5), dy = dir[1] * H * 0.02 * (e - 0.5);
-    const w = W * z, h = H * z;
-    ctx.drawImage(img, (W - w) / 2 + dx, (H - h) / 2 + dy, w, h);
   }
 
   // keep the preview canvas inside the stage at the right aspect ratio
@@ -743,7 +628,7 @@
     const off = !$('capToggle').checked;
     $('capName').textContent = off ? 'بدون كلام' : $('capName').textContent;
     $('capStyles').innerHTML = `<button type="button" data-cap="none" class="rs-capnone ${off ? 'on' : ''}" title="بدون كلام على الشاشة"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg><b>بدون كلام</b></button>` + list.map((st) => `<button type="button" data-cap="${st.id}" class="${!off && st.id === S.cap.style ? 'on' : ''}" title="${esc(st.label)}"><canvas width="360" height="150"></canvas><span>${esc(st.label)}</span></button>`).join('');
-    $('capStyles').querySelector('[data-cap=none]').onclick = () => { $('capToggle').checked = false; renderCapPanel(); drawNow(); };
+    $('capStyles').querySelector('[data-cap=none]').onclick = () => { $('capToggle').checked = false; renderCapPanel(); capSpace(); };
     $('capStyles').querySelectorAll('button:not([data-cap=none])').forEach((b) => {
       C.sample(b.querySelector('canvas'), b.dataset.cap);
       b.onclick = () => {
@@ -755,7 +640,7 @@
         S.cap.accent = '';
         saveCap();
         renderCapPanel();
-        drawNow();
+        capSpace();
       };
     });
     $('capFont').innerHTML = C.FONTS.map((f) => `<option value="${esc(f.id)}" style="font-family:'${f.id}'">${esc(f.label)}</option>`).join('');
@@ -767,8 +652,8 @@
   }
   $('capMore').onclick = () => { $('capStyles').classList.toggle('all'); renderCapPanel(); };
   $('capCustom').onclick = () => { $('capOpts').hidden = !$('capOpts').hidden; $('capCustom').classList.toggle('on', !$('capOpts').hidden); };
-  $('prevScene').onclick = () => { const i = S.scenes.findIndex((x) => S.t >= x.start && S.t < x.end); const sc = S.scenes[Math.max(0, (i < 0 ? 0 : i) - (S.t - (S.scenes[i]?.start || 0) > 0.5 ? 0 : 1))]; if (sc) { S.selected = sc.id; renderScenes(); seek(sc.start + 0.01); } };
-  $('nextScene').onclick = () => { const i = S.scenes.findIndex((x) => S.t >= x.start && S.t < x.end); const sc = S.scenes[Math.min(S.scenes.length - 1, i + 1)]; if (sc) { S.selected = sc.id; renderScenes(); seek(sc.start + 0.01); } };
+  $('prevScene').onclick = () => { const i = S.scenes.findIndex((x) => S.t >= x.start && S.t < x.end); const sc = S.scenes[Math.max(0, (i < 0 ? 0 : i) - (S.t - (S.scenes[i]?.start || 0) > 0.5 ? 0 : 1))]; if (sc) { S.selected = sc.id; renderScenes(); seek(sc.start + 0.01, true); } };
+  $('nextScene').onclick = () => { const i = S.scenes.findIndex((x) => S.t >= x.start && S.t < x.end); const sc = S.scenes[Math.min(S.scenes.length - 1, i + 1)]; if (sc) { S.selected = sc.id; renderScenes(); seek(sc.start + 0.01, true); } };
   $('capFont').onchange = () => { S.cap.font = $('capFont').value; saveCap(); drawNow(); };
   $('capSize').oninput = () => { S.cap.size = +$('capSize').value / 100; saveCap(); drawNow(); };
   $('capFill').oninput = () => { S.cap.fill = $('capFill').value; saveCap(); drawNow(); };
@@ -803,7 +688,7 @@
     if (!drag) return;
     const d = drag;
     drag = null;
-    if (d.moved) { saveCap(); return; }
+    if (d.moved) { saveCap(); capSpace(); return; }
     openCapEdit();
   });
   cv.addEventListener('wheel', (e) => {
@@ -817,7 +702,7 @@
 
   let editCue = null;
   function openCapEdit() {
-    const cue = cueAt(S.t);
+    const cue = cueAt(viewT());
     if (!cue || !capBox) return;
     stop();
     editCue = cue;
@@ -890,14 +775,14 @@
     S.scenes.splice(i + 1, 0, ns);
     S.selected = ns.id;
     renderScenes();
-    seek(ns.start + 0.01);
+    seek(ns.start + 0.01, true);
     const el = $('sceneList').querySelector(`[data-id="${ns.id}"]`);
     if (el) { el.scrollIntoView({ block: 'nearest' }); editSceneText(ns); }
   };
   function deleteScene(sc) {
     const i = S.scenes.indexOf(sc);
     if (i < 0) return;
-    sandbox.unload(sc.id);
+    engine.unload(sc.id);
     if (S.audioPath) {
       // keep the voice continuous: the neighbour takes over the time
       const prev = S.scenes[i - 1], next = S.scenes[i + 1];
@@ -935,7 +820,7 @@
           $('lines').value = S.scenes.map((x) => (x === sc ? v : x.text)).join('\n');
         }
         sc.text = v;
-        if (sc.status === 'ready') sc.note = '';
+        if (sc.status === 'ready') { sc.note = ''; const { W, H } = dims(); mount(sc, sc.code, W, H, sc.end - sc.start, true); }
       }
       renderScene(sc);
       drawNow();
@@ -947,6 +832,91 @@
     };
   }
 
+  // ---------------- what is drawn in a scene ----------------
+  const LAY = { hero: 'رسمة كبيرة', pair: 'سبب ونتيجة', versus: 'مقارنة', split: 'قبل وبعد', morph: 'بيتحوّل', list: 'نقط', steps: 'خطوات', stack: 'هرم', time: 'مراحل', loop: 'دايرة', sum: 'جمع', orbit: 'حوالين فكرة', number: 'رقم', donut: 'نسبة', bars: 'أعمدة', line: 'منحنى', grow: 'بيكبر', scale: 'ميزان', race: 'سباق', swarm: 'كتير', rain: 'مطر', wrong: 'غلط', right: 'صح', question: 'سؤال', story: 'شخص بيحكي', chat: 'محادثة', phone: 'موبايل', map: 'خريطة', zoom: 'عدسة', quote: 'جملة', kinetic: 'كلام متحرك', cta: 'ختام' };
+  const MOVES = { '': 'حركة تلقائية', still: 'ثابت', float: 'يطفو', shake: 'يهتز', bounce: 'ينط', spin: 'يلف', pulse: 'ينبض', shine: 'يلمع', ring: 'يرن', fly: 'يطير', drive: 'يمشي', launch: 'ينطلق', walk: 'ماشي', run: 'بيجري', talk: 'بيتكلم', think: 'بيفكر', cheer: 'فرحان', sad: 'زعلان', angry: 'متعصب', point: 'بيشاور', scared: 'خايف' };
+  const pic = (id) => { const e = SE.DATA.art[id]; if (!e) return ''; const s = e[0] ? 0 : 1, b = s ? 32 : 128; return `<svg viewBox="0 0 ${b} ${b}" aria-hidden="true">${e[s]}</svg>`; };
+  const ED = { sc: null, plan: null, t0: 0, run: 0 };
+  function openDraw(sc) {
+    const plan = planOf(sc);
+    if (!plan) return;
+    stop();
+    ED.sc = sc;
+    ED.plan = JSON.parse(JSON.stringify(plan));
+    $('dNum').textContent = S.scenes.indexOf(sc) + 1;
+    $('dTitle').value = plan.title || '';
+    $('dLabels').value = (plan.labels || []).join('\n');
+    $('dValue').value = plan.num ? `${plan.num.v}${plan.num.suf || ''}` : '';
+    $('dData').value = (plan.data || []).map((d) => `${d.l}: ${d.v}${d.suf || ''}`).join('\n');
+    $('dSearch').value = '';
+    $('dLayouts').innerHTML = Object.entries(LAY).map(([k, v]) => `<button type="button" data-lay="${k}">${v}</button>`).join('');
+    $('dLayouts').onclick = (e) => { const k = e.target.dataset.lay; if (k) { ED.plan.layout = k; drawEdit(); } };
+    $('drawModal').hidden = false;
+    searchPics();
+    drawEdit();
+  }
+  /** shows the edited plan: the form, then the moving preview */
+  function drawEdit() {
+    const p = ED.plan;
+    $('dLayouts').querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.lay === p.layout));
+    const words = String(p.title || '').split(/\s+/).filter(Boolean);
+    $('dKey').innerHTML = words.map((w) => `<option${w === p.key ? ' selected' : ''}>${esc(w)}</option>`).join('');
+    $('dPics').innerHTML = p.draw.map((d, i) => `<div class="rs-pic" data-i="${i}"><span>${pic(d.id)}</span><input value="${esc(d.label || '')}" placeholder="كلمة تحتها" maxlength="30"><select>${Object.entries(MOVES).map(([k, v]) => `<option value="${k}"${(d.act || '') === k ? ' selected' : ''}>${v}</option>`).join('')}</select><button type="button" title="شيل الرسمة">✕</button></div>`).join('') || '<p class="rs-hint">اختاري رسمة من تحت.</p>';
+    $('dPics').querySelectorAll('.rs-pic').forEach((el) => {
+      const d = p.draw[+el.dataset.i];
+      el.querySelector('input').oninput = (e) => { d.label = e.target.value.trim(); editSoon(); };
+      el.querySelector('select').onchange = (e) => { d.act = e.target.value || null; editSoon(); };
+      el.querySelector('button').onclick = () => { p.draw.splice(+el.dataset.i, 1); drawEdit(); };
+    });
+    editSoon();
+  }
+  let editTimer = 0;
+  const editSoon = () => { clearTimeout(editTimer); editTimer = setTimeout(editPreview, 180); };
+  /** the plan as the form has it now, made safe */
+  function editedPlan() {
+    const p = ED.plan, sc = ED.sc, i = S.scenes.indexOf(sc);
+    const out = SE.plan.fix({ ...p, title: $('dTitle').value.trim() || p.title, key: $('dKey').value, labels: $('dLabels').value.split('\n').map((x) => x.trim()).filter(Boolean), num: $('dValue').value.trim() || null, data: $('dData').value.split('\n').map((x) => x.trim()).filter(Boolean) }, sc.text, i, S.scenes.length, '');
+    const num = $('dValue').value.trim().match(/^([^\d-]*)(-?[\d.,٠-٩]+)\s*(.*)$/);
+    if (num) { const v = parseFloat(num[2].replace(/[٠-٩]/g, (c) => '٠١٢٣٤٥٦٧٨٩'.indexOf(c)).replace(/,/g, '')); if (isFinite(v)) out.num = { v, pre: num[1], suf: num[3] }; } else out.num = null;
+    out.title = $('dTitle').value.trim() || out.title;
+    if (p.draw.length) out.draw = p.draw;
+    if (SE.LAYOUTS.includes(p.layout) && !(['number', 'donut'].includes(p.layout) && !out.num) && !(p.layout === 'bars' && !out.data)) out.layout = p.layout;
+    return out;
+  }
+  async function editPreview() {
+    if ($('drawModal').hidden || !ED.sc) return;
+    const run = ++ED.run, sc = ED.sc, { W, H } = dims(), dur = Math.max(0.8, sc.end - sc.start);
+    const cv2 = $('dPrev');
+    cv2.width = W > H ? 480 : 270;
+    cv2.height = W > H ? 270 : 480;
+    const x = cv2.getContext('2d');
+    x.imageSmoothingQuality = 'high';
+    try { await engine.load('edit', specOf(sc, PLAN + JSON.stringify(editedPlan()), W, H, dur)); } catch (e) { console.error('edit', e); return; }
+    const t0 = performance.now();
+    const tick = async () => {
+      if (run !== ED.run || $('drawModal').hidden) return;
+      const t = ((performance.now() - t0) / 1000) % (dur + 0.8);
+      try { const f = await engine.frameAt('edit', Math.min(t, dur)); x.drawImage(f, 0, 0, cv2.width, cv2.height); engine.done(f); } catch { return; }
+      requestAnimationFrame(tick);
+    };
+    tick();
+  }
+  function searchPics() {
+    const q = norm($('dSearch').value.trim()), W = SE.DATA.words, ids = Object.keys(W).filter((id) => SE.has(id));
+    const seen = new Set(), hits = [];
+    const add = (id) => { if (!seen.has(id)) { seen.add(id); hits.push(id); } };
+    if (q) { const f = SE.plan.find(q); if (f) add(f.id); for (const id of ids) if (norm(W[id].join(' ')).includes(q)) add(id); } else { SE.plan.drawingsIn(ED.sc ? ED.sc.text : '', 6).forEach((d) => add(d.id)); ['money-bag', 'hourglass-not-done', 'light-bulb', 'bullseye', 'rocket', 'trophy', 'brain', 'mobile-phone', 'laptop', 'megaphone', 'red-heart', 'house', 'woman-teacher', 'man-office-worker', 'girl', 'boy', 'family', 'busts-in-silhouette', 'chart-increasing', 'chart-decreasing', 'spiral-calendar', 'alarm-clock', 'books', 'graduation-cap', 'health-worker', 'pill', 'hospital', 'hot-beverage', 'pot-of-food', 'automobile', 'airplane', 'globe-showing-europe-africa', 'pyramids', 'mosque', 'fanous', 'seedling', 'key', 'warning', 'cross-mark', 'check-mark-button', 'shopping-cart', 'package', 'handshake', 'briefcase'].forEach((id) => { if (SE.has(id)) add(id); }); }
+    $('dGrid').innerHTML = hits.slice(0, 72).map((id) => `<button type="button" data-id="${id}" title="${esc(W[id][0] || W[id][2])}">${pic(id)}<small>${esc(W[id][0] || W[id][2])}</small></button>`).join('') || '<p class="rs-hint">مفيش رسمة بالاسم ده. جربي كلمة تانية بالعربي أو بالإنجليزي.</p>';
+    $('dGrid').querySelectorAll('button').forEach((b) => (b.onclick = () => { const D = ED.plan.draw; if (D.length > 4) D.pop(); D.push({ id: b.dataset.id }); drawEdit(); }));
+  }
+  let picTimer = 0;
+  $('dSearch').oninput = () => { clearTimeout(picTimer); picTimer = setTimeout(searchPics, 140); };
+  $('dTitle').oninput = () => { ED.plan.title = $('dTitle').value; const w = ED.plan.title.split(/\s+/).filter(Boolean); $('dKey').innerHTML = w.map((x) => `<option${x === ED.plan.key ? ' selected' : ''}>${esc(x)}</option>`).join(''); editSoon(); };
+  $('dKey').onchange = () => { ED.plan.key = $('dKey').value; editSoon(); };
+  $('dLabels').oninput = $('dValue').oninput = $('dData').oninput = editSoon;
+  $('dMore').onclick = () => { const i = S.scenes.indexOf(ED.sc); ED.turn = (ED.turn || 0) + 1; ED.plan = SE.plan.another(ED.sc.text, i, S.scenes.length, editedPlan(), '', ED.turn); drawEdit(); };
+  $('dSave').onclick = async () => { const sc = ED.sc, plan = editedPlan(); ED.run++; engine.unload('edit'); $('drawModal').hidden = true; if (!S.scenes.includes(sc)) return; record(true); working(sc, 'بنرسم المشهد…'); renderScene(sc); await place(sc, plan); };
+
   // ---------------- playback ----------------
   const pctx = $('preview').getContext('2d');
   // frames are composed off-screen and copied in one go, so the preview never flashes black while a frame is on its way
@@ -954,13 +924,20 @@
   const bctx = back.getContext('2d');
   let drawing = false;
   let pendingDraw = false;
+  // a scene that was only opened (not scrubbed or played) shows its finished picture: its first frame is still empty
+  let poster = true;
+  function viewT() {
+    if (S.playing || !poster) return S.t;
+    const sc = S.scenes.find((x) => S.t >= x.start && S.t < x.end);
+    return sc && engine.has(sc.id) ? sc.start + (sc.end - sc.start) * 0.86 : S.t;
+  }
   async function drawNow() {
     if (drawing) { pendingDraw = true; return; }
     drawing = true;
     try {
       const { W, H } = dims();
       if (back.width !== W || back.height !== H) { back.width = W; back.height = H; }
-      capBox = await composeAt(bctx, W, H, S.t);
+      capBox = await composeAt(bctx, W, H, viewT());
       pctx.drawImage(back, 0, 0);
     } finally {
       drawing = false;
@@ -981,12 +958,13 @@
     if (!S.playing) return;
     const audio = $('audio');
     S.t = S.audioPath && !audio.paused ? audio.currentTime : t0 + (performance.now() - clock0) / 1000;
-    if (S.t >= total()) { stop(); S.t = 0; drawNow(); return; }
+    if (S.t >= total()) { stop(); S.t = 0; poster = true; drawNow(); return; }
     if (!drawing) drawNow();
     requestAnimationFrame(loop);
   }
   function play() {
     if (!S.scenes.length) return;
+    poster = false;
     S.playing = true;
     $('playBtn').innerHTML = '<svg class="icon" viewBox="0 0 24 24"><path d="M8 6h3v12H8zM14 6h3v12h-3z"/></svg>';
     t0 = S.t;
@@ -999,8 +977,9 @@
     $('audio').pause();
     $('playBtn').innerHTML = '<svg class="icon" viewBox="0 0 24 24"><path d="m9 6 9 6-9 6V6Z"/></svg>';
   }
-  function seek(t) {
+  function seek(t, still) {
     S.t = Math.max(0, Math.min(total(), t));
+    poster = !!still;
     if (S.playing) { t0 = S.t; clock0 = performance.now(); if (S.audioPath) $('audio').currentTime = S.t; }
     drawNow();
   }
@@ -1008,7 +987,13 @@
   let scrubbing = false;
   $('scrub').oninput = () => { scrubbing = true; seek((+$('scrub').value / 1000) * total()); };
   $('scrub').onchange = () => { scrubbing = false; };
-  $('capToggle').onchange = () => { renderCapPanel(); drawNow(); };
+  $('capToggle').onchange = () => { renderCapPanel(); capSpace(); };
+  /** with the captions off, the drawing may use their place too */
+  function capSpace() {
+    const { W, H } = dims();
+    for (const sc of S.scenes) if (sc.status === 'ready' && engine.has(sc.id) && engine.specs.get(sc.id).captions !== capAt(W, H)) mount(sc, sc.code, W, H, sc.end - sc.start, true);
+    drawNow();
+  }
   window.addEventListener('keydown', (e) => {
     const a = document.activeElement;
     // typing a space in any text (inputs, the caption box, a scene being edited) must stay a space
@@ -1120,15 +1105,15 @@
     hist.key = hist.seen = keyOf(hist.now);
   }
   let syncing = Promise.resolve();
-  /** makes the sandbox hold the finished scenes at their current code, length and frame shape */
-  function syncSandbox() {
+  /** makes the engine hold the finished scenes at their current plan, length and frame shape */
+  function syncEngine() {
     syncing = syncing.then(async () => {
       const { W, H } = dims();
       for (const x of [...S.scenes]) {
         if (x.status !== 'ready' || !x.code || !S.scenes.includes(x)) continue;
-        const l = sandbox.loaded.get(x.id), d = x.end - x.start;
-        if (l && l.code === x.code && l.W === W && l.H === H && Math.abs(l.dur - d) < 0.001) continue;
-        try { await sandbox.load(x.id, x.code, W, H, d); } catch { x.status = 'idle'; renderScene(x); }
+        const l = engine.specs.get(x.id), d = x.end - x.start;
+        if (l && l.code === x.code && l.W === W && l.H === H && Math.abs(l.dur - d) < 0.001 && l.style === (x.style || S.styleId) && l.captions === capAt(W, H)) continue;
+        try { await mount(x, x.code, W, H, d, true); } catch { x.status = 'idle'; renderScene(x); }
       }
       drawNow();
     }).catch(() => {});
@@ -1149,7 +1134,7 @@
       }
       return Object.assign(o, x);
     });
-    for (const id of live.keys()) sandbox.unload(id);
+    for (const id of live.keys()) engine.unload(id);
     S.voice = st.voice;
     document.querySelectorAll('[data-voice]').forEach((x) => x.classList.toggle('on', x.dataset.voice === S.voice));
     $('voiceAudio').hidden = S.voice !== 'audio';
@@ -1182,8 +1167,8 @@
     S.selected = S.scenes.some((x) => x.id === st.selected) ? st.selected : S.scenes[0]?.id || null;
     $('sideErr').textContent = '';
     renderScenes();
-    seek(Math.min(S.t, total()));
-    syncSandbox();
+    seek(Math.min(S.t, total()), poster);
+    syncEngine();
   }
   function travel(from, to) {
     if (S.busy || dragging) return;
@@ -1243,7 +1228,7 @@
     $('voiceText').hidden = S.voice !== 'text';
     $('lines').value = p.lines || '';
     S.cues = p.cues || [];
-    S.styleId = p.styleId || null;
+    S.styleId = SE.style(p.styleId) && styleById(p.styleId) ? p.styleId : null;
     setStyleCard();
     if (p.aspect && p.aspect !== S.aspect) {
       S.aspect = p.aspect;
@@ -1265,15 +1250,22 @@
     }
     seq = Math.max(seq, p.seq || 0);
     S.scenes = p.scenes || [];
+    // scenes from versions before the drawing engine, or in a style that is hidden now, are drawn again
+    let old = 0;
+    for (const x of S.scenes) {
+      if (x.style && !styleById(x.style)) { x.style = S.styleId; if (x.status === 'ready') { x.status = 'idle'; old++; } }
+      if (x.code && !isPlan(x.code)) { x.code = ''; x.thumb = ''; if (x.status === 'ready') { x.status = 'idle'; old++; } }
+    }
+    if (old) $('sideInfo').textContent = 'المشاهد دي من نسخة أقدم. اختاري ستايل ودوسي «ولّدي المشاهد» عشان تترسم من جديد.';
     S.selected = p.selected || S.scenes[0]?.id || null;
     S.t = Math.min(p.t || 0, total());
     lastSaved = localStorage.getItem(PKEY);
     renderScenes();
     renderCapPanel();
-    // put the finished scenes back into the sandbox
+    // put the finished scenes back into the engine
     const { W, H } = dims();
     await Promise.all(S.scenes.filter((x) => x.status === 'ready' && x.code).map(async (x) => {
-      try { await sandbox.load(x.id, x.code, W, H, x.end - x.start); }
+      try { await mount(x, x.code, W, H, x.end - x.start, true); }
       catch { x.status = 'idle'; renderScene(x); }
     }));
     drawNow();
@@ -1282,7 +1274,7 @@
   $('newProject').onclick = () => {
     if (S.scenes.length && !confirm('تبدأي مشروع جديد؟ المشاهد الحالية هتتمسح.')) return;
     stop();
-    for (const sc of S.scenes) sandbox.unload(sc.id);
+    for (const sc of S.scenes) engine.unload(sc.id);
     localStorage.removeItem(PKEY);
     lastSaved = '';
     S.scenes = []; S.cues = []; S.audioPath = null; S.audioDur = 0; S.t = 0; S.selected = null;
@@ -1293,6 +1285,7 @@
     $('wave').hidden = true;
     $('whOpts').hidden = false;
     $('sideErr').textContent = '';
+    $('sideInfo').textContent = '';
     renderScenes();
     drawNow();
   };
@@ -1302,7 +1295,7 @@
     await document.fonts.load('800 40px Cairo').catch(() => {});
     await window.ReelCaptions.loadFonts();
     renderCapPanel();
-    await Promise.all([refreshAi(), loadStyles()]);
+    await loadStyles();
     setStyleCard();
     renderScenes();
     await restoreProject();
