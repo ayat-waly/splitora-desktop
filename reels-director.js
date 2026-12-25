@@ -68,6 +68,7 @@ function span(s) {
 /** What a refusal means. what: bad (key refused) | empty (no credit) | region | rest (allowance used, comes back at `until`)
     | soon (too many at once, free again at `until`) | skip (this model cannot do it now). wide: true for the whole key. */
 function judge(e, kind, now) {
+  if (e.foreign) return { what: 'skip', ms: 2 * MIN }; // not the company's own answer: a filter or a sign-in page on the way says nothing about the key
   const m = String(e.message || ''), s = e.status, B = (e.body && (e.body.error || e.body)) || {}, head = (n) => (e.headers && e.headers.get ? e.headers.get(n) : null);
   if (/user location is not supported|country, region, or territory|not available in your (country|region)/i.test(m)) return { what: 'region', wide: true };
   if (s === 401 || /api[ _]?key not valid|invalid api key|incorrect api key|api_key_invalid|reported as leaked|api key expired|no auth credentials|user not found/i.test(m)) return { what: 'bad', wide: true };
@@ -132,7 +133,7 @@ module.exports = function setupDirector({ app, ipcMain, safeStorage, clipboard, 
     catch (e) { throw fail(e && (e.name === 'AbortError' || c.signal.aborted) ? 'E_SLOW' : 'E_NETWORK', { why: String((e && e.message) || e) }); }
     finally { clearTimeout(timer); }
     let body = null; try { body = JSON.parse(text); } catch { /* not JSON */ }
-    if (!res.ok || !body) { const er = (Array.isArray(body) ? body[0] : body) || {}, g = er.error || er; throw Object.assign(new Error(String((g && (g.message || g.type)) || text).slice(0, 600)), { status: res.ok ? 502 : res.status, body: er, headers: res.headers }); }
+    if (!res.ok || !body) { const er = (Array.isArray(body) ? body[0] : body) || {}, g = er.error || er; throw Object.assign(new Error(String((g && (g.message || g.type)) || text).slice(0, 600)), { status: res.ok ? 502 : res.status, body: er, headers: res.headers, foreign: !body }); }
     return body;
   }
   const auth = (kind, key) => (kind === 'google' ? { 'x-goog-api-key': key } : kind === 'anthropic' ? { 'x-api-key': key, 'anthropic-version': '2023-06-01' } : { Authorization: `Bearer ${key}` });
@@ -166,7 +167,7 @@ module.exports = function setupDirector({ app, ipcMain, safeStorage, clipboard, 
   async function add(text) {
     const f = kindOf(text); if (!f) throw fail('E_KIND'); load();
     if (db.keys.some((k) => !k.bad && open.get(k.id) === f.key)) throw fail('E_SAME');
-    let list; try { list = await models(f.kind, f.key); } catch (e) { if (e.code) throw e; const v = judge(e, f.kind, now()); throw fail(v.what === 'region' ? 'E_REGION' : v.what === 'bad' || v.what === 'empty' || e.status === 400 || e.status === 403 ? 'E_BAD' : 'E_BUSY', { why: e.message }); }
+    let list; try { list = await models(f.kind, f.key); } catch (e) { if (e.code) throw e; const v = judge(e, f.kind, now()); throw fail(v.what === 'region' ? 'E_REGION' : v.what === 'bad' || v.what === 'empty' || (!e.foreign && (e.status === 400 || e.status === 403)) ? 'E_BAD' : 'E_BUSY', { why: e.message }); }
     const id = 'k' + now().toString(36) + Math.random().toString(36).slice(2, 6); open.set(id, f.key);
     db.keys = db.keys.filter((k) => !(k.bad && k.kind === f.kind)); db.keys.push({ id, kind: f.kind, key: lock(f.key), tail: f.key.slice(-4), list, seen: now(), rest: {} }); save(); return status();
   }

@@ -87,7 +87,7 @@
         const miss = want.filter((x) => !got.has(x)); if (!miss.length) break; const r = await api.directorAsk({ prompt: SE.director.ask(lines, { ...o, only: miss }), skip }); if (!r || !r.text) break;
         const A = SE.director.read(r.text); A.forEach((a, k) => { const at = miss.includes(a.n) ? a.n : A.length === miss.length ? miss[k] : 0; if (at && !got.has(at)) got.set(at, a.plan); }); skip.push(r.via); // what it left out is asked of another model
       }
-    } catch (e) { const k = (String(e && e.message).match(/E_[A-Z]+/) || [])[0]; if (k === 'E_NETWORK') { offline = true; say('مفيش نت دلوقتي', 9000); } }
+    } catch (e) { const k = (String(e && e.message).match(/E_[A-Z]+/) || [])[0]; if (k === 'E_NETWORK') { offline = true; say('مفيش نت دلوقتي', 9000); } else if (k !== 'E_REST') say('مش بيرد دلوقتي، جرّبي كمان شوية', 9000); }
     finally { jobs--; await refresh(); }
     return got;
   }
